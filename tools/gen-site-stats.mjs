@@ -24,15 +24,25 @@ const parts = {
   cns: arrayFrom('assets/cns-questions.js').length,
   concept2: arrayFrom('assets/concept-2-questions.js').length,
 };
+// the general bank split the way the site shows it: one number per subject page
+const subjectNames = ['histology', 'physiology', 'biochemistry', 'anatomy', 'embryology'];
+const subjects = {};
+for (const name of subjectNames) subjects[name] = 0;
+for (const block of general) {
+  const name = String(block.subject || '').toLowerCase();
+  if (subjects[name] !== undefined) subjects[name] += (block.questions || []).length;
+}
+const five = parts.foundation + generalCount;
+
 const questions = Object.entries(parts)
   .filter(([k]) => k !== 'blocks')
   .reduce((n, [, v]) => n + v, 0);
 
-const out = { questions, ...parts };
+const out = { questions, five, subjects, ...parts };
 const target = new URL('assets/data/site-stats.json', ROOT);
 let previous = null;
 try { previous = JSON.parse(readFileSync(target, 'utf8')); } catch (e) { /* first run */ }
-if (!previous || previous.questions !== questions) {
+if (!previous || JSON.stringify(previous) !== JSON.stringify(out)) {
   writeFileSync(target, JSON.stringify(out, null, 1) + '\n');
   console.log('site-stats.json written:', questions);
 } else {

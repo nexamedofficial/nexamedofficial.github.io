@@ -1,6 +1,8 @@
 /* NEXAMED site extras: visit counter and the "new content" banner.
    Both are optional: if anything fails, nothing is shown. */
 (function () {
+  loadStats();
+
   "use strict";
 
   /* notifications: one card, once, loaded lazily so it never slows a page */
@@ -329,6 +331,54 @@
     }).catch(function () {
       /* no banner rather than a stale one */
     });
+  }
+
+  /* One place writes every question count on the site. Any element that carries
+     data-stat="..." is filled from the generated stats file, so a hand-typed
+     number cannot sit next to a live one and disagree with it. */
+  function paintStats(stats) {
+    if (!stats) return;
+    var fmt = function (n) { return Number(n).toLocaleString("en-US"); };
+    var direct = {
+      questions: stats.questions, general: stats.general, foundation: stats.foundation,
+      five: stats.five, tropical: stats.tropical, wagdy: stats.wagdy, end: stats.end,
+      cns: stats.cns, concept2: stats.concept2, blocks: stats.blocks
+    };
+    var nodes = document.querySelectorAll("[data-stat]");
+    for (var i = 0; i < nodes.length; i += 1) {
+      var key = nodes[i].getAttribute("data-stat") || "";
+      var v = direct[key];
+      if (v === undefined && key.indexOf("subject:") === 0 && stats.subjects) v = stats.subjects[key.slice(8)];
+      if (typeof v === "number") nodes[i].textContent = fmt(v);
+    }
+    /* a subject page adds its own general bank to the past papers it loaded; the
+       bank size comes from the same generated file, never from a typed constant */
+    var fixSubject = function () {
+      var subject = window.QUIZ_SUBJECT;
+      if (!subject || !stats.subjects || typeof stats.subjects[subject] !== "number") return;
+      var el = document.getElementById("totalCount");
+      if (!el) return;
+      var current = parseInt(String(el.textContent).replace(/[^0-9]/g, ""), 10);
+      var extra = Number(window.QUIZ_EXTRA_TOTAL) || 0;
+      if (!isNaN(current)) el.textContent = String(current - extra + stats.subjects[subject]);
+    };
+    fixSubject();
+    window.setTimeout(fixSubject, 800);
+
+    /* the tab title and the share text carry the total too */
+    if (typeof stats.questions === "number") {
+      var total = fmt(stats.questions);
+      document.title = document.title.replace(/\b\d{1,3}(?:,\d{3})+\b/, total);
+    }
+  }
+
+  function loadStats() {
+    try {
+      return window.fetch("/assets/data/site-stats.json?t=" + Date.now(), { cache: "no-store" })
+        .then(function (res) { return res && res.ok ? res.json() : null; })
+        .then(function (s) { paintStats(s); return s; })
+        .catch(function () { return null; });
+    } catch (err) { return null; }
   }
 
   /* the sections bar: one button at the top left of the pill that opens a

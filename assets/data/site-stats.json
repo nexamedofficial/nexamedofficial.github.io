@@ -1,5 +1,13 @@
 {
  "questions": 4325,
+ "five": 3225,
+ "subjects": {
+  "histology": 693,
+  "physiology": 687,
+  "biochemistry": 1036,
+  "anatomy": 82,
+  "embryology": 272
+ },
  "general": 2770,
  "blocks": 27,
  "foundation": 455,
