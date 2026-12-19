@@ -1,22 +1,43 @@
 {
- "_howTo": "Edit this file to add each cohort's exams. Every exam needs: subject, date (YYYY-MM-DD), time (HH:MM, 24h, Cairo). Optional: durationMinutes, covers (subject pages the exam covers), note. Leave exams empty and the site shows nothing. Do not rename the cohort keys.",
- "updated": "2026-12-17",
- "timezone": "Africa/Cairo",
- "cohorts": {
-  "year-1": {
-   "label": "First year",
-   "page": "/year-1/",
-   "exams": []
-  },
-  "year-2": {
-   "label": "Second year",
-   "page": "/year-2/",
-   "exams": []
-  },
-  "year-3": {
-   "label": "Third year",
-   "page": "/year-3/",
-   "exams": []
+  "_howTo": "One entry per exam. Required: subject (the subject page name, e.g. Physiology), date (YYYY-MM-DD), time (HH:MM, 24h, Cairo). Optional: durationMinutes, covers (the subject pages it counts for), note. The panel shows the next exam and a countdown; with no entries nothing is shown, which is the case today.",
+  "updated": "2026-12-17",
+  "timezone": "Africa/Cairo",
+  "cohorts": {
+    "year-1": {
+      "label": "First year",
+      "page": "/year-1/",
+      "exams": [],
+      "_example": {
+        "subject": "Physiology",
+        "date": "2026-01-15",
+        "time": "09:00",
+        "durationMinutes": 120,
+        "note": "delete this example and add the real one"
+      }
+    },
+    "year-2": {
+      "label": "Second year",
+      "page": "/year-2/",
+      "exams": [],
+      "_example": {
+        "subject": "Physiology",
+        "date": "2026-01-15",
+        "time": "09:00",
+        "durationMinutes": 120,
+        "note": "delete this example and add the real one"
+      }
+    },
+    "year-3": {
+      "label": "Third year",
+      "page": "/year-3/",
+      "exams": [],
+      "_example": {
+        "subject": "Physiology",
+        "date": "2026-01-15",
+        "time": "09:00",
+        "durationMinutes": 120,
+        "note": "delete this example and add the real one"
+      }
+    }
   }
- }
 }

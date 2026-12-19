@@ -869,7 +869,14 @@
   function handle(o, q) {
     var reason = o.reason || '';
     if (reason === 'resting') { degrade(q); return; }
-    if (reason === 'slow') { setStatus('That is a lot of messages from this connection at once. Try again in ' + (o.retryMinutes || 10) + ' minutes.'); return; }
+    if (reason === 'slow') {
+      /* never a closed door: keep the question, say what is happening, and keep the
+         card search below as the way to keep working right now */
+      setStatus('The assistant is taking a lot of questions at once, so this one has not gone through yet. '
+        + 'Your question is still in the box - press Ask again in a few seconds and it will go. '
+        + 'The card search below answers from the site\'s own material straight away.');
+      return;
+    }
     if (reason === 'busy') { setStatus('The assistant is busy right now. Try again in a moment.'); return; }
     if (reason === 'pdf-too-big') { setStatus('That PDF is ' + mb(o.bytes) + '. The limit is 30 MB, so send a smaller file, or a photo of the pages you need.'); return; }
     if (reason === 'image-too-big') { setStatus('That photo is still too large after resizing. Try a smaller one, or send the slide as a PDF.'); return; }
