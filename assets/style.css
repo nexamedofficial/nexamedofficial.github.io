@@ -3357,7 +3357,7 @@ body.exam-focus #questionView { display: block !important; margin: 0 !important;
 }
 
 
-.q-source{margin:10px 0 0;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#b08d2e;font-weight:700}
+.q-source{margin:10px 0 0;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700}
 
 /* a question under review: red badge, red edge, one short line, and it still works */
 .quiz-panel.is-flagged { border: 1px solid rgba(214,69,58,.75); box-shadow: inset 4px 0 0 #d6453a, var(--shadow-panel); }

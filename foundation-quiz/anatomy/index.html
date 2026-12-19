@@ -37,7 +37,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=25">
+<link rel="stylesheet" href="/assets/style.css?v=26">
+<link rel="stylesheet" href="/assets/card.css">
 <script src="/assets/foundation-questions.js?v=3"></script>
 <script src="/assets/theme.js"></script>
 </head>
@@ -56,7 +57,7 @@
 <div class="quiz-topline"><a href='/modules/foundation'>← Back to Foundation</a><span>First Year · Module 02</span></div>
 <section class="quiz-hero"><p class="eyebrow">NEXAMED / ANATOMY</p><h1>Learn it. <span class="gold">Test it.</span></h1><p>Choose a study mode and work through the source-checked Foundation question bank. Your progress is saved on this device only. No account or connection is needed.</p><div class="quiz-stats"><div class="quiz-stat"><strong id="totalCount">127</strong><span>Questions in this subject</span></div><div class="quiz-stat"><strong id="answeredCount">0</strong><span>Answered on this device</span></div><div class="quiz-stat"><strong id="accuracyCount">—</strong><span>Accuracy</span></div></div></section><p class="quiz-prov" style="font-size:.92rem;opacity:.82;max-width:70ch">Questions and options come from the papers. Every key is checked against the textbook. Where a printed key contradicts the textbook, the site scores the textbook&rsquo;s answer and the card says so. The explanations are study notes written for each question.</p>
 <section class="qkinds qkinds--page" aria-label="Two kinds of questions"><div class="qkinds-grid"><div class="qkind"><span class="qkind-head"><span class="qkind-badge">Available now</span><span class="qkind-count">45 questions</span></span><span class="qkind-title">Past exam papers</span><span class="qkind-text">From the Foundation past papers: End 2028, End 2030, Final 2028, Final 2029 and Final 2030.</span></div><a class="qkind" data-general-card="1" href="/foundation-quiz/general/"><span class="qkind-head"><span class="qkind-badge">Available now</span><span class="qkind-count qkind-count--general">82 questions</span></span><span class="qkind-title">General questions</span><span class="qkind-text">54 general questions, split by doctor (Alpha Team 46, Dr. Rasha Rabie 8), then Dr. Wagih&rsquo;s seven lectures with four each. Open the General page to filter by doctor or by lecture.</span><span class="qkind-go">Open the General questions <span aria-hidden="true">&rarr;</span></span></a></div></section>
-<section class="quiz-panel" aria-label="Foundation quiz">
+<section class="quiz-panel nx-qcard" aria-label="Foundation quiz">
 <div class="quiz-panel-inner" id="setupPane">
 <div class="mode-tabs" role="tablist" aria-label="Quiz mode"><button class="mode-tab" id="practiceTab" role="tab" aria-selected="true" aria-controls="practicePane">Practice</button><button class="mode-tab" id="examTab" role="tab" aria-selected="false" aria-controls="examPane">Exam</button></div>
 <div class="mode-pane" id="practicePane" role="tabpanel" aria-labelledby="practiceTab">
@@ -69,8 +70,9 @@
 </div>
 </div>
 <div class="quiz-view" id="questionView" hidden><div class="quiz-panel-inner">
-<div class="q-card-head"><span class="q-num" id="questionNum"></span><span class="q-meta" id="questionMeta"></span><span class="q-flag" id="questionFlag" hidden><span class="q-flag-dot" aria-hidden="true"></span>Check this one</span></div>
-<div class="q-status"><div class="progress-track" aria-label="Quiz progress"><div class="progress-fill" id="progressFill"></div></div><span class="q-count" id="questionCounter"></span><div class="timer" id="timer" hidden>00:00</div></div>
+<div class="q-card-head"><span class="q-num" id="questionNum"></span><span class="q-meta" id="questionMeta"></span>
+<span class="q-count" id="questionCounter"></span><span class="q-flag" id="questionFlag" hidden><span class="q-flag-dot" aria-hidden="true"></span>Check this one</span></div>
+<div class="q-status"><div class="progress-track" aria-label="Quiz progress"><div class="progress-fill" id="progressFill"></div></div><div class="timer" id="timer" hidden>00:00</div></div>
 <h2 class="q-title" id="questionText"></h2><div class="options" id="options" role="group" aria-label="Answer choices"></div><div class="feedback" id="feedback" hidden></div>
 <div class="quiz-controls"><div class="control-group"><button class="button secondary" id="previousQuestion">← Previous</button><button class="button secondary" id="nextQuestion">Next →</button></div><div class="control-group"><button class="button ghost" id="exitQuiz">Exit</button><button class="button" id="submitExam" hidden>Finish exam</button></div></div>
 <p class="small-note" id="modeNote"></p>
@@ -85,7 +87,7 @@
 <script src="/assets/foundation-explanations-v2.js"></script>
 <script>window.COHORT_ENDPOINT = "https://nexamed-cohort.nexamed.workers.dev";</script>
 <script src="/assets/cohort.js"></script>
-<script src="/assets/foundation-quiz.js?v=35"></script>
+<script src="/assets/foundation-quiz.js?v=36"></script>
 <footer class="site-footer">
   <div class="wrap">
     <a class="footer-brand" href="/"><img src="/assets/logo.png" alt="Nexamed, Home of Peace"></a>

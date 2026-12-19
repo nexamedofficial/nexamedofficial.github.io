@@ -698,7 +698,9 @@
     } else {
       sourceEl.hidden = true;
     }
-    byId('questionText').textContent = q.stem;
+    /* the bank text sometimes carries a space before its punctuation, which
+       prints as "most easily ?" on the card: tidy it here, never in the data */
+    byId('questionText').textContent = String(q.stem || '').replace(/\s+([?.,:;!])/g, '$1');
     paintQuestionFigure(q);
     const flagged = isFlagged(q);
     const flagEl = byId('questionFlag');

@@ -1,0 +1,270 @@
+/* ==========================================================================
+   NEXAMED — quiz card, phone layer
+   --------------------------------------------------------------------------
+   A drop-in skin for the existing quiz view. It changes no behaviour: the
+   markup keeps every id foundation-quiz.js binds to (#questionNum,
+   #questionCounter, #progressFill, #questionText, #options,
+   #previousQuestion, #nextQuestion, #explainBtn).
+
+   To apply: add class "nx-qcard" to the .quiz-panel that holds #questionView,
+   and load this file after style.css.
+
+   Every colour is a site token, so the card follows the dark theme and the
+   light theme (html[data-theme="light"]) with no second stylesheet. Gold
+   tints are mixed from var(--gold) for the same reason.
+   ========================================================================== */
+
+.nx-qcard {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background:
+    radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--gold) 8%, transparent), transparent 62%),
+    var(--surface-panel);
+  box-shadow: var(--shadow-panel), inset 0 1px 0 color-mix(in srgb, var(--gold) 18%, transparent);
+  overflow: hidden;
+}
+
+.nx-qcard .quiz-panel-inner { padding: 18px 16px 16px; }
+
+/* ---------- head: number, counter, progress ---------- */
+
+.nx-qcard .q-card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+
+.nx-qcard .q-num {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 11px;
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+  border-radius: 13px;
+  background: linear-gradient(160deg,
+    color-mix(in srgb, var(--gold) 20%, transparent),
+    color-mix(in srgb, var(--gold) 6%, transparent));
+  color: var(--gold);
+  font-family: var(--mono);
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 8px 16px -12px color-mix(in srgb, var(--gold) 70%, transparent);
+}
+
+.nx-qcard .q-meta { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em; color: var(--dim); text-transform: uppercase; }
+
+.nx-qcard .q-count {
+  margin-left: auto;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.nx-qcard .q-status { display: block; margin: 0 0 14px; }
+
+.nx-qcard .progress-track {
+  height: 4px;
+  margin: 0;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--ink) 10%, transparent);
+  box-shadow: none;
+}
+
+.nx-qcard .progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--gold-lo), var(--gold-hi));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--gold) 45%, transparent);
+}
+
+/* ---------- source line + stem ---------- */
+
+.nx-qcard .q-source {
+  margin: 0 0 7px;
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.nx-qcard .q-important {
+  display: inline-block;
+  margin-left: 7px;
+  padding: 1px 8px 2px;
+  border: 1px solid var(--gold-line);
+  border-radius: 999px;
+  background: var(--gold-soft);
+  color: var(--gold);
+  font-family: var(--font);
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  vertical-align: 1px;
+}
+
+.nx-qcard .q-title {
+  margin: 0 0 16px;
+  max-width: none;
+  color: var(--ink);
+  font-size: 1.22rem;
+  line-height: 1.42;
+  font-weight: 800;
+  letter-spacing: -0.012em;
+  text-wrap: pretty;
+}
+
+/* ---------- options ---------- */
+
+.nx-qcard .options { display: grid; gap: 9px; }
+
+.nx-qcard .opt-row { display: block; }
+
+.nx-qcard .option {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--ink) 4%, transparent);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.nx-qcard .option-key {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border: 1px solid color-mix(in srgb, var(--gold) 42%, transparent);
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--gold) 10%, transparent);
+  color: var(--gold);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.nx-qcard .option-text { padding-top: 0; min-width: 0; }
+
+.nx-qcard .option:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--gold) 55%, transparent);
+  background: color-mix(in srgb, var(--gold) 7%, transparent);
+  transform: none;
+}
+
+.nx-qcard .option.selected {
+  border-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 13%, transparent);
+}
+
+.nx-qcard .option.selected .option-key {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--bg);
+}
+
+.nx-qcard .option.correct {
+  border-color: var(--state-ok-line);
+  background: var(--state-ok-bg);
+}
+
+.nx-qcard .option.correct .option-key {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--bg);
+}
+
+.nx-qcard .option.wrong {
+  border-color: var(--state-bad-line);
+  background: var(--state-bad-bg);
+}
+
+.nx-qcard .option.wrong .option-key {
+  background: var(--red);
+  border-color: var(--red);
+  color: var(--bg);
+}
+
+.nx-qcard .option-tag {
+  margin-left: auto;
+  align-self: center;
+  flex: none;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+
+/* ---------- explain ---------- */
+
+.nx-qcard .explain-wrap { margin: 12px 0 0; }
+
+.nx-qcard .explain-btn {
+  width: 100%;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--gold-line);
+  border-radius: 13px;
+  background: var(--gold-soft);
+  color: var(--gold);
+  font-size: 0.86rem;
+  font-weight: 800;
+  box-shadow: none;
+}
+
+.nx-qcard .explain-btn:hover {
+  filter: none;
+  background: color-mix(in srgb, var(--gold) 16%, transparent);
+  transform: none;
+}
+
+/* ---------- previous / next ---------- */
+
+.nx-qcard .quiz-controls {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.nx-qcard .quiz-controls .button {
+  flex: 1 1 0;
+  padding: 13px 10px;
+  border-radius: 13px;
+  font-size: 0.86rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.nx-qcard .quiz-controls .button:not(.secondary):not(.ghost) { flex-grow: 1.3; }
+
+/* ---------- small phones (360px and below) ---------- */
+
+@media (max-width: 370px) {
+  .nx-qcard .quiz-panel-inner { padding: 16px 13px 14px; }
+  .nx-qcard .q-title { font-size: 1.14rem; }
+  .nx-qcard .option { font-size: 0.9rem; padding: 11px 12px; min-height: 52px; }
+  .nx-qcard .quiz-controls .button { font-size: 0.8rem; padding: 12px 8px; }
+}

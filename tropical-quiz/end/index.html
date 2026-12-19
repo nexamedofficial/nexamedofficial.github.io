@@ -37,7 +37,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=25">
+<link rel="stylesheet" href="/assets/style.css?v=26">
+<link rel="stylesheet" href="/assets/card.css">
 <script src="/assets/tropical-end-bank-questions.js?v=1"></script>
 <script src="/assets/banks.js?v=2"></script>
 <script src="/assets/theme.js"></script>
@@ -57,7 +58,7 @@
 <div class="quiz-topline"><a href='/modules/tropical'>← Back to Tropical</a><span>Year 03 · Module 03</span></div>
 <section class="quiz-hero"><p class="eyebrow">NEXAMED / TROPICAL</p><h1>Learn it. <span class="gold">Test it.</span></h1><p>The End set: pick a lesson or take the whole bank, answer, and every question opens its explanation. Your progress is saved on this device only.</p><div class="quiz-stats"><div class="quiz-stat"><strong id="totalCount">138</strong><span>Questions</span></div><div class="quiz-stat"><strong id="answeredCount">0</strong><span>Answered on this device</span></div><div class="quiz-stat"><strong id="accuracyCount">&mdash;</strong><span>Accuracy</span></div></div></section><p class="quiz-prov" style="font-size:.92rem;opacity:.82;max-width:70ch">The End bank, one hundred and thirty-eight questions across the module&rsquo;s eight subjects. Every key was checked against the Tropical Medicine book, and every question carries its explanation: why the right answer is right, the key point to keep, then each wrong option and why it is wrong.</p>
 <p class="bank-line" style="margin:0 0 10px;font-size:.86rem;opacity:.9">Bank: <b data-bank-source="end">Tropical Medicine &middot; End Question Bank</b> &middot; <span data-bank-count="end">138</span> questions</p><p class="bank-line" style="margin:-6px 0 10px;font-size:.86rem;opacity:.9">Also in Tropical: <a href="/tropical-quiz/nexamed/">NEXAMED MCQ &middot; 236</a> &middot; <a href="/tropical-quiz/wagdy/">Dr. Moustafa Wagdy &middot; 149</a></p>
-<div class="mode-pane" id="theoryPane"><section class="quiz-panel" aria-label="Tropical quiz">
+<div class="mode-pane" id="theoryPane"><section class="quiz-panel nx-qcard" aria-label="Tropical quiz">
 <div class="quiz-panel-inner" id="setupPane">
 <div class="mode-tabs" role="tablist" aria-label="Quiz mode"><button class="mode-tab" id="practiceTab" role="tab" aria-selected="true" aria-controls="practicePane">Practice</button><button class="mode-tab" id="examTab" role="tab" aria-selected="false" aria-controls="examPane">Exam</button></div>
 <div class="mode-pane" id="practicePane" role="tabpanel" aria-labelledby="practiceTab">
@@ -70,8 +71,9 @@
 </div>
 </div>
 <div class="quiz-view" id="questionView" hidden><div class="quiz-panel-inner">
-<div class="q-card-head"><span class="q-num" id="questionNum"></span><span class="q-meta" id="questionMeta"></span><span class="q-flag" id="questionFlag" hidden><span class="q-flag-dot" aria-hidden="true"></span>Check this one</span></div>
-<div class="q-status"><div class="progress-track" aria-label="Quiz progress"><div class="progress-fill" id="progressFill"></div></div><span class="q-count" id="questionCounter"></span><div class="timer" id="timer" hidden>00:00</div></div>
+<div class="q-card-head"><span class="q-num" id="questionNum"></span><span class="q-meta" id="questionMeta"></span>
+<span class="q-count" id="questionCounter"></span><span class="q-flag" id="questionFlag" hidden><span class="q-flag-dot" aria-hidden="true"></span>Check this one</span></div>
+<div class="q-status"><div class="progress-track" aria-label="Quiz progress"><div class="progress-fill" id="progressFill"></div></div><div class="timer" id="timer" hidden>00:00</div></div>
 <h2 class="q-title" id="questionText"></h2><div class="options" id="options" role="group" aria-label="Answer choices"></div><div class="feedback" id="feedback" hidden></div>
 <div class="quiz-controls"><div class="control-group"><button class="button secondary" id="previousQuestion">← Previous</button><button class="button secondary" id="nextQuestion">Next →</button></div><div class="control-group"><button class="button ghost" id="exitQuiz">Exit</button><button class="button" id="submitExam" hidden>Finish exam</button></div></div>
 <p class="small-note" id="modeNote"></p>
@@ -101,7 +103,7 @@
 })();
 </script>
 <script>window.QUIZ_STORAGE_KEY = "nexamed.tropical.end.quiz.progress.v1";</script>
-<script src="/assets/foundation-quiz.js?v=35"></script>
+<script src="/assets/foundation-quiz.js?v=36"></script>
 <footer class="site-footer">
   <div class="wrap">
     <a class="footer-brand" href="/"><img src="/assets/logo.png" alt="Nexamed, Home of Peace"></a>

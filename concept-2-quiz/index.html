@@ -37,7 +37,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=25">
+<link rel="stylesheet" href="/assets/style.css?v=26">
+<link rel="stylesheet" href="/assets/card.css">
 <script src="/assets/concept-2-questions.js?v=2"></script>
 <script src="/assets/theme.js"></script>
 </head>
@@ -57,7 +58,7 @@
 <section class="quiz-hero"><p class="eyebrow">NEXAMED / CONCEPT 2</p><h1>Learn it. <span class="gold">Test it.</span></h1><p>Practice and exam mode for the four Concept 2 papers, pathology and pharmacology together. Every question keeps the key from its own paper, and every one carries an explanation. Your progress is saved on this device only.</p><div class="quiz-stats"><div class="quiz-stat"><strong id="totalCount">132</strong><span>Validated questions</span></div><div class="quiz-stat"><strong id="answeredCount">0</strong><span>Answered on this device</span></div><div class="quiz-stat"><strong id="accuracyCount">—</strong><span>Accuracy</span></div></div></section><p class="quiz-prov" style="font-size:.92rem;opacity:.82;max-width:70ch">Questions and options come from the papers. Every key is checked against the textbook. Where a printed key contradicts the textbook, the site scores the textbook&rsquo;s answer and the card says so.</p>
 <section class="qkinds qkinds--page" aria-label="Two kinds of questions"><div class="qkinds-grid"><div class="qkind"><span class="qkind-head"><span class="qkind-badge">Available now</span><span class="qkind-count">132 questions</span></span><span class="qkind-title">Past exam papers</span><span class="qkind-text">All four Concept 2 papers: End 2028, Final 2028, End 2029 and Final 2029. 46 pathology, 86 pharmacology, each with the key from its own paper.</span></div><div class="qkind is-soon"><span class="qkind-head"><span class="qkind-badge is-soon">Coming soon</span><span class="qkind-count">Not ready yet</span></span><span class="qkind-title">General questions</span><span class="qkind-text">Concept 2 questions written across the whole module rather than drawn from one paper. Nothing is published here yet.</span></div></div></section>
 
-<section class="quiz-panel" aria-label="Concept 2 quiz">
+<section class="quiz-panel nx-qcard" aria-label="Concept 2 quiz">
 <div class="quiz-panel-inner" id="setupPane">
 <div class="mode-tabs" role="tablist" aria-label="Quiz mode"><button class="mode-tab" id="practiceTab" role="tab" aria-selected="true" aria-controls="practicePane">Practice</button><button class="mode-tab" id="examTab" role="tab" aria-selected="false" aria-controls="examPane">Exam</button></div>
 <div class="mode-pane" id="practicePane" role="tabpanel" aria-labelledby="practiceTab">
@@ -70,8 +71,9 @@
 </div>
 </div>
 <div class="quiz-view" id="questionView" hidden><div class="quiz-panel-inner">
-<div class="q-card-head"><span class="q-num" id="questionNum"></span><span class="q-meta" id="questionMeta"></span><span class="q-flag" id="questionFlag" hidden><span class="q-flag-dot" aria-hidden="true"></span>Check this one</span></div>
-<div class="q-status"><div class="progress-track" aria-label="Quiz progress"><div class="progress-fill" id="progressFill"></div></div><span class="q-count" id="questionCounter"></span><div class="timer" id="timer" hidden>00:00</div></div>
+<div class="q-card-head"><span class="q-num" id="questionNum"></span><span class="q-meta" id="questionMeta"></span>
+<span class="q-count" id="questionCounter"></span><span class="q-flag" id="questionFlag" hidden><span class="q-flag-dot" aria-hidden="true"></span>Check this one</span></div>
+<div class="q-status"><div class="progress-track" aria-label="Quiz progress"><div class="progress-fill" id="progressFill"></div></div><div class="timer" id="timer" hidden>00:00</div></div>
 <h2 class="q-title" id="questionText"></h2><div class="options" id="options" role="group" aria-label="Answer choices"></div><div class="feedback" id="feedback" hidden></div>
 <div class="quiz-controls"><div class="control-group"><button class="button secondary" id="previousQuestion">← Previous</button><button class="button secondary" id="nextQuestion">Next →</button></div><div class="control-group"><button class="button ghost" id="exitQuiz">Exit</button><button class="button" id="submitExam" hidden>Finish exam</button></div></div>
 <p class="small-note" id="modeNote"></p>
@@ -89,7 +91,7 @@
 <script>window.QUIZ_QUESTIONS = window.CONCEPT2_QUESTIONS;
 window.QUIZ_EXPLANATIONS = window.CONCEPT2_EXPLANATIONS;
 window.QUIZ_STORAGE_KEY = "nexamed.concept2.quiz.progress.v1";</script>
-<script src="/assets/foundation-quiz.js?v=35"></script>
+<script src="/assets/foundation-quiz.js?v=36"></script>
 <footer class="site-footer">
   <div class="wrap">
     <a class="footer-brand" href="/"><img src="/assets/logo.png" alt="Nexamed, Home of Peace"></a>
