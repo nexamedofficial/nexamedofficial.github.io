@@ -20,7 +20,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=26">
 <link rel="stylesheet" href="/assets/card.css">
-<script src="/assets/general-questions.js?v=117"></script>
+<script src="/assets/general-questions.js?v=118"></script>
 <script>
 (function () {
   var MAP = {
@@ -41,6 +41,7 @@
     "#MCQS_Foundation_Dr_Wagih_Anatomy": "Dr. Wagih · Anatomy",
     "#MCQS_Foundation_General_Physiology": "General Physiology",
     "#MCQS_Foundation_Gawad_Physiology": "Gawad",
+    "#MCQS_Foundation_Gawad_Physiology_L4_7": "Gawad · Lectures 4-7",
     "#MCQS_Foundation_Aliaa_Physiology": "Aliaa",
     "#MCQS_Foundation_AhmedSamy_Physiology": "Ahmed Samy",
     "#MCQS_Foundation_Nebras_Physiology": "Nebras",
@@ -71,6 +72,7 @@
     "#MCQS_Foundation_Dr_Wagih_Anatomy": "Dr. Wagih",
     "#MCQS_Foundation_General_Physiology": "Compiled set",
     "#MCQS_Foundation_Gawad_Physiology": "Dr. Gawad",
+    "#MCQS_Foundation_Gawad_Physiology_L4_7": "Dr. Gawad · Lectures 4-7",
     "#MCQS_Foundation_AhmedSamy_Physiology": "Dr. Ahmed Samy",
     "#MCQS_Foundation_ANS_Physiology": "Compiled set",
     "#MCQS_Foundation_College_Physiology": "College paper",
@@ -249,7 +251,7 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
     { label: 'Biochemistry', blocks: ['Alpha · Biochemistry', 'Medrobot CHO Chemistry', 'Agha', 'Foundation Biochemistry', 'Nebras · Biochemistry'] },
     { label: 'Embryology', blocks: ['General Embryology', 'Dr. Wagih · Embryology', 'Alpha · Embryology', 'Embryology MCQ'] },
     { label: 'Anatomy', blocks: ['General Anatomy', 'Dr. Wagih · Anatomy'] },
-    { label: 'Physiology', blocks: ['General Physiology', 'Gawad', 'Aliaa', 'Ahmed Samy', 'Nebras', 'College', 'ANS', 'Alpha · Week 6'] }
+    { label: 'Physiology', blocks: ['General Physiology', 'Gawad', 'Gawad · Lectures 4-7', 'Aliaa', 'Ahmed Samy', 'Nebras', 'College', 'ANS', 'Alpha · Week 6'] }
   ];
   function bySource(name) {
     return (window.QUIZ_QUESTIONS || []).filter(function (q) { return q.source === name; });
