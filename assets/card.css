@@ -268,3 +268,51 @@
   .nx-qcard .option { font-size: 0.9rem; padding: 11px 12px; min-height: 52px; }
   .nx-qcard .quiz-controls .button { font-size: 0.8rem; padding: 12px 8px; }
 }
+
+/* ---------- running score: the lecture name and the score are two pills ----------
+   They used to share one pill with no gap, so a long lecture name ran straight
+   into "no answer yet" and the pair filled the whole row. Each gets its own
+   pill now, the row wraps when it runs out of width, and a long lecture name
+   is cut with an ellipsis inside its own pill instead of pushing into the next. */
+
+.q-runscore {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  padding: 0;
+  background: none;
+  overflow: visible;
+  white-space: normal;
+  max-width: 100%;
+}
+
+.q-runscore .rs-topic,
+.q-runscore .rs-score {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  padding: 4px 10px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.q-runscore .rs-topic::after { content: none; }
+
+@media (max-width: 520px) {
+  /* its own line, both pills centred, and the lecture pill keeps the ellipsis */
+  .q-runscore {
+    flex: 1 0 100%;
+    margin-left: 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+  }
+  .q-runscore .rs-topic,
+  .q-runscore .rs-score { font-size: 0.66rem; }
+}
