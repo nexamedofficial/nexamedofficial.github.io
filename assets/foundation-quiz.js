@@ -493,7 +493,13 @@
      read here, so a bank that stores it either way still shows it. A tap opens
      the same picture at the size it was cropped, which is the only way the
      labels on a 400 dpi scan are readable on a phone. */
-  const figureSrc = (q) => (q && q.figure) || (q && q.explanation && q.explanation.figure) || '';
+  const figureSrc = (q) => {
+    const raw = (q && q.figure) || (q && q.explanation && q.explanation.figure) || '';
+    /* a figure stored by name lives in the shared figures folder; only a path that
+       already starts at the site root or with a scheme is used as it stands */
+    if (raw && !/^(https?:)?\//i.test(raw)) return '/assets/figures/' + raw;
+    return raw;
+  };
   const figureAlt = (q) =>
     (q && q.figureCaption) || (q && q.explanation && q.explanation.figureCaption) || 'Figure from the source paper';
 

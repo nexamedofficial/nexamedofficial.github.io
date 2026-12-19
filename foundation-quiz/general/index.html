@@ -174,7 +174,7 @@
 <script>/* a card that opens the bank straight onto the questions */ (function(){if(!/[?&]go=1/.test(location.search))return;var n=0,t=setInterval(function(){var b=document.getElementById('startPractice');if(b&&window.QUIZ_QUESTIONS&&window.QUIZ_QUESTIONS.length){clearInterval(t);b.click();}else if(++n>50)clearInterval(t);},120);})();</script>
 <script>window.COHORT_ENDPOINT = "https://nexamed-cohort.nexamed.workers.dev";</script>
 <script src="/assets/cohort.js"></script>
-<script src="/assets/foundation-quiz.js?v=34"></script>
+<script src="/assets/foundation-quiz.js?v=35"></script>
 <script src="/assets/ai.js?v=79" defer></script>
 <footer class="site-footer">
   <div class="wrap">
@@ -223,6 +223,21 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
 })();
 </script>
 
+<style>
+.subject-grid{display:grid;grid-template-columns:1fr;gap:10px;margin:10px 0 12px}
+@media (min-width:680px){.subject-grid{grid-template-columns:repeat(2,1fr)}}
+.subject-card{display:flex;flex-direction:column;gap:3px;text-align:start;padding:16px 18px;border:1px solid var(--line,rgba(255,255,255,.16));border-radius:14px;background:var(--surface-tile-c,#10262e);color:var(--ink,#e9f1f3);font:inherit;cursor:pointer;transition:border-color .15s ease,transform .15s ease}
+.subject-card:hover,.subject-card:focus-visible{border-color:var(--gold,#f0c56c);outline:none}
+.subject-card:active{transform:scale(.995)}
+.subject-card-name{font-weight:800;font-size:1.06rem}
+.subject-card-n{color:var(--gold,#f0c56c);font-weight:700}
+.subject-card-banks{opacity:.72;font-size:.85rem}
+.subject-all{margin:2px 0 14px;background:none;border:0;color:var(--gold,#f0c56c);font:inherit;font-weight:700;cursor:pointer;padding:0;text-decoration:underline}
+.subject-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;margin:8px 0 12px}
+.subject-back{background:none;border:0;color:var(--gold,#f0c56c);font:inherit;font-weight:700;cursor:pointer;padding:0}
+.subject-head-name{font-weight:800;font-size:1.08rem}
+.subject-head-n{opacity:.7;font-size:.85rem}
+</style>
 <script>
 (function () {
   var ORDER = [
@@ -261,11 +276,57 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
     var v = document.getElementById('questionView');
     if (v) v.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }
+  /* The page opens on the five subjects and shows one subject at a time: the
+     stacked view of every bank, doctor and lecture is a click away, not the
+     landing. Nothing else about the rows changes. */
+  var activeGroup = null;
+
+  function groupTotals(group) {
+    var n = 0, banks = 0;
+    group.blocks.forEach(function (name) {
+      var c = bySource(name).length;
+      if (c) { n += c; banks += 1; }
+    });
+    var imp = (window.QUIZ_QUESTIONS || []).filter(function (q) {
+      return q.important && String(q.bankSubject || '').toLowerCase() === group.label.toLowerCase();
+    }).length;
+    return { n: n, banks: banks, imp: imp };
+  }
+
+  function subjectChooser() {
+    var cards = ORDER.map(function (group) {
+      var t = groupTotals(group);
+      if (!t.n) return '';
+      return '<button type="button" class="subject-card" data-group="' + group.label + '">'
+        + '<span class="subject-card-name">' + group.label + '</span>'
+        + '<span class="subject-card-n">' + t.n + ' questions</span>'
+        + '<span class="subject-card-banks">' + t.banks + (t.banks === 1 ? ' bank' : ' banks')
+        + (t.imp ? ' · ' + t.imp + ' marked important' : '') + '</span></button>';
+    }).join('');
+    return '<h2 class="nav-group">Choose a subject</h2><div class="subject-grid">' + cards + '</div>'
+      + '<button type="button" class="subject-all">Show every bank on one page →</button>';
+  }
+
+  function subjectHead() {
+    if (activeGroup === null) return '';
+    if (activeGroup === 'all') {
+      return '<div class="subject-head"><button type="button" class="subject-back">← All subjects</button>'
+        + '<span class="subject-head-name">Every bank</span></div>';
+    }
+    var group = ORDER.filter(function (g) { return g.label === activeGroup; })[0];
+    var t = group ? groupTotals(group) : { n: 0, banks: 0 };
+    return '<div class="subject-head"><button type="button" class="subject-back">← All subjects</button>'
+      + '<span class="subject-head-name">' + activeGroup + '</span>'
+      + '<span class="subject-head-n">' + t.n + ' questions · ' + t.banks + (t.banks === 1 ? ' bank' : ' banks') + '</span></div>';
+  }
+
   function build() {
     var host = document.getElementById('blockNavInner');
     if (!host) return;
+    if (activeGroup === null) { host.innerHTML = subjectChooser(); return; }
     var html = '';
     ORDER.forEach(function (group) {
+      if (activeGroup !== 'all' && group.label !== activeGroup) return;
       var rows = '';
       group.blocks.forEach(function (name) {
         var qs = bySource(name);
@@ -319,8 +380,14 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
         + 'Every marked ' + group.label.toLowerCase() + ' question <span class="chip-n">' + impN + '</span></button></div></div>';
       if (rows) html += '<h2 class="nav-group">' + group.label + '</h2><div class="nav-blocks">' + rows + '</div>';
     });
-    host.innerHTML = html;
+    host.innerHTML = subjectHead() + html;
+    if (host.getAttribute('data-wired') === '1') return;
+    host.setAttribute('data-wired', '1');
     host.addEventListener('click', function (e) {
+      var card = e.target.closest('.subject-card');
+      if (card) { activeGroup = card.getAttribute('data-group'); build(); return; }
+      if (e.target.closest('.subject-all')) { activeGroup = 'all'; build(); return; }
+      if (e.target.closest('.subject-back')) { activeGroup = null; build(); return; }
       var chip = e.target.closest('.chip');
       if (chip) { start(chip.getAttribute('data-src'), chip.getAttribute('data-topic')); return; }
       var blk = e.target.closest('.nav-block-btn');
