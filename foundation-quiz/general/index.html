@@ -5,8 +5,8 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NEXAMED | General questions — أسئلة عامة | 2,769 questions</title>
-<meta name="description" content="أسئلة عامة من اثني عشر بنك: ٢٧٦٩ سؤال مع الحل وشرح كل اختيار. 2,769 General questions across twenty-seven blocks, each with its key and its explanation.">
+<title>NEXAMED | General questions — أسئلة عامة | 2,770 questions</title>
+<meta name="description" content="أسئلة عامة من اثني عشر بنك: ٢٧٧٠ سؤال مع الحل وشرح كل اختيار. 2,770 General questions across twenty-seven blocks, each with its key and its explanation.">
 <meta name="theme-color" content="#06131d">
 <link rel="icon" href="/assets/favicon.png">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=24">
-<script src="/assets/general-questions.js?v=113"></script>
+<link rel="stylesheet" href="/assets/style.css?v=25">
+<script src="/assets/general-questions.js?v=114"></script>
 <script>
 (function () {
   var MAP = {
@@ -237,6 +237,8 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
 .subject-back{background:none;border:0;color:var(--gold,#f0c56c);font:inherit;font-weight:700;cursor:pointer;padding:0}
 .subject-head-name{font-weight:800;font-size:1.08rem}
 .subject-head-n{opacity:.7;font-size:.85rem}
+.source-card{padding:14px 16px}
+.source-card .subject-card-name{font-size:1rem}
 </style>
 <script>
 (function () {
@@ -280,6 +282,7 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
      stacked view of every bank, doctor and lecture is a click away, not the
      landing. Nothing else about the rows changes. */
   var activeGroup = null;
+  var activeSource = null;
 
   function groupTotals(group) {
     var n = 0, banks = 0;
@@ -307,8 +310,42 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
       + '<button type="button" class="subject-all">Show every bank on one page →</button>';
   }
 
+  function sourceChooser() {
+    var group = ORDER.filter(function (g) { return g.label === activeGroup; })[0];
+    if (!group) return '';
+    var cards = group.blocks.map(function (name) {
+      var qs = bySource(name);
+      if (!qs.length) return '';
+      var lectures = {};
+      qs.forEach(function (q) { if (q.subject) lectures[q.subject] = 1; });
+      var n = Object.keys(lectures).length;
+      return '<button type="button" class="subject-card source-card" data-source="' + String(name).replace(/"/g, '&quot;') + '">'
+        + '<span class="subject-card-name">' + name + '</span>'
+        + '<span class="subject-card-n">' + qs.length + ' questions</span>'
+        + '<span class="subject-card-banks">' + n + (n === 1 ? ' topic' : ' topics') + '</span></button>';
+    }).join('');
+    var imp = (window.QUIZ_QUESTIONS || []).filter(function (q) {
+      return q.important && String(q.bankSubject || '').toLowerCase() === group.label.toLowerCase();
+    }).length;
+    if (imp) {
+      cards += '<button type="button" class="subject-card source-card" data-source="Most important · ' + group.label + '">'
+        + '<span class="subject-card-name">Most important</span>'
+        + '<span class="subject-card-n">' + imp + ' questions</span>'
+        + '<span class="subject-card-banks">the marked ' + group.label.toLowerCase() + ' questions in one place</span></button>';
+    }
+    var t = groupTotals(group);
+    return '<div class="subject-head"><button type="button" class="subject-back">← All subjects</button>'
+      + '<span class="subject-head-name">' + group.label + '</span>'
+      + '<span class="subject-head-n">' + t.n + ' questions · ' + t.banks + (t.banks === 1 ? ' source' : ' sources') + '</span></div>'
+      + '<h2 class="nav-group">Choose a source</h2><div class="subject-grid">' + cards + '</div>';
+  }
+
   function subjectHead() {
     if (activeGroup === null) return '';
+    if (activeSource) {
+      return '<div class="subject-head"><button type="button" class="subject-back">← ' + activeGroup + '</button>'
+        + '<span class="subject-head-name">' + activeSource + '</span></div>';
+    }
     if (activeGroup === 'all') {
       return '<div class="subject-head"><button type="button" class="subject-back">← All subjects</button>'
         + '<span class="subject-head-name">Every bank</span></div>';
@@ -325,9 +362,14 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
     host.setAttribute('data-wired', '1');
     host.addEventListener('click', function (e) {
       var card = e.target.closest('.subject-card');
-      if (card) { activeGroup = card.getAttribute('data-group'); build(); return; }
-      if (e.target.closest('.subject-all')) { activeGroup = 'all'; build(); return; }
-      if (e.target.closest('.subject-back')) { activeGroup = null; build(); return; }
+      if (card && card.getAttribute('data-source')) { activeSource = card.getAttribute('data-source'); build(); return; }
+      if (card) { activeGroup = card.getAttribute('data-group'); activeSource = null; build(); return; }
+      if (e.target.closest('.subject-all')) { activeGroup = 'all'; activeSource = null; build(); return; }
+      if (e.target.closest('.subject-back')) {
+        if (activeSource) { activeSource = null; } else { activeGroup = null; }
+        build();
+        return;
+      }
       var chip = e.target.closest('.chip');
       if (chip) { start(chip.getAttribute('data-src'), chip.getAttribute('data-topic')); return; }
       var blk = e.target.closest('.nav-block-btn');
@@ -342,6 +384,7 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
        the subject list, and that list has to be clickable */
     wire(host);
     if (activeGroup === null) { host.innerHTML = subjectChooser(); return; }
+    if (activeGroup !== 'all' && activeSource === null) { host.innerHTML = sourceChooser(); return; }
     var html = '';
     ORDER.forEach(function (group) {
       if (activeGroup !== 'all' && group.label !== activeGroup) return;
@@ -349,6 +392,7 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
       group.blocks.forEach(function (name) {
         var qs = bySource(name);
         if (!qs.length) return;
+        if (activeSource && name !== activeSource) return;
         var topics = {};
         qs.forEach(function (q) { topics[q.subject] = (topics[q.subject] || 0) + 1; });
         /* the chips follow the student's path through the subject: cell first, then
@@ -392,7 +436,7 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
       var impN = (window.QUIZ_QUESTIONS || []).filter(function (q) {
         return q.important && String(q.bankSubject || '').toLowerCase() === String(group.label).toLowerCase();
       }).length;
-      if (impN) rows += '<div class="nav-block"><button type="button" class="nav-block-btn" data-src="Most important · ' + group.label + '">'
+      if (impN && (!activeSource || activeSource === 'Most important · ' + group.label)) rows += '<div class="nav-block"><button type="button" class="nav-block-btn" data-src="Most important · ' + group.label + '">'
         + '<span class="nav-block-name">Most important</span><span class="nav-block-n">' + impN + ' questions</span></button>'
         + '<div class="chips"><button type="button" class="chip" data-src="Most important · ' + group.label + '" data-topic="all">'
         + 'Every marked ' + group.label.toLowerCase() + ' question <span class="chip-n">' + impN + '</span></button></div></div>';
