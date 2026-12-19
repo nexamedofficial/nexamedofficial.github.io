@@ -320,9 +320,27 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
       + '<span class="subject-head-n">' + t.n + ' questions · ' + t.banks + (t.banks === 1 ? ' bank' : ' banks') + '</span></div>';
   }
 
+  function wire(host) {
+    if (host.getAttribute('data-wired') === '1') return;
+    host.setAttribute('data-wired', '1');
+    host.addEventListener('click', function (e) {
+      var card = e.target.closest('.subject-card');
+      if (card) { activeGroup = card.getAttribute('data-group'); build(); return; }
+      if (e.target.closest('.subject-all')) { activeGroup = 'all'; build(); return; }
+      if (e.target.closest('.subject-back')) { activeGroup = null; build(); return; }
+      var chip = e.target.closest('.chip');
+      if (chip) { start(chip.getAttribute('data-src'), chip.getAttribute('data-topic')); return; }
+      var blk = e.target.closest('.nav-block-btn');
+      if (blk) start(blk.getAttribute('data-src'), null);
+    });
+  }
+
   function build() {
     var host = document.getElementById('blockNavInner');
     if (!host) return;
+    /* the click handler goes on before anything is drawn: the first thing drawn is
+       the subject list, and that list has to be clickable */
+    wire(host);
     if (activeGroup === null) { host.innerHTML = subjectChooser(); return; }
     var html = '';
     ORDER.forEach(function (group) {
@@ -381,18 +399,6 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
       if (rows) html += '<h2 class="nav-group">' + group.label + '</h2><div class="nav-blocks">' + rows + '</div>';
     });
     host.innerHTML = subjectHead() + html;
-    if (host.getAttribute('data-wired') === '1') return;
-    host.setAttribute('data-wired', '1');
-    host.addEventListener('click', function (e) {
-      var card = e.target.closest('.subject-card');
-      if (card) { activeGroup = card.getAttribute('data-group'); build(); return; }
-      if (e.target.closest('.subject-all')) { activeGroup = 'all'; build(); return; }
-      if (e.target.closest('.subject-back')) { activeGroup = null; build(); return; }
-      var chip = e.target.closest('.chip');
-      if (chip) { start(chip.getAttribute('data-src'), chip.getAttribute('data-topic')); return; }
-      var blk = e.target.closest('.nav-block-btn');
-      if (blk) start(blk.getAttribute('data-src'), null);
-    });
   }
   function groupSelects() {
     ['practiceSource', 'examSource'].forEach(function (id) {
