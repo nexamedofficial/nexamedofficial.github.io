@@ -193,6 +193,63 @@
     if (matchSource) ['practiceSource', 'examSource'].forEach((id) => { const el = byId(id); if (el) el.value = matchSource; });
   }
 
+  /* the drill-down: once a source is chosen, the next level offers that source's
+     own material only, and the source list itself shows only the sources that
+     belong to the same subject, so a card never leads to another subject's blocks.
+     "All sources" puts the full list back. */
+  const topicsOf = (list) => inStudyOrder([...new Set(list.map(subjectOf).filter(Boolean))]);
+  const bankKeyOf = (sourceName) => {
+    const hit = pool.find((item) => sameSubject(item.source, sourceName));
+    return hit ? (hit.bankSubject || null) : null;
+  };
+  const siblingsOf = (sourceName) => {
+    const key = bankKeyOf(sourceName);
+    if (!key) return null;
+    return inStudyOrder([...new Set(pool.filter((item) => item.bankSubject === key).map((item) => item.source))]);
+  };
+  const rebuildTopics = (subjectSelect, sourceValue, keepValue) => {
+    if (!subjectSelect) return;
+    const scoped = sourceValue && sourceValue !== 'all'
+      ? pool.filter((item) => sameSubject(item.source, sourceValue))
+      : pool;
+    const values = topicsOf(scoped.length ? scoped : pool);
+    fillFilter(subjectSelect, values, allSubjectLabel);
+    const keep = keepValue && values.find((value) => sameSubject(value, keepValue));
+    subjectSelect.value = keep || 'all';
+  };
+  const scopeToSource = (sourceId, subjectId) => {
+    const sourceSelect = byId(sourceId);
+    const subjectSelect = byId(subjectId);
+    if (!sourceSelect || !subjectSelect) return;
+    const value = sourceSelect.value;
+    if (!value || value === 'all') {
+      /* back to the whole list, the way it was before a source was chosen */
+      if (sourceSelect.options.length !== allSources.length + 1) {
+        fillFilter(sourceSelect, allSources, allSourceLabel, sourceLabel);
+        sourceSelect.value = 'all';
+      }
+      rebuildTopics(subjectSelect, 'all', subjectSelect.value);
+      return;
+    }
+    const siblings = siblingsOf(value);
+    if (siblings && siblings.length && siblings.length !== allSources.length) {
+      fillFilter(sourceSelect, siblings, allSourceLabel, sourceLabel);
+      const hit = siblings.find((name) => sameSubject(name, value));
+      sourceSelect.value = hit || 'all';
+    }
+    rebuildTopics(subjectSelect, sourceSelect.value, subjectSelect.value);
+  };
+  scopeToSource('practiceSource', 'practiceSubject');
+  scopeToSource('examSource', 'examSubject');
+  [['practiceSource', 'practiceSubject'], ['examSource', 'examSubject']].forEach((pair) => {
+    const sourceSelect = byId(pair[0]);
+    const subjectSelect = byId(pair[1]);
+    if (!sourceSelect || !subjectSelect) return;
+    sourceSelect.addEventListener('change', () => {
+      scopeToSource(pair[0], pair[1]);
+    });
+  });
+
   const STATUS_KEY = 'nexamed.quiz.status';
   let status = 'all';
   try { const kept = localStorage.getItem(STATUS_KEY); if (kept === 'unused' || kept === 'incorrect' || kept === 'bookmarked') status = kept; } catch (_) { /* default all */ }
