@@ -491,7 +491,19 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
   }
   var tries = 0;
   var t = setInterval(function () {
-    if (window.QUIZ_QUESTIONS && window.QUIZ_QUESTIONS.length) { build(); groupSelects(); clearInterval(t); }
+    if (window.QUIZ_QUESTIONS && window.QUIZ_QUESTIONS.length) {
+      /* a card that arrives from a subject page names its bank, so the page opens
+         on that subject and that source: its own topics, not every bank on the site */
+      try {
+        var params = new URLSearchParams(location.search);
+        var blockParam = params.get('block');
+        if (blockParam) {
+          var owner = (window.QUIZ_QUESTIONS || []).filter(function (q) { return String(q.source) === String(blockParam); })[0];
+          if (owner && owner.bankSubject) { activeGroup = owner.bankSubject; activeSource = blockParam; }
+        }
+      } catch (err) { /* no parameters, open on the subject list */ }
+      build(); groupSelects(); clearInterval(t);
+    }
     else if (++tries > 40) clearInterval(t);
   }, 100);
   document.addEventListener('DOMContentLoaded', function () { setTimeout(groupSelects, 600); });
