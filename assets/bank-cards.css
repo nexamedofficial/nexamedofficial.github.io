@@ -1,0 +1,16 @@
+/* Source cards on the Foundation subject question pages: one card per source,
+   the source's own lessons underneath. Same shape as the Tropical page. */
+.bank-list { margin: 0 0 8px; }
+.bank-block { margin: 0 0 20px; padding: clamp(16px, 2.4vw, 24px); border: 1px solid var(--line); border-radius: 20px; background: var(--surface-tile-c); }
+.bank-block:last-child { margin-bottom: 8px; }
+.bank-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.bank-head .eyebrow { margin: 0 0 6px; }
+.bank-head h2 { margin: 0; font-size: clamp(1.15rem, 2vw, 1.4rem); color: var(--ink); }
+.bank-meta { margin: 6px 0 0; font-size: .84rem; font-weight: 600; color: var(--gold); }
+.bank-note { margin: 6px 0 0; font-size: .86rem; color: var(--muted); max-width: 46ch; }
+.bank-head .btn { white-space: nowrap; flex: 0 0 auto; }
+.lesson-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 8px; }
+.lesson-list a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); font-size: .88rem; font-weight: 600; text-decoration: none; transition: border-color .18s ease, background .18s ease; }
+.lesson-list a:hover, .lesson-list a:focus-visible { border-color: var(--gold); }
+.lesson-count { font-size: .78rem; font-weight: 600; color: var(--muted); }
+@media (max-width: 560px) { .lesson-list { grid-template-columns: 1fr; } }

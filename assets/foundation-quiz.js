@@ -170,6 +170,14 @@
       const match = subjects.find((name) => sameSubject(name, wanted));
       if (match) ['practiceSubject', 'examSubject'].forEach((id) => { const el = byId(id); if (el) el.value = match; });
     }
+    /* a card for one source lands on that source already chosen:
+       /foundation-quiz/histology/?source=Final%20Foundation%202028 preselects the paper */
+    let wantedSource = null;
+    try { wantedSource = new URLSearchParams(location.search).get('source'); } catch (_) { wantedSource = null; }
+    if (wantedSource) {
+      const matchSource = allSources.find((name) => sameSubject(name, wantedSource));
+      if (matchSource) ['practiceSource', 'examSource'].forEach((id) => { const el = byId(id); if (el) el.value = matchSource; });
+    }
   }
   /* the hero counts the whole subject: the past-paper pool on this page plus the
      general bank for the same subject, when the page declares it */
