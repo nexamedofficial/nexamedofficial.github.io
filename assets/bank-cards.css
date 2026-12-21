@@ -14,3 +14,7 @@
 .lesson-list a:hover, .lesson-list a:focus-visible { border-color: var(--gold); }
 .lesson-count { font-size: .78rem; font-weight: 600; color: var(--muted); }
 @media (max-width: 560px) { .lesson-list { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  .bank-head { flex-direction: column; align-items: stretch; }
+  .bank-head .btn { align-self: flex-start; }
+}
