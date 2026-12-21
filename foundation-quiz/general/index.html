@@ -499,7 +499,13 @@ button.qkind:focus-visible{outline:2px solid var(--gold,#f0c56c);outline-offset:
         var blockParam = params.get('block');
         if (blockParam) {
           var owner = (window.QUIZ_QUESTIONS || []).filter(function (q) { return String(q.source) === String(blockParam); })[0];
-          if (owner && owner.bankSubject) { activeGroup = owner.bankSubject; activeSource = blockParam; }
+          if (owner && owner.bankSubject) {
+            /* the bank's own subject tag is lower case ("histology"); the group
+               labels on this page are not, so match the label, not the tag */
+            var key = String(owner.bankSubject).toLowerCase();
+            var groupHit = ORDER.filter(function (g) { return String(g.label).toLowerCase() === key; })[0];
+            if (groupHit) { activeGroup = groupHit.label; activeSource = blockParam; }
+          }
         }
       } catch (err) { /* no parameters, open on the subject list */ }
       build(); groupSelects(); clearInterval(t);
