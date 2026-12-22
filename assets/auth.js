@@ -1,0 +1,191 @@
+/* NEXAMED accounts: the sign-in card.
+   One card, two ways in (email and password, or Google), a name asked once, and
+   the answers this device already holds uploaded on the first sign-in so nothing
+   a student did before is lost. Nothing here runs until the project is configured
+   in supabase-config.js. */
+const cfg = window.NX_SUPABASE || {};
+const ready = !!(cfg.url && cfg.anonKey);
+let supabase = null;
+async function connect() {
+  /* loaded only once the project is configured, so an unconfigured card still
+     renders and explains itself instead of failing on a missing import */
+  const mod = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+  supabase = mod.createClient(cfg.url, cfg.anonKey);
+}
+
+const BANKS = [
+  'nexamed.id1.quiz.progress.v1',
+  'nexamed.foundation.quiz.progress.v1',
+  'nexamed.cns.quiz.progress.v1',
+  'nexamed.concept2.quiz.progress.v1',
+  'nexamed.tropical.quiz.progress.v1',
+  'nexamed.tropical.wagdy.quiz.progress.v1',
+  'nexamed.tropical.end.quiz.progress.v1'
+];
+
+const $ = (id) => document.getElementById(id);
+const msg = (el, text, kind) => {
+  if (!el) return;
+  el.textContent = text || '';
+  el.className = 'auth-msg' + (kind ? ' is-' + kind : '');
+};
+
+function show(which) {
+  const panes = { signIn: $('paneSignIn'), signUp: $('paneSignUp'), name: $('paneName') };
+  const tabs = { signIn: $('tabSignIn'), signUp: $('tabSignUp') };
+  Object.keys(panes).forEach((key) => {
+    const pane = panes[key];
+    if (!pane) return;
+    if (key === which) {
+      pane.hidden = false;
+      pane.classList.remove('is-out');
+      requestAnimationFrame(() => { pane.style.opacity = '1'; pane.style.transform = 'translateX(0)'; });
+    } else {
+      pane.hidden = true;
+    }
+  });
+  if (tabs.signIn) tabs.signIn.setAttribute('aria-selected', String(which === 'signIn'));
+  if (tabs.signUp) tabs.signUp.setAttribute('aria-selected', String(which === 'signUp'));
+  const tabsRow = document.querySelector('.auth-tabs');
+  if (tabsRow) tabsRow.hidden = which === 'name';
+  if (which === 'name') {
+    $('authEyebrow').textContent = 'One last thing';
+    $('authTitle').textContent = 'What should we call you?';
+    $('authLede').textContent = 'Asked once. After this the site greets you by your own name.';
+  } else if (which === 'signUp') {
+    $('authEyebrow').textContent = 'Your account';
+    $('authTitle').textContent = 'Create your account.';
+    $('authLede').textContent = 'Your answers, your streak and the last thing you studied, on every device you sign in on.';
+  } else {
+    $('authEyebrow').textContent = 'Your account';
+    $('authTitle').textContent = 'Keep your progress with you.';
+    $('authLede').textContent = 'Sign in and your answers, your streak and the last thing you studied follow you from one device to the next.';
+  }
+}
+
+async function mergeDeviceProgress(userId) {
+  const rows = [];
+  for (const key of BANKS) {
+    let store = null;
+    try { store = JSON.parse(localStorage.getItem(key) || 'null'); } catch (err) { store = null; }
+    const answered = store && store.answered;
+    if (!answered || typeof answered !== 'object') continue;
+    for (const id of Object.keys(answered)) {
+      const entry = answered[id];
+      if (!entry || typeof entry !== 'object') continue;
+      rows.push({
+        user_id: userId,
+        question_id: id,
+        selected: entry.selected == null ? null : String(entry.selected),
+        correct: !!entry.correct,
+        at: entry.at || new Date().toISOString()
+      });
+    }
+  }
+  if (!rows.length) return 0;
+  for (let i = 0; i < rows.length; i += 200) {
+    const chunk = rows.slice(i, i + 200);
+    const { error } = await supabase.from('answers').upsert(chunk, { onConflict: 'user_id,question_id', ignoreDuplicates: false });
+    if (error) return -1;
+  }
+  return rows.length;
+}
+
+async function afterSignIn(session) {
+  if (!session || !session.user) return;
+  const user = session.user;
+  const { data: profile, error } = await supabase.from('profiles').select('name').eq('id', user.id).maybeSingle();
+  if (error) {
+    msg($('msgSignIn'), 'Signed in, but the profile could not be read. Please try again.', 'error');
+    return;
+  }
+  if (!profile || !profile.name) { show('name'); return; }
+  await mergeDeviceProgress(user.id);
+  await supabase.rpc('touch_last_seen');
+  location.href = '/';
+}
+
+async function wire() {
+  if (!ready) {
+    const note = 'Accounts are being switched on. The card will work as soon as the project is connected.';
+    msg($('msgSignIn'), note);
+    msg($('msgSignUp'), note);
+    ['btnSignIn', 'btnSignUp', 'btnGoogle', 'btnGoogleUp', 'linkForgot'].forEach((id) => {
+      const el = $(id);
+      if (!el) return;
+      el.setAttribute('aria-disabled', 'true');
+      el.addEventListener('click', (ev) => { ev.preventDefault(); msg($('msgSignIn'), note); });
+    });
+    return;
+  }
+
+  await connect();
+
+  $('tabSignIn').addEventListener('click', () => show('signIn'));
+  $('tabSignUp').addEventListener('click', () => show('signUp'));
+
+  $('paneSignIn').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const email = $('inEmail').value.trim();
+    const password = $('inPassword').value;
+    if (!email || !password) { msg($('msgSignIn'), 'Enter your email and your password.', 'error'); return; }
+    msg($('msgSignIn'), 'Signing in…');
+    const { data, error } = await supabase.auth.signInWithPassword({ email, password });
+    if (error) { msg($('msgSignIn'), error.message, 'error'); return; }
+    await afterSignIn(data.session);
+  });
+
+  $('paneSignUp').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const email = $('upEmail').value.trim();
+    const password = $('upPassword').value;
+    if (!email || !password) { msg($('msgSignUp'), 'Enter an email and a password.', 'error'); return; }
+    if (password.length < 8) { msg($('msgSignUp'), 'The password needs eight characters or more.', 'error'); return; }
+    msg($('msgSignUp'), 'Creating the account…');
+    const { data, error } = await supabase.auth.signUp({
+      email, password, options: { emailRedirectTo: location.origin + '/account/' }
+    });
+    if (error) { msg($('msgSignUp'), error.message, 'error'); return; }
+    if (data.session) { await afterSignIn(data.session); return; }
+    msg($('msgSignUp'), 'Check your email: one link confirms the address, and then you are in.', 'ok');
+  });
+
+  const google = async () => {
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: 'google',
+      options: { redirectTo: location.origin + '/account/' }
+    });
+    if (error) msg($('msgSignIn'), error.message, 'error');
+  };
+  $('btnGoogle').addEventListener('click', google);
+  $('btnGoogleUp').addEventListener('click', google);
+
+  $('linkForgot').addEventListener('click', async (ev) => {
+    ev.preventDefault();
+    const email = $('inEmail').value.trim();
+    if (!email) { msg($('msgSignIn'), 'Type your email first, then tap the link again.', 'error'); return; }
+    const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: location.origin + '/account/reset/' });
+    msg($('msgSignIn'), error ? error.message : 'A reset link is on its way to that address.', error ? 'error' : 'ok');
+  });
+
+  $('paneName').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const name = $('nameField').value.trim();
+    if (!name) { msg($('msgName'), 'Type the name you want the site to use.', 'error'); return; }
+    const { data: sessionData } = await supabase.auth.getUser();
+    const user = sessionData && sessionData.user;
+    if (!user) { msg($('msgName'), 'The session ended. Please sign in again.', 'error'); return; }
+    const { error } = await supabase.from('profiles').upsert({ id: user.id, name }, { onConflict: 'id' });
+    if (error) { msg($('msgName'), error.message, 'error'); return; }
+    msg($('msgName'), 'Saved. Uploading what you have done on this device…', 'ok');
+    await mergeDeviceProgress(user.id);
+    await supabase.rpc('touch_last_seen');
+    location.href = '/';
+  });
+
+  supabase.auth.getSession().then(async ({ data }) => {
+    if (data && data.session) await afterSignIn(data.session);
+  });
+}
+
+wire().catch(() => { msg($('msgSignIn'), 'The sign-in card could not load. Check the connection and reload.'); });

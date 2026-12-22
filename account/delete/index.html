@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMED | Delete your account</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06131d">
+<link rel="icon" href="/assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=26">
+<script src="/assets/theme.js"></script>
+<style>
+  .del-wrap{max-width:620px;margin:0 auto;padding:34px 20px 70px}
+  .del-card{border:1px solid rgba(255,140,120,.5);border-radius:18px;padding:22px;background:var(--surface-tile);margin-top:18px}
+  .del-card p{line-height:1.7}
+  .del-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40"><span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span></a>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/privacy/"><span aria-hidden="true">&larr;</span> Privacy</a></nav>
+  </div>
+</header>
+<main>
+<div class="del-wrap">
+  <p class="eyebrow">Your account</p>
+  <h1>Delete the account and everything in it.</h1>
+  <p>This removes your email, your name, every answer you have given and the date you last opened the site. It cannot be undone.</p>
+  <div class="del-card">
+    <p id="delState">Checking whether you are signed in…</p>
+    <div class="del-actions">
+      <button class="btn" id="delButton" disabled>Delete my account</button>
+      <a class="btn btn--ghost" href="/account/">Back to my account</a>
+    </div>
+  </div>
+  <p class="auth-note" style="margin-top:16px;opacity:.75;font-size:.86rem">Your answers on this device stay in this browser until you clear them; deleting the account does not reach into your device.</p>
+</div>
+</main>
+<script src="/assets/supabase-config.js"></script>
+<script type="module">
+  const cfg = window.NX_SUPABASE || {};
+  const state = document.getElementById('delState');
+  const button = document.getElementById('delButton');
+  if (!cfg.url || !cfg.anonKey) {
+    state.textContent = 'Accounts are being switched on. This page will work as soon as the project is connected.';
+  } else {
+    const { createClient } = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+    const supabase = createClient(cfg.url, cfg.anonKey);
+    const { data } = await supabase.auth.getSession();
+    if (!data || !data.session) {
+      state.textContent = 'You are not signed in on this device. Sign in first, then come back to this page.';
+    } else {
+      state.textContent = 'You are signed in as ' + (data.session.user.email || 'your account') + '. Deleting is immediate and permanent.';
+      button.disabled = false;
+      button.addEventListener('click', async () => {
+        if (!confirm('Delete the account and every answer in it? This cannot be undone.')) return;
+        button.disabled = true;
+        state.textContent = 'Deleting…';
+        const { error } = await supabase.functions.invoke('delete-account', { body: {} });
+        if (error) { state.textContent = 'That did not go through: ' + error.message; button.disabled = false; return; }
+        await supabase.auth.signOut();
+        state.textContent = 'The account and everything in it has been deleted.';
+      });
+    }
+  }
+</script>
+<script src="/assets/nexamed.js" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+</body>
+</html>

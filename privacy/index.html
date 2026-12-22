@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMED | Privacy note</title>
+<meta name="description" content="What NEXAMED keeps about a student, why, where it lives, and how to delete it.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06131d">
+<link rel="icon" href="/assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=26">
+<script src="/assets/theme.js"></script>
+<style>
+  .note-wrap{max-width:760px;margin:0 auto;padding:30px 20px 70px}
+  .note-wrap h1{font-size:1.9rem;margin:0 0 8px}
+  .note-wrap h2{font-size:1.12rem;margin:30px 0 8px}
+  .note-wrap p,.note-wrap li{font-size:.98rem;line-height:1.7}
+  .note-wrap ul{padding-left:20px;margin:8px 0}
+  .note-card{border:1px solid var(--line);border-radius:18px;padding:18px 20px;background:var(--surface-tile);margin:22px 0}
+  .note-danger{border-color:rgba(255,140,120,.5)}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40"><span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span></a>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/"><span aria-hidden="true">&larr;</span> Home</a></nav>
+  </div>
+</header>
+<main>
+<div class="note-wrap">
+  <p class="eyebrow">Privacy</p>
+  <h1>What we keep, and what we do not.</h1>
+  <p>This is the short version, in plain words. It covers the account you can make on NEXAMED and the answers you give on the question banks.</p>
+
+  <h2>What we keep</h2>
+  <ul>
+    <li>Your email address, so you can sign in and reset your password.</li>
+    <li>Your name, because the site greets you by it. You type it once and you can leave it blank.</li>
+    <li>Your answers: which question, which option you chose, whether it was right, and when. This is what makes your progress and your streak follow you.</li>
+    <li>The date you last opened the site, so the site can notice when you have been away.</li>
+  </ul>
+
+  <h2>What we do not keep</h2>
+  <ul>
+    <li>No phone number, no address, no photo, no date of birth.</li>
+    <li>No IP address stored with your account.</li>
+    <li>Nothing you type into a question bank is shared with other students. There is no ranking and no comparison between students.</li>
+    <li>We do not sell anything to anyone, and we do not send your data to advertisers.</li>
+  </ul>
+
+  <h2>Where it lives</h2>
+  <p>Accounts and answers are stored with Supabase, on servers in the European Union, and they are reachable only by your own signed-in session. The site itself is a set of static pages on GitHub Pages. Before you sign in, the answers you give are kept only in this browser, on this device, and are uploaded to your account the first time you sign in.</p>
+
+  <h2>Passwords</h2>
+  <p>Your password is stored by Supabase as a one-way hash. Nobody at NEXAMED can read it, including us. If you forget it, the site sends you a link to set a new one.</p>
+
+  <h2>How long we keep it</h2>
+  <p>Until you delete the account. There is no time limit and nothing is kept after deletion.</p>
+
+  <div class="note-card note-danger">
+    <h2 style="margin-top:0">Delete your account</h2>
+    <p>Deleting removes the account, your email, your name, your answers and your last-seen date. It cannot be undone, and it takes effect straight away. Your progress on this device stays in this browser until you clear it.</p>
+    <p><a class="btn btn--ghost" href="/account/delete/">Delete my account</a></p>
+  </div>
+
+  <h2>Questions</h2>
+  <p>Ask through the Telegram channel for your year, or from the site's assistant. If something here is unclear, say so and we will write it more plainly.</p>
+  <p style="opacity:.7;font-size:.86rem">Last written 23 December 2026.</p>
+</div>
+</main>
+<script src="/assets/nexamed.js" defer></script>
+<script src="/assets/site-extras.js?v=7" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+</body>
+</html>
