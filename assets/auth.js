@@ -9,7 +9,7 @@ let supabase = null;
 async function connect() {
   /* loaded only once the project is configured, so an unconfigured card still
      renders and explains itself instead of failing on a missing import */
-  const mod = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+  const mod = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/+esm');
   supabase = mod.createClient(cfg.url, cfg.anonKey);
 }
 

@@ -3,5 +3,5 @@
    service_role key never goes here and never goes in the repository. */
 window.NX_SUPABASE = {
   url: "https://ufjrnyphwwjuhxqpwhnw.supabase.co",
-  anonKey: ""
+  anonKey: "sb_publishable_uoAVEDRhe-vcShZrjXJBVg_gcJiwIeO"
 };
