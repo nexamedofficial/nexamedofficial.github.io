@@ -1109,7 +1109,13 @@
     if (!access) return;
 
     function gone() {
-      try { localStorage.removeItem("nx.account"); } catch (err) { /* nothing stored */ }
+      try {
+        localStorage.removeItem("nx.account");
+        for (var i = localStorage.length - 1; i >= 0; i--) {
+          var k = localStorage.key(i);
+          if (k && k.indexOf("sb-") === 0 && k.indexOf("-auth-token") > 0) localStorage.removeItem(k);
+        }
+      } catch (err) { /* nothing stored */ }
       link.textContent = "Sign in";
       link.classList.remove("nx-account--in");
       link.removeAttribute("title");
