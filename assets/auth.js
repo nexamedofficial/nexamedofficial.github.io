@@ -24,6 +24,16 @@ const BANKS = [
 ];
 
 const $ = (id) => document.getElementById(id);
+/* the loader: the NEXAMED mark with a gold arc travelling round it, shown while
+   the page checks for a session and while a request is in flight, and taken down
+   the moment the request answers, right or wrong */
+function busy(on, text) {
+  const box = $('authLoading');
+  const label = $('authLoadingText');
+  if (!box) return;
+  if (text && label) label.textContent = text;
+  box.hidden = !on;
+}
 const msg = (el, text, kind) => {
   if (!el) return;
   el.textContent = text || '';
@@ -129,10 +139,12 @@ async function wire() {
     const email = $('inEmail').value.trim();
     const password = $('inPassword').value;
     if (!email || !password) { msg($('msgSignIn'), 'Enter your email and your password.', 'error'); return; }
-    msg($('msgSignIn'), 'Signing in…');
+    msg($('msgSignIn'), '');
+    busy(true, 'Signing you in…');
     const { data, error } = await supabase.auth.signInWithPassword({ email, password });
-    if (error) { msg($('msgSignIn'), error.message, 'error'); return; }
+    if (error) { busy(false); msg($('msgSignIn'), error.message, 'error'); return; }
     await afterSignIn(data.session);
+    busy(false);
   });
 
   $('paneSignUp').addEventListener('submit', async (ev) => {
@@ -141,12 +153,14 @@ async function wire() {
     const password = $('upPassword').value;
     if (!email || !password) { msg($('msgSignUp'), 'Enter an email and a password.', 'error'); return; }
     if (password.length < 8) { msg($('msgSignUp'), 'The password needs eight characters or more.', 'error'); return; }
-    msg($('msgSignUp'), 'Creating the account…');
+    msg($('msgSignUp'), '');
+    busy(true, 'Creating your account…');
     const { data, error } = await supabase.auth.signUp({
       email, password, options: { emailRedirectTo: location.origin + '/account/' }
     });
-    if (error) { msg($('msgSignUp'), error.message, 'error'); return; }
-    if (data.session) { await afterSignIn(data.session); return; }
+    if (error) { busy(false); msg($('msgSignUp'), error.message, 'error'); return; }
+    if (data.session) { await afterSignIn(data.session); busy(false); return; }
+    busy(false);
     msg($('msgSignUp'), 'Check your email: one link confirms the address, and then you are in.', 'ok');
   });
 
@@ -177,15 +191,19 @@ async function wire() {
     if (!user) { msg($('msgName'), 'The session ended. Please sign in again.', 'error'); return; }
     const { error } = await supabase.from('profiles').upsert({ id: user.id, name }, { onConflict: 'id' });
     if (error) { msg($('msgName'), error.message, 'error'); return; }
-    msg($('msgName'), 'Saved. Uploading what you have done on this device…', 'ok');
+    msg($('msgName'), '');
+    busy(true, 'Saving your name…');
     await mergeDeviceProgress(user.id);
     await supabase.rpc('touch_last_seen');
+    busy(false);
     location.href = '/';
   });
 
+  busy(true, 'Checking your session…');
   supabase.auth.getSession().then(async ({ data }) => {
-    if (data && data.session) await afterSignIn(data.session);
-  });
+    if (data && data.session) { await afterSignIn(data.session); }
+    busy(false);
+  }).catch(() => { busy(false); });
 }
 
 wire().catch(() => { msg($('msgSignIn'), 'The sign-in card could not load. Check the connection and reload.'); });

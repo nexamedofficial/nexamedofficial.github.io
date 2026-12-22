@@ -19,7 +19,16 @@
   .auth-art{position:relative;display:flex;align-items:center;justify-content:center;padding:26px;background:radial-gradient(120% 100% at 20% 0%,rgba(212,175,55,.16),transparent 60%),var(--surface-tile-2,rgba(255,255,255,.03));border-right:1px solid var(--line)}
   .auth-art svg{width:100%;max-width:340px;height:auto}
   .auth-art figcaption{position:absolute;left:26px;bottom:20px;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
-  .auth-body{padding:34px 34px 30px;min-height:520px;display:flex;flex-direction:column}
+  .auth-body{padding:34px 34px 30px;min-height:520px;display:flex;flex-direction:column;position:relative}
+  .auth-loading{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:var(--surface-tile);text-align:center;padding:24px}
+  .auth-loading[hidden]{display:none}
+  .auth-loading-mark{position:relative;width:64px;height:64px;display:grid;place-items:center}
+  .auth-loading-mark img{width:26px;height:26px;opacity:.95}
+  .auth-loading-ring{position:absolute;inset:0;width:64px;height:64px}
+  .auth-loading-ring .arc{transform-origin:32px 32px;animation:nxAuthSpin 1.15s linear infinite}
+  .auth-loading p{margin:0;font-size:.86rem;letter-spacing:.02em;opacity:.8}
+  @keyframes nxAuthSpin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion: reduce){.auth-loading-ring .arc{animation:none}}
   .auth-eyebrow{margin:0 0 6px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
   .auth-title{margin:0 0 6px;font-size:1.5rem}
   .auth-lede{margin:0 0 20px;font-size:.92rem;opacity:.85}
@@ -138,6 +147,16 @@
       <figcaption>Team NEXAMED &middot; Alexandria</figcaption>
     </figure>
     <div class="auth-body">
+      <div class="auth-loading" id="authLoading" hidden>
+        <div class="auth-loading-mark">
+          <img src="/assets/logo-mark.png" alt="" width="26" height="26">
+          <svg class="auth-loading-ring" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="27" fill="none" stroke="rgba(212,175,55,.20)" stroke-width="3"/>
+            <circle class="arc" cx="32" cy="32" r="27" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round" stroke-dasharray="40 130"/>
+          </svg>
+        </div>
+        <p id="authLoadingText">Checking your session…</p>
+      </div>
       <p class="auth-eyebrow" id="authEyebrow">Your account</p>
       <h1 class="auth-title" id="authTitle">Keep your progress with you.</h1>
       <p class="auth-lede" id="authLede">Sign in and your answers, your streak and the last thing you studied follow you from one device to the next.</p>
