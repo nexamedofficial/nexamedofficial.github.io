@@ -56,7 +56,7 @@
   .nx-figure{display:block;width:100%;height:auto;overflow:visible}
   .nx-figure *{transform-box:fill-box;transform-origin:center}
   .nx-skin{fill:#f6dabd}.nx-skin--shade{fill:#e9c3a1}
-  .nx-hair{fill:#12303c}
+  .nx-hair{fill:#12303c}.nx-hair-hi{fill:rgba(255,255,255,.10)}
   .nx-hood{fill:#0f4a50}.nx-hoodie{fill:#145c62}.nx-sleeve{fill:#12565c}
   .nx-hoodie-hi{fill:rgba(255,255,255,.07)}
   .nx-paper{fill:#f4efe2}.nx-note-line{fill:var(--gold);opacity:.55}
@@ -118,9 +118,21 @@
   <div class="auth-card">
     <figure class="auth-art" aria-hidden="true">
       <svg class="nx-figure" viewBox="0 0 240 240" role="img" aria-label="The NEXAMED student at a desk, notes and a gold orb drifting beside them">
-        <circle class="nx-orb" cx="120" cy="104" r="72"/>
-        <circle class="nx-orb-ring" cx="120" cy="104" r="72"/>
-        <path class="nx-orb-arc" d="M120 32a72 72 0 0 1 62 40"/>
+        <defs>
+          <radialGradient id="nxGlow" cx="50%" cy="42%" r="58%">
+            <stop offset="0%" stop-color="#f0c56c" stop-opacity=".20"/>
+            <stop offset="62%" stop-color="#6fe3e8" stop-opacity=".10"/>
+            <stop offset="100%" stop-color="#6fe3e8" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="nxRing" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#f0c56c"/>
+            <stop offset="55%" stop-color="#bc8429"/>
+            <stop offset="100%" stop-color="#f0c56c"/>
+          </linearGradient>
+        </defs>
+        <circle class="nx-orb" cx="120" cy="104" r="74" fill="url(#nxGlow)"/>
+        <circle class="nx-orb-ring" cx="120" cy="104" r="72" stroke="url(#nxRing)"/>
+        <path class="nx-orb-arc" d="M120 32a72 72 0 0 1 62 40" stroke="url(#nxRing)"/>
 
         <g class="nx-note nx-note--a">
           <rect class="nx-paper" x="0" y="0" width="32" height="40" rx="5" transform="translate(174 56) rotate(-7 16 20)"/>
@@ -157,10 +169,10 @@
           <path class="nx-string" d="M127 134v19"/>
           <circle class="nx-gold" cx="101" cy="152" r="4.6"/>
           <circle class="nx-hoodie" cx="101" cy="152" r="2"/>
-          <path class="nx-sleeve" d="M89 144q-9 26-3 44" fill="none" stroke="#12565c" stroke-width="17" stroke-linecap="round"/>
-          <path class="nx-sleeve" d="M151 144q9 26 3 44" fill="none" stroke="#12565c" stroke-width="17" stroke-linecap="round"/>
-          <circle class="nx-skin" cx="86" cy="190" r="8"/>
-          <circle class="nx-skin" cx="154" cy="190" r="8"/>
+          <path class="nx-sleeve" d="M87 146q-8 26-3 42" fill="none" stroke="#1d7178" stroke-width="16" stroke-linecap="round"/>
+          <path class="nx-sleeve" d="M153 146q8 26 3 42" fill="none" stroke="#1d7178" stroke-width="16" stroke-linecap="round"/>
+          <circle class="nx-skin" cx="84" cy="192" r="8"/>
+          <circle class="nx-skin" cx="156" cy="192" r="8"/>
         </g>
 
         <g class="nx-head">
@@ -169,6 +181,7 @@
           <rect class="nx-skin--shade" x="112" y="118" width="16" height="12" rx="4"/>
           <ellipse class="nx-skin" cx="120" cy="96" rx="25" ry="27.5"/>
           <path class="nx-hair" d="M95 92c0-19 11-30 25-30s25 11 25 30c-4-11-13-15-25-15s-21 4-25 15z"/>
+          <path class="nx-hair nx-hair-hi" d="M104 72q7-5 16-4-11 2-16 9z"/>
           <circle class="nx-cheek" cx="104" cy="105" r="3.6"/>
           <circle class="nx-cheek" cx="136" cy="105" r="3.6"/>
           <rect class="nx-lens" x="101" y="88" width="17" height="14" rx="5"/>
@@ -184,8 +197,8 @@
           <path class="nx-smile" d="M112 108q8 6 16 0"/>
         </g>
 
-        <rect class="nx-desk" x="30" y="196" width="180" height="8" rx="3"/>
-        <rect class="nx-desk-line" x="30" y="194" width="180" height="2.4" rx="1.2"/>
+        <rect class="nx-desk" x="26" y="198" width="188" height="11" rx="4"/>
+        <rect class="nx-desk-line" x="26" y="195.5" width="188" height="2.6" rx="1.3"/>
       </svg>
       <figcaption>Team NEXAMED &middot; Alexandria</figcaption>
     </figure>
