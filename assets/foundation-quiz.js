@@ -407,7 +407,10 @@
   const cohort = () => window.COHORT || null;
   const recordAnswer = (q, label) => {
     if (label === null) { delete store.answered[q.id]; clearStrikes([q]); save(); return; }
-    store.answered[q.id] = { selected: label, correct: answerIsRight(q, label), at: new Date().toISOString() }; save();
+    store.answered[q.id] = { selected: label, correct: answerIsRight(q, label), at: new Date().toISOString() };
+    save();
+    /* a signed-in student's answer goes to their account as well as this device */
+    if (window.NX_ACCOUNT && typeof window.NX_ACCOUNT.answer === 'function') window.NX_ACCOUNT.answer(q.id, store.answered[q.id]);
   };
   // ---- per-option strike-out: a personal aid, never an answer ----
   // The control sits beside the option button rather than inside it, so it keeps
