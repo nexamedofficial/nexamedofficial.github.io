@@ -117,6 +117,8 @@ function showSignedIn(profile, user) {
   $('signedInEmail').textContent = user && user.email ? user.email : '';
 }
 
+let justSubmitted = false;
+
 async function afterSignIn(session) {
   if (!session || !session.user) return;
   const user = session.user;
@@ -126,6 +128,7 @@ async function afterSignIn(session) {
     return;
   }
   if (!profile || !profile.name) { show('name'); return; }
+  if (!justSubmitted) { showSignedIn(profile, user); return; }
   showSignedIn(profile, user);
   await mergeDeviceProgress(user.id);
   await supabase.rpc('touch_last_seen');
@@ -157,6 +160,7 @@ async function wire() {
     const password = $('inPassword').value;
     if (!email || !password) { msg($('msgSignIn'), 'Enter your email and your password.', 'error'); return; }
     msg($('msgSignIn'), '');
+    justSubmitted = true;
     busy(true, 'Signing you in…');
     const { data, error } = await supabase.auth.signInWithPassword({ email, password });
     if (error) { busy(false); msg($('msgSignIn'), error.message, 'error'); return; }
@@ -171,6 +175,7 @@ async function wire() {
     if (!email || !password) { msg($('msgSignUp'), 'Enter an email and a password.', 'error'); return; }
     if (password.length < 8) { msg($('msgSignUp'), 'The password needs eight characters or more.', 'error'); return; }
     msg($('msgSignUp'), '');
+    justSubmitted = true;
     busy(true, 'Creating your account…');
     const { data, error } = await supabase.auth.signUp({
       email, password, options: { emailRedirectTo: location.origin + '/account/' }
