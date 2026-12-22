@@ -1077,8 +1077,65 @@
     try { who = JSON.parse(localStorage.getItem("nx.account") || "null"); } catch (err) { who = null; }
     var name = who && who.name ? String(who.name).split(" ")[0] : "";
     link.textContent = name || "Sign in";
-    if (name) { link.setAttribute("title", "Your account"); link.classList.add("nx-account--in"); }
+    if (name) {
+      link.setAttribute("title", "Your account");
+      link.classList.add("nx-account--in");
+      verifyAccountInBackground(link);
+    }
     host.appendChild(link);
+  }
+
+  /* The chip is drawn from the device straight away and never waits for the
+     network. Behind it, one request asks the auth server whether that session
+     still belongs to a live account; if the account is gone or the token is
+     dead the chip drops back to "Sign in" and the saved name is cleared.
+     Anything else - offline, slow, a server that does not answer - leaves the
+     chip exactly as it was drawn. Nothing here blocks the page or shows an
+     error. */
+  function verifyAccountInBackground(link) {
+    function token() {
+      try {
+        for (var i = 0; i < localStorage.length; i++) {
+          var k = localStorage.key(i);
+          if (!k || k.indexOf("sb-") !== 0 || k.indexOf("-auth-token") < 0) continue;
+          var v = JSON.parse(localStorage.getItem(k) || "null");
+          if (v && v.access_token) return v.access_token;
+          if (v && v.currentSession && v.currentSession.access_token) return v.currentSession.access_token;
+        }
+      } catch (err) { /* unreadable storage */ }
+      return "";
+    }
+    var access = token();
+    if (!access) return;
+
+    function gone() {
+      try { localStorage.removeItem("nx.account"); } catch (err) { /* nothing stored */ }
+      link.textContent = "Sign in";
+      link.classList.remove("nx-account--in");
+      link.removeAttribute("title");
+    }
+
+    function ask() {
+      var cfg = window.NX_SUPABASE;
+      if (!cfg || !cfg.url || !cfg.anonKey) return;
+      var opts = { headers: { apikey: cfg.anonKey, Authorization: "Bearer " + access } };
+      if (window.AbortController) {
+        var ctrl = new AbortController();
+        setTimeout(function () { ctrl.abort(); }, 6000);
+        opts.signal = ctrl.signal;
+      }
+      fetch(cfg.url + "/auth/v1/user", opts).then(function (res) {
+        if (res.status === 401 || res.status === 403) { gone(); return; }
+        if (!res.ok) return;
+        return res.json().then(function (body) { if (!body || !body.id) gone(); });
+      }).catch(function () { /* leave the chip as drawn */ });
+    }
+
+    if (window.NX_SUPABASE && window.NX_SUPABASE.url) { ask(); return; }
+    var s = document.createElement("script");
+    s.src = "/assets/supabase-config.js";
+    s.onload = ask;
+    document.head.appendChild(s);
   }
 
   function init() {
