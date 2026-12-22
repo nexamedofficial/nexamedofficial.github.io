@@ -34,6 +34,17 @@ function busy(on, text) {
   if (text && label) label.textContent = text;
   box.hidden = !on;
 }
+/* a session can outlive the account it belongs to: if the row is gone, the
+   device must stop reading as signed in, so the header chip goes back to
+   "Sign in" and the card goes back to the sign-in form */
+function resetHeader() {
+  const link = document.getElementById('nxAccountLink');
+  if (!link) return;
+  link.textContent = 'Sign in';
+  link.classList.remove('nx-account--in');
+  link.removeAttribute('title');
+}
+
 const msg = (el, text, kind) => {
   if (!el) return;
   el.textContent = text || '';
@@ -127,7 +138,22 @@ async function afterSignIn(session) {
     msg($('msgSignIn'), 'Signed in, but the profile could not be read. Please try again.', 'error');
     return;
   }
-  if (!profile || !profile.name) { show('name'); return; }
+  if (!profile || !profile.name) {
+    /* no profile row: either a brand-new account that still needs a name, or a
+       session left behind by an account that no longer exists. Ask the server
+       which, and clear the device if the user is gone. */
+    const { data: who, error: whoError } = await supabase.auth.getUser();
+    if (whoError || !who || !who.user) {
+      await supabase.auth.signOut().catch(() => {});
+      try { localStorage.removeItem('nx.account'); } catch (err) { /* nothing stored */ }
+      resetHeader();
+      show('signIn');
+      msg($('msgSignIn'), 'That account is no longer active. Sign in again, or create a new one.', 'error');
+      return;
+    }
+    show('name');
+    return;
+  }
   if (!justSubmitted) { showSignedIn(profile, user); return; }
   showSignedIn(profile, user);
   await mergeDeviceProgress(user.id);
