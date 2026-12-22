@@ -54,20 +54,46 @@
   .auth-link{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 
   .nx-figure{display:block;width:100%;height:auto;overflow:visible}
-  .nx-hoodie{fill:#cfd3cf}.nx-hood{fill:#b0b5b0}.nx-pocket{fill:#c2c7c2}
-  .nx-seam{fill:none;stroke:#a9aea9;stroke-width:1.6;stroke-linecap:round}
-  .nx-arm{stroke:#bdc2bd}.nx-arm--lean{stroke:#b6bbb6}
-  .nx-hand{fill:#f6dabd}.nx-finger{fill:none;stroke:#dcbb9c;stroke-width:1.6;stroke-linecap:round}
-  .nx-neck{fill:#e6c19d}.nx-ear{fill:#f2d3b3}.nx-face{fill:#f6dabd}
-  .nx-nose{fill:none;stroke:#e0b492;stroke-width:2.4;stroke-linecap:round}
-  .nx-cheek{fill:#e8a48b;opacity:.5}.nx-hair{fill:#12303c}
-  .nx-hair--sweep{fill:none;stroke:#1d4553;stroke-width:3.2;stroke-linecap:round;opacity:.85}
-  .nx-brow{fill:none;stroke:#12303c;stroke-width:2.7;stroke-linecap:round}
-  .nx-glass{fill:rgba(255,253,247,.55);stroke:#0d2733;stroke-width:3}
-  .nx-bridge,.nx-temple{stroke:#0d2733;stroke-width:2.8;fill:none;stroke-linecap:round}
-  .nx-eye{fill:#12262e}.nx-smile{fill:none;stroke:#a8553f;stroke-width:2.9;stroke-linecap:round}
-  .nx-props{fill:none;stroke:var(--gold);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-  .nx-props-fill{fill:var(--gold);opacity:.9}
+  .nx-figure *{transform-box:fill-box;transform-origin:center}
+  .nx-skin{fill:#f6dabd}.nx-skin--shade{fill:#e9c3a1}
+  .nx-hair{fill:#12303c}
+  .nx-hood{fill:#0f4a50}.nx-hoodie{fill:#145c62}.nx-sleeve{fill:#12565c}
+  .nx-hoodie-hi{fill:rgba(255,255,255,.07)}
+  .nx-paper{fill:#f4efe2}.nx-note-line{fill:var(--gold);opacity:.55}
+  .nx-desk{fill:#0a2b33}.nx-desk-line{fill:var(--gold);opacity:.45}
+  .nx-gold{fill:var(--gold)}
+  .nx-ink{fill:#12303c}
+  .nx-cheek{fill:#e8a48b;opacity:.38}
+  .nx-lens{fill:rgba(111,227,232,.16)}
+  .nx-lens-line{fill:none;stroke:var(--gold);stroke-width:2.2}
+  .nx-orb{fill:rgba(111,227,232,.07)}
+  .nx-orb-ring{fill:none;stroke:var(--gold);stroke-width:1.8;opacity:.5}
+  .nx-orb-arc{fill:none;stroke:var(--gold);stroke-width:2.4;stroke-linecap:round}
+  .nx-dot{fill:var(--gold);opacity:.8}
+  .nx-smile{fill:none;stroke:#a8553f;stroke-width:2.6;stroke-linecap:round}
+  .nx-string{fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;opacity:.9}
+  @keyframes nxBreathe{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-1.4px) scaleY(1.012)}}
+  @keyframes nxBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.5px)}}
+  @keyframes nxBlink{0%,90%,100%{transform:scaleY(0)}94%,96%{transform:scaleY(1)}}
+  @keyframes nxFloat{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-6px) rotate(2deg)}}
+  @keyframes nxFloatB{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-4.5px) rotate(-2.4deg)}}
+  @keyframes nxPulse{0%,100%{opacity:.34;transform:scale(1)}50%{opacity:.78;transform:scale(1.025)}}
+  @keyframes nxSpin{to{transform:rotate(360deg)}}
+  @keyframes nxDrift{0%{opacity:0;transform:translateY(7px)}28%{opacity:.8}72%{opacity:.55}100%{opacity:0;transform:translateY(-15px)}}
+  .nx-torso{animation:nxBreathe 6.4s ease-in-out infinite}
+  .nx-head{animation:nxBob 6.4s ease-in-out infinite}
+  .nx-lid{transform-origin:50% 0%;animation:nxBlink 7.6s ease-in-out infinite}
+  .nx-note--a{animation:nxFloat 7s ease-in-out infinite}
+  .nx-note--b{animation:nxFloatB 8.6s ease-in-out infinite}
+  .nx-note--c{animation:nxFloat 9.8s ease-in-out infinite;animation-delay:-2.4s}
+  .nx-orb-ring{animation:nxPulse 8s ease-in-out infinite}
+  .nx-orb-arc{transform-box:view-box;transform-origin:120px 104px;animation:nxSpin 26s linear infinite}
+  .nx-dot--a{animation:nxDrift 9s ease-in-out infinite}
+  .nx-dot--b{animation:nxDrift 11s ease-in-out infinite;animation-delay:-3.5s}
+  .nx-dot--c{animation:nxDrift 13s ease-in-out infinite;animation-delay:-6.5s}
+  @media (prefers-reduced-motion: reduce){
+    .nx-torso,.nx-head,.nx-lid,.nx-note,.nx-orb-ring,.nx-orb-arc,.nx-dot{animation:none!important}
+  }
   @media (max-width:820px){
     .auth-card{grid-template-columns:1fr}
     .auth-art{border-right:0;border-bottom:1px solid var(--line);padding:18px 18px 14px;flex-direction:column}
@@ -91,58 +117,75 @@
 <div class="auth-wrap">
   <div class="auth-card">
     <figure class="auth-art" aria-hidden="true">
-      <svg class="nx-figure" viewBox="8 18 190 206" role="img" aria-label="The NEXAMED student, drawn, sitting at a desk with a stethoscope and a stack of notes">
-        <g class="nx-body">
-          <path class="nx-hoodie" d="M54 106 Q54 90 70 88 L92 88 Q108 90 108 104 L104 176 Q104 186 94 186 L58 186 Q48 186 48 176 Z"/>
-          <path class="nx-hood" d="M68 92 Q79 102 94 92 Q92 83 81 82 Q70 82 68 92 Z"/>
-          <path class="nx-pocket" d="M66 140 Q80 148 94 140 L93 166 Q80 172 67 166 Z"/>
-          <path class="nx-seam" d="M58 108 Q53 132 55 160"/>
-          <path class="nx-arm" d="M57 114 Q46 140 50 162" fill="none" stroke-width="15" stroke-linecap="round"/>
-          <path class="nx-arm nx-arm--lean" d="M101 112 Q118 122 124 142 Q128 160 126 172" fill="none" stroke-width="15" stroke-linecap="round"/>
-          <path class="nx-hand" d="M118 168 Q134 166 138 176 Q140 186 129 188 Q118 189 116 179 Z"/>
-          <path class="nx-finger" d="M130 171 q6 2 6 9"/>
-          <path class="nx-finger" d="M124 171 q6 2 6 9"/>
-          <path class="nx-neck" d="M69 80 L89 80 L89 92 Q79 98 69 92 Z"/>
-          <g class="nx-head">
-            <circle class="nx-ear" cx="51.5" cy="62" r="6.2"/>
-            <circle class="nx-ear" cx="106.5" cy="62" r="6.2"/>
-            <path class="nx-face" d="M79 30.5c15.4 0 26 10.8 26 25.2 0 16.4-11.6 29.3-26 29.3S53 72.1 53 55.7c0-14.4 10.6-25.2 26-25.2z"/>
-            <path class="nx-hair" d="M52.6 57.5C52.6 39.5 63.2 29.6 79 29.6s26.4 9.9 26.4 27.9c-1.2-7.9-4.2-13.3-8-14.9-4.8-2-9 0.8-13.4 0-3-0.5-7-0.5-10 0-4.4 0.8-8.6-2-13.4 0-3.8 1.6-6.8 7-8 14.9z"/>
-            <path class="nx-hair nx-hair--sweep" d="M60.5 43.4c3-8.4 10.4-13 19-13"/>
-            <circle class="nx-glass" cx="68.4" cy="60" r="9.4"/>
-            <circle class="nx-glass" cx="89.6" cy="60" r="9.4"/>
-            <path class="nx-bridge" d="M77.6 58.6h2.8"/>
-            <path class="nx-temple" d="M59.2 57.6 52.8 56M98.8 57.6 105.2 56"/>
-            <circle class="nx-eye" cx="68.4" cy="60.4" r="3.2"/>
-            <circle class="nx-eye" cx="89.6" cy="60.4" r="3.2"/>
-            <path class="nx-brow" d="M62.4 47.2c3.4-1.8 7.6-2 11.2-0.4"/>
-            <path class="nx-brow" d="M84.4 46.8c3.6-1.6 7.8-1.4 11.2 0.4"/>
-            <path class="nx-nose" d="M79 64.5v4"/>
-            <path class="nx-smile" d="M71.8 72.4c2.3 3.1 4.8 4.6 7.2 4.6s4.9-1.5 7.2-4.6"/>
-            <circle class="nx-cheek" cx="60.5" cy="69" r="3.6"/>
-            <circle class="nx-cheek" cx="97.5" cy="69" r="3.6"/>
+      <svg class="nx-figure" viewBox="0 0 240 240" role="img" aria-label="The NEXAMED student at a desk, notes and a gold orb drifting beside them">
+        <circle class="nx-orb" cx="120" cy="104" r="72"/>
+        <circle class="nx-orb-ring" cx="120" cy="104" r="72"/>
+        <path class="nx-orb-arc" d="M120 32a72 72 0 0 1 62 40"/>
+
+        <g class="nx-note nx-note--a">
+          <rect class="nx-paper" x="0" y="0" width="32" height="40" rx="5" transform="translate(174 56) rotate(-7 16 20)"/>
+          <g transform="translate(174 56) rotate(-7 16 20)">
+            <rect class="nx-note-line" x="6" y="9" width="20" height="2.6" rx="1.3"/>
+            <rect class="nx-note-line" x="6" y="16" width="16" height="2.6" rx="1.3"/>
+            <rect class="nx-note-line" x="6" y="23" width="19" height="2.6" rx="1.3"/>
           </g>
         </g>
-        <g class="nx-props">
-          <path d="M12 190h182"/>
-          <path d="M26 190v28M180 190v28"/>
-          <path d="M14 190v-9h40v9"/>
-          <path d="M14 181v-8h40v8"/>
-          <path d="M14 173v-8h40v8"/>
-          <path d="M20 168h18"/>
-          <path d="M74 98c-9 8-12 20-10 30 2 8 7 13 12 15"/>
-          <circle cx="64" cy="146" r="5"/>
-          <path d="M64 151v9"/>
-          <path d="M136 176h30"/>
-          <path d="M150 176v-6"/>
-          <path d="M160 60c9 10 9 30 0 40M160 60c-9 10-9 30 0 40"/>
-          <circle cx="160" cy="80" r="20"/>
+        <g class="nx-note nx-note--b">
+          <rect class="nx-paper" x="0" y="0" width="28" height="34" rx="5" transform="translate(188 104) rotate(6 14 17)"/>
+          <g transform="translate(188 104) rotate(6 14 17)">
+            <rect class="nx-note-line" x="5" y="8" width="18" height="2.4" rx="1.2"/>
+            <rect class="nx-note-line" x="5" y="15" width="14" height="2.4" rx="1.2"/>
+          </g>
         </g>
-        <g class="nx-props-fill">
-          <circle cx="160" cy="52" r="2.2"/>
-          <circle cx="22" cy="120" r="2.2"/>
-          <circle cx="172" cy="128" r="2"/>
+        <g class="nx-note nx-note--c">
+          <rect class="nx-paper" x="0" y="0" width="24" height="30" rx="5" transform="translate(166 128) rotate(-3 12 15)"/>
+          <g transform="translate(166 128) rotate(-3 12 15)">
+            <rect class="nx-note-line" x="5" y="8" width="14" height="2.2" rx="1.1"/>
+            <rect class="nx-note-line" x="5" y="14" width="11" height="2.2" rx="1.1"/>
+          </g>
         </g>
+
+        <circle class="nx-dot nx-dot--a" cx="52" cy="70" r="2.6"/>
+        <circle class="nx-dot nx-dot--b" cx="40" cy="118" r="2.2"/>
+        <circle class="nx-dot nx-dot--c" cx="64" cy="142" r="2"/>
+
+        <g class="nx-torso">
+          <path class="nx-hood" d="M96 126q24 14 48 0l5 14q-29 12-58 0z"/>
+          <path class="nx-hoodie" d="M82 202l4-54q2-14 14-18 20-6 40 0 12 4 14 18l4 54z"/>
+          <path class="nx-hoodie-hi" d="M84 200l3-50q2-12 12-16l5-1q-10 10-11 22l-3 45z"/>
+          <path class="nx-string" d="M113 134v17"/>
+          <path class="nx-string" d="M127 134v19"/>
+          <circle class="nx-gold" cx="101" cy="152" r="4.6"/>
+          <circle class="nx-hoodie" cx="101" cy="152" r="2"/>
+          <path class="nx-sleeve" d="M89 144q-9 26-3 44" fill="none" stroke="#12565c" stroke-width="17" stroke-linecap="round"/>
+          <path class="nx-sleeve" d="M151 144q9 26 3 44" fill="none" stroke="#12565c" stroke-width="17" stroke-linecap="round"/>
+          <circle class="nx-skin" cx="86" cy="190" r="8"/>
+          <circle class="nx-skin" cx="154" cy="190" r="8"/>
+        </g>
+
+        <g class="nx-head">
+          <circle class="nx-skin--shade" cx="94" cy="99" r="5"/>
+          <circle class="nx-skin--shade" cx="146" cy="99" r="5"/>
+          <rect class="nx-skin--shade" x="112" y="118" width="16" height="12" rx="4"/>
+          <ellipse class="nx-skin" cx="120" cy="96" rx="25" ry="27.5"/>
+          <path class="nx-hair" d="M95 92c0-19 11-30 25-30s25 11 25 30c-4-11-13-15-25-15s-21 4-25 15z"/>
+          <circle class="nx-cheek" cx="104" cy="105" r="3.6"/>
+          <circle class="nx-cheek" cx="136" cy="105" r="3.6"/>
+          <rect class="nx-lens" x="101" y="88" width="17" height="14" rx="5"/>
+          <rect class="nx-lens" x="122" y="88" width="17" height="14" rx="5"/>
+          <circle class="nx-ink" cx="109.5" cy="95" r="2.7"/>
+          <circle class="nx-ink" cx="130.5" cy="95" r="2.7"/>
+          <rect class="nx-lid nx-skin" x="101" y="88" width="17" height="14" rx="5"/>
+          <rect class="nx-lid nx-skin" x="122" y="88" width="17" height="14" rx="5"/>
+          <rect class="nx-lens-line" x="101" y="88" width="17" height="14" rx="5"/>
+          <rect class="nx-lens-line" x="122" y="88" width="17" height="14" rx="5"/>
+          <path class="nx-lens-line" d="M118 94h4"/>
+          <path class="nx-lens-line" d="M101 93l-6-1M139 93l6-1"/>
+          <path class="nx-smile" d="M112 108q8 6 16 0"/>
+        </g>
+
+        <rect class="nx-desk" x="30" y="196" width="180" height="8" rx="3"/>
+        <rect class="nx-desk-line" x="30" y="194" width="180" height="2.4" rx="1.2"/>
       </svg>
       <figcaption>Team NEXAMED &middot; Alexandria</figcaption>
     </figure>
