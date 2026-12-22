@@ -90,6 +90,9 @@
         api.ready = true;
         return supabase.from('profiles').select('name, last_seen').eq('id', session.user.id).maybeSingle().then(function (p) {
           api.profile = p && p.data ? p.data : null;
+          try {
+            localStorage.setItem('nx.account', JSON.stringify({ name: (api.profile && api.profile.name) || '', email: session.user.email || '' }));
+          } catch (err) { /* storage full */ }
           return supabase.from('answers').select('question_id, selected, correct, at').eq('user_id', session.user.id);
         }).then(function (rows) {
           if (rows && rows.data) writeLocal(rows.data);

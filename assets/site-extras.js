@@ -1051,8 +1051,29 @@
     }
   }
 
+
+  /* the account line in the header: "Sign in" when nobody is signed in, the
+     student's own name when one is. It reads the small record the account card
+     leaves on this device, so no page has to load the account library to show it,
+     and it opens the card, where signing out lives. */
+  function startAccountLine() {
+    var nav = document.querySelector(".header-inner .header-nav") || document.querySelector(".header-nav");
+    if (!nav || document.getElementById("nxAccountLink")) return;
+    var link = document.createElement("a");
+    link.id = "nxAccountLink";
+    link.className = "nav-link nx-account";
+    link.href = "/account/";
+    var who = null;
+    try { who = JSON.parse(localStorage.getItem("nx.account") || "null"); } catch (err) { who = null; }
+    var name = who && who.name ? String(who.name).split(" ")[0] : "";
+    link.textContent = name || "Sign in";
+    if (name) { link.setAttribute("title", "Your account"); link.classList.add("nx-account--in"); }
+    nav.appendChild(link);
+  }
+
   function init() {
     startBanner();
+    startAccountLine();
     startSummaries();
     startStats();
     startMenu();

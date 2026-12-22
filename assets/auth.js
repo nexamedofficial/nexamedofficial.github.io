@@ -101,6 +101,22 @@ async function mergeDeviceProgress(userId) {
   return rows.length;
 }
 
+function showSignedIn(profile, user) {
+  const pane = $('paneSignedIn');
+  if (!pane) return;
+  $('paneSignIn').hidden = true;
+  $('paneSignUp').hidden = true;
+  $('paneName').hidden = true;
+  pane.hidden = false;
+  const tabs = document.querySelector('.auth-tabs');
+  if (tabs) tabs.hidden = true;
+  $('authEyebrow').textContent = 'Your account';
+  $('authTitle').textContent = 'You are signed in.';
+  $('authLede').textContent = 'Your answers and your streak follow this account from one device to the next.';
+  $('signedInName').textContent = profile && profile.name ? profile.name : 'Your account';
+  $('signedInEmail').textContent = user && user.email ? user.email : '';
+}
+
 async function afterSignIn(session) {
   if (!session || !session.user) return;
   const user = session.user;
@@ -110,6 +126,7 @@ async function afterSignIn(session) {
     return;
   }
   if (!profile || !profile.name) { show('name'); return; }
+  showSignedIn(profile, user);
   await mergeDeviceProgress(user.id);
   await supabase.rpc('touch_last_seen');
   location.href = '/';
@@ -182,6 +199,17 @@ async function wire() {
     msg($('msgSignIn'), error ? error.message : 'A reset link is on its way to that address.', error ? 'error' : 'ok');
   });
 
+  const signOut = $('btnSignOut');
+  if (signOut) {
+    signOut.addEventListener('click', async () => {
+      busy(true, 'Signing you out…');
+      await supabase.auth.signOut();
+      try { localStorage.removeItem('nx.account'); } catch (err) { /* nothing stored */ }
+      busy(false);
+      location.reload();
+    });
+  }
+
   $('paneName').addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const name = $('nameField').value.trim();
@@ -193,6 +221,7 @@ async function wire() {
     if (error) { msg($('msgName'), error.message, 'error'); return; }
     msg($('msgName'), '');
     busy(true, 'Saving your name…');
+    try { localStorage.setItem('nx.account', JSON.stringify({ name: name, email: user.email || '' })); } catch (err) { /* storage full */ }
     await mergeDeviceProgress(user.id);
     await supabase.rpc('touch_last_seen');
     busy(false);

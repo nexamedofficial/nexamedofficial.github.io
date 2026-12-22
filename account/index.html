@@ -183,6 +183,17 @@
           <p class="auth-note">Eight characters or more. We send one email to confirm the address, and then ask your name once.</p>
           <p class="auth-msg" id="msgSignUp" role="status" aria-live="polite"></p>
         </form>
+        <div class="auth-pane" id="paneSignedIn" hidden>
+          <p class="auth-eyebrow">You are signed in</p>
+          <h2 class="auth-title" id="signedInName">Your account</h2>
+          <p class="auth-lede" id="signedInEmail"></p>
+          <div class="auth-actions">
+            <a class="btn" href="/id1-quiz/">Back to the questions <span aria-hidden="true">&rarr;</span></a>
+            <button class="btn btn--ghost" type="button" id="btnSignOut">Sign out</button>
+          </div>
+          <p class="auth-note">Signing out keeps your answers on this device and in your account. <a class="auth-link" href="/account/delete/">Delete the account instead</a>.</p>
+          <p class="auth-msg" id="msgSignedIn" role="status" aria-live="polite"></p>
+        </div>
         <form class="auth-pane" id="paneName" hidden novalidate>
           <div class="auth-field"><label for="nameField">Your name</label><input id="nameField" type="text" autocomplete="given-name" required></div>
           <div class="auth-actions"><button class="btn" type="submit" id="btnName">Save and continue <span aria-hidden="true">&rarr;</span></button></div>
