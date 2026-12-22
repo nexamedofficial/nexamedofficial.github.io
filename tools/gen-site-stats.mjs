@@ -2,7 +2,7 @@
 // Run it after adding or removing questions: node tools/gen-site-stats.mjs
 // The banner reads assets/data/site-stats.json, so the number cannot go stale
 // while this runs as part of publishing (see .github/workflows/site-stats.yml).
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => readFileSync(new URL(p, ROOT), 'utf8');
@@ -23,6 +23,7 @@ const parts = {
   end: arrayFrom('assets/tropical-end-bank-questions.js').length,
   cns: arrayFrom('assets/cns-questions.js').length,
   concept2: arrayFrom('assets/concept-2-questions.js').length,
+  id1: arrayFrom('assets/id1-questions.js').length,
 };
 // the general bank split the way the site shows it: one number per subject page
 const subjectNames = ['histology', 'physiology', 'biochemistry', 'anatomy', 'embryology'];
@@ -33,12 +34,21 @@ for (const block of general) {
   if (subjects[name] !== undefined) subjects[name] += (block.questions || []).length;
 }
 const five = parts.foundation + generalCount;
+// every bank that is not the general or the Foundation one, added up: the number
+// the home page prints beside the general figure, so the two always reach the total
+const pastPapers = parts.tropical + parts.wagdy + parts.end + parts.cns + parts.concept2 + parts.id1;
+// how many bank files the site serves, and how many modules and years it lists
+const banks = Object.keys(parts).filter((k) => k !== 'blocks').length;
+const tropicalTotal = parts.tropical + parts.wagdy + parts.end;
+const countCards = (file) => (read(`.${file}`).match(/class="card" href="\/modules\//g) || []).length;
+const modules = ['year-1', 'year-2', 'year-3'].reduce((n, y) => n + countCards('/' + y + '/index.html'), 0);
+const years = readdirSync(ROOT).filter((d) => /^year-\d+$/.test(d)).length;
 
 const questions = Object.entries(parts)
   .filter(([k]) => k !== 'blocks')
   .reduce((n, [, v]) => n + v, 0);
 
-const out = { questions, five, subjects, ...parts };
+const out = { questions, five, pastPapers, banks, modules, years, tropicalTotal, subjects, ...parts };
 const target = new URL('assets/data/site-stats.json', ROOT);
 let previous = null;
 try { previous = JSON.parse(readFileSync(target, 'utf8')); } catch (e) { /* first run */ }

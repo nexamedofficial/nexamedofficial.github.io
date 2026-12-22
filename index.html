@@ -85,6 +85,7 @@
 @media (prefers-reduced-motion: reduce){.hero-avatar{animation:none;opacity:1}.nx-body,.nx-walk,.nx-leg--a,.nx-leg--b,.nx-swing{animation:none!important}}
 @media (max-width:520px){.hero-avatar{left:-2.75%;bottom:5%}}
 </style>
+<style>.hero-alt{display:inline-flex;align-items:center;font-size:.92rem;text-decoration:underline;text-underline-offset:3px;opacity:.88}.tg-card{height:auto}.tg-card .tg-lines{margin-top:10px}.tg-card .tg-note{margin:12px 0 0;font-size:.8rem;line-height:1.5;opacity:.88}</style>
 </head>
 <body>
 <header class="site-header">
@@ -107,12 +108,12 @@
             <p class="lede">First to third year, module by module. Theory, practical and questions, each kept in its own place, so you always know what to study next.</p>
             <p class="lede-ar" lang="ar" dir="rtl">منصة مذاكرة طبية، كل مادة في مكانها.</p>
             <div class="hero-actions">
-              <a class="btn" href="#years">Browse the years <span aria-hidden="true">&rarr;</span></a>
-              <a class="btn btn--ghost" href="/foundation-quiz">Open Foundation questions</a>
+              <a class="btn" id="heroCta" href="/id1-quiz/">Start studying <span aria-hidden="true">&rarr;</span></a>
+              <a class="hero-alt" href="#years">Browse the years</a>
             </div>
             <div class="hero-stats">
-              <span class="hero-stat"><b>3</b><span>Years</span></span>
-              <span class="hero-stat"><b>16</b><span>Modules</span></span>
+              <span class="hero-stat"><b data-stat="years">3</b><span>Years</span></span>
+              <span class="hero-stat"><b data-stat="modules">16</b><span>Modules</span></span>
               <span class="hero-stat"><b data-stat="questions">4,325</b><span>Questions live</span></span>
             </div>
           </div>
@@ -225,12 +226,28 @@
         </div>
         <p class="section-note">Every year keeps two things: a data group for files and links, and a channel for questions and news. Check the handle before you tap, two of them look alike.</p>
       </div>
-      <div class="tg-board">
-        <div class="tg-year"><span class="tg-year-name">First Year</span><div class="tg-lines"><a class="tg-line" href="https://t.me/NEXAMED2031" target="_blank" rel="noopener"><span class="tg-kind">Data group</span><span class="tg-handle">@NEXAMED2031</span></a></div></div>
-        <div class="tg-year"><span class="tg-year-name">Second Year</span><div class="tg-lines"><a class="tg-line" href="https://t.me/NEXAMED_2030" target="_blank" rel="noopener"><span class="tg-kind">Data group</span><span class="tg-handle">@NEXAMED_2030</span></a><a class="tg-line" href="https://t.me/NEXAMED2030" target="_blank" rel="noopener"><span class="tg-kind">Channel</span><span class="tg-handle">@NEXAMED2030</span></a></div></div>
-        <div class="tg-year"><span class="tg-year-name">Third Year</span><div class="tg-lines"><a class="tg-line" href="https://t.me/NEXAMED_General" target="_blank" rel="noopener"><span class="tg-kind">Data group</span><span class="tg-handle">@NEXAMED_General</span></a><a class="tg-line" href="https://t.me/NEXAMED_DATA" target="_blank" rel="noopener"><span class="tg-kind">Channel</span><span class="tg-handle">@NEXAMED_DATA</span></a></div></div>
+      <div class="grid grid--years tg-cards">
+        <article class="card tg-card">
+          <div class="card-top"><span class="pill pill--live"><span class="dot"></span>Live</span><span class="card-code">First Year</span></div>
+          <h2 class="card-title">First Year</h2>
+          <p class="card-sub">One data group for files and links.</p>
+          <div class="tg-lines"><a class="tg-line" href="https://t.me/NEXAMED2031" target="_blank" rel="noopener"><span class="tg-kind">Data group</span><span class="tg-handle">@NEXAMED2031</span></a></div>
+        </article>
+        <article class="card tg-card">
+          <div class="card-top"><span class="pill pill--live"><span class="dot"></span>Live</span><span class="card-code">Second Year</span></div>
+          <h2 class="card-title">Second Year</h2>
+          <p class="card-sub">A data group for files, a channel for questions and news.</p>
+          <div class="tg-lines"><a class="tg-line" href="https://t.me/NEXAMED_2030" target="_blank" rel="noopener"><span class="tg-kind">Data group</span><span class="tg-handle">@NEXAMED_2030</span></a><a class="tg-line" href="https://t.me/NEXAMED2030" target="_blank" rel="noopener"><span class="tg-kind">Channel</span><span class="tg-handle">@NEXAMED2030</span></a></div>
+          <p class="tg-note">These two are one underscore apart: the data group is <b>@NEXAMED_2030</b>, the channel is <b>@NEXAMED2030</b>. Check before you tap.</p>
+        </article>
+        <article class="card tg-card">
+          <div class="card-top"><span class="pill pill--live"><span class="dot"></span>Live</span><span class="card-code">Third Year</span></div>
+          <h2 class="card-title">Third Year</h2>
+          <p class="card-sub">A data group for files, a channel for questions and news.</p>
+          <div class="tg-lines"><a class="tg-line" href="https://t.me/NEXAMED_General" target="_blank" rel="noopener"><span class="tg-kind">Data group</span><span class="tg-handle">@NEXAMED_General</span></a><a class="tg-line" href="https://t.me/NEXAMED_DATA" target="_blank" rel="noopener"><span class="tg-kind">Channel</span><span class="tg-handle">@NEXAMED_DATA</span></a></div>
+          <p class="tg-note">Two different names here: the data group is <b>@NEXAMED_General</b>, the channel is <b>@NEXAMED_DATA</b>. Check before you tap.</p>
+        </article>
       </div>
-      <p class="tg-note">Second year: the data group is <b>@NEXAMED_2030</b> and the channel is <b>@NEXAMED2030</b>, one underscore apart. Third year: the data group is <b>@NEXAMED_General</b> and the channel is <b>@NEXAMED_DATA</b>.</p>
     </div>
   </section>
 
@@ -259,14 +276,14 @@
         <div class="stat">
           <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.6A1.6 1.6 0 0 1 5.6 4H11v16H5.6A1.6 1.6 0 0 1 4 18.4Z"/><path d="M20 5.6A1.6 1.6 0 0 0 18.4 4H13v16h5.4A1.6 1.6 0 0 0 20 18.4Z"/></svg></span>
           <span class="stat-label">Questions</span>
-          <span class="stat-num gold">1032</span>
-          <span class="stat-note">Across every past-paper bank</span><span class="stat-note stat-note--general">Plus <b id="generalCount" data-stat="general">2,770</b> general questions</span>
+          <span class="stat-num gold" data-stat="questions">4,582</span>
+          <span class="stat-note">Every bank on the site, added up</span><span class="stat-note stat-note--general">Past papers <b data-stat="pastPapers">1,325</b> &middot; Foundation <b data-stat="foundation">455</b> &middot; General <b data-stat="general">2,802</b></span>
         </div>
         <div class="stat">
           <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3.4 7.8 12 12.6l8.6-4.8L12 3Z"/><path d="M3.4 12.6 12 17.4l8.6-4.8"/></svg></span>
-          <span class="stat-label">Source files</span>
-          <span class="stat-num">5</span>
-          <span class="stat-note">End and Final papers, kept separate</span>
+          <span class="stat-label">Banks</span>
+          <span class="stat-num" data-stat="banks">8</span>
+          <span class="stat-note">One file per bank, counted by the same script</span>
         </div>
         <div class="stat">
           <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.6 12.4h4l2.2-6 3.4 12 2.6-7.6 1.6 1.6h5"/></svg></span>

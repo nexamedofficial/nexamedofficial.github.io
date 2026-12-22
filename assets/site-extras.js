@@ -342,7 +342,9 @@
     var direct = {
       questions: stats.questions, general: stats.general, foundation: stats.foundation,
       five: stats.five, tropical: stats.tropical, wagdy: stats.wagdy, end: stats.end,
-      cns: stats.cns, concept2: stats.concept2, blocks: stats.blocks
+      cns: stats.cns, concept2: stats.concept2, blocks: stats.blocks,
+      id1: stats.id1, pastPapers: stats.pastPapers, banks: stats.banks,
+      modules: stats.modules, years: stats.years, tropicalTotal: stats.tropicalTotal
     };
     var nodes = document.querySelectorAll("[data-stat]");
     for (var i = 0; i < nodes.length; i += 1) {
