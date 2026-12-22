@@ -45,7 +45,8 @@
     BANKS.forEach(function (key) {
       var store = null;
       try { store = JSON.parse(localStorage.getItem(key) || 'null'); } catch (err) { store = null; }
-      if (!store || !store.answered) return;
+      if (!store) store = { answered: {}, exams: [] };
+      if (!store.answered || typeof store.answered !== 'object') store.answered = {};
       var changed = false;
       rows.forEach(function (row) {
         var here = store.answered[row.question_id];
