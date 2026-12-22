@@ -1057,18 +1057,28 @@
      leaves on this device, so no page has to load the account library to show it,
      and it opens the card, where signing out lives. */
   function startAccountLine() {
-    var nav = document.querySelector(".header-inner .header-nav") || document.querySelector(".header-nav");
-    if (!nav || document.getElementById("nxAccountLink")) return;
+    var host = document.querySelector(".header-inner");
+    if (!host || document.getElementById("nxAccountLink")) return;
+    if (!document.getElementById("nx-account-css")) {
+      var style = document.createElement("style");
+      style.id = "nx-account-css";
+      style.textContent =
+        ".nx-account{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);font:inherit;font-size:.8rem;font-weight:600;text-decoration:none;white-space:nowrap}" +
+        ".nx-account:hover{border-color:var(--gold);color:var(--gold)}" +
+        ".nx-account--in{color:var(--gold);border-color:rgba(212,175,55,.45)}" +
+        "@media (max-width:520px){.nx-account{padding:7px 10px;font-size:.74rem}}";
+      document.head.appendChild(style);
+    }
     var link = document.createElement("a");
     link.id = "nxAccountLink";
-    link.className = "nav-link nx-account";
+    link.className = "nx-account";
     link.href = "/account/";
     var who = null;
     try { who = JSON.parse(localStorage.getItem("nx.account") || "null"); } catch (err) { who = null; }
     var name = who && who.name ? String(who.name).split(" ")[0] : "";
     link.textContent = name || "Sign in";
     if (name) { link.setAttribute("title", "Your account"); link.classList.add("nx-account--in"); }
-    nav.appendChild(link);
+    host.appendChild(link);
   }
 
   function init() {
