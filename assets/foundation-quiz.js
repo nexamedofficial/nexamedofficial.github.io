@@ -266,7 +266,20 @@
     if (s.indexOf(IMPORTANT_PREFIX) === 0) return !!q.important && sameSubject(q.bankSubject, s.slice(IMPORTANT_PREFIX.length));
     return q.source === source;
   };
-  const selection = (subject, source) => pool.filter((q) => (scope || subject === 'all' || sameSubject(subjectOf(q), subject)) && sourceMatch(q, source));
+  /* a page that carries its own blocks (window.QUIZ_BLOCKS) gets a block level
+     above lecture and lesson: choosing a block shows that block and nothing else,
+     and every count below reads from the same narrowed pool. Pages without it are
+     untouched. */
+  const blockValue = () => {
+    const el = byId(state.mode === 'exam' ? 'examBlock' : 'practiceBlock') || byId('practiceBlock');
+    return el && el.value ? el.value : 'all';
+  };
+  const blockMatch = (q) => {
+    if (!window.QUIZ_BLOCKS) return true;
+    const want = blockValue();
+    return !want || want === 'all' || q.block === want;
+  };
+  const selection = (subject, source) => pool.filter((q) => blockMatch(q) && (scope || subject === 'all' || sameSubject(subjectOf(q), subject)) && sourceMatch(q, source));
   const filtered = (subject, source) => selection(subject, source).filter((q) => statusMatch(q, status));
   const statusCount = (subject, source, which) => selection(subject, source).filter((q) => statusMatch(q, which)).length;
   const fisherYates = (items) => { const out = [...items]; for (let i = out.length - 1; i > 0; i -= 1) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; } return out; };

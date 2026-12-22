@@ -41,11 +41,11 @@
 <div class="quiz-panel-inner" id="setupPane">
 <div class="mode-tabs" role="tablist" aria-label="Quiz mode"><button class="mode-tab" id="practiceTab" role="tab" aria-selected="true" aria-controls="practicePane">Practice</button><button class="mode-tab" id="examTab" role="tab" aria-selected="false" aria-controls="examPane">Exam</button></div>
 <div class="mode-pane" id="practicePane" role="tabpanel" aria-labelledby="practiceTab">
-<div class="filters"><div class="field"><label for="practiceSubject">Lecture</label><select id="practiceSubject"></select></div><div class="field"><label for="practiceSource">Lesson</label><select id="practiceSource"></select></div></div>
+<div class="filters"><div class="field"><label for="practiceBlock">Block</label><select id="practiceBlock"></select></div><div class="field"><label for="practiceSubject">Lecture</label><select id="practiceSubject"></select></div><div class="field"><label for="practiceSource">Lesson</label><select id="practiceSource"></select></div></div>
 <div class="launch-row"><p id="practiceCount">Loading question set&hellip;</p><button class="button" id="startPractice">Start practice <span aria-hidden="true">&rarr;</span></button></div>
 </div>
 <div class="mode-pane" id="examPane" role="tabpanel" aria-labelledby="examTab" hidden>
-<div class="filters"><div class="field"><label for="examSubject">Lecture</label><select id="examSubject"></select></div><div class="field"><label for="examSource">Lesson</label><select id="examSource"></select></div><div class="field"><label for="examLength">Questions</label><select id="examLength"><option value="20">20 questions</option><option value="40">40 questions</option><option value="60">60 questions</option><option value="all">All matching questions</option></select></div><div class="field"><label for="examMinutes">Time limit</label><select id="examMinutes"><option value="20">20 minutes</option><option value="40">40 minutes</option><option value="60">60 minutes</option><option value="120">120 minutes</option></select></div></div>
+<div class="filters"><div class="field"><label for="examBlock">Block</label><select id="examBlock"></select></div><div class="field"><label for="examSubject">Lecture</label><select id="examSubject"></select></div><div class="field"><label for="examSource">Lesson</label><select id="examSource"></select></div><div class="field"><label for="examLength">Questions</label><select id="examLength"><option value="20">20 questions</option><option value="40">40 questions</option><option value="60">60 questions</option><option value="all">All matching questions</option></select></div><div class="field"><label for="examMinutes">Time limit</label><select id="examMinutes"><option value="20">20 minutes</option><option value="40">40 minutes</option><option value="60">60 minutes</option><option value="120">120 minutes</option></select></div></div>
 <div class="launch-row"><p id="examCount">Explanations stay hidden until you finish. Your answers are saved on this device if you leave and return.</p><button class="button" id="startExam">Start exam <span aria-hidden="true">&rarr;</span></button></div>
 </div>
 </div>
@@ -63,8 +63,62 @@
 </div>
 </main>
 <script>window.QUIZ_STORAGE_KEY = "nexamed.id1.quiz.progress.v1"; window.QUIZ_LABELS = {subject: "All lectures", source: "All lessons", sourceIsPlain: true};</script>
-<script src="/assets/id1-questions.js?v=3"></script>
-<script src="/assets/foundation-quiz.js?v=39"></script>
+<script src="/assets/id1-questions.js?v=4"></script>
+<script src="/assets/foundation-quiz.js?v=40"></script>
+<script>
+/* The block level, above lecture and lesson: choosing a block narrows the lecture
+   list to that block's own lectures and the counts follow the same selection. */
+(function () {
+  var blocks = window.QUIZ_BLOCKS || [];
+  var questions = window.QUIZ_QUESTIONS || [];
+  if (!blocks.length) return;
+  function lecturesFor(block) {
+    var seen = [];
+    for (var i = 0; i < questions.length; i += 1) {
+      var q = questions[i];
+      if (block !== 'all' && q.block !== block) continue;
+      if (seen.indexOf(q.subject) === -1) seen.push(q.subject);
+    }
+    return seen;
+  }
+  function fillBlocks(select) {
+    select.replaceChildren();
+    var all = document.createElement('option');
+    all.value = 'all'; all.textContent = 'All blocks';
+    select.appendChild(all);
+    blocks.forEach(function (b) {
+      var o = document.createElement('option');
+      o.value = b.value; o.textContent = b.label;
+      select.appendChild(o);
+    });
+  }
+  function narrow(mode) {
+    var block = document.getElementById(mode + 'Block');
+    var subject = document.getElementById(mode + 'Subject');
+    var source = document.getElementById(mode + 'Source');
+    if (!block || !subject) return;
+    subject.replaceChildren();
+    var all = document.createElement('option');
+    all.value = 'all'; all.textContent = 'All lectures';
+    subject.appendChild(all);
+    lecturesFor(block.value).forEach(function (name) {
+      var o = document.createElement('option');
+      o.value = name; o.textContent = name;
+      subject.appendChild(o);
+    });
+    subject.value = 'all';
+    if (source) source.value = 'all';
+    subject.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+  ['practice', 'exam'].forEach(function (mode) {
+    var block = document.getElementById(mode + 'Block');
+    if (!block) return;
+    fillBlocks(block);
+    block.addEventListener('change', function () { narrow(mode); });
+  });
+})();
+</script>
+
 <footer class="site-footer">
   <div class="wrap">
     <a class="footer-brand" href="/"><img src="/assets/logo.png" alt="Nexamed, Home of Peace"></a>
