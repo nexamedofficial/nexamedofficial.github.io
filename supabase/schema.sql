@@ -53,3 +53,11 @@ $$;
 
 revoke all on function public.touch_last_seen() from anon;
 grant execute on function public.touch_last_seen() to authenticated;
+
+-- table privileges: the policies above decide which rows, these decide whether the
+-- role may touch the table at all. Without them a signed-in student gets 403.
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on public.answers to authenticated;
+grant select, insert, update on public.profiles to authenticated;
+revoke all on public.answers from anon;
+revoke all on public.profiles from anon;
