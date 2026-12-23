@@ -113,15 +113,37 @@
 
   /* the exams this student sat, newest first: the same rows the results screen
      wrote, nothing recomputed */
+  var state = { exam: null, session: null };
+
+  /* one line about the most recent thing that happened. The exam wins when it is
+     that thing; the session only appears when there is no exam at all, or when
+     the student has answered since their last exam. */
+  function drawTimeline() {
+    if (!examEl || !lastEl) return;
+    var exam = state.exam, session = state.session;
+    var showExam = false, showSession = false;
+    if (exam && session) {
+      showExam = exam.day >= session.day;
+      showSession = !showExam;
+    } else if (exam) {
+      showExam = true;
+    } else if (session) {
+      showSession = true;
+    }
+    examEl.hidden = !showExam;
+    lastEl.hidden = !showSession;
+  }
+
   function drawExams(rows) {
     if (!Array.isArray(rows) || !rows.length) {
-      if (examEl) examEl.hidden = true;
+      state.exam = null;
       if (historyWrap) historyWrap.hidden = true;
+      drawTimeline();
       return;
     }
     var last = rows[0];
+    state.exam = { day: cairoDay(last.finished_at), row: last };
     if (examEl) {
-      examEl.hidden = false;
       var bits = ['Last exam: ' + last.percent + '% (' + last.correct + ' of ' + last.out_of + ' correct)'];
       bits.push('on ' + examDate(last.finished_at));
       if (last.bank) bits.push(last.bank);
@@ -153,6 +175,16 @@
       });
       historyWrap.hidden = false;
     }
+    drawTimeline();
+  }
+
+  /* the Cairo day of a timestamp, as a comparable string */
+  function cairoDay(value) {
+    var d = new Date(value);
+    if (isNaN(d)) return '';
+    try {
+      return new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+    } catch (err) { return ''; }
   }
 
   function loadExams(t) {
@@ -212,13 +244,14 @@
 
     if (lastEl) {
       if (summary.last_day && summary.last_day_answered) {
-        lastEl.hidden = false;
         var d = new Date(summary.last_day);
         var nice = isNaN(d) ? '' : d.toLocaleDateString('en-GB', { timeZone: 'Africa/Cairo', day: 'numeric', month: 'long', year: 'numeric' });
         lastEl.textContent = 'Last session, ' + nice + ': ' + summary.last_day_correct + ' of ' + summary.last_day_answered + ' correct (' + pct(summary.last_day_correct, summary.last_day_answered) + '%).';
+        state.session = { day: cairoDay(summary.last_day) };
       } else {
-        lastEl.hidden = true;
+        state.session = null;
       }
+      drawTimeline();
     }
 
     listEl.innerHTML = '';
