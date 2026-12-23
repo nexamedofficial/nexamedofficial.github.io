@@ -17,6 +17,12 @@
    being shown to someone with no account on the device. */
 (function () {
   try {
+    /* search crawlers are let through to the real page: the site wants to be
+       found. The page they get is byte for byte the page a person gets; only
+       the redirect differs, and the pages behind the wall carry the paywall
+       markup that tells Google what they are. */
+    if (CRAWLER.test(navigator.userAgent || '')) return;
+
     var path = location.pathname || '/';
     /* the card, its delete flow and the offline fallback are always reachable */
     if (/^\/account(\/|$)/i.test(path)) return;
@@ -30,6 +36,9 @@
     /* a gate that throws must never leave a blank page: fall through and let
        the page load */
   }
+
+  /* the search engines that must reach the page itself */
+  var CRAWLER = /googlebot|google-inspectiontool|adsbot-google|mediapartners-google|bingbot|bingpreview|duckduckbot|baiduspider|yandex(?:bot)?|sogou|exabot|applebot|petalbot|seznambot|slurp/i;
 
   /* the same reading the header chip uses: supabase keeps its session in a
      storage key named sb-<project>-auth-token. A live access token means signed

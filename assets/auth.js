@@ -266,6 +266,10 @@ async function wire() {
     const email = $('inEmail').value.trim();
     if (!email) { msg($('msgSignIn'), 'Type your email first, then tap the link again.', 'error'); return; }
     const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: location.origin + '/account/reset/' });
+    if (error && /rate limit/i.test(String(error.message || ''))) {
+      msg($('msgSignIn'), 'Too many emails have gone out from the site just now. Try again in a few minutes.', 'error');
+      return;
+    }
     msg($('msgSignIn'), error ? error.message : 'A reset link is on its way to that address.', error ? 'error' : 'ok');
   });
 
