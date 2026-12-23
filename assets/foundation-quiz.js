@@ -102,6 +102,17 @@
   if (!store.strikes || typeof store.strikes !== 'object' || Array.isArray(store.strikes)) store.strikes = {};
   if (!store.bookmarks || typeof store.bookmarks !== 'object' || Array.isArray(store.bookmarks)) store.bookmarks = {};
 
+  /* A question's number belongs to its lesson on the ID1 bank: the printed book
+     restarts at 1 in every lesson, so the page shows that number rather than the
+     running position. Pages that do not opt in keep numbering by position. */
+  const LESSON_NUMBERS = window.QUIZ_LESSON_NUMBERS === true;
+  const lessonNum = (q) => {
+    const own = q && (q.number ?? q.lessonNumber);
+    if (Number.isFinite(+own) && +own > 0) return +own;
+    const m = /-q(\d+)$/.exec(String((q && q.id) || ''));
+    return m ? parseInt(m[1], 10) : 0;
+  };
+  const displayNum = (q, i) => (LESSON_NUMBERS && lessonNum(q)) || (i + 1);
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
   const save = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (_) { /* app still works if storage is unavailable */ } updateStats(); };
   const updateStats = () => {
@@ -526,7 +537,7 @@
     state.list.forEach((q, i) => {
       const b = document.createElement('button');
       b.type = 'button'; b.className = 'qindex-item'; b.dataset.i = String(i);
-      b.textContent = String(i + 1);
+      b.textContent = String(displayNum(state.list[i], i));
       indexGrid.appendChild(b);
     });
     closeIndex();
@@ -546,7 +557,7 @@
       b.classList.toggle('is-right', right);
       b.classList.toggle('is-wrong', wrong);
       if (i === state.index) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
-      b.setAttribute('aria-label', 'Question ' + (i + 1) + (answered ? ', answered' : ''));
+      b.setAttribute('aria-label', 'Question ' + displayNum(q, i) + (answered ? ', answered' : ''));
     }
     if (indexToggle) {
       const span = indexToggle.querySelector('span');
@@ -751,7 +762,7 @@
     if (store.lastSet) saveLastSet();
     // The card header carries the question's place in the current selection, then the paper.
     // The bank's own id is for the engine, never for the page.
-    byId('questionNum').textContent = String(state.index + 1);
+    byId('questionNum').textContent = String(displayNum(q, state.index));
     /* the block name no longer repeats here: the source line above the stem says it once */
     byId('questionMeta').textContent = '';
     byId('questionMeta').hidden = true;
