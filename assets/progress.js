@@ -195,7 +195,7 @@
 
   async function load() {
     if (!cfg.url || !cfg.anonKey) { say('Progress is being switched on.', 'error'); return; }
-    var t = token();
+    var t = window.NXSession ? await window.NXSession.token() : token();
     if (!t) { say('Sign in to see your progress.', 'error'); return; }
     say('Loading your progress…');
     var summary, rows;

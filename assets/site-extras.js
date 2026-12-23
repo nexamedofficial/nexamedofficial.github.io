@@ -1067,6 +1067,11 @@
       cfg.src = "/assets/supabase-config.js";
       document.head.appendChild(cfg);
     }
+    if (!window.NXSession && !document.querySelector('script[src^="/assets/session.js"]')) {
+      var sess = document.createElement("script");
+      sess.src = "/assets/session.js?v=1";
+      document.head.appendChild(sess);
+    }
     var made = [
       { href: "/leaderboard/", text: "Board", key: "board" },
       { href: "/progress/", text: "Progress", key: "progress" }
@@ -1129,6 +1134,22 @@
         }
       } catch (err) { return; }
       if (!token) return;
+      if (window.NXSession && window.NXSession.token) {
+        window.NXSession.token().then(function (fresh) {
+          if (!fresh) return;
+          fetch(cfg.url + "/rest/v1/rpc/nx_my_stats", {
+            method: "POST",
+            headers: { apikey: cfg.anonKey, Authorization: "Bearer " + fresh, "Content-Type": "application/json" },
+            body: "{}"
+          }).then(function (r) { return r.ok ? r.json() : null; }).then(function (rows) {
+            var s = rows && rows[0];
+            if (!s || !s.streak || s.streak < 1) return;
+            link.textContent = name + " \u00b7 " + s.streak + "d";
+            link.setAttribute("title", s.streak + "-day streak");
+          }).catch(function () { /* the chip keeps the name */ });
+        });
+        return;
+      }
       fetch(cfg.url + "/rest/v1/rpc/nx_my_stats", {
         method: "POST",
         headers: { apikey: cfg.anonKey, Authorization: "Bearer " + token, "Content-Type": "application/json" },

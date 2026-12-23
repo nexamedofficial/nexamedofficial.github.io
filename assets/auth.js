@@ -10,7 +10,17 @@ async function connect() {
   /* loaded only once the project is configured, so an unconfigured card still
      renders and explains itself instead of failing on a missing import */
   const mod = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/+esm');
-  supabase = mod.createClient(cfg.url, cfg.anonKey);
+  supabase = mod.createClient(cfg.url, cfg.anonKey, {
+    auth: {
+      /* one sign-in, and it stays: the session is kept in this browser, renewed
+         before it expires, and read back from a link if one arrives with it */
+      persistSession: true,
+      autoRefreshToken: true,
+      detectSessionInUrl: true,
+      storageKey: 'sb-ufjrnyphwwjuhxpqwhnw-auth-token',
+      flowType: 'implicit'
+    }
+  });
 }
 
 const BANKS = [
@@ -149,6 +159,7 @@ function showSignedIn(profile, user) {
   if (profile && profile.name) {
     try { localStorage.setItem('nx.account', JSON.stringify({ name: profile.name, email: (user && user.email) || '' })); } catch (err) { /* storage full */ }
   }
+  try { localStorage.setItem('nx.seen', String(Date.now())); } catch (err) { /* storage off */ }
   showCardStats();
 }
 

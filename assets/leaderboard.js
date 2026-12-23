@@ -68,7 +68,7 @@
 
   async function load() {
     if (!cfg.url || !cfg.anonKey) { say('The board is being switched on.', 'error'); return; }
-    var t = token();
+    var t = window.NXSession ? await window.NXSession.token() : token();
     if (!t) { say('Sign in to see the board.', 'error'); return; }
     say('Loading the board…');
     var res;
