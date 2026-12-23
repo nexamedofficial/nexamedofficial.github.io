@@ -144,6 +144,11 @@ function showSignedIn(profile, user) {
   $('authLede').textContent = 'Your answers and your streak follow this account from one device to the next.';
   $('signedInName').textContent = profile && profile.name ? profile.name : 'Your account';
   $('signedInEmail').textContent = user && user.email ? user.email : '';
+  /* the name lives on the account, so the header chip reads it on any device
+     the moment the session lands, not only on the device that typed it */
+  if (profile && profile.name) {
+    try { localStorage.setItem('nx.account', JSON.stringify({ name: profile.name, email: (user && user.email) || '' })); } catch (err) { /* storage full */ }
+  }
   showCardStats();
 }
 
