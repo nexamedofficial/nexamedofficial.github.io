@@ -80,6 +80,22 @@
     });
   }
 
+  /* who this subscription belongs to, so the site can warn this student about
+     their own streak and nobody else's. Read from the session this device holds;
+     the worker stores it beside the endpoint. */
+  function accountId() {
+    try {
+      for (var i = 0; i < localStorage.length; i += 1) {
+        var k = localStorage.key(i);
+        if (!k || k.indexOf("sb-") !== 0 || k.indexOf("-auth-token") < 0) continue;
+        var v = JSON.parse(localStorage.getItem(k) || "null");
+        if (v && v.user && v.user.id) return v.user.id;
+        if (v && v.currentSession && v.currentSession.user && v.currentSession.user.id) return v.currentSession.user.id;
+      }
+    } catch (e) { /* no session on this device */ }
+    return "";
+  }
+
   function subscribe() {
     return navigator.serviceWorker.ready.then(function (reg) {
       return reg.pushManager.getSubscription().then(function (existing) {
@@ -92,7 +108,7 @@
         return fetch(API + "/push/subscribe", {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body: JSON.stringify({ device: deviceId(), subscription: sub.toJSON() })
+          body: JSON.stringify({ device: deviceId(), user: accountId(), subscription: sub.toJSON() })
         }).then(function () { return sub; });
       });
     });
