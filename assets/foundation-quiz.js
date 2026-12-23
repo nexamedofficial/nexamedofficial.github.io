@@ -793,6 +793,16 @@
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(mark);
       }
+      /* an estimate of how hard this one is, shown only where the bank carries one */
+      if (q.difficulty && typeof q.difficulty.pct === 'number') {
+        const d = q.difficulty;
+        const chip = document.createElement('span');
+        chip.className = 'q-diff' + (d.pct < 50 ? ' q-diff--hard' : (d.pct >= 80 ? ' q-diff--easy' : ''));
+        chip.textContent = d.pct + '% \u00b7 ' + String(d.band || '');
+        chip.title = 'Estimated difficulty from past exams and the book: the higher the percentage, the easier the question.';
+        sourceEl.appendChild(document.createTextNode(' '));
+        sourceEl.appendChild(chip);
+      }
       sourceEl.hidden = false;
     } else {
       sourceEl.hidden = true;
