@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/assets/gate.js?v=3"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMED | The board — لوحة الأسبوع</title>
+<meta name="description" content="The NEXAMED board: questions answered in the last seven days, with each student's streak and total.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06131d">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=26">
+<script src="/assets/theme.js"></script>
+<style>
+  .board-wrap{max-width:900px;margin:0 auto;padding:26px 20px 70px}
+  .board-head{margin:0 0 18px}
+  .board-head .eyebrow{margin:0 0 6px}
+  .board-head h1{margin:0 0 8px;font-size:clamp(1.5rem,4vw,2rem)}
+  .board-head p{margin:0;font-size:.95rem;opacity:.82;max-width:60ch;line-height:1.6}
+  .board-card{border:1px solid var(--line);border-radius:18px;background:var(--surface-tile);overflow:hidden}
+  .board-cols,.board-row{display:grid;grid-template-columns:56px minmax(0,1fr) 96px 108px 84px;align-items:center;gap:10px}
+  .board-cols{padding:12px 16px;border-bottom:1px solid var(--line);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+  .board-cols span:nth-child(n+3){text-align:right}
+  #boardList{list-style:none;margin:0;padding:0}
+  .board-row{padding:14px 16px;border-bottom:1px solid var(--line)}
+  .board-row:last-child{border-bottom:0}
+  .board-row.is-me{background:color-mix(in srgb, var(--gold) 9%, transparent);box-shadow:inset 3px 0 0 var(--gold)}
+  .board-rank{font-weight:800;color:var(--gold);font-size:1rem}
+  .board-name{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .board-name em{font-style:normal;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-left:6px}
+  .board-num{text-align:right;display:flex;flex-direction:column;line-height:1.15}
+  .board-num b{font-size:1rem}
+  .board-num i{font-style:normal;font-size:.66rem;letter-spacing:.04em;opacity:.6;text-transform:uppercase}
+  .board-divider{padding:10px 16px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.55;border-bottom:1px solid var(--line);background:var(--surface-tile-2,rgba(255,255,255,.02))}
+  .board-note{margin:14px 0 0;font-size:.88rem;line-height:1.6;min-height:1.2em}
+  .board-note.is-error{color:#ff9c8a}
+  .board-empty{border:1px dashed var(--line);border-radius:16px;padding:22px;text-align:center;margin-top:16px}
+  .board-empty h2{margin:0 0 6px;font-size:1.05rem}
+  .board-empty p{margin:0;opacity:.78;font-size:.9rem;line-height:1.6}
+  .board-foot{margin:16px 0 0;font-size:.8rem;opacity:.7;line-height:1.6}
+  .board-foot a{color:var(--gold)}
+  @media (max-width:600px){
+    .board-cols{display:none}
+    .board-row{grid-template-columns:40px minmax(0,1fr);grid-row-gap:6px;padding:14px 14px}
+    .board-row .board-num{text-align:left;flex-direction:row;align-items:baseline;gap:5px}
+    .board-row .board-num:nth-of-type(1){grid-column:2}
+    .board-row .board-num:nth-of-type(2){grid-column:2}
+    .board-row .board-num:nth-of-type(3){grid-column:2}
+    .board-name{grid-column:2}
+    .board-rank{grid-row:1}
+  }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/leaderboard/","url":"https://nexamedofficial.github.io/leaderboard/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40">
+      <span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span>
+    </a>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/account/"><span aria-hidden="true">&larr;</span> Account</a></nav>
+  </div>
+</header>
+<main class="nx-gated">
+<div class="board-wrap">
+  <div class="board-head">
+    <p class="eyebrow">The board</p>
+    <h1>Seven days, ranked.</h1>
+    <p>Questions answered in the last seven days, with the streak beside it: the run of days in a row where at least one question was answered. A day counts in Cairo time. Only the name given at sign-up appears here.</p>
+  </div>
+  <div class="board-card">
+    <div class="board-cols" aria-hidden="true"><span>Rank</span><span>Student</span><span>7 days</span><span>Streak</span><span>Total</span></div>
+    <ul id="boardList"></ul>
+  </div>
+  <div class="board-empty" id="boardEmpty" hidden>
+    <h2>Nobody has answered a question yet.</h2>
+    <p>The board fills the moment the first question is answered. Open a bank and take one.</p>
+  </div>
+  <p class="board-note" id="boardNote" role="status" aria-live="polite"></p>
+  <p class="board-foot">Your own row is marked in gold. Ties share a rank. <a href="/account/">Back to your account</a></p>
+</div>
+</main>
+<script src="/assets/supabase-config.js"></script>
+<script src="/assets/leaderboard.js?v=1"></script>
+<script src="/assets/nexamed.js" defer></script>
+<script src="/assets/site-extras.js?v=12" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+</body>
+</html>

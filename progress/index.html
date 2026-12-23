@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/assets/gate.js?v=3"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMED | Your progress — تقدّمك</title>
+<meta name="description" content="Your own NEXAMED progress: questions answered in each module, your accuracy, your last session, your streak and where you stand on the board.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06131d">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=26">
+<script src="/assets/theme.js"></script>
+<style>
+  .prog-wrap{max-width:900px;margin:0 auto;padding:26px 20px 70px}
+  .prog-head{margin:0 0 18px}
+  .prog-head .eyebrow{margin:0 0 6px}
+  .prog-head h1{margin:0 0 8px;font-size:clamp(1.5rem,4vw,2rem)}
+  .prog-head p{margin:0;font-size:.95rem;opacity:.82;max-width:60ch;line-height:1.6}
+  .prog-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 14px}
+  .prog-cell{border:1px solid var(--line);border-radius:14px;background:var(--surface-tile);padding:14px}
+  .prog-cell b{display:block;font-size:1.15rem;line-height:1.2}
+  .prog-cell.is-gold b{color:var(--gold)}
+  .prog-cell i{display:block;font-style:normal;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-top:4px}
+  .prog-last{margin:0 0 16px;font-size:.88rem;opacity:.85;line-height:1.6}
+  .prog-card{border:1px solid var(--line);border-radius:18px;background:var(--surface-tile);overflow:hidden}
+  #progList{list-style:none;margin:0;padding:0}
+  .prog-row{padding:14px 16px;border-bottom:1px solid var(--line)}
+  .prog-row:last-child{border-bottom:0}
+  .prog-row-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin:0 0 8px}
+  .prog-bank{font-weight:700}
+  .prog-count{font-size:.82rem;opacity:.75;white-space:nowrap}
+  .prog-bar{height:6px;border-radius:999px;background:var(--surface-tile-2,rgba(255,255,255,.06));overflow:hidden}
+  .prog-bar span{display:block;height:100%;background:var(--gold);border-radius:999px}
+  .prog-foot{display:flex;justify-content:space-between;gap:10px;margin-top:7px;font-size:.76rem;opacity:.72}
+  .prog-divider{padding:10px 16px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.55;border-bottom:1px solid var(--line);background:var(--surface-tile-2,rgba(255,255,255,.02))}
+  .prog-note{margin:14px 0 0;font-size:.88rem;line-height:1.6;min-height:1.2em}
+  .prog-note.is-error{color:#ff9c8a}
+  .prog-empty{border:1px dashed var(--line);border-radius:16px;padding:22px;text-align:center;margin:0 0 16px}
+  .prog-empty h2{margin:0 0 6px;font-size:1.05rem}
+  .prog-empty p{margin:0;opacity:.78;font-size:.9rem;line-height:1.6}
+  .prog-foot-links{margin:16px 0 0;font-size:.8rem;opacity:.7}
+  .prog-foot-links a{color:var(--gold)}
+  @media (max-width:600px){
+    .prog-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/progress/","url":"https://nexamedofficial.github.io/progress/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40">
+      <span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span>
+    </a>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/account/"><span aria-hidden="true">&larr;</span> Account</a></nav>
+  </div>
+</header>
+<main class="nx-gated">
+<div class="prog-wrap">
+  <div class="prog-head">
+    <p class="eyebrow">Your progress</p>
+    <h1>Where you are, module by module.</h1>
+    <p>Every number here is counted from the answers saved to your account, the same way the board counts them. A day counts in Cairo time.</p>
+  </div>
+
+  <div class="prog-summary" id="progSummary" hidden></div>
+  <p class="prog-last" id="progLast" hidden></p>
+
+  <div class="prog-empty" id="progEmpty" hidden>
+    <h2>You have not answered a question yet.</h2>
+    <p>Open a bank and answer the first one. This page fills itself in as you go: the count, your accuracy, your streak and where you stand.</p>
+  </div>
+
+  <div class="prog-card"><ul id="progList"></ul></div>
+  <p class="prog-note" id="progNote" role="status" aria-live="polite"></p>
+  <p class="prog-foot-links"><a href="/leaderboard/">The board</a> &middot; <a href="/account/">Your account</a></p>
+</div>
+</main>
+<script src="/assets/supabase-config.js"></script>
+<script src="/assets/progress.js?v=1"></script>
+<script src="/assets/nexamed.js" defer></script>
+<script src="/assets/site-extras.js?v=12" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+</body>
+</html>

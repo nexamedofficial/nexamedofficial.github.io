@@ -112,6 +112,24 @@ async function mergeDeviceProgress(userId) {
   return rows.length;
 }
 
+/* the numbers under the name on the card: the same server counts the board and
+   the progress page use, so the three can never disagree */
+async function showCardStats() {
+  const el = $('signedInStats');
+  if (!el) return;
+  try {
+    const { data, error } = await supabase.rpc('nx_my_stats');
+    const s = data && data[0];
+    if (error || !s) { el.hidden = true; return; }
+    const bits = [];
+    bits.push(s.streak > 0 ? s.streak + '-day streak' : 'No streak yet');
+    bits.push(s.answers_7d + (s.answers_7d === 1 ? ' question in the last 7 days' : ' questions in the last 7 days'));
+    bits.push(s.total + ' answered in all');
+    el.textContent = bits.join(' \u00b7 ');
+    el.hidden = false;
+  } catch (err) { el.hidden = true; }
+}
+
 function showSignedIn(profile, user) {
   const pane = $('paneSignedIn');
   if (!pane) return;
@@ -126,6 +144,7 @@ function showSignedIn(profile, user) {
   $('authLede').textContent = 'Your answers and your streak follow this account from one device to the next.';
   $('signedInName').textContent = profile && profile.name ? profile.name : 'Your account';
   $('signedInEmail').textContent = user && user.email ? user.email : '';
+  showCardStats();
 }
 
 /* Where the gate sends a visitor back to. The card is handed the page the

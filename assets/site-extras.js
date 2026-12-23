@@ -1056,6 +1056,31 @@
      student's own name when one is. It reads the small record the account card
      leaves on this device, so no page has to load the account library to show it,
      and it opens the card, where signing out lives. */
+  /* the board and the progress page: two quiet links in the header, next to the
+     account chip. The site hides .nav-link on narrow screens by design, so the
+     phone keeps its header and reaches both from the account card instead. */
+  function startBoardLinks() {
+    var nav = document.querySelector(".header-nav");
+    if (!nav || nav.querySelector("[data-nx-board]")) return;
+    if (!window.NX_SUPABASE && !document.querySelector('script[src="/assets/supabase-config.js"]')) {
+      var cfg = document.createElement("script");
+      cfg.src = "/assets/supabase-config.js";
+      document.head.appendChild(cfg);
+    }
+    var made = [
+      { href: "/leaderboard/", text: "Board", key: "board" },
+      { href: "/progress/", text: "Progress", key: "progress" }
+    ];
+    made.forEach(function (item) {
+      var a = document.createElement("a");
+      a.className = "nav-link";
+      a.href = item.href;
+      a.textContent = item.text;
+      a.setAttribute("data-nx-board", item.key);
+      nav.insertBefore(a, nav.firstChild);
+    });
+  }
+
   function startAccountLine() {
     var host = document.querySelector(".header-inner");
     if (!host || document.getElementById("nxAccountLink")) return;
@@ -1081,8 +1106,45 @@
       link.setAttribute("title", "Your account");
       link.classList.add("nx-account--in");
       verifyAccountInBackground(link);
+      showStreakInChip(link, name);
     }
     host.appendChild(link);
+  }
+
+  /* the streak, beside the name in the chip: read from the account, drawn only
+     when it is a real number, and silent about everything else. A zero shows
+     nothing at all rather than a badge that means "you are not doing it". */
+  function showStreakInChip(link, name) {
+    function ready() {
+      var cfg = window.NX_SUPABASE;
+      if (!cfg || !cfg.url || !cfg.anonKey) return;
+      var token = "";
+      try {
+        for (var i = 0; i < localStorage.length; i++) {
+          var k = localStorage.key(i);
+          if (!k || k.indexOf("sb-") !== 0 || k.indexOf("-auth-token") < 0) continue;
+          var v = JSON.parse(localStorage.getItem(k) || "null");
+          if (v && v.access_token) { token = v.access_token; break; }
+          if (v && v.currentSession && v.currentSession.access_token) { token = v.currentSession.access_token; break; }
+        }
+      } catch (err) { return; }
+      if (!token) return;
+      fetch(cfg.url + "/rest/v1/rpc/nx_my_stats", {
+        method: "POST",
+        headers: { apikey: cfg.anonKey, Authorization: "Bearer " + token, "Content-Type": "application/json" },
+        body: "{}"
+      }).then(function (r) { return r.ok ? r.json() : null; }).then(function (rows) {
+        var s = rows && rows[0];
+        if (!s || !s.streak || s.streak < 1) return;
+        link.textContent = name + " \u00b7 " + s.streak + "d";
+        link.setAttribute("title", s.streak + "-day streak");
+      }).catch(function () { /* the chip keeps the name */ });
+    }
+    if (window.NX_SUPABASE) { ready(); return; }
+    var tag = document.createElement("script");
+    tag.src = "/assets/supabase-config.js";
+    tag.onload = ready;
+    document.head.appendChild(tag);
   }
 
   /* The chip is drawn from the device straight away and never waits for the
@@ -1147,6 +1209,7 @@
   function init() {
     startBanner();
     startAccountLine();
+    startBoardLinks();
     startSummaries();
     startStats();
     startMenu();

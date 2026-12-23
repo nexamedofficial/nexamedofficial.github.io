@@ -48,6 +48,7 @@
   .auth-or{display:flex;align-items:center;gap:10px;margin:16px 0;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;opacity:.6}
   .auth-or::before,.auth-or::after{content:"";flex:1 1 auto;height:1px;background:var(--line)}
   .auth-note{margin:14px 0 0;font-size:.8rem;line-height:1.55;opacity:.78}
+  .auth-stats{margin:2px 0 16px;font-size:.86rem;line-height:1.5;color:var(--gold);font-weight:600}
   .auth-msg{margin:12px 0 0;font-size:.88rem;line-height:1.5;min-height:1.2em}
   .auth-msg.is-error{color:#ff9c8a}
   .auth-msg.is-ok{color:var(--gold)}
@@ -136,8 +137,11 @@
           <p class="auth-eyebrow">You are signed in</p>
           <h2 class="auth-title" id="signedInName">Your account</h2>
           <p class="auth-lede" id="signedInEmail"></p>
+          <p class="auth-stats" id="signedInStats" hidden></p>
           <div class="auth-actions">
-            <a class="btn" href="/id1-quiz/">Back to the questions <span aria-hidden="true">&rarr;</span></a>
+            <a class="btn" href="/progress/">Your progress <span aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn--ghost" href="/leaderboard/">The board</a>
+            <a class="btn btn--ghost" href="/id1-quiz/">Back to the questions</a>
             <button class="btn btn--ghost" type="button" id="btnSignOut">Sign out</button>
           </div>
           <p class="auth-note">Signing out keeps your answers on this device and in your account. <a class="auth-link" href="/account/delete/">Delete the account instead</a>.</p>
@@ -156,9 +160,9 @@
 </div>
 </main>
 <script src="/assets/supabase-config.js"></script>
-<script type="module" src="/assets/auth.js?v=6"></script>
+<script type="module" src="/assets/auth.js?v=7"></script>
 <script src="/assets/nexamed.js" defer></script>
-<script src="/assets/site-extras.js?v=11" defer></script>
+<script src="/assets/site-extras.js?v=12" defer></script>
 <script src="/assets/page-fade.js" defer></script>
 </body>
 </html>
