@@ -128,6 +128,37 @@ function showSignedIn(profile, user) {
   $('signedInEmail').textContent = user && user.email ? user.email : '';
 }
 
+/* Where the gate sends a visitor back to. The card is handed the page the
+   visitor asked for (?next=), and keeps a copy in this tab in case they confirm
+   their address by email and come back through a link with no query on it.
+   Anything that is not a plain path on this site is ignored, and the account
+   pages are never a destination, so the card cannot send itself to itself. */
+function nextTarget() {
+  let asked = '';
+  try { asked = new URLSearchParams(location.search).get('next') || ''; } catch (err) { asked = ''; }
+  let kept = '';
+  try { kept = sessionStorage.getItem('nx.gate.next') || ''; } catch (err) { kept = ''; }
+  const raw = asked || kept;
+  if (!raw || raw.charAt(0) !== '/') return '';
+  if (raw.charAt(1) === '/' || raw.charAt(1) === '\\') return '';
+  if (/^\/account(\/|$|\?|#)/i.test(raw)) return '';
+  return raw;
+}
+function forgetNext() {
+  try { sessionStorage.removeItem('nx.gate.next'); } catch (err) { /* storage off */ }
+}
+function goNext() {
+  const target = nextTarget();
+  forgetNext();
+  location.replace(target || '/');
+}
+/* signing out always lands on the account screen, never on a page the gate
+   would have to bounce anyway */
+function goAccount() {
+  forgetNext();
+  location.replace('/account/');
+}
+
 let justSubmitted = false;
 
 async function afterSignIn(session) {
@@ -158,7 +189,7 @@ async function afterSignIn(session) {
   showSignedIn(profile, user);
   await mergeDeviceProgress(user.id);
   await supabase.rpc('touch_last_seen');
-  location.href = '/';
+  goNext();
 }
 
 async function wire() {
@@ -237,7 +268,7 @@ async function wire() {
       await supabase.auth.signOut();
       try { localStorage.removeItem('nx.account'); } catch (err) { /* nothing stored */ }
       busy(false);
-      location.reload();
+      goAccount();
     });
   }
 
@@ -256,12 +287,22 @@ async function wire() {
     await mergeDeviceProgress(user.id);
     await supabase.rpc('touch_last_seen');
     busy(false);
-    location.href = '/';
+    goNext();
   });
 
   busy(true, 'Checking your session…');
   supabase.auth.getSession().then(async ({ data }) => {
-    if (data && data.session) { await afterSignIn(data.session); }
+    if (data && data.session) {
+      await afterSignIn(data.session);
+      /* someone the gate sent here who is already signed in goes straight back
+         to the page they asked for. A brand-new account still gets asked for
+         its name first. */
+      if (!justSubmitted && nextTarget()) {
+        let known = null;
+        try { known = JSON.parse(localStorage.getItem('nx.account') || 'null'); } catch (err) { known = null; }
+        if (known && known.name) { goNext(); return; }
+      }
+    }
     busy(false);
   }).catch(() => { busy(false); });
 }
