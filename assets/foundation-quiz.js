@@ -34,32 +34,28 @@
     var opts = (q.options || []).map(function (o) { return o.label + ') ' + o.text; }).join('\n');
     var rightOpt = (q.options || []).filter(function (o) { return o.label === q.correctLabel; })[0];
     var arabic = /[\u0600-\u06FF]/.test(String(q.stem || ''));
-    /* What the student sees as their own message: the question, its lettered options
-       and the explanation the page already prints. The instruction to go deeper is
-       sent with it but never dressed up as something they typed. */
+    /* What the student sees as their own message, and what is sent with it: the
+       question and its lettered options, and nothing else. No keyed answer, no
+       printed explanation, no key point: the assistant answers the question itself,
+       which is the whole point of asking it. */
     var L = arabic
-      ? { q: 'السؤال: ', o: 'الاختيارات:\n', k: 'الإجابة الصحيحة: ', p: 'الشرح المطبوع: ', kp: 'النقطة الأساسية: ', w: 'ليه الاختيارات التانية غلط: ' }
-      : { q: 'Question: ', o: 'Options:\n', k: 'Keyed answer: ', p: 'The explanation on the page: ', kp: 'Key point: ', w: 'Why the others are wrong: ' };
-    var shown = [
-      L.q + q.stem,
-      L.o + opts,
-      L.k + q.correctLabel + ') ' + (rightOpt ? rightOpt.text : ''),
-      L.p + right.join(' '),
-      rats.length ? L.w + '\n' + rats.map(function (r) { return r.label + ': ' + r.reason; }).join('\n') : '',
-      keys.length ? L.kp + keys.join(' · ') : '',
-    ].filter(Boolean).join('\n\n');
+      ? { q: 'السؤال: ', o: 'الاختيارات:' }
+      : { q: 'Question: ', o: 'Options:' };
+    var shown = [L.q + q.stem, L.o, opts].filter(Boolean).join('\n\n');
 
-    var askAr = 'اشرح السؤال اللي فوق أعمق، لطالب طب. الشرح المطبوع موجود أصلًا في الرسالة اللي فوق: ممنوع تعيده أو تعيد صياغته، ولو جزئيًا.\n'
-      + 'زوّد عمق في حاجتين بس، بالترتيب ده وبنفس العناوين: '
-      + '١) **ليه الإجابة الصحيحة صح** — المبدأ اللي وراها، وليه البديل القريب منها مش صح. '
-      + '٢) **ليه كل اختيار تاني غلط** — سطر لكل اختيار، وفيه الحقيقة اللي بتفرّقه عن الصح.\n'
-      + 'شكل الإجابة نقاط مرتبة مش فقرة: العنوانين عريضين بـ **...**، وتحت التاني شرطة (-) لكل اختيار غلط، كل شرطة جملة قصيرة واحدة. '
+    var askAr = 'جاوب السؤال اللي فوق لطالب طب، وبعمق أكتر من إجابة من سطر واحد.\n'
+      + 'الإجابة تلات أجزاء بالترتيب ده وبنفس العناوين: '
+      + '١) **الإجابة الصحيحة وليه** — الاختيار الصح، والمبدأ اللي بيخليه صح. '
+      + '٢) **ليه كل اختيار تاني غلط** — سطر لكل اختيار، وفيه الحقيقة اللي بتفرّقه عن الصح. '
+      + '٣) **النقطة اللي تتحفظ** — سطر واحد بس.\n'
+      + 'شكل الإجابة نقاط مرتبة مش فقرة: العناوين التلاتة عريضة بـ **...**، وتحت الجزء التاني شرطة (-) لكل اختيار، كل شرطة جملة قصيرة واحدة. '
       + 'في كل سطر لُفّ المصطلح المهم أو العبارة القصيرة بـ **...** — مصطلح واحد على الأكثر، وممنوع تعريض السطر كله. أقل من ١٦٠ كلمة، من غير جداول، ومن غير ما تذكر أي كتاب أو مؤلف أو صفحة.';
-    var askEn = 'Explain the question above in more depth, for a medical student. The printed explanation is already in the message above: do not repeat or rephrase any of it, not even partly.\n'
-      + 'Add depth on two things only, in this order, with these headings: '
-      + '1) **Why the key is right** - the principle behind it, and why the nearest alternative is not right. '
-      + '2) **Why each other option is wrong** - one line per wrong option, naming the distinguishing fact that rules it out.\n'
-      + 'Shape it as ordered points, not a paragraph: the two headings in bold (**...**), and under the second one dash (-) per wrong option, one short sentence each. '
+    var askEn = 'Answer the question above for a medical student, in more depth than a one-line answer.\n'
+      + 'Give it in three parts, in this order, with these headings: '
+      + '1) **Which option is right, and why** - name the option and the principle that makes it right. '
+      + '2) **Why each other option is wrong** - one line per wrong option, naming the distinguishing fact that rules it out. '
+      + '3) **Key point** - one line to remember.\n'
+      + 'Shape it as ordered points, not a paragraph: the three headings in bold (**...**), and under part 2 one dash (-) per option, one short sentence each. '
       + 'In every line wrap only the load-bearing term or short phrase in **...** - one term at most per line, never a whole line. Under 160 words in total, no tables. Do not name any book, author or page number.';
     var prompt = (arabic ? askAr : askEn) + '\n\n---\n' + shown;
     if (window.NEXAMED_AI && typeof window.NEXAMED_AI.ask === 'function') {
