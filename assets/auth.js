@@ -208,6 +208,14 @@ async function wire() {
 
   await connect();
 
+  /* the reset page sends people here once the new password is saved, and the
+     card says so plainly on the sign-in form */
+  try {
+    if (new URLSearchParams(location.search).get('reset') === 'done') {
+      msg($('msgSignIn'), 'Your password has been changed. Sign in with the new one.', 'ok');
+    }
+  } catch (err) { /* no query string */ }
+
   $('tabSignIn').addEventListener('click', () => show('signIn'));
   $('tabSignUp').addEventListener('click', () => show('signUp'));
 
