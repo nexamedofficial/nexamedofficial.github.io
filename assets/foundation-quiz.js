@@ -14,6 +14,13 @@
     if (entry.answer) q.correctLabel = String(entry.answer).toLowerCase();
   });
 
+  /* An explanation can arrive in either shape: the right/keyPoints arrays, or the
+     older correctRationale/keyPoint pair. The page shows both the same way, so a
+     question is never left with its wrong-option reasons and nothing else. */
+  const asPoints = (v) => (Array.isArray(v) ? v.filter(Boolean) : (v ? String(v).split(/\n+/).map((s) => s.trim()).filter(Boolean) : []));
+  const whyRight = (ex) => (ex && Array.isArray(ex.right) && ex.right.length ? ex.right : asPoints(ex && ex.correctRationale));
+  const keyPointsOf = (ex) => (ex && Array.isArray(ex.keyPoints) && ex.keyPoints.length ? ex.keyPoints : asPoints(ex && ex.keyPoint));
+
   /* ---- Explain this in more depth ----------------------------------------
      The page already prints the bank's explanation. This button does the thing the
      printed text cannot: it hands the whole question to the assistant and asks for
@@ -400,8 +407,8 @@
       return;
     }
     const exp = q.explanation;
-    const right = Array.isArray(exp.right) ? exp.right : [];
-    const keyPoints = Array.isArray(exp.keyPoints) ? exp.keyPoints : [];
+    const right = whyRight(exp);
+    const keyPoints = keyPointsOf(exp);
     const rationales = Array.isArray(exp.optionRationales) ? exp.optionRationales : [];
     /* the rewritten explanations carry their points as "• ..." lines inside the same
        fields: the bullet belongs to the list, not to the text, so it is stripped once */
@@ -1060,7 +1067,7 @@
       const reviewFigure = reviewSrc
         ? `<img class="review-figure" src="${escapeHtml(reviewSrc)}" alt="${escapeHtml(figureAlt(q))}" loading="lazy">`
         : '';
-      return `<article class="review-item"><div class="badges"><span class="badge">${i + 1}</span><span class="badge gold">${escapeHtml(q.source)}</span><span class="badge">${escapeHtml(q.subject)}</span>${isFlagged(q) ? '<span class="badge badge--flag">Needs review</span>' : ''}</div><h3>${escapeHtml(q.stem)}</h3>${reviewFigure}<p class="review-answer"><strong>Your answer:</strong> ${escapeHtml(answerText(q, mine))}</p><p class="review-answer"><strong>Correct answer:</strong> ${escapeHtml(correctText(q))}</p><div class="review-options" data-i="${i}" data-labels="${escapeHtml(q.options.map((o) => o.label).join(','))}">${optionRows}</div>${ex ? `<p class="review-answer"><strong>Explanation:</strong> ${escapeHtml((Array.isArray(ex.right) && ex.right.length ? ex.right : [ex.correctRationale || '']).join(' '))}</p><p class="review-answer"><strong>Key point:</strong> ${escapeHtml((ex.keyPoints || []).join(' · '))}</p>` : '<p class="not-validated">A source-validated explanation is not available for this question yet.</p>'}</article>`;
+      return `<article class="review-item"><div class="badges"><span class="badge">${i + 1}</span><span class="badge gold">${escapeHtml(q.source)}</span><span class="badge">${escapeHtml(q.subject)}</span>${isFlagged(q) ? '<span class="badge badge--flag">Needs review</span>' : ''}</div><h3>${escapeHtml(q.stem)}</h3>${reviewFigure}<p class="review-answer"><strong>Your answer:</strong> ${escapeHtml(answerText(q, mine))}</p><p class="review-answer"><strong>Correct answer:</strong> ${escapeHtml(correctText(q))}</p><div class="review-options" data-i="${i}" data-labels="${escapeHtml(q.options.map((o) => o.label).join(','))}">${optionRows}</div>${ex ? `<p class="review-answer"><strong>Explanation:</strong> ${escapeHtml(whyRight(ex).join(' '))}</p><p class="review-answer"><strong>Key point:</strong> ${escapeHtml(keyPointsOf(ex).join(' · '))}</p>` : '<p class="not-validated">A source-validated explanation is not available for this question yet.</p>'}</article>`;
     };
     review.innerHTML = `<h3>${escapeHtml(heading)}</h3>${state.list.map(reviewItem).join('')}`;
     if (cohort()) {
