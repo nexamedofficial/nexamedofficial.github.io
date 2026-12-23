@@ -439,9 +439,15 @@
       bubble.appendChild(chip);
     }
     if (text) {
-      var p = document.createElement('p');
-      p.textContent = text;
-      bubble.appendChild(p);
+      /* a page can hand over a whole question with its options on separate lines:
+         each line keeps its own paragraph so the bubble reads as a list, not a run-on */
+      String(text).split('\n').forEach(function (line) {
+        var t = line.replace(/\s+$/, '');
+        if (!t) return;
+        var p = document.createElement('p');
+        p.textContent = t;
+        bubble.appendChild(p);
+      });
     }
     row.appendChild(bubble);
     ui.threadEl.appendChild(row);

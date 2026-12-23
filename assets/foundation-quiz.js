@@ -34,36 +34,36 @@
     var opts = (q.options || []).map(function (o) { return o.label + ') ' + o.text; }).join('\n');
     var rightOpt = (q.options || []).filter(function (o) { return o.label === q.correctLabel; })[0];
     var arabic = /[\u0600-\u06FF]/.test(String(q.stem || ''));
-    /* the labels follow the language of the question, so an English question is not
-       handed over with Arabic headings around it */
+    /* What the student sees as their own message: the question, its lettered options
+       and the explanation the page already prints. The instruction to go deeper is
+       sent with it but never dressed up as something they typed. */
     var L = arabic
-      ? { q: 'السؤال: ', o: 'الاختيارات:\n', k: 'الإجابة الصحيحة: ', p: 'الشرح المطبوع على الصفحة: ', kp: 'النقطة الأساسية: ', w: 'لماذا الأخطاء خطأ: ' }
-      : { q: 'Question: ', o: 'Options:\n', k: 'Keyed answer: ', p: 'The explanation printed on the page: ', kp: 'Key point: ', w: 'Why the others are wrong: ' };
-    var body = [
+      ? { q: 'السؤال: ', o: 'الاختيارات:\n', k: 'الإجابة الصحيحة: ', p: 'الشرح المطبوع: ', kp: 'النقطة الأساسية: ', w: 'ليه الاختيارات التانية غلط: ' }
+      : { q: 'Question: ', o: 'Options:\n', k: 'Keyed answer: ', p: 'The explanation on the page: ', kp: 'Key point: ', w: 'Why the others are wrong: ' };
+    var shown = [
       L.q + q.stem,
       L.o + opts,
       L.k + q.correctLabel + ') ' + (rightOpt ? rightOpt.text : ''),
       L.p + right.join(' '),
+      rats.length ? L.w + '\n' + rats.map(function (r) { return r.label + ': ' + r.reason; }).join('\n') : '',
       keys.length ? L.kp + keys.join(' · ') : '',
-      rats.length ? L.w + rats.map(function (r) { return r.label + ': ' + r.reason; }).join(' | ') : '',
     ].filter(Boolean).join('\n\n');
-    var askAr = 'اشرح السؤال ده لطالب طب، بالاعتماد على نص السؤال والاختيارات اللي تحت بس. الطالب مش هيكتب حاجة تاني.\n'
-      + 'الإجابة لازم تطلع بتلات أجزاء بالترتيب ده، وبنفس العناوين: '
-      + '١) **ليه الإجابة الصحيحة صح** — المبدأ اللي وراها، مش إعادة للسطر المطبوع. '
-      + '٢) **ليه كل اختيار تاني غلط** — سطر لكل اختيار، وفيه الحقيقة اللي بتفرّقه عن الصح. '
-      + '٣) **النقطة اللي تتحفظ** — سطر واحد بس.\n'
-      + 'شكل الإجابة نقاط مرتبة مش فقرة: العناوين التلاتة عريضة بـ **...**، وتحت الجزء التاني شرطة (-) لكل اختيار غلط، كل شرطة جملة قصيرة واحدة. '
+
+    var askAr = 'اشرح السؤال اللي فوق أعمق، لطالب طب. الشرح المطبوع موجود أصلًا في الرسالة اللي فوق: ممنوع تعيده أو تعيد صياغته، ولو جزئيًا.\n'
+      + 'زوّد عمق في حاجتين بس، بالترتيب ده وبنفس العناوين: '
+      + '١) **ليه الإجابة الصحيحة صح** — المبدأ اللي وراها، وليه البديل القريب منها مش صح. '
+      + '٢) **ليه كل اختيار تاني غلط** — سطر لكل اختيار، وفيه الحقيقة اللي بتفرّقه عن الصح.\n'
+      + 'شكل الإجابة نقاط مرتبة مش فقرة: العنوانين عريضين بـ **...**، وتحت التاني شرطة (-) لكل اختيار غلط، كل شرطة جملة قصيرة واحدة. '
       + 'في كل سطر لُفّ المصطلح المهم أو العبارة القصيرة بـ **...** — مصطلح واحد على الأكثر، وممنوع تعريض السطر كله. أقل من ١٦٠ كلمة، من غير جداول، ومن غير ما تذكر أي كتاب أو مؤلف أو صفحة.';
-    var askEn = 'Explain this question for a medical student, using only the question and its lettered options below as the context. The student will not type anything else.\n'
-      + 'Answer in exactly three parts, in this order, with these headings: '
-      + '1) **Why the key is right** - the principle behind the answer, not a repeat of the printed line. '
-      + '2) **Why each other option is wrong** - one line per wrong option, naming the distinguishing fact that rules it out. '
-      + '3) **Key point** - one line to remember.\n'
-      + 'Shape it as ordered points, not a paragraph: the three headings in bold (**...**), and under part 2 one dash (-) per wrong option, one short sentence each. '
+    var askEn = 'Explain the question above in more depth, for a medical student. The printed explanation is already in the message above: do not repeat or rephrase any of it, not even partly.\n'
+      + 'Add depth on two things only, in this order, with these headings: '
+      + '1) **Why the key is right** - the principle behind it, and why the nearest alternative is not right. '
+      + '2) **Why each other option is wrong** - one line per wrong option, naming the distinguishing fact that rules it out.\n'
+      + 'Shape it as ordered points, not a paragraph: the two headings in bold (**...**), and under the second one dash (-) per wrong option, one short sentence each. '
       + 'In every line wrap only the load-bearing term or short phrase in **...** - one term at most per line, never a whole line. Under 160 words in total, no tables. Do not name any book, author or page number.';
-    var prompt = (arabic ? askAr : askEn) + '\n\n---\n' + body;
+    var prompt = (arabic ? askAr : askEn) + '\n\n---\n' + shown;
     if (window.NEXAMED_AI && typeof window.NEXAMED_AI.ask === 'function') {
-      window.NEXAMED_AI.ask(prompt, arabic ? 'اشرحلي السؤال ده أعمق من اللي مكتوب، لو سمحت' : 'Explain this question in more depth, please.');
+      window.NEXAMED_AI.ask(prompt, shown);
     } else {
       window.open('/materials/assistant/?q=' + encodeURIComponent(prompt), '_blank', 'noopener');
     }
