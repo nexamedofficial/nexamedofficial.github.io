@@ -34,35 +34,38 @@
     var opts = (q.options || []).map(function (o) { return o.label + ') ' + o.text; }).join('\n');
     var rightOpt = (q.options || []).filter(function (o) { return o.label === q.correctLabel; })[0];
     var arabic = /[\u0600-\u06FF]/.test(String(q.stem || ''));
+    /* the labels follow the language of the question, so an English question is not
+       handed over with Arabic headings around it */
+    var L = arabic
+      ? { q: 'السؤال: ', o: 'الاختيارات:\n', k: 'الإجابة الصحيحة: ', p: 'الشرح المطبوع على الصفحة: ', kp: 'النقطة الأساسية: ', w: 'لماذا الأخطاء خطأ: ' }
+      : { q: 'Question: ', o: 'Options:\n', k: 'Keyed answer: ', p: 'The explanation printed on the page: ', kp: 'Key point: ', w: 'Why the others are wrong: ' };
     var body = [
-      'السؤال: ' + q.stem,
-      'الاختيارات:\n' + opts,
-      'الإجابة الصحيحة: ' + q.correctLabel + ') ' + (rightOpt ? rightOpt.text : ''),
-      'الشرح المطبوع على الصفحة: ' + right.join(' '),
-      keys.length ? 'النقطة الأساسية: ' + keys.join(' · ') : '',
-      rats.length ? 'لماذا الأخطاء خطأ: ' + rats.map(function (r) { return r.label + ': ' + r.reason; }).join(' | ') : '',
+      L.q + q.stem,
+      L.o + opts,
+      L.k + q.correctLabel + ') ' + (rightOpt ? rightOpt.text : ''),
+      L.p + right.join(' '),
+      keys.length ? L.kp + keys.join(' · ') : '',
+      rats.length ? L.w + rats.map(function (r) { return r.label + ': ' + r.reason; }).join(' | ') : '',
     ].filter(Boolean).join('\n\n');
-    var askAr = 'الشرح اللي على الصفحة مش كفاية. عايز شرح أعمق للسؤال ده، من غير ما تعيد نفس الكلام المطبوع:\n'
-      + '١) ليه الإجابة الصحيحة صح، من المبدأ اللي وراها مش من حفظ السطر.\n'
-      + '٢) كل اختيار غلط بيخلط بين إيه وإيه بالظبط.\n'
-      + '٣) القاعدة أو المبدأ اللي لو الطالب فهمه مش هيتلخبط تاني.\n'
-      + '٤) السؤال ده ممكن يتسأل إزاي بشكل تاني في الامتحان.\n'
-      + 'شكل الإجابة نقاط مرتبة مش فقرة: أربع نقاط مرقّمة 1) 2) 3) 4)، وتحت كل نقطة من ٢ لـ ٣ شرطات (-) بالكتير، كل شرطة جملة قصيرة واحدة، وممنوع فقرات. '
-      + 'في نقطة الاختيارات الغلط لازم سبب حقيقي لكل اختيار: إيه اللي كان لازم يكون صح عشان الاختيار ده يبقى صح، وليه هو مش صح — مش بس تسمية اللبس في كلمتين. '
-      + 'عناوين النقاط الأربعة عريضة بـ **...**، وفي كل سطر لُفّ المصطلح المهم أو العبارة القصيرة بـ **...** — مصطلح واحد أو عبارة قصيرة على الأكثر، وممنوع تعريض السطر كله. أقل من 160 كلمة، من غير جداول، ومن غير ما تذكر أي كتاب أو صفحة.';
-    var askEn = 'The explanation on the page is not enough. Give me a deeper explanation of this question, without repeating the printed text:\n'
-      + '1) why the right answer is right, from the underlying principle rather than the memorised line;\n'
-      + '2) exactly what each wrong option confuses it with;\n'
-      + '3) the rule or principle that stops the confusion;\n'
-      + '4) how the same idea would be examined differently.\n'
-      + 'Shape it as ordered points, not a paragraph: four numbered points 1) 2) 3) 4), each with two or three dashes (-) at most, one short sentence per dash, no paragraph blocks. '
-      + 'In the wrong-options point give a real reason for every wrong option: what would have to be true for that option to be right, and why it is not — not just a name for the confusion. '
-      + 'Wrap each of the four point headings in **...**, and in every line wrap only the load-bearing term or the short phrase the student must notice (for example **avascular** against **poorly vascularised**) in **...** — one term or short phrase per line at most, never a whole line bold. Under 160 words in total, no tables. Do not name any book, author or page number.';
+    var askAr = 'اشرح السؤال ده لطالب طب، بالاعتماد على نص السؤال والاختيارات اللي تحت بس. الطالب مش هيكتب حاجة تاني.\n'
+      + 'الإجابة لازم تطلع بتلات أجزاء بالترتيب ده، وبنفس العناوين: '
+      + '١) **ليه الإجابة الصحيحة صح** — المبدأ اللي وراها، مش إعادة للسطر المطبوع. '
+      + '٢) **ليه كل اختيار تاني غلط** — سطر لكل اختيار، وفيه الحقيقة اللي بتفرّقه عن الصح. '
+      + '٣) **النقطة اللي تتحفظ** — سطر واحد بس.\n'
+      + 'شكل الإجابة نقاط مرتبة مش فقرة: العناوين التلاتة عريضة بـ **...**، وتحت الجزء التاني شرطة (-) لكل اختيار غلط، كل شرطة جملة قصيرة واحدة. '
+      + 'في كل سطر لُفّ المصطلح المهم أو العبارة القصيرة بـ **...** — مصطلح واحد على الأكثر، وممنوع تعريض السطر كله. أقل من ١٦٠ كلمة، من غير جداول، ومن غير ما تذكر أي كتاب أو مؤلف أو صفحة.';
+    var askEn = 'Explain this question for a medical student, using only the question and its lettered options below as the context. The student will not type anything else.\n'
+      + 'Answer in exactly three parts, in this order, with these headings: '
+      + '1) **Why the key is right** - the principle behind the answer, not a repeat of the printed line. '
+      + '2) **Why each other option is wrong** - one line per wrong option, naming the distinguishing fact that rules it out. '
+      + '3) **Key point** - one line to remember.\n'
+      + 'Shape it as ordered points, not a paragraph: the three headings in bold (**...**), and under part 2 one dash (-) per wrong option, one short sentence each. '
+      + 'In every line wrap only the load-bearing term or short phrase in **...** - one term at most per line, never a whole line. Under 160 words in total, no tables. Do not name any book, author or page number.';
     var prompt = (arabic ? askAr : askEn) + '\n\n---\n' + body;
     if (window.NEXAMED_AI && typeof window.NEXAMED_AI.ask === 'function') {
       window.NEXAMED_AI.ask(prompt, arabic ? 'اشرحلي السؤال ده أعمق من اللي مكتوب، لو سمحت' : 'Explain this question in more depth, please.');
     } else {
-      window.open('/materials/assistant/?q=' + encodeURIComponent(q.stem || ''), '_blank', 'noopener');
+      window.open('/materials/assistant/?q=' + encodeURIComponent(prompt), '_blank', 'noopener');
     }
   }
 
