@@ -42,6 +42,15 @@
   .prog-empty{border:1px dashed var(--line);border-radius:16px;padding:22px;text-align:center;margin:0 0 16px}
   .prog-empty h2{margin:0 0 6px;font-size:1.05rem}
   .prog-empty p{margin:0;opacity:.78;font-size:.9rem;line-height:1.6}
+  .prog-history{margin:0 0 16px}
+  #progHistory{list-style:none;margin:0;padding:0}
+  #progHistory li{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:10px;align-items:baseline;padding:11px 16px;border-bottom:1px solid var(--line);font-size:.86rem}
+  #progHistory li:last-child{border-bottom:0}
+  #progHistory .h-bank{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #progHistory .h-pct{color:var(--gold);font-weight:700}
+  #progHistory .h-when,#progHistory .h-took{opacity:.65;font-size:.78rem;white-space:nowrap}
+  @media (max-width:600px){#progHistory li{grid-template-columns:minmax(0,1fr) auto;grid-row-gap:2px}
+    #progHistory .h-when{grid-column:1}#progHistory .h-took{grid-column:2;text-align:right}}
   .prog-foot-links{margin:16px 0 0;font-size:.8rem;opacity:.7}
   .prog-foot-links a{color:var(--gold)}
   @media (max-width:600px){
@@ -69,7 +78,11 @@
   </div>
 
   <div class="prog-summary" id="progSummary" hidden></div>
+  <p class="prog-last" id="progLastExam" hidden></p>
   <p class="prog-last" id="progLast" hidden></p>
+  <div class="prog-card prog-history" id="progHistoryWrap" hidden>
+    <ul id="progHistory"></ul>
+  </div>
 
   <div class="prog-empty" id="progEmpty" hidden>
     <h2>You have not answered a question yet.</h2>
@@ -82,7 +95,7 @@
 </div>
 </main>
 <script src="/assets/supabase-config.js"></script>
-<script src="/assets/progress.js?v=1"></script>
+<script src="/assets/progress.js?v=2"></script>
 <script src="/assets/nexamed.js" defer></script>
 <script src="/assets/site-extras.js?v=12" defer></script>
 <script src="/assets/page-fade.js" defer></script>

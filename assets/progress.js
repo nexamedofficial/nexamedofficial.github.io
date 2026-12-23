@@ -10,6 +10,9 @@
   var emptyEl = document.getElementById('progEmpty');
   var noteEl = document.getElementById('progNote');
   var lastEl = document.getElementById('progLast');
+  var examEl = document.getElementById('progLastExam');
+  var historyWrap = document.getElementById('progHistoryWrap');
+  var historyEl = document.getElementById('progHistory');
   if (!listEl) return;
 
   function token() {
@@ -91,12 +94,80 @@
     return li;
   }
 
+  function took(seconds) {
+    if (seconds === null || seconds === undefined) return '';
+    var s = Number(seconds);
+    if (!isFinite(s) || s < 0) return '';
+    if (s < 60) return s + 's';
+    var m = Math.floor(s / 60), r = s % 60;
+    return m + ' min' + (r ? ' ' + r + 's' : '');
+  }
+
+  function examDate(value) {
+    var d = new Date(value);
+    if (isNaN(d)) return '';
+    try {
+      return d.toLocaleDateString('en-GB', { timeZone: 'Africa/Cairo', day: 'numeric', month: 'short', year: 'numeric' });
+    } catch (err) { return ''; }
+  }
+
+  /* the exams this student sat, newest first: the same rows the results screen
+     wrote, nothing recomputed */
+  function drawExams(rows) {
+    if (!Array.isArray(rows) || !rows.length) {
+      if (examEl) examEl.hidden = true;
+      if (historyWrap) historyWrap.hidden = true;
+      return;
+    }
+    var last = rows[0];
+    if (examEl) {
+      examEl.hidden = false;
+      var bits = ['Last exam: ' + last.percent + '% (' + last.correct + ' of ' + last.out_of + ' correct)'];
+      bits.push('on ' + examDate(last.finished_at));
+      if (last.bank) bits.push(last.bank);
+      var d = took(last.duration_seconds);
+      if (d) bits.push('took ' + d);
+      examEl.textContent = bits.join(' \u00b7 ');
+    }
+    if (historyWrap && historyEl) {
+      historyEl.innerHTML = '';
+      rows.slice(0, 6).forEach(function (e) {
+        var li = document.createElement('li');
+        var bank = document.createElement('span');
+        bank.className = 'h-bank';
+        bank.textContent = e.bank || 'Exam';
+        var pct = document.createElement('span');
+        pct.className = 'h-pct';
+        pct.textContent = e.percent + '%';
+        var when = document.createElement('span');
+        when.className = 'h-when';
+        when.textContent = examDate(e.finished_at);
+        var how = document.createElement('span');
+        how.className = 'h-took';
+        how.textContent = took(e.duration_seconds);
+        li.appendChild(bank);
+        li.appendChild(pct);
+        li.appendChild(when);
+        li.appendChild(how);
+        historyEl.appendChild(li);
+      });
+      historyWrap.hidden = false;
+    }
+  }
+
+  function loadExams(t) {
+    return fetch(cfg.url + '/rest/v1/exams?select=bank,correct,out_of,percent,duration_seconds,finished_at&order=finished_at.desc&limit=6', {
+      headers: { apikey: cfg.anonKey, Authorization: 'Bearer ' + t }
+    }).then(function (r) { return r.ok ? r.json() : []; }).then(drawExams).catch(function () { drawExams([]); });
+  }
+
   async function load() {
     if (!cfg.url || !cfg.anonKey) { say('Progress is being switched on.', 'error'); return; }
     var t = token();
     if (!t) { say('Sign in to see your progress.', 'error'); return; }
     say('Loading your progress…');
     var summary, rows;
+    loadExams(t);
     try {
       var out = await Promise.all([rpc('nx_summary', t), rpc('nx_progress', t)]);
       summary = out[0] && out[0][0];

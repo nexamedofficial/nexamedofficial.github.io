@@ -1015,6 +1015,12 @@
     const lengthValue = byId('examLength').value;
     const requested = lengthValue === 'all' ? list.length : Math.min(Number(lengthValue), list.length);
     state.mode = 'exam'; state.list = fisherYates(list).slice(0, requested); state.index = 0; state.answers = {}; state.reviewed = false;
+    /* one exam attempt, one id: a reload, a back button or a double submit can
+       never write a second result for this sitting */
+    state.attempt = (window.crypto && window.crypto.randomUUID) ? window.crypto.randomUUID()
+      : String(Date.now()) + '-' + Math.random().toString(36).slice(2, 10);
+    state.startedAt = new Date().toISOString();
+    state.savedAttempt = '';
     /* the exam takes the page: nothing above or below it that a stray scroll could hit */
     document.body.classList.add('exam-focus');
     saveLastSet(); resumeRow.hidden = true;
@@ -1055,6 +1061,79 @@
     }
   };
 
+  /* Which bank this page is: the storage key every quiz page already sets. */
+  const bankName = () => {
+    const key = String(STORAGE_KEY || '').toLowerCase();
+    if (key.indexOf('id1') >= 0) return 'ID1';
+    if (key.indexOf('cns') >= 0) return 'CNS';
+    if (key.indexOf('concept2') >= 0) return 'Concept 2';
+    if (key.indexOf('foundation') >= 0) return 'Foundation';
+    if (key.indexOf('tropical') >= 0) return 'Tropical';
+    return 'General';
+  };
+
+  /* The exam result goes to the account, once. The numbers written are the ones
+     on the screen: score, out of, correct, answered, percentage, when it started,
+     when it finished and how long it took. If the account is not configured or
+     the device has no session, nothing is written and the exam carries on as it
+     always did. */
+  const saveExamResult = (result) => {
+    if (!result || !result.attempt || state.savedAttempt === result.attempt) return;
+    state.savedAttempt = result.attempt;
+    const send = () => {
+      const cfg = window.NX_SUPABASE || {};
+      if (!cfg.url || !cfg.anonKey) return;
+      let token = '';
+      try {
+        for (let i = 0; i < localStorage.length; i += 1) {
+          const k = localStorage.key(i);
+          if (!k || k.indexOf('sb-') !== 0 || k.indexOf('-auth-token') < 0) continue;
+          const v = JSON.parse(localStorage.getItem(k) || 'null');
+          if (v && v.access_token) { token = v.access_token; break; }
+          if (v && v.currentSession && v.currentSession.access_token) { token = v.currentSession.access_token; break; }
+        }
+      } catch (err) { return; }
+      if (!token) return;
+      let who = '';
+      try {
+        for (let i = 0; i < localStorage.length; i += 1) {
+          const k = localStorage.key(i);
+          if (!k || k.indexOf('sb-') !== 0 || k.indexOf('-auth-token') < 0) continue;
+          const v = JSON.parse(localStorage.getItem(k) || 'null');
+          if (v && v.user && v.user.id) { who = v.user.id; break; }
+        }
+      } catch (err) { who = ''; }
+      if (!who) return;
+      fetch(cfg.url + '/rest/v1/exams', {
+        method: 'POST',
+        headers: {
+          apikey: cfg.anonKey,
+          Authorization: 'Bearer ' + token,
+          'Content-Type': 'application/json',
+          Prefer: 'resolution=ignore-duplicates,return=minimal'
+        },
+        body: JSON.stringify([{
+          user_id: who,
+          attempt: result.attempt,
+          bank: bankName(),
+          score: result.correct,
+          out_of: result.total,
+          correct: result.correct,
+          answered: result.answered,
+          percent: result.percent,
+          started_at: result.startedAt,
+          finished_at: result.finishedAt,
+          duration_seconds: result.duration
+        }])
+      }).catch(() => { /* the exam is already on screen; the row can wait for the next one */ });
+    };
+    if (window.NX_SUPABASE) { send(); return; }
+    const tag = document.createElement('script');
+    tag.src = '/assets/supabase-config.js';
+    tag.onload = send;
+    document.head.appendChild(tag);
+  };
+
   const finishExam = (timedOut = false) => {
     if (state.mode !== 'exam' || state.reviewed) return;
     state.reviewed = true; clearInterval(state.timerId);
@@ -1075,6 +1154,17 @@
     byId('examSummary').innerHTML = `<div class="quiz-stat"><strong>${correct}/${state.list.length}</strong><span>Correct</span></div><div class="quiz-stat"><strong>${wrong.length}</strong><span>Wrong answered</span></div><div class="quiz-stat"><strong>${answered}</strong><span>Answered</span></div>`;
     renderReview('Every question in this exam');
     store.exams.unshift({ at: new Date().toISOString(), total: state.list.length, answered, correct, score, wrong: wrong.map((q) => q.id) });
+    const finishedAt = new Date().toISOString();
+    saveExamResult({
+      attempt: state.attempt || '',
+      total: state.list.length,
+      answered: answered,
+      correct: correct,
+      percent: score,
+      startedAt: state.startedAt || null,
+      finishedAt: finishedAt,
+      duration: state.startedAt ? Math.max(0, Math.round((Date.parse(finishedAt) - Date.parse(state.startedAt)) / 1000)) : null
+    });
     clearLastSet();
     store.exams = store.exams.slice(0, 20); save(); byId('resultsView').scrollIntoView({ behavior:'smooth', block:'start' });
   };
