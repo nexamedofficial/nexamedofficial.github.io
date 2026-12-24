@@ -488,6 +488,12 @@
           if (navigator.serviceWorker.controller) tell(navigator.serviceWorker.controller, "pause");
         }
         fill();
+        /* the worker is killed when it goes quiet, so nudge it while the tab is
+           on screen; it works out for itself what is still missing */
+        setInterval(function () {
+          if (document.visibilityState === "visible") fill();
+        }, 20000);
+        window.addEventListener("online", fill);
         document.addEventListener("visibilitychange", function () {
           if (document.visibilityState === "visible") fill();
           else pause();
