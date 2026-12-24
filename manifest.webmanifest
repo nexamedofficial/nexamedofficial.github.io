@@ -1,40 +1,25 @@
 {
+  "id": "/",
   "name": "NEXAMED",
   "short_name": "NEXAMED",
-  "description": "The Foundation module: theory lectures, the written book, materials and 455 questions.",
+  "description": "The medical course as one site: every block's book, the question banks with an explanation for every option, and the mind maps.",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#74d5ad",
+  "theme_color": "#06131d",
   "background_color": "#06131d",
   "lang": "en",
   "dir": "ltr",
   "categories": ["education", "medical"],
   "icons": [
-    {
-      "src": "/icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icons/icon-maskable-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "/icons/icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Question banks", "short_name": "Questions", "url": "/id1-quiz/" },
+    { "name": "ID1 module", "short_name": "ID1", "url": "/modules/id1/" }
   ]
 }
