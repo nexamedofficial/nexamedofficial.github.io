@@ -106,8 +106,12 @@
                   return cache.match(request).then(function (response) {
                     if (!response) return null;
                     var len = Number(response.headers.get("content-length") || 0);
-                    if (len) bytes += len; else missing += 1;
-                    return null;
+                    if (len) { bytes += len; return null; }
+                    /* some responses come without a length: weigh the copy itself */
+                    missing += 1;
+                    return response.clone().blob().then(function (blob) {
+                      bytes += blob.size; missing -= 1; return null;
+                    }).catch(function () { return null; });
                   });
                 });
               }, Promise.resolve());
@@ -144,7 +148,7 @@
         ? "Not running<small>the offline copy is not active in this tab yet</small>"
         : version;
       $("cache").innerHTML = cache.entries
-        ? cache.entries + " items<small>" + (cache.missing ? "about " : "") + human(cache.bytes) + "</small>"
+        ? cache.entries + " items<small>" + human(cache.bytes) + "</small>"
         : "Nothing stored<small>open the site once online</small>";
       $("error").innerHTML = error
         ? new Date(error.ts).toLocaleString() + "<small>" + String(error.message).replace(/[<>&]/g, "") + "</small>"
