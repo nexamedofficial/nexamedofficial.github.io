@@ -94,7 +94,7 @@
 
   function countCache() {
     return caches.keys().then(function (names) {
-      var entries = 0, bytes = 0, missing = 0;
+      var entries = 0, bytes = 0, missing = 0, approx = false;
       return names.reduce(function (chain, name) {
         if (name === "nexamed-log") return chain;
         return chain.then(function () {
@@ -105,21 +105,23 @@
                 return inner.then(function () {
                   return cache.match(request).then(function (response) {
                     if (!response) return null;
+                    if (response.type === "opaque") { approx = true; return null; }
                     var len = Number(response.headers.get("content-length") || 0);
                     if (len) { bytes += len; return null; }
                     /* some responses come without a length: weigh the copy itself */
                     missing += 1;
                     return response.clone().blob().then(function (blob) {
+                      if (!blob.size) approx = true;
                       bytes += blob.size; missing -= 1; return null;
-                    }).catch(function () { return null; });
+                    }).catch(function () { approx = true; return null; });
                   });
                 });
               }, Promise.resolve());
             });
           });
         });
-      }, Promise.resolve()).then(function () { return { entries: entries, bytes: bytes, missing: missing, caches: names }; });
-    }).catch(function () { return { entries: 0, bytes: 0, missing: 0, caches: [] }; });
+      }, Promise.resolve()).then(function () { return { entries: entries, bytes: bytes, missing: missing, approx: approx, caches: names }; });
+    }).catch(function () { return { entries: 0, bytes: 0, missing: 0, approx: true, caches: [] }; });
   }
 
   function lastError() {
@@ -148,7 +150,7 @@
         ? "Not running<small>the offline copy is not active in this tab yet</small>"
         : version;
       $("cache").innerHTML = cache.entries
-        ? cache.entries + " items<small>" + human(cache.bytes) + "</small>"
+        ? cache.entries + " items<small>" + (cache.approx ? "about " : "") + human(cache.bytes) + "</small>"
         : "Nothing stored<small>open the site once online</small>";
       $("error").innerHTML = error
         ? new Date(error.ts).toLocaleString() + "<small>" + String(error.message).replace(/[<>&]/g, "") + "</small>"
@@ -166,6 +168,9 @@
 
   window.addEventListener("online", paint);
   window.addEventListener("offline", paint);
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.addEventListener("controllerchange", run);
+  }
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.ready.then(run).catch(run);
   } else {
