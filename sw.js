@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v16";
+var VERSION = "v17";
 /* one shell cache, not one per version: an upgrade overwrites entries in place
    instead of holding two copies of the whole site on his phone, and an install
    that dies half way leaves everything it already had still there. */
@@ -72,7 +72,13 @@ self.addEventListener("install", function (event) {
       function worker() {
         var url = queue.shift();
         if (!url) return Promise.resolve();
-        return cache.add(url).catch(function () { return null; }).then(worker);
+        /* an image already here stays: they are the bulk of the weight and they
+           do not change under their name. Pages, code and fonts are refetched. */
+        var isImage = /\.(png|jpe?g|webp|svg|avif|gif)$/i.test(url);
+        var done = isImage
+          ? cache.match(url).then(function (hit) { return hit ? null : cache.add(url).catch(function () { return null; }); })
+          : cache.add(url).catch(function () { return null; });
+        return done.then(worker);
       }
       var pool = [];
       for (var i = 0; i < 6; i += 1) pool.push(worker());

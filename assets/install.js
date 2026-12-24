@@ -7,6 +7,7 @@
   "use strict";
 
   var KEY = "nx-install-v1";
+  var SNOOZE_MS = 7 * 24 * 60 * 60 * 1000;   /* the x hides the bar for a week */
   var shown = false;
 
   function isStandalone() {
@@ -16,13 +17,23 @@
     } catch (err) { /* old browser */ }
     return window.navigator.standalone === true;
   }
+  function askedAt() {
+    try {
+      var raw = window.localStorage.getItem(KEY);
+      if (!raw) return 0;
+      if (raw === "1") return 0;          /* the old permanent flag: let it come back */
+      var t = Number(raw);
+      return isFinite(t) ? t : 0;
+    } catch (err) { return 0; }
+  }
   function alreadyAsked() {
-    try { return window.localStorage.getItem(KEY) === "1"; } catch (err) { return false; }
+    var t = askedAt();
+    return t > 0 && (Date.now() - t) < SNOOZE_MS;
   }
   function remember() {
-    try { window.localStorage.setItem(KEY, "1"); } catch (err) { /* private mode */ }
+    try { window.localStorage.setItem(KEY, String(Date.now())); } catch (err) { /* private mode */ }
   }
-  if (isStandalone() || alreadyAsked()) return;
+  if (isStandalone()) return;
 
   var CSS = ""
     + ".nx-inst{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;display:flex;align-items:center;gap:12px;"
@@ -38,6 +49,10 @@
     + ".nx-inst button{font:inherit;cursor:pointer;border-radius:999px;padding:9px 16px;font-weight:700}"
     + ".nx-inst .nx-go{border:0;background:#efb64a;color:#1a1206;flex:0 0 auto}"
     + ".nx-inst .nx-x{border:0;background:transparent;color:#9db4bb;font-size:20px;line-height:1;padding:6px 4px;flex:0 0 auto}"
+    + ".nx-menu-install{display:block;width:calc(100% + 20px);text-align:left;padding:11px 10px;margin:0 -10px;"
+    + "border:0;border-top:1px solid rgb(var(--wash) / 0.07);border-radius:0;background:transparent;cursor:pointer;"
+    + "font:inherit;font-size:0.98rem;font-weight:600;color:var(--gold)}"
+    + ".nx-menu-install:hover{background:rgb(var(--wash) / 0.07);border-radius:10px}"
     + "@media (prefers-reduced-motion: reduce){.nx-inst{transition:none}}";
 
   var bar = null;
@@ -114,6 +129,49 @@
     bar = null;
     setTimeout(function () { if (el && el.parentNode) el.parentNode.removeChild(el); }, 400);
   }
+
+  /* the same offer lives in the site menu, so closing the bar never loses it */
+  function tap() {
+    if (deferred && deferred.prompt) {
+      try { deferred.prompt(); return; } catch (err) { /* the sheet is gone */ }
+    }
+    if (bar) return;
+    show("NEXAMED \u0639\u0644\u0649 \u0634\u0627\u0634\u062a\u0643",
+         "\u0645\u0646 \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0645\u062a\u0635\u0641\u062d: \u0627\u062e\u062a\u0631 \u0625\u0636\u0627\u0641\u0629 \u0625\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629.",
+         false);
+  }
+
+  function menuEntry() {
+    if (isStandalone()) return;
+    var list = document.querySelector(".nav-menu--sections .nav-menu-list");
+    if (!list || list.querySelector(".nx-menu-install")) return;
+    var style = document.getElementById("nx-install-style");
+    if (!style) {
+      style = document.createElement("style");
+      style.id = "nx-install-style";
+      style.textContent = CSS;
+      document.head.appendChild(style);
+    }
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "nx-menu-install";
+    b.textContent = "Install the site on your phone";
+    b.addEventListener("click", function () {
+      var panel = document.getElementById("site-menu");
+      if (panel) panel.hidden = true;
+      document.body.classList.remove("nav-open");
+      tap();
+    });
+    list.appendChild(b);
+  }
+
+  /* the menu is built by site-extras, so wait for it */
+  var tries = 0;
+  var wait = setInterval(function () {
+    tries += 1;
+    menuEntry();
+    if (tries > 40 || document.querySelector(".nx-menu-install")) clearInterval(wait);
+  }, 250);
 
   window.addEventListener("beforeinstallprompt", function (event) {
     event.preventDefault();
