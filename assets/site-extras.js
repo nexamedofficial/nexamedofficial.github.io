@@ -473,32 +473,6 @@
     window.addEventListener("load", function () {
       navigator.serviceWorker.register("/sw.js").then(function (reg) {
         watchForUpdate(reg);
-        /* ask the worker to fill the rest of the site in, but only on a connection
-           that is happy to carry it, and only while this tab is on screen */
-        var conn = navigator.connection || {};
-        function tell(active, type) {
-          try { if (active) active.postMessage({ type: type }); } catch (err) { /* no worker yet */ }
-        }
-        function fill() {
-          if (conn.saveData) return;
-          if (navigator.serviceWorker.controller) tell(navigator.serviceWorker.controller, "fill");
-          else navigator.serviceWorker.ready.then(function (ready) { tell(ready.active, "fill"); });
-        }
-        function pause() {
-          if (navigator.serviceWorker.controller) tell(navigator.serviceWorker.controller, "pause");
-        }
-        fill();
-        /* the worker is killed when it goes quiet, so nudge it while the tab is
-           on screen; it works out for itself what is still missing */
-        setInterval(function () {
-          if (document.visibilityState === "visible") fill();
-        }, 20000);
-        window.addEventListener("online", fill);
-        document.addEventListener("visibilitychange", function () {
-          if (document.visibilityState === "visible") fill();
-          else pause();
-        });
-        // look for a new version now, and again when the tab comes back
         reg.update().catch(function () { /* offline: nothing to check */ });
         document.addEventListener("visibilitychange", function () {
           if (document.visibilityState === "visible") {

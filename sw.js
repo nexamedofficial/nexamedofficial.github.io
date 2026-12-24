@@ -14,8 +14,11 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v15";
-var SHELL = "nexamed-shell-" + VERSION;
+var VERSION = "v16";
+/* one shell cache, not one per version: an upgrade overwrites entries in place
+   instead of holding two copies of the whole site on his phone, and an install
+   that dies half way leaves everything it already had still there. */
+var SHELL = "nexamed-shell";
 var CODE = "nexamed-code-v1";
 var MEDIA = "nexamed-media-v1";
 var PDFS = "nexamed-pdf-v1";
@@ -24,7 +27,7 @@ var PDF_BUDGET_BYTES = 40 * 1024 * 1024;
 /* the whole site: every page plus the CSS and JS those pages load. Generated into
    assets/precache-list.js; the books are deliberately not in it. */
 importScripts("/assets/precache-list.js");
-var PRECACHE = (self.NEXAMED_PRECACHE || []).concat([
+var PRECACHE = (self.NEXAMED_PRECACHE || []).concat(self.NEXAMED_PRECACHE_LATER || []).concat([
   "/manifest.webmanifest", "/offline.html",
   "/icons/icon-192.png", "/icons/icon-512.png",
   "/icons/icon-maskable-192.png", "/icons/icon-maskable-512.png",
@@ -61,60 +64,6 @@ function cacheFonts(cache) {
   }));
 }
 
-/* The install carries the pages, the code, the fonts, the icons and the module
-   card artwork: enough that the app opens at once. Everything else the site
-   shows (question figures, practical spots) is filled in quietly afterwards,
-   two at a time, and stops the moment the connection drops or the tab goes
-   away. Progress is the cache itself, so a fill interrupted by a killed worker
-   simply resumes next time. */
-var FILL_LATER = self.NEXAMED_PRECACHE_LATER || [];
-var FILL_RUNNING = false;
-var FILL_STOP = false;
-var FILL_GAP_MS = 400;
-
-function fillMissing(cache) {
-  return cache.keys().then(function (keys) {
-    var have = {};
-    keys.forEach(function (request) { have[request.url] = 1; });
-    return FILL_LATER.filter(function (url) {
-      return !have[new URL(url, self.location.origin).href];
-    });
-  });
-}
-
-function fillLater() {
-  if (FILL_RUNNING || !FILL_LATER.length) return;
-  FILL_RUNNING = true;
-  FILL_STOP = false;
-  caches.open(SHELL).then(function (cache) {
-    return fillMissing(cache).then(function (queue) {
-      function step() {
-        if (FILL_STOP || !queue.length) return Promise.resolve();
-        var batch = queue.splice(0, 2);
-        return Promise.all(batch.map(function (url) {
-          return fetch(url).then(function (response) {
-            if (!response || !response.ok) { FILL_STOP = true; return null; }
-            return cache.put(url, response.clone()).catch(function () { return null; });
-          }).catch(function () { FILL_STOP = true; return null; });
-        })).then(function () {
-          return new Promise(function (done) { setTimeout(done, FILL_GAP_MS); });
-        }).then(step);
-      }
-      return step();
-    });
-  }).then(function () { FILL_RUNNING = false; }, function () { FILL_RUNNING = false; });
-}
-
-self.addEventListener("message", function (event) {
-  var data = event.data || {};
-  if (data.type === "fill") {
-    FILL_STOP = false;
-    fillLater();
-  } else if (data.type === "pause") {
-    FILL_STOP = true;
-  }
-});
-
 self.addEventListener("install", function (event) {
   event.waitUntil(
     caches.open(SHELL).then(function (cache) {
@@ -140,10 +89,17 @@ self.addEventListener("message", function (event) {
 self.addEventListener("activate", function (event) {
   var keep = [SHELL, CODE, MEDIA, PDFS];
   event.waitUntil(
-    caches.keys().then(function (keys) {
-      return Promise.all(keys.map(function (key) {
-        return keep.indexOf(key) >= 0 ? null : caches.delete(key);
-      }));
+    caches.open(SHELL).then(function (cache) { return cache.keys(); }).then(function (have) {
+      /* a shell that came up short means the install did not finish: leave the
+         older copy in place so the site still opens offline */
+      var thin = have.length < 200;
+      return caches.keys().then(function (keys) {
+        return Promise.all(keys.map(function (key) {
+          if (keep.indexOf(key) >= 0) return null;
+          if (thin && /^nexamed-shell-/.test(key)) return null;
+          return caches.delete(key);
+        }));
+      });
     }).then(function () { return self.clients.claim(); }).then(function () {
       return self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(function (list) {
         list.forEach(function (client) {
@@ -152,10 +108,6 @@ self.addEventListener("activate", function (event) {
       });
     })
   );
-  /* the fill starts just after the new worker takes over, not during activation */
-  event.waitUntil(new Promise(function (resolve) {
-    setTimeout(function () { resolve(); fillLater(); }, 1500);
-  }));
 });
 
 function isAsset(url) {
