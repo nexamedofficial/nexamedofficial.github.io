@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v17";
+var VERSION = "v18";
 /* one shell cache, not one per version: an upgrade overwrites entries in place
    instead of holding two copies of the whole site on his phone, and an install
    that dies half way leaves everything it already had still there. */
@@ -27,6 +27,17 @@ var PDF_BUDGET_BYTES = 40 * 1024 * 1024;
 /* the whole site: every page plus the CSS and JS those pages load. Generated into
    assets/precache-list.js; the books are deliberately not in it. */
 importScripts("/assets/precache-list.js");
+var LOG = "nexamed-log";
+
+function logError(message) {
+  try {
+    caches.open(LOG).then(function (cache) {
+      var body = JSON.stringify({ ts: new Date().toISOString(), version: VERSION, message: String(message).slice(0, 400) });
+      return cache.put("/last-error", new Response(body, { headers: { "content-type": "application/json" } }));
+    }).catch(function () { return null; });
+  } catch (err) { /* nothing left to try */ }
+}
+
 var PRECACHE = (self.NEXAMED_PRECACHE || []).concat(self.NEXAMED_PRECACHE_LATER || []).concat([
   "/manifest.webmanifest", "/offline.html",
   "/icons/icon-192.png", "/icons/icon-512.png",
@@ -76,8 +87,8 @@ self.addEventListener("install", function (event) {
            do not change under their name. Pages, code and fonts are refetched. */
         var isImage = /\.(png|jpe?g|webp|svg|avif|gif)$/i.test(url);
         var done = isImage
-          ? cache.match(url).then(function (hit) { return hit ? null : cache.add(url).catch(function () { return null; }); })
-          : cache.add(url).catch(function () { return null; });
+          ? cache.match(url).then(function (hit) { return hit ? null : cache.add(url).catch(function (err) { logError("precache " + url + ": " + (err && err.name || err)); return null; }); })
+          : cache.add(url).catch(function (err) { logError("precache " + url + ": " + (err && err.name || err)); return null; });
         return done.then(worker);
       }
       var pool = [];
@@ -89,7 +100,12 @@ self.addEventListener("install", function (event) {
 
 /* the page asks for this when someone taps the update notice */
 self.addEventListener("message", function (event) {
-  if (event.data && event.data.type === "SKIP_WAITING") self.skipWaiting();
+  var data = event.data || {};
+  if (data.type === "SKIP_WAITING") self.skipWaiting();
+  /* the status page asks who is running and what is stored */
+  if (data.type === "status" && event.source) {
+    event.source.postMessage({ type: "status", version: VERSION, shell: SHELL, caches: [SHELL, CODE, MEDIA, PDFS, LOG] });
+  }
 });
 
 self.addEventListener("activate", function (event) {
