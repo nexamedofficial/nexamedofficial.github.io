@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v12";
+var VERSION = "v13";
 var SHELL = "nexamed-shell-" + VERSION;
 var CODE = "nexamed-code-v1";
 var MEDIA = "nexamed-media-v1";
@@ -198,7 +198,10 @@ self.addEventListener("fetch", function (event) {
         }
         return response;
       }).catch(function () {
-        return caches.match(request).then(function (hit) { return hit || Response.error(); });
+        return caches.match(request).then(function (hit) {
+          /* the pages ask for style.css?v=27; the shell holds style.css */
+          return hit || caches.match(request, { ignoreSearch: true });
+        }).then(function (hit) { return hit || Response.error(); });
       })
     );
     return;
@@ -207,6 +210,8 @@ self.addEventListener("fetch", function (event) {
   if (isAsset(url) || /\.webmanifest$/i.test(url.pathname)) {
     event.respondWith(
       caches.match(request).then(function (hit) {
+        return hit || caches.match(request, { ignoreSearch: true });
+      }).then(function (hit) {
         return hit || fetch(request).then(function (response) {
           if (response && response.ok) {
             var copy = response.clone();
