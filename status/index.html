@@ -105,15 +105,17 @@
                 return inner.then(function () {
                   return cache.match(request).then(function (response) {
                     if (!response) return null;
+                    /* weigh the copy itself: a header is the compressed size, not
+                       what is actually held on the device */
                     if (response.type === "opaque") { approx = true; return null; }
-                    var len = Number(response.headers.get("content-length") || 0);
-                    if (len) { bytes += len; return null; }
-                    /* some responses come without a length: weigh the copy itself */
-                    missing += 1;
                     return response.clone().blob().then(function (blob) {
-                      if (!blob.size) approx = true;
-                      bytes += blob.size; missing -= 1; return null;
-                    }).catch(function () { approx = true; return null; });
+                      if (!blob.size) { approx = true; return null; }
+                      bytes += blob.size; return null;
+                    }).catch(function () {
+                      var len = Number(response.headers.get("content-length") || 0);
+                      if (len) bytes += len; else approx = true;
+                      return null;
+                    });
                   });
                 });
               }, Promise.resolve());
