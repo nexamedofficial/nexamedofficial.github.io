@@ -3385,3 +3385,9 @@ body.exam-focus #questionView { display: block !important; margin: 0 !important;
 @media (max-width: 700px) { .figure-zoom { padding: 8px; } .figure-zoom-img { margin: 0; } }
 .figure-zoom-close { position: fixed; top: 10px; right: 10px; z-index: 121; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.35); border-radius: 50%; background: rgba(6,20,26,.72); color: #ffffff; font-size: 26px; line-height: 1; cursor: pointer; }
 body.figure-zoom-open { overflow: hidden; }
+
+/* breadcrumbs: quiz and bank pages carry the same trail as the theory pages */
+.crumbs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.78rem; color: var(--dim); margin-bottom: 16px; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--gold-hi); }
+.crumbs span.sep { opacity: 0.5; }

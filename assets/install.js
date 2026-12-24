@@ -93,6 +93,8 @@
     bar.appendChild(x);
 
     document.body.appendChild(bar);
+    /* the bar sits over the page, so give the page the room it takes */
+    document.body.style.paddingBottom = bar.offsetHeight + "px";
     return bar;
   }
 
@@ -107,6 +109,7 @@
     if (permanent) remember();
     if (!bar) return;
     bar.classList.remove("nx-in");
+    document.body.style.paddingBottom = "";
     var el = bar;
     bar = null;
     setTimeout(function () { if (el && el.parentNode) el.parentNode.removeChild(el); }, 400);

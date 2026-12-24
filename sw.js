@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v13";
+var VERSION = "v14";
 var SHELL = "nexamed-shell-" + VERSION;
 var CODE = "nexamed-code-v1";
 var MEDIA = "nexamed-media-v1";
