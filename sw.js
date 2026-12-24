@@ -14,35 +14,66 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v11";
+var VERSION = "v12";
 var SHELL = "nexamed-shell-" + VERSION;
 var CODE = "nexamed-code-v1";
 var MEDIA = "nexamed-media-v1";
 var PDFS = "nexamed-pdf-v1";
 var PDF_MAX_BYTES = 6 * 1024 * 1024;
 var PDF_BUDGET_BYTES = 40 * 1024 * 1024;
-var PRECACHE = [
-  "/", "/offline.html", "/manifest.webmanifest",
+/* the whole site: every page plus the CSS and JS those pages load. Generated into
+   assets/precache-list.js; the books are deliberately not in it. */
+importScripts("/assets/precache-list.js");
+var PRECACHE = (self.NEXAMED_PRECACHE || []).concat([
+  "/manifest.webmanifest", "/offline.html",
   "/icons/icon-192.png", "/icons/icon-512.png",
   "/icons/icon-maskable-192.png", "/icons/icon-maskable-512.png",
-  "/icons/apple-touch-icon.png",
-  /* the question bank's own shell, so the first visit is enough to study offline.
-     About 800 KB of code and text; the books are not here and never will be. */
-  "/id1-quiz/",
-  "/assets/style.css?v=27",
-  "/assets/foundation-quiz.js?v=48",
-  "/assets/id1-questions.js?v=5",
-  "/assets/theme.js", "/assets/gate.js?v=4", "/assets/nexamed.js",
-  "/assets/back.js", "/assets/page-fade.js", "/assets/install.js?v=1"
+  "/icons/apple-touch-icon.png"
+]).filter(function (url, i, all) { return all.indexOf(url) === i; });
+
+
+/* the webfonts the pages ask for. Cross-origin, so the worker fetches them itself
+   at install: first the Google CSS, then every font file that CSS points at. */
+var FONT_HOSTS = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
+var FONT_CSS = [
+  "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap",
+  "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700&display=swap",
+  "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&display=swap",
+  "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap"
 ];
+
+function cacheFonts(cache) {
+  return Promise.all(FONT_CSS.map(function (href) {
+    return fetch(href, { mode: "cors" }).then(function (response) {
+      if (!response || !response.ok) return null;
+      var copy = response.clone();
+      return response.text().then(function (css) {
+        var files = [];
+        css.replace(/url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\)/g, function (m, u) { files.push(u); return m; });
+        return Promise.all([cache.put(href, copy)].concat(files.map(function (u) {
+          return fetch(u, { mode: "cors" }).then(function (r) {
+            if (r && r.ok) return cache.put(u, r.clone());
+            return null;
+          }).catch(function () { return null; });
+        })));
+      });
+    }).catch(function () { return null; });
+  }));
+}
 
 self.addEventListener("install", function (event) {
   event.waitUntil(
     caches.open(SHELL).then(function (cache) {
-      /* one at a time: a single missing file must not cost us the rest */
-      return Promise.all(PRECACHE.map(function (url) {
-        return cache.add(url).catch(function () { return null; });
-      }));
+      /* six at a time: a single missing file must not cost us the rest */
+      var queue = PRECACHE.slice();
+      function worker() {
+        var url = queue.shift();
+        if (!url) return Promise.resolve();
+        return cache.add(url).catch(function () { return null; }).then(worker);
+      }
+      var pool = [];
+      for (var i = 0; i < 6; i += 1) pool.push(worker());
+      return Promise.all([Promise.all(pool), cacheFonts(cache)]);
     })
   );
 });
@@ -105,7 +136,25 @@ self.addEventListener("fetch", function (event) {
 
   var url;
   try { url = new URL(request.url); } catch (err) { return; }
-  if (url.origin !== self.location.origin) return;   /* fonts from Google, YouTube embeds: leave alone */
+  /* webfonts: cache-first, because the site is unreadable without them offline */
+  if (FONT_HOSTS.test(request.url)) {
+    event.respondWith(
+      caches.open(SHELL).then(function (cache) {
+        return cache.match(request).then(function (hit) {
+          return hit || fetch(request).then(function (response) {
+            if (response && response.ok) {
+              var copy = response.clone();
+              event.waitUntil(cache.put(request, copy));
+            }
+            return response;
+          });
+        });
+      })
+    );
+    return;
+  }
+
+  if (url.origin !== self.location.origin) return;   /* YouTube embeds and the like: leave alone */
 
   /* range requests (the PDF viewer asks for slices) go straight to the network */
   if (request.headers.get("range")) return;
