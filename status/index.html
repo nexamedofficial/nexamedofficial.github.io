@@ -126,6 +126,14 @@
     }).catch(function () { return { entries: 0, bytes: 0, missing: 0, approx: true, caches: [] }; });
   }
 
+  function installProgress() {
+    return caches.open("nexamed-log").then(function (cache) {
+      return cache.match("/install-progress");
+    }).then(function (hit) {
+      return hit ? hit.json() : null;
+    }).catch(function () { return null; });
+  }
+
   function lastError() {
     return caches.open("nexamed-log").then(function (cache) {
       return cache.match("/last-error");
@@ -145,8 +153,8 @@
   function run() {
     paint();
     var workerInfo = askWorker();
-    Promise.all([workerInfo, countCache(), lastError()]).then(function (out) {
-      var info = out[0], cache = out[1], error = out[2];
+    Promise.all([workerInfo, countCache(), lastError(), installProgress()]).then(function (out) {
+      var info = out[0], cache = out[1], error = out[2], filling = out[3];
       var version = info && info.version ? info.version : "not running";
       $("worker").innerHTML = version === "not running"
         ? "Not running<small>the offline copy is not active in this tab yet</small>"
@@ -158,13 +166,22 @@
         ? new Date(error.ts).toLocaleString() + "<small>" + String(error.message).replace(/[<>&]/g, "") + "</small>"
         : "None";
 
+      var total = filling && filling.total ? filling.total : 0;
+      var fillingNow = total && cache.entries < total;
       var healthy = version !== "not running" && cache.entries > 300;
-      var line = healthy
-        ? "Everything is in order: the site is stored on this device and opens offline."
-        : "The offline copy is incomplete. Open the site once with the network on and it will fill in.";
+      var line, bad = false;
+      if (fillingNow) {
+        line = "Installing the offline copy: " + cache.entries + " of " + total +
+               " items so far. Leave this page open and it carries on from where it stopped.";
+      } else if (healthy) {
+        line = "Everything is in order: the site is stored on this device and opens offline.";
+      } else {
+        line = "The offline copy is incomplete. Open the site once with the network on and it will fill in.";
+        bad = true;
+      }
       var v = $("verdict");
       v.textContent = line;
-      v.className = "verdict" + (healthy ? "" : " bad");
+      v.className = "verdict" + (bad ? " bad" : "");
     });
   }
 

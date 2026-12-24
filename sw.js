@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v18";
+var VERSION = "v19";
 /* one shell cache, not one per version: an upgrade overwrites entries in place
    instead of holding two copies of the whole site on his phone, and an install
    that dies half way leaves everything it already had still there. */
@@ -38,6 +38,39 @@ function logError(message) {
   } catch (err) { /* nothing left to try */ }
 }
 
+/* install progress, so the status page can say "installing, 81 of 744" */
+var progress = { done: 0, total: 0 };
+
+function writeProgress() {
+  try {
+    caches.open(LOG).then(function (cache) {
+      var body = JSON.stringify({ done: progress.done, total: progress.total, version: VERSION });
+      return cache.put("/install-progress", new Response(body, { headers: { "content-type": "application/json" } }));
+    }).catch(function () { return null; });
+  } catch (err) { /* nothing left to try */ }
+}
+
+function clearProgress() {
+  try {
+    caches.open(LOG).then(function (cache) { return cache.delete("/install-progress"); }).catch(function () { return null; });
+  } catch (err) { /* nothing left to try */ }
+}
+
+function shellVersion() {
+  try {
+    return caches.open(LOG).then(function (cache) { return cache.match("/shell-version"); })
+      .then(function (hit) { return hit ? hit.text() : ""; }).catch(function () { return ""; });
+  } catch (err) { return Promise.resolve(""); }
+}
+
+function markShellVersion() {
+  try {
+    caches.open(LOG).then(function (cache) {
+      return cache.put("/shell-version", new Response(VERSION));
+    }).catch(function () { return null; });
+  } catch (err) { /* nothing left to try */ }
+}
+
 var PRECACHE = (self.NEXAMED_PRECACHE || []).concat(self.NEXAMED_PRECACHE_LATER || []).concat([
   "/manifest.webmanifest", "/offline.html",
   "/icons/icon-192.png", "/icons/icon-512.png",
@@ -56,6 +89,16 @@ var FONT_CSS = [
   "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap"
 ];
 
+/* a font file that is already here is not fetched or counted again */
+function countedPut(cache, url, response) {
+  return cache.match(url).then(function (hit) {
+    if (hit) return null;
+    progress.total += 1;
+    progress.done += 1;
+    return cache.put(url, response).catch(function () { return null; });
+  }).catch(function () { return null; });
+}
+
 function cacheFonts(cache) {
   return Promise.all(FONT_CSS.map(function (href) {
     return fetch(href, { mode: "cors" }).then(function (response) {
@@ -64,9 +107,9 @@ function cacheFonts(cache) {
       return response.text().then(function (css) {
         var files = [];
         css.replace(/url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\)/g, function (m, u) { files.push(u); return m; });
-        return Promise.all([cache.put(href, copy)].concat(files.map(function (u) {
+        return Promise.all([countedPut(cache, href, copy)].concat(files.map(function (u) {
           return fetch(u, { mode: "cors" }).then(function (r) {
-            if (r && r.ok) return cache.put(u, r.clone());
+            if (r && r.ok) return countedPut(cache, u, r.clone());
             return null;
           }).catch(function () { return null; });
         })));
@@ -78,22 +121,49 @@ function cacheFonts(cache) {
 self.addEventListener("install", function (event) {
   event.waitUntil(
     caches.open(SHELL).then(function (cache) {
-      /* six at a time: a single missing file must not cost us the rest */
-      var queue = PRECACHE.slice();
-      function worker() {
-        var url = queue.shift();
-        if (!url) return Promise.resolve();
-        /* an image already here stays: they are the bulk of the weight and they
-           do not change under their name. Pages, code and fonts are refetched. */
-        var isImage = /\.(png|jpe?g|webp|svg|avif|gif)$/i.test(url);
-        var done = isImage
-          ? cache.match(url).then(function (hit) { return hit ? null : cache.add(url).catch(function (err) { logError("precache " + url + ": " + (err && err.name || err)); return null; }); })
-          : cache.add(url).catch(function (err) { logError("precache " + url + ": " + (err && err.name || err)); return null; });
-        return done.then(worker);
-      }
-      var pool = [];
-      for (var i = 0; i < 6; i += 1) pool.push(worker());
-      return Promise.all([Promise.all(pool), cacheFonts(cache)]);
+      /* six at a time: a single missing file must not cost the rest */
+      return shellVersion().then(function (have) {
+        /* the same version in the middle of an install carries on where it stopped;
+           a new version refreshes the pages, the code and the fonts, and keeps the
+           images it already has */
+        var resuming = have === VERSION;
+        progress.done = 0;
+        progress.total = PRECACHE.length;
+        /* a resume keeps the bigger total it was already showing */
+        return caches.open(LOG).then(function (log) { return log.match("/install-progress"); })
+          .then(function (hit) { return hit ? hit.json() : null; })
+          .catch(function () { return null; })
+          .then(function (prev) {
+            if (prev && prev.total > progress.total) progress.total = prev.total;
+            writeProgress();
+        var queue = PRECACHE.slice();
+        function worker() {
+          var url = queue.shift();
+          if (!url) return Promise.resolve();
+          var isImage = /\.(png|jpe?g|webp|svg|avif|gif)$/i.test(url);
+          var skip = resuming || isImage;
+          var done = skip
+            ? cache.match(url).then(function (hit) {
+                if (hit) { progress.done += 1; return null; }
+                return cache.add(url).catch(function (err) { logError("precache " + url + ": " + (err && err.name || err)); return null; });
+              })
+            : cache.add(url).catch(function (err) { logError("precache " + url + ": " + (err && err.name || err)); return null; });
+          return done.then(function () {
+            if (!skip) progress.done += 1;
+            if (progress.done % 15 === 0) writeProgress();
+            return worker();
+          });
+        }
+        var pool = [];
+        for (var i = 0; i < 6; i += 1) pool.push(worker());
+        return Promise.all([Promise.all(pool), cacheFonts(cache)]).then(function () {
+          progress.done = progress.total;
+          writeProgress();
+          markShellVersion();
+          setTimeout(clearProgress, 4000);
+        });
+          });
+      });
     })
   );
 });
