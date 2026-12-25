@@ -118,7 +118,21 @@
     const m = /-q(\d+)$/.exec(String((q && q.id) || ''));
     return m ? parseInt(m[1], 10) : 0;
   };
-  const displayNum = (q, i) => (LESSON_NUMBERS && lessonNum(q)) || (i + 1);
+  /* the paper the student has picked, if any: a question printed in two papers
+     carries a number in each, and the card shows the number of the paper it is
+     being read under */
+  const chosenSource = () => {
+    const el = byId(state.mode === 'exam' ? 'examSource' : 'practiceSource') || byId('practiceSource');
+    const v = el && el.value ? String(el.value) : 'all';
+    return v === 'all' ? '' : v;
+  };
+  const paperNumber = (q) => {
+    const src = chosenSource();
+    if (!src || !q || !q.numbers) return 0;
+    const own = q.numbers[src];
+    return Number.isFinite(+own) ? +own : 0;
+  };
+  const displayNum = (q, i) => paperNumber(q) || (LESSON_NUMBERS && lessonNum(q)) || (i + 1);
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
   const save = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (_) { /* app still works if storage is unavailable */ } updateStats(); };
   const updateStats = () => {
@@ -280,6 +294,8 @@
   const sourceMatch = (q, source) => {
     if (source === 'all') return true;
     const s = String(source);
+    /* a question printed in more than one paper belongs under each of them */
+    if (Array.isArray(q.papers) && q.papers.indexOf(s) !== -1) return true;
     if (s.indexOf(IMPORTANT_PREFIX) === 0) return !!q.important && sameSubject(q.bankSubject, s.slice(IMPORTANT_PREFIX.length));
     return q.source === source;
   };
@@ -1054,7 +1070,10 @@
   const startPractice = () => {
     const list = filtered(byId('practiceSubject').value, byId('practiceSource').value);
     if (!list.length) return;
-    state.mode = 'practice'; state.list = window.QUIZ_BANK_ORDER === true ? list.slice() : (window.QUIZ_ORDERED === true ? inBlockOrder(list) : fisherYates(list)); state.index = 0; state.answers = {}; state.reviewed = false;
+    const src = byId('practiceSource').value;
+    const byPaper = (items) => (src && src !== 'all' && items.every((x) => x.numbers && x.numbers[src]))
+      ? items.slice().sort((a, b) => a.numbers[src] - b.numbers[src]) : items;
+    state.mode = 'practice'; state.list = window.QUIZ_BANK_ORDER === true ? byPaper(list.slice()) : (window.QUIZ_ORDERED === true ? inBlockOrder(list) : fisherYates(list)); state.index = 0; state.answers = {}; state.reviewed = false;
     const chosen = byId('practiceSubject');
     state.topicLabel = chosen && chosen.value !== 'all' ? chosen.value : (scopeLabel && !chosen ? scopeLabel : '');
     saveLastSet(); resumeRow.hidden = true;
