@@ -63,6 +63,34 @@
     '.nx-sheet[dir="ltr"] .nx-sheet-body ol>li{padding-left:1.5em}',
     '.nx-sheet[dir="rtl"] .nx-sheet-body ol>li::before{content:counter(nxli) ".";position:absolute;right:0;top:0;color:#0b1a22}',
     '.nx-sheet[dir="ltr"] .nx-sheet-body ol>li::before{content:counter(nxli) ".";position:absolute;left:0;top:0;color:#0b1a22}',
+    /* the question sheet: a stem with its four options, the correct one marked, and
+       the key kept together at the foot instead of under each question */
+    '.nx-q{margin:0 0 13px}',
+    '.nx-q-stem{display:flex;gap:7px;margin:0 0 6px;font-weight:800;color:#0b1a22;unicode-bidi:plaintext}',
+    '.nx-q-num{flex:0 0 auto;color:#a8842c}',
+    '.nx-q-opts{margin:0;padding:0;list-style:none}',
+    /* the letter is part of the line, not floated over it, so it can never sit on
+       the first word of the option */
+    '.nx-opt{position:relative;margin:0 0 3px;padding:2px 22px;border-left:2px solid transparent;unicode-bidi:plaintext}',
+    '.nx-opt-l{display:inline-block;min-width:15px;margin-right:6px;font-weight:800;color:#8a6f24}',
+    '.nx-sheet[dir="ltr"] .nx-sheet-body .nx-q-opts>li::before,' +
+      '.nx-sheet[dir="rtl"] .nx-sheet-body .nx-q-opts>li::before{content:none}',
+    '.nx-opt--key{border-left-color:#d4af37;background:#fbf6e8}',
+    '.nx-opt--key::after{content:"\\2713";position:absolute;right:8px;top:2px;color:#a8842c;font-weight:800}',
+    '.nx-sheet[dir="rtl"] .nx-q-stem{flex-direction:row-reverse}',
+    '.nx-sheet[dir="rtl"] .nx-opt{padding:2px 22px;border-left:0;border-right:2px solid transparent}',
+    '.nx-sheet[dir="rtl"] .nx-opt-l{margin-right:0;margin-left:6px}',
+    '.nx-sheet[dir="rtl"] .nx-opt--key::after{right:auto;left:8px}',
+    '.nx-key{margin:14px 0 0;padding:9px 12px;border:1px solid #e6dcc4;border-radius:6px;background:#faf7ee}',
+    '.nx-key h4{margin:0 0 5px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8a6f24}',
+    '.nx-key p{margin:0;font-weight:800;color:#0b1a22}',
+    /* an explanation line is its own block, so a page fills to the content line
+       instead of stopping at the first question that does not fit whole */
+    '.nx-expl-h{margin:12px 0 4px;padding-top:9px;border-top:1px solid #ece3cd;font-weight:800;color:#0b1a22}',
+    '.nx-expl-line{position:relative;margin:0 0 3px;padding-left:1.05em;font-size:13px;unicode-bidi:plaintext}',
+    '.nx-sheet[dir="ltr"] .nx-expl-line::before,.nx-sheet[dir="rtl"] .nx-expl-line::before{content:"\\2022";position:absolute;left:0;top:0;color:#0b1a22}',
+    '.nx-sheet[dir="rtl"] .nx-expl-line{padding-left:0;padding-right:1.05em}',
+    '.nx-sheet[dir="rtl"] .nx-expl-line::before{left:auto;right:0}',
     '.nx-sheet-body strong{font-weight:800;color:#0b1a22}',
     /* a footnote that carries an Arabic label and an English note: each half keeps a
        line of its own rather than the pair wrapping into two ragged ones */
@@ -88,6 +116,7 @@
        right margin, the Arabic label, then the source name held as one Latin run */
     '.nx-sheet-body p.nx-src{direction:rtl!important;text-align:right!important;unicode-bidi:isolate;' +
       'margin:12px 0 7px;padding:0}',
+    '.nx-sheet-body p.nx-src-en{direction:ltr!important;text-align:left!important;unicode-bidi:plaintext}',
     '.nx-sheet-body table{border-collapse:collapse;width:100%;font-size:13px;margin:2px 0 12px}',
     '.nx-sheet-body th,.nx-sheet-body td{border:1px solid #ded4bd;padding:6px 8px;text-align:start;vertical-align:top}',
     '.nx-sheet-body th{background:#f6f1e4;font-weight:800;color:#0b1a22}',
@@ -121,6 +150,17 @@
     '.nx-sheet-body a{color:#f0c56c}',
     '.nx-sheet-body hr{border-color:rgba(229,188,94,.28)}',
     '.nx-sheet-body blockquote{border-color:rgba(229,188,94,.45);color:#cfdadd}',
+    /* the question sheet on the night field */
+    '.nx-q-stem{color:#f0fbf9}',
+    '.nx-q-num{color:#f0c56c}',
+    '.nx-opt-l{color:#f0c56c}',
+    '.nx-opt--key{border-left-color:#f0c56c;border-right-color:#f0c56c;background:rgba(240,197,108,.10)}',
+    '.nx-opt--key::after{color:#f0c56c}',
+    '.nx-key{border-color:rgba(229,188,94,.32);background:rgba(240,197,108,.07)}',
+    '.nx-key h4{color:#f0c56c}',
+    '.nx-key p{color:#f0fbf9}',
+    '.nx-expl-h{color:#f0fbf9;border-top-color:rgba(229,188,94,.28)}',
+    '.nx-sheet[dir="ltr"] .nx-expl-line::before,.nx-sheet[dir="rtl"] .nx-expl-line::before{color:#e6f1f4}',
 ].join('');
 
   function injectCSS() {
@@ -459,6 +499,14 @@
     if (!body) return null;
     var p = document.createElement('p');
     p.className = 'nx-src';
+    /* an English answer names its source in English: that line reads left to right,
+       bullet at the left margin, instead of being set as an Arabic line */
+    if (!/[\u0600-\u06FF]/.test(label || '')) {
+      p.className = 'nx-src nx-src-en';
+      p.setAttribute('dir', 'ltr');
+      p.textContent = '\u2022\u00a0' + (label || 'Source') + ': ' + body;
+      return p;
+    }
     p.setAttribute('dir', 'rtl');
     p.appendChild(document.createTextNode('\u2022\u00a0' + (label || 'المصدر') + ': '));
     var run = document.createElement('span');
@@ -493,6 +541,147 @@
        not be left on a pass laid out at another size, or the page is clipped or half empty */
     applyScale(pass.scale || 1);
     return pass;
+  }
+
+  /* ---- the question sheet ------------------------------------------------
+     An answer that is a set of questions is set as a question sheet: each stem with
+     its four options, the correct option marked, the key kept together at the foot
+     of the file rather than under each question, and the explanations after it. The
+     variant is picked from the shape of the answer, never by a setting. */
+  var STEM_RE = /^(?:Q\s*)?(\d{1,2})\s*[.)\u2013-]\s+(.{8,})$/;
+  var ANS_RE = /^Answer\s*[:\uFF1A]\s*\(?([A-D])\)?/i;
+  var OPT_ONE = /^\(?([A-D])\)?\s*[.)\u2013:-]\s+(\S.*)$/;
+  var LETTERS = 'ABCD';
+
+  function textOf(el) { return String((el && el.textContent) || '').replace(/\s+/g, ' ').trim(); }
+
+  /* four options written on one line: "A. one B. two C. three D. four" */
+  function splitOptions(t) {
+    var re = /(?:^|[\s;])\(?([A-D])\)?\s*[.)\u2013:-]\s+/g, m, hits = [];
+    while ((m = re.exec(t))) hits.push({ L: m[1], pre: m.index, at: re.lastIndex });
+    if (hits.length !== 4) return null;
+    for (var i = 0; i < 4; i += 1) if (hits[i].L !== LETTERS.charAt(i)) return null;
+    var out = [];
+    for (var k = 0; k < 4; k += 1) {
+      var end = k < 3 ? hits[k + 1].pre : t.length;
+      var txt = t.slice(hits[k].at, end).replace(/\s+$/, '').trim();
+      if (!txt) return null;
+      out.push({ L: hits[k].L, text: txt });
+    }
+    return out;
+  }
+
+  /* read the blocks as questions: stem, four options, the answer, the reasons.
+     Anything that is not part of a question stays where it was. */
+  function parseQuestions(blocks) {
+    var units = [], taken = {}, i = 0;
+    while (i < blocks.length) {
+      var m = STEM_RE.exec(textOf(blocks[i].node));
+      if (!m) { i += 1; continue; }
+      var stem = m[2].replace(/\s+$/, ''), num = m[1];
+      var opts = null, answer = null, reasons = [], single = [], j = i + 1;
+      while (j < blocks.length) {
+        var t = textOf(blocks[j].node);
+        if (!t) { j += 1; continue; }
+        if (STEM_RE.test(t)) break;
+        if (!opts) {
+          var inl = splitOptions(t);
+          if (inl) { opts = inl; }
+          else {
+            var one = OPT_ONE.exec(t);
+            if (one && one[1] === LETTERS.charAt(single.length)) {
+              single.push({ L: one[1], text: one[2].trim() });
+              if (single.length === 4) opts = single.slice();
+            }
+          }
+        } else if (!answer) {
+          var am = ANS_RE.exec(t);
+          if (am) answer = am[1].toUpperCase();
+        } else if (/^\(?[A-D]\)?\s*[:.\u2013-]\s*\S/.test(t)) {
+          reasons.push(t);
+        }
+        j += 1;
+      }
+      if (opts && answer) {
+        units.push({ n: num, stem: stem, opts: opts, answer: answer, reasons: reasons, at: i });
+        for (var k2 = i; k2 < j; k2 += 1) taken[k2] = true;
+      }
+      i = j;
+    }
+    var consumed = 0;
+    for (var key in taken) if (Object.prototype.hasOwnProperty.call(taken, key)) consumed += 1;
+    return { units: units, taken: taken, consumed: consumed };
+  }
+
+  function questionNode(u) {
+    var wrap = document.createElement('div');
+    wrap.className = 'nx-q';
+    var stem = document.createElement('div');
+    stem.className = 'nx-q-stem';
+    var num = document.createElement('span');
+    num.className = 'nx-q-num';
+    num.textContent = u.n + '.';
+    var st = document.createElement('span');
+    st.textContent = u.stem;
+    stem.appendChild(num);
+    stem.appendChild(st);
+    wrap.appendChild(stem);
+    var ul = document.createElement('ul');
+    ul.className = 'nx-q-opts';
+    for (var i = 0; i < u.opts.length; i += 1) {
+      var li = document.createElement('li');
+      li.className = 'nx-opt' + (u.opts[i].L === u.answer ? ' nx-opt--key' : '');
+      var l = document.createElement('span');
+      l.className = 'nx-opt-l';
+      l.textContent = u.opts[i].L;
+      li.appendChild(l);
+      li.appendChild(document.createTextNode(u.opts[i].text));
+      ul.appendChild(li);
+    }
+    wrap.appendChild(ul);
+    return wrap;
+  }
+
+  function questionBlocks(blocks, q) {
+    var byAt = {}, out = [], i, u;
+    for (i = 0; i < q.units.length; i += 1) byAt[q.units[i].at] = q.units[i];
+    for (i = 0; i < blocks.length; i += 1) {
+      if (byAt[i]) { out.push({ type: 'block', node: questionNode(byAt[i]) }); continue; }
+      if (q.taken[i]) continue;
+      out.push(blocks[i]);
+    }
+    var key = document.createElement('div');
+    key.className = 'nx-key';
+    var kh = document.createElement('h4');
+    kh.textContent = 'Key';
+    key.appendChild(kh);
+    var kp = document.createElement('p');
+    var pairs = [];
+    for (i = 0; i < q.units.length; i += 1) pairs.push(q.units[i].n + '\u00a0' + q.units[i].answer);
+    kp.textContent = pairs.join('\u00a0\u00a0\u00b7\u00a0\u00a0');
+    key.appendChild(kp);
+    out.push({ type: 'block', node: key });
+    var hasReasons = false;
+    for (i = 0; i < q.units.length; i += 1) if (q.units[i].reasons.length) hasReasons = true;
+    if (hasReasons) {
+      var eh = document.createElement('h4');
+      eh.textContent = 'Explanations';
+      out.push({ type: 'block', node: eh });
+      for (i = 0; i < q.units.length; i += 1) {
+        u = q.units[i];
+        var h = document.createElement('p');
+        h.className = 'nx-expl-h';
+        h.textContent = 'Question ' + u.n + ' \u00b7 answer ' + u.answer;
+        out.push({ type: 'block', node: h });
+        for (var r = 0; r < u.reasons.length; r += 1) {
+          var rl = document.createElement('p');
+          rl.className = 'nx-expl-line';
+          rl.textContent = u.reasons[r];
+          out.push({ type: 'block', node: rl });
+        }
+      }
+    }
+    return out;
   }
 
   function buildPass(contentRoot, opts, scale) {
@@ -617,6 +806,12 @@
       }
     }
     blocks = kept;
+    /* an answer that is a set of questions gets the question sheet */
+    var qset = null;
+    if (opts.variant !== 'explain') qset = parseQuestions(blocks);
+    if (qset && qset.units.length >= 2 && qset.consumed >= blocks.length * 0.6) {
+      blocks = questionBlocks(blocks, qset);
+    }
     var openList = null;
 
     function startList(sourceEl) {
@@ -937,8 +1132,22 @@
 
   window.NXDoc = {
     build: function (contentRoot, opts) {
-      /* measure only once the webfonts are in place, or the page breaks land wrong */
-      return fontsReady().then(function () { return buildSheets(contentRoot, opts || {}); });
+      /* measure only once the webfonts are in place, or the page breaks land wrong.
+         The first measure can itself be what pulls the webfont in, so the sheets are
+         measured again with it applied and rebuilt if a page now overflows its foot. */
+      return fontsReady().then(function () {
+        var first = buildSheets(contentRoot, opts || {});
+        return fontsReady().then(function () {
+          var grown = false;
+          for (var i = 0; i < first.sheets.length; i += 1) {
+            var b = first.sheets[i].body;
+            if (b.scrollHeight > b.clientHeight + 1) grown = true;
+          }
+          if (!grown) return first;
+          if (first.stage && first.stage.parentNode) first.stage.parentNode.removeChild(first.stage);
+          return buildSheets(contentRoot, opts || {});
+        });
+      });
     },
     save: save,
     print: function (contentRoot, opts) {
