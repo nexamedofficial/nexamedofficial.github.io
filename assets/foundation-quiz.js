@@ -827,6 +827,21 @@
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(badgeEl);
       }
+      /* a question the book printed in more than one paper says where else it sits,
+         so a card read under one paper still shows that the book printed it twice */
+      if (Array.isArray(q.papers) && q.papers.length > 1) {
+        const here = chosenSource();
+        const others = q.papers
+          .filter((paper) => paper !== here && paper !== q.source)
+          .map((paper) => (q.numbers && q.numbers[paper] ? paper + ' Q' + q.numbers[paper] : paper));
+        if (others.length) {
+          const alsoEl = document.createElement('span');
+          alsoEl.className = 'q-important';
+          alsoEl.textContent = 'Also printed in ' + others.join(', ');
+          sourceEl.appendChild(document.createTextNode(' '));
+          sourceEl.appendChild(alsoEl);
+        }
+      }
       /* the number with its band word: the share of students who answer this correctly,
          fixed by the question's band, and tappable because a phone cannot hover */
       if (q.difficulty && typeof q.difficulty.pct === 'number') {
