@@ -811,7 +811,7 @@
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(badgeEl);
       }
-      /* one number, no label word: the share of students who answer this correctly,
+      /* the number with its band word: the share of students who answer this correctly,
          fixed by the question's band, and tappable because a phone cannot hover */
       if (q.difficulty && typeof q.difficulty.pct === 'number') {
         const d = q.difficulty;
