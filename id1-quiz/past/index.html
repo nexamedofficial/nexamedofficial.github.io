@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/assets/gate.js?v=4"></script>
+<script>try{if(!sessionStorage.getItem('nx-splash')&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){var r=document.documentElement;r.className=(r.className+' nx-splash').trim();sessionStorage.setItem('nx-splash','1');}}catch(e){}</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMED | ID1 questions — أسئلة ID1 | 325 questions</title>
+<meta name="description" content="ID1 past exam questions: 330 questions from six past papers, filed by paper and chapter in the book's order, each with its key and an explanation for every option.">
+<link rel="canonical" href="https://nexamedofficial.github.io/id1-quiz/past/">
+<meta name="theme-color" content="#06131d">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NEXAMED">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=31">
+<link rel="stylesheet" href="/assets/card.css?v=2">
+<script src="/assets/theme.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/id1-quiz/past/","url":"https://nexamedofficial.github.io/id1-quiz/past/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
+<script src="/assets/install.js?v=3" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40">
+      <span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span>
+    </a>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/modules/id1"><span aria-hidden="true">&larr;</span> ID1</a><a class="nav-link" href="/year-3">Third year</a><a class="nav-link" href="/materials/">Materials</a></nav>
+  </div>
+</header>
+<main class="quiz-page nx-gated">
+<div class="quiz-wrap">
+<div class="quiz-topline"><a href="/id1-quiz/">&larr; Back to ID1 questions</a><span>Year 03 &middot; Module 01</span></div>
+<section class="quiz-hero"><p class="eyebrow">NEXAMED / ID1 / PAST EXAMS</p><h1>The papers <span class="gold">themselves.</span></h1><p>330 questions from six past papers, filed by paper and chapter in the book&rsquo;s order. The number on each card is the question&rsquo;s number in the book, so a card can always be found on its page. Every question carries its key and an explanation for every option.</p><div class="quiz-stats"><div class="quiz-stat"><strong id="totalCount">330</strong><span>Questions</span></div><div class="quiz-stat"><strong id="answeredCount">0</strong><span>Answered on this device</span></div><div class="quiz-stat"><strong id="accuracyCount">&mdash;</strong><span>Accuracy</span></div></div></section>
+<section class="quiz-panel nx-qcard" aria-label="ID1 quiz">
+<div class="quiz-panel-inner" id="setupPane">
+<div class="mode-tabs" role="tablist" aria-label="Quiz mode"><button class="mode-tab" id="practiceTab" role="tab" aria-selected="true" aria-controls="practicePane">Practice</button><button class="mode-tab" id="examTab" role="tab" aria-selected="false" aria-controls="examPane">Exam</button></div>
+<div class="mode-pane" id="practicePane" role="tabpanel" aria-labelledby="practiceTab">
+<div class="filters"><div class="field"><label for="practiceSource">Paper</label><select id="practiceSource"></select></div><div class="field"><label for="practiceSubject">Chapter</label><select id="practiceSubject"></select></div></div>
+<div class="launch-row"><p id="practiceCount">Loading question set&hellip;</p><button class="button" id="startPractice">Start practice <span aria-hidden="true">&rarr;</span></button></div>
+</div>
+<div class="mode-pane" id="examPane" role="tabpanel" aria-labelledby="examTab" hidden>
+<div class="filters"><div class="field"><label for="examSource">Paper</label><select id="examSource"></select></div><div class="field"><label for="examSubject">Chapter</label><select id="examSubject"></select></div><div class="field"><label for="examLength">Questions</label><select id="examLength"><option value="20">20 questions</option><option value="40">40 questions</option><option value="60">60 questions</option><option value="all">All matching questions</option></select></div><div class="field"><label for="examMinutes">Time limit</label><select id="examMinutes"><option value="20">20 minutes</option><option value="40">40 minutes</option><option value="60">60 minutes</option><option value="120">120 minutes</option></select></div></div>
+<div class="launch-row"><p id="examCount">Explanations stay hidden until you finish. Your answers are saved on this device if you leave and return.</p><button class="button" id="startExam">Start exam <span aria-hidden="true">&rarr;</span></button></div>
+</div>
+</div>
+<div class="quiz-view" id="questionView" hidden><div class="quiz-panel-inner">
+<div class="q-card-head"><span class="q-num" id="questionNum"></span><span class="q-meta" id="questionMeta"></span>
+<span class="q-count" id="questionCounter"></span><span class="q-flag" id="questionFlag" hidden><span class="q-flag-dot" aria-hidden="true"></span>Check this one</span></div>
+<div class="q-status"><div class="progress-track" aria-label="Quiz progress"><div class="progress-fill" id="progressFill"></div></div><div class="timer" id="timer" hidden>00:00</div></div>
+<h2 class="q-title" id="questionText"></h2><div class="options" id="options" role="group" aria-label="Answer choices"></div><div class="feedback" id="feedback" hidden></div>
+<div class="quiz-controls"><div class="control-group"><button class="button secondary" id="previousQuestion">&larr; Previous</button><button class="button secondary" id="nextQuestion">Next &rarr;</button></div><div class="control-group"><button class="button ghost" id="exitQuiz">Exit</button><button class="button" id="submitExam" hidden>Finish exam</button></div></div>
+<p class="small-note" id="modeNote"></p>
+</div></div>
+<div class="results quiz-panel-inner" id="resultsView" hidden><div class="results"><p class="eyebrow">EXAM COMPLETE</p><h2 id="resultTitle">Your result</h2><div class="exam-summary" id="examSummary"></div><p class="small-note" id="resultMessage"></p><div class="quiz-controls"><button class="button secondary" id="backToSetup">Back to quiz setup</button><button class="button" id="retryExam">Try another exam</button></div><div class="review-list" id="reviewList"></div></div></div>
+</section>
+<p class="quiz-footer">Every question carries its explanation: why the right answer is right, why each other option is wrong. The correct answer is the one scored. Device progress uses this browser&rsquo;s local storage and does not sync between devices.</p>
+</div>
+</main>
+<script>window.QUIZ_STORAGE_KEY = "nexamed.id1.past.progress.v1"; window.QUIZ_LESSON_NUMBERS = true; window.QUIZ_LABELS = {subject: "All chapters", source: "All papers", sourceIsPlain: true};</script>
+<script src="/assets/supabase-config.js"></script>
+<script src="/assets/account.js?v=1"></script>
+<script src="/assets/id1-past-questions.js?v=1"></script>
+<script src="/assets/foundation-quiz.js?v=53"></script>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="footer-brand" href="/"><img src="/assets/logo.png" alt="Nexamed, Home of Peace"></a>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/year-3">Third year</a>
+      <a href="/modules/id1">ID1</a>
+      <a href="/materials/">Materials</a>
+      <a href="/credits">Image credits</a>
+    </div>
+    <span class="footer-note">Team NEXAMED &middot; Alexandria</span>
+  </div>
+</footer>
+<script src="/assets/nexamed.js" defer></script>
+<script src="/assets/push.js?v=4" defer></script>
+<script src="/assets/site-extras.js?v=16" defer></script>
+<script src="/assets/back.js" defer></script>
+<script src="/assets/bot.js" defer></script>
+<script src="/assets/ai.js?v=80" defer></script>
+<script src="/assets/pdf-open.js" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+</body>
+</html>

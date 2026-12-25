@@ -655,6 +655,11 @@
       if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openFigureZoom(src, img.alt); }
     });
     slot.replaceChildren(img);
+    if (q.figureCaption) {
+      const cap = document.createElement('figcaption');
+      cap.textContent = String(q.figureCaption);
+      slot.appendChild(cap);
+    }
     slot.hidden = false;
   };
 
@@ -795,6 +800,15 @@
         mark.title = 'This question also appears in a past paper';
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(mark);
+      }
+      /* a badge the bank names itself, e.g. Past exam */
+      if (q.badge) {
+        const badgeEl = document.createElement('span');
+        badgeEl.className = 'q-important';
+        badgeEl.textContent = String(q.badge);
+        if (q.badgeTitle) badgeEl.title = String(q.badgeTitle);
+        sourceEl.appendChild(document.createTextNode(' '));
+        sourceEl.appendChild(badgeEl);
       }
       /* one number, no label word: the share of students who answer this correctly,
          fixed by the question's band, and tappable because a phone cannot hover */
