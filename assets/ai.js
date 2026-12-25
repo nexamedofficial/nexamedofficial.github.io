@@ -265,6 +265,17 @@
     /* a phone composer now holds five controls: keep the input usable by tightening the row */
     '@media (max-width:430px){.ai-box{gap:6px;padding:6px 6px 6px 7px}.ai-mic,.ai-lang,.ai-plus,.ai-send{height:34px}.ai-mic,.ai-plus,.ai-send{width:34px}.ai-lang{min-width:32px;padding:0 6px;font-size:.68rem}}',
     '.ai-send[disabled],.ai-plus[disabled]{opacity:.55;cursor:progress}',
+    /* the four quick starts: inside the composer, above the input, so a student
+       can pick one instead of typing, and the assistant answers straight away */
+    '.ai-starts{margin:0 0 10px}',
+    '.ai-starts[hidden]{display:none}',
+    '.ai-starts-label{margin:0 0 4px;font-size:8.4px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold,#d4af37);font-weight:700}',
+    '.ai-starts-lead{margin:0 0 9px;font-size:13px;line-height:1.4;color:var(--ink,#eef3f8);font-weight:600}',
+    '.ai-start-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}',
+    '.ai-start{display:grid;grid-template-columns:16px 1fr;align-items:center;gap:8px;text-align:left;min-height:48px;padding:9px 10px;font:inherit;font-size:10.6px;line-height:1.35;font-weight:600;color:var(--ink,#eef3f8);background:linear-gradient(160deg,rgba(239,182,74,.09),rgba(6,34,44,.5));border:1px solid var(--gold-line-soft,rgba(229,188,94,.22));border-radius:12px;cursor:pointer}',
+    '.ai-start:hover{border-color:var(--gold-line,rgba(229,188,94,.42))}',
+    '.ai-start svg{width:16px;height:16px;color:var(--gold,#d4af37)}',
+    '.ai-start span{display:block;min-width:0}',
     '.ai-examples{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}' +
     '.ai-examples[hidden]{display:none}' +
     '.ai-examples .ai-ex{font:inherit;font-size:.82rem;padding:8px 12px;border-radius:999px;cursor:pointer;' +
@@ -335,6 +346,24 @@
         '<button type="button" data-kind="pdf" role="menuitem">A PDF</button>' +
       '</div>' +
       '<div class="ai-examples" hidden></div>' +
+      '<div class="ai-starts">' +
+        '<p class="ai-starts-label">Start here</p>' +
+        '<p class="ai-starts-lead">What would you like help with?</p>' +
+        '<div class="ai-start-grid">' +
+          '<button type="button" class="ai-start" data-intent="Make my study schedule">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>' +
+            '<span>Make my study schedule</span></button>' +
+          '<button type="button" class="ai-start" data-intent="Choose my priorities">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h6"/><path d="m16 16 2 2 3.5-3.5"/></svg>' +
+            '<span>Choose my priorities</span></button>' +
+          '<button type="button" class="ai-start" data-intent="Explain a medical concept">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 5.5v15"/><path d="M8 8h7M8 11.5h5"/></svg>' +
+            '<span>Explain a medical concept</span></button>' +
+          '<button type="button" class="ai-start" data-intent="Improve my recall">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4h-4"/><path d="M12 8v4l2.5 1.5"/></svg>' +
+            '<span>Improve my recall</span></button>' +
+        '</div>' +
+      '</div>' +
       '<div class="ai-box">' +
         '<button type="button" class="ai-plus" aria-label="Attach a photo or a PDF" aria-haspopup="menu">+</button>' +
         '<textarea class="ai-input" rows="1" dir="auto" enterkeyhint="send" aria-label="Your message"></textarea>' +
@@ -386,6 +415,7 @@
       menu: form.querySelector('.ai-menu'),
       plus: form.querySelector('.ai-plus'),
       examples: form.querySelector('.ai-examples'),
+      starts: form.querySelector('.ai-starts'),
       input: form.querySelector('.ai-input'),
       /* a phone composer has no room for both languages: one short line, never clipped */
       _ph: (function (el) {
@@ -419,6 +449,7 @@
       if (m.role === 'user') addMine(m.content, null, false);
       else addTheirs(m.content);
     });
+    if (ui.starts) ui.starts.hidden = thread.length > 0;
     if (!thread.length) {
       setStatus('اسأل أي حاجة عن المادة… / Ask anything from the material.');
     } else {
@@ -1098,6 +1129,17 @@
     if (ui.refresh) ui.refresh.addEventListener('click', function (e) { e.preventDefault(); newConversation(); });
 
     ui.form.addEventListener('submit', function (e) { e.preventDefault(); stopSpeaking(); send(); });
+    if (ui.starts) {
+      ui.starts.addEventListener('click', function (e) {
+        var b = e.target && e.target.closest ? e.target.closest('.ai-start') : null;
+        if (!b || busy) return;
+        e.preventDefault();
+        stopSpeaking();
+        ui.input.value = String(b.getAttribute('data-intent') || b.textContent || '').trim();
+        ui.input.dispatchEvent(new Event('input', { bubbles: true }));
+        send();
+      });
+    }
     wireSpeech();
 
     i.addEventListener('keydown', function (e) {
