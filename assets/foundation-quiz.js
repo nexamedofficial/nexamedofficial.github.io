@@ -830,9 +830,10 @@
       /* a question the book printed in more than one paper says where else it sits,
          so a card read under one paper still shows that the book printed it twice */
       if (Array.isArray(q.papers) && q.papers.length > 1) {
-        const here = chosenSource();
+        /* the paper being read right now, so the note names the other printings only */
+        const here = chosenSource() || q.source;
         const others = q.papers
-          .filter((paper) => paper !== here && paper !== q.source)
+          .filter((paper) => paper !== here)
           .map((paper) => (q.numbers && q.numbers[paper] ? paper + ' Q' + q.numbers[paper] : paper));
         if (others.length) {
           const alsoEl = document.createElement('span');
