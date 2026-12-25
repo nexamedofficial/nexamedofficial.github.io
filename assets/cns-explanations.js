@@ -3428,140 +3428,140 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-056": {
   "right": [
-   "The rhombencephalon, the hindbrain vesicle, divides into metencephalon and myelencephalon.",
-   "The metencephalon gives pons and cerebellum; the myelencephalon the medulla."
+   "الإجابة الصحيحة هي (C) Rhombencephalon.",
+   "الدماغ الخلفي (rhombencephalon) هو الذي ينقسم إلى الدماغ المتوسط الخلفي (metencephalon) الذي يعطي الجسر والمخيخ، والدماغ النخاعي (myelencephalon) الذي يعطي النخاع المستطيل."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The prosencephalon divides into the telencephalon and the diencephalon."
+    "reason": "الدماغ الأمامي (prosencephalon) يعطي المخ البيني والمخ، لا الجسر والنخاع."
    },
    {
     "label": "B",
-    "reason": "The mesencephalon becomes the midbrain and does not divide into two vesicles."
+    "reason": "الدماغ المتوسط (mesencephalon) يبقى كالدماغ المتوسط ولا ينقسم إلى هذين الجزأين."
    },
    {
     "label": "D",
-    "reason": "The diencephalon derives from the prosencephalon, giving thalamus and hypothalamus."
+    "reason": "الدماغ البيني (diencephalon) جزء من الدماغ الأمامي ويعطي المهاد وتحت المهاد."
    }
   ],
   "keyPoints": [
-   "Rhombencephalon gives the metencephalon (pons and cerebellum) and the myelencephalon (medulla)."
+   "rhombencephalon → metencephalon + myelencephalon."
   ]
  },
  "cns-f2029-057": {
   "right": [
-   "Muller's law says each sensory nerve produces the sensation proper to it.",
-   "So pressure on the eye excites optic fibers, and the brain reports light."
+   "الإجابة الصحيحة هي (A) Müller's law of specific nerve energies.",
+   "قانون مولر للطاقات النوعية للأعصاب (Müller's law of specific nerve energies) يقول إن نوع الإحساس يعتمد على العضو الحسي الذي ينقل الرسالة لا على طبيعة المنبه؛ فالضغط الميكانيكي على العين ينبه شبكية العين فينتج إحساساً بالضوء."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The stimulus here is mechanical pressure, not a chemical change."
+    "reason": "المستقبلات الضوئية لم تتعرض لتحفيز كيميائي هنا، بل لضغط ميكانيكي."
    },
    {
     "label": "C",
-    "reason": "The optic nerve has no pressure signal; whatever excites it reads as vision."
+    "reason": "جهود الفعل في العصب البصري متشابهة أياً كان المنبه، ولا تختلف باختلاف نوع الطاقة."
    },
    {
     "label": "D",
-    "reason": "The thalamus relays the signal but does not convert mechanical energy into light."
+    "reason": "المهاد ينقل ولا يحول الطاقة الميكانيكية إلى ضوء؛ التحويل الإدراكي يحدث في القشرة."
    }
   ],
   "keyPoints": [
-   "Muller's law: sensation depends on which nerve is activated, not the stimulus."
+   "المهم هو العصب المُنبَّه لا المنبه = law of specific nerve energies."
   ]
  },
  "cns-f2029-058": {
   "right": [
-   "Cooling slows the metabolic reactions that generate the receptor potential.",
-   "It also slows conduction, so discharge falls and stops near 0 degrees."
+   "الإجابة الصحيحة هي (A) At 0°C all receptors stop discharging.",
+   "تبريد الجلد إلى نحو 0°C يوقف تفريغ المستقبلات الحسية كلها بما فيها مستقبلات الألم، فينقطع نقل الإحساس بالألم من المنطقة، ولهذا يُستخدم التبريد الشديد كتخدير موضعي مؤقت."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "Sustained cold raises the threshold and the receptor adapts."
+    "reason": "التبريد المستمر يرفع عتبة التنبيه لا يخفضها، فلا يفسر فقد الإحساس."
    },
    {
     "label": "C",
-    "reason": "The effect is peripheral, at receptors and nerve endings, not central."
+    "reason": "التبريد يؤثر موضعياً على المستقبلات، ولا يحجب الإحساس في المراكز العصبية."
    },
    {
     "label": "D",
-    "reason": "Warm receptors are stimulated by warming, not by cooling."
+    "reason": "الاستقطاب المستمر للمستقبلات الدافئة لا ينتج تخديراً موضعياً، وهو أيضاً لا يفسر غياب الألم."
    }
   ],
   "keyPoints": [
-   "Cold depresses receptor and nerve activity until the receptors stop discharging."
+   "0°C = توقف تفريغ المستقبلات = فقد الإحساس موضعياً."
   ]
  },
  "cns-f2029-059": {
   "right": [
-   "The fasciculus cuneatus carries fibers from the upper limb and upper trunk.",
-   "Its damage removes fine touch, vibration and position sense from that limb."
+   "الإجابة الصحيحة هي (B) Fine touch and proprioception from the upper limb.",
+   "الحزمة الإسفينية (cuneate tract) تحمل الحس اللمسي الدقيق والحس العميق من الطرف العلوي، بعد دخول الألياف في القطع الصدرية العلوية وما فوقها؛ فآفتها تفقد هذه الأنواع من الطرف العلوي في نفس الجانب."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Pain and temperature from the lower limb travel in the anterolateral system."
+    "reason": "الألم والحرارة من الطرف السفلي يسلكان السبيل الشوكي المهادي الجانبي، لا الحزمة الإسفينية."
    },
    {
     "label": "C",
-    "reason": "Crude touch from the trunk is carried by the anterolateral system."
+    "reason": "اللمس الخشن من الجذع يسلك السبيل الشوكي المهادي الأمامي، لا الحزمة الإسفينية."
    },
    {
     "label": "D",
-    "reason": "Motor function depends on the corticospinal tract, not on the dorsal column."
+    "reason": "الوظيفة الحركية في السبيل القشري النخاعي، لا في حزمة حسية صاعدة."
    }
   ],
   "keyPoints": [
-   "Gracilis: lower limb. Cuneatus: upper limb. Both carry fine touch, vibration and position."
+   "cuneate = upper limb fine touch + proprioception. gracile = lower limb."
   ]
  },
  "cns-f2029-060": {
   "right": [
-   "Trigeminal sensory fibers end in the principal sensory and spinal nuclei, then cross.",
-   "They ascend in the trigeminal lemniscus to the ventral posteromedial nucleus."
+   "الإجابة الصحيحة هي (B) Ventral posteromedial.",
+   "ألياف ثلاثي التوائم الحسية تصعد في السبيل الخمسي المهادي وتنتهي في النواة البطنية الخلفية الإنسية (ventral posteromedial nucleus, VPM) في المهاد، ومنها إلى القشرة الحسية للوجه."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The ventral posterolateral nucleus receives the body's somatosensory fibers."
+    "reason": "النواة البطنية الخلفية الوحشية (VPL) تستقبل الحس من الجسم والأطراف عبر السبيلين الشوكيين، لا من الوجه."
    },
    {
     "label": "C",
-    "reason": "The medial geniculate body is the auditory relay, not the facial sensory one."
+    "reason": "الجسم الركبي الإنسي محطة سمعية، لا حسية جسدية."
    },
    {
     "label": "D",
-    "reason": "The ventral lateral nucleus relays cerebellar and basal ganglia input to motor cortex."
+    "reason": "النواة البطنية الجانبية (VL) نواة حركية تخص المخيخ والعقد القاعدية."
    }
   ],
   "keyPoints": [
-   "Ventral posteromedial: face. Ventral posterolateral: body. Ventral lateral: motor."
+   "الوجه → VPM. الجسم والأطراف → VPL."
   ]
  },
  "cns-f2029-061": {
   "right": [
-   "Fast pain travels on thin myelinated A-delta fibers through the neospinothalamic tract.",
-   "It is sharp, pricking and well localized, reaching the ventroposterior thalamus."
+   "الإجابة الصحيحة هي (C) Fast pain – A delta fibers - well localized.",
+   "الألم السريع ينقله ألياف A-delta المغمدة بالمايلين، وهو حاد ووخزي ومحدد الموضع جيداً، لأنه يسلك السبيل الشوكي المهادي الجديد (neospinothalamic) إلى VPL ثم القشرة الحسية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Fast pain is carried by A-delta fibers; dull aching pain is the C fiber type."
+    "reason": "الألم البطيء تنقله ألياف C غير المغمدة، والألم الحاد لا تسلكه ألياف C."
    },
    {
     "label": "B",
-    "reason": "The two are reversed: A-delta fibers carry fast pain, C fibers slow pain."
+    "reason": "الوخز الحاد صفة ألياف A-delta لا C، والعبارة تعكس النوعين."
    },
    {
     "label": "D",
-    "reason": "Slow burning pain travels on C fibers, not on A-delta fibers."
+    "reason": "الحرقان والوجع المزمن صفة الألم البطيء بألياف C، لا A-delta."
    }
   ],
   "keyPoints": [
-   "Fast pain: A-delta, sharp, well localized. Slow pain: C fibers, dull, burning."
+   "A-delta = fast, sharp, well localized. C = slow, burning, poorly localized."
   ]
  },
  "cns-f2029-062": {
@@ -3589,140 +3589,140 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-063": {
   "right": [
-   "Area 45 is part of Broca's region in the inferior frontal gyrus.",
-   "It handles the grammatical structure of the sentences being produced."
+   "الإجابة الصحيحة هي (B) Producing grammatically correct speech.",
+   "المنطقة 45 هي الجزء الخلفي من منطقة بروكا (Broca's area) في التلفيف الجبهي السفلي الأيسر، ووظيفتها إخراج الكلام سليماً نحوياً؛ فآفتها تسبب حبسة تعبيرية (Broca's aphasia) بكلام متقطع غير قواعدي مع فهم سليم."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Understanding complex sentences depends on the posterior language region and superior temporal cortex."
+    "reason": "فهم الجمل المعقدة وظيفة منطقة فرنيكه والمناطق الصدغية الجدارية الخلفية."
    },
    {
     "label": "C",
-    "reason": "Recognizing written words depends on the angular gyrus and visual word form area."
+    "reason": "التعرف على الكلمات المكتوبة في التلفيف الزاوي والمناطق البصرية الترابطية."
    },
    {
     "label": "D",
-    "reason": "Interpreting auditory signals is the work of the auditory association cortex."
+    "reason": "تفسير الإشارات السمعية وظيفة منطقة فرنيكه في الفص الصدغي."
    }
   ],
   "keyPoints": [
-   "Area 45 in Broca's region: grammar and the production of well-formed sentences."
+   "area 45 (Broca) = إنتاج الكلام النحوي. area 22 (Wernicke) = الفهم."
   ]
  },
  "cns-f2029-064": {
   "right": [
-   "Acidosis depresses the nervous system, reducing neuronal firing.",
-   "Hydrogen ions reduce transmitter release and postsynaptic membrane responsiveness."
+   "الإجابة الصحيحة هي (C) It depresses neuronal excitability and can cause coma.",
+   "الحُماض (acidosis) يثبط استثارة العصبونات ويقلل إفراز الناقل العصبي، لأن أيونات الهيدروجين تؤثر على نفاذية الغشاء وتثبط الإنزيمات؛ والحُماض الشديد يسبب تشوشاً ثم غيبوبة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "That is the effect of alkalosis, which increases excitability and can provoke seizures."
+    "reason": "الحُماض يقلل إفراز الناقل العصبي ولا يزيده، ولا يرفع معدل التفريغ."
    },
    {
     "label": "B",
-    "reason": "Acidosis depresses neurons directly, without needing hypoxia to appear."
+    "reason": "تأثير الحُماض مباشر على الاستثارة ولا يشترط نقص الأكسجين."
    },
    {
     "label": "D",
-    "reason": "A raised threshold would reduce rather than promote seizures; alkalosis predisposes to them."
+    "reason": "الحُماض يثبط الاستثارة ولا يسبب تشنجات؛ التشنجات تحدث في القلاء (alkalosis)."
    }
   ],
   "keyPoints": [
-   "Acidosis depresses the nervous system and can cause coma; alkalosis increases excitability."
+   "acidosis = تثبيط الاستثارة → coma. alkalosis = زيادة الاستثارة → tetany/seizures."
   ]
  },
  "cns-f2029-065": {
   "right": [
-   "Habituation is the gradual fall in response to a repeated, uninformative stimulus.",
-   "The auditory pathway learns the train is of no consequence, so arousal stops."
+   "الإجابة الصحيحة هي (C) Habituation in central auditory pathways.",
+   "التعوّد (habituation) هو تناقص الاستجابة لمنبه متكرر غير مؤذٍ، ويحدث في المسارات العصبية المركزية؛ فساكن البيت قرب السكة يقل انتباهه لصوت القطار المتكرر فلا يستيقظ."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The response falls rather than rises, so sensitivity has not increased."
+    "reason": "زيادة حساسية المستقبلات تزيد الاستجابة لا تنقصها."
    },
    {
     "label": "B",
-    "reason": "Potentiation is the opposite of habituation, not what happens here."
+    "reason": "تقوية المستقبلات (potentiation) تزيد الاستجابة، وهي عكس ما يحدث."
    },
    {
     "label": "D",
-    "reason": "Damage to the auditory cortex would impair hearing itself, and he still hears."
+    "reason": "تلف القشرة السمعية يسبب فقد السمع أو اضطراب إدراك الصوت، لا تعوداً انتقائياً."
    }
   ],
   "keyPoints": [
-   "Habituation: a repeated irrelevant stimulus produces a progressively smaller central response."
+   "habituation = تناقص استجابة مركزية لمنبه متكرر غير مؤذٍ."
   ]
  },
  "cns-f2029-066": {
   "right": [
-   "The lateral vestibulospinal tract arises in the lateral vestibular nucleus.",
-   "It descends uncrossed to the extensor motor neurons of the cord."
+   "الإجابة الصحيحة هي (C) Facilitates extensor muscles to maintain upright posture.",
+   "السبيل الدهليزي النخاعي (vestibulospinal tract) ينشأ من النوى الدهليزية وينزل في الحبل الأمامي الجانبي، فينبه العصبونات الحركية للعضلات الباسطة في الأطراف ويخفض التوتر في المثنية، للحفاظ على وضع الجسم ضد الجاذبية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The tract facilitates extensors; inhibiting them would make standing impossible."
+    "reason": "السبيل ينبه الباسطات لا يثبطها؛ التثبيط يحدث في المثنيات."
    },
    {
     "label": "B",
-    "reason": "Flexor facilitation is a corticospinal and rubrospinal function, not a vestibulospinal one."
+    "reason": "تنبيه المثنيات وظيفة السبيل الشبكي النخاعي البصلي، لا الدهليزي."
    },
    {
     "label": "D",
-    "reason": "Voluntary fine finger movement is corticospinal, not vestibulospinal."
+    "reason": "الحركات الدقيقة للأصابع وظيفة السبيل القشري النخاعي."
    }
   ],
   "keyPoints": [
-   "Vestibulospinal tract facilitates extensor tone and antigravity posture; rubrospinal facilitates flexors."
+   "vestibulospinal = تنبيه الباسطات + تثبيط المثنيات = الوقوف."
   ]
  },
  "cns-f2029-067": {
   "right": [
-   "At rest a magnesium ion blocks the NMDA channel.",
-   "The membrane must first be depolarized through AMPA receptors, expelling the magnesium."
+   "الإجابة الصحيحة هي (B) Depolarization of postsynaptic membrane.",
+   "في الراحة يسد أيون المغنيسيوم (Mg++) قناة مستقبل NMDA؛ ولا يخرج هذا السد إلا عند إزالة استقطاب الغشاء بعد المشبكي عبر مستقبلات AMPA، فيسمح بدخول الكالسيوم وتحدث التقوية طويلة المدى (LTP)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Hyperpolarization deepens the magnesium block rather than removing it."
+    "reason": "فرط الاستقطاب يزيد انسداد المغنيسيوم ولا يزيله."
    },
    {
     "label": "C",
-    "reason": "Less glutamate means less receptor activation, so the channel is less likely to open."
+    "reason": "نقص إفراز الغلوتامات يقلل تنشيط المستقبلات، فلا يحدث LTP."
    },
    {
     "label": "D",
-    "reason": "More inhibitory input hyperpolarizes the membrane and keeps the block in place."
+    "reason": "زيادة المدخلات المثبطة تعارض إزالة الاستقطاب المطلوبة."
    }
   ],
   "keyPoints": [
-   "Long term potentiation: depolarization expels the magnesium block, calcium enters, synapse strengthens."
+   "LTP: depolarization → Mg++ block removed → Ca++ influx."
   ]
  },
  "cns-f2029-068": {
   "right": [
-   "Blocking reuptake leaves the transmitter in the cleft for longer.",
-   "It binds its receptors repeatedly, so the postsynaptic response is larger and longer."
+   "الإجابة الصحيحة هي (B) Enhanced and prolonged postsynaptic response.",
+   "حجب إعادة امتصاص الناقل العصبي (reuptake) يبقي تركيزه مرتفعاً في الشق المشبكي مدة أطول، فيزداد تنشيط المستقبلات بعد المشبكية وتطول الاستجابة، وهذا أساس عمل مضادات الاكتئاب مثل SSRIs."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Receptor activation increases, not decreases, because more transmitter stays in the cleft."
+    "reason": "زيادة الناقل في الشق تزيد تنشيط المستقبلات لا تقلله."
    },
    {
     "label": "C",
-    "reason": "Reuptake block raises the transmitter concentration in the cleft rather than lowering it."
+    "reason": "حجب الإعادة يرفع تركيز الناقل في الشق لا يخفضه."
    },
    {
     "label": "D",
-    "reason": "The change is at the synapse, and the result is more postsynaptic firing, not less."
+    "reason": "التأثير على المستقبلات بعد المشبكية يزيد الاستجابة، ولا يقلل تكرار جهود الفعل في العصبون قبل المشبكي."
    }
   ],
   "keyPoints": [
-   "Reuptake block prolongs transmitter action in the cleft, enhancing the postsynaptic response."
+   "reuptake block = زيادة الناقل في الشق = استجابة أقوى وأطول."
   ]
  },
  "cns-f2029-069": {
@@ -3750,94 +3750,94 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-070": {
   "right": [
-   "The primary ending coils round the bag and chain fibers of the muscle spindle.",
-   "It is dynamically sensitive, so it fires hardest while length is changing."
+   "الإجابة الصحيحة هي (C) Detect the velocity of change in muscle length during stretch.",
+   "الألياف الحلزونية (annulospiral fibers) هي النهايات الأولية للمغزل العضلي، وتلتف حول ألياف كيس النواة وسلسلة النواة، وتستجيب لسرعة تغير طول العضلة أثناء التمدد وتنقلها بألياف Ia."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The primary ending excites the homonymous motor neurons; an interneuron inhibits the antagonist."
+    "reason": "التغذية الراجعة المثبطة تأتي من عضو وتر جولجي بألياف Ib، لا من المغزل."
    },
    {
     "label": "B",
-    "reason": "Muscle tension is signalled by the Golgi tendon organ, in series with the muscle."
+    "reason": "شد العضلة (tension) يقيسه عضو وتر جولجي، لا المغزل."
    },
    {
     "label": "D",
-    "reason": "The spindle contributes to the reflex and position sense; voluntary contraction is corticospinal."
+    "reason": "الانقباض الإرادي يبدأ من القشرة الحركية، والمغزل يعطي معلومات حسية فقط."
    }
   ],
   "keyPoints": [
-   "Primary ending signals velocity of change in length; secondary ending signals steady length."
+   "annulospiral (Ia) = سرعة تغير الطول. spray (II) = الطول الساكن."
   ]
  },
  "cns-f2029-071": {
   "right": [
-   "A lower motor neuron lesion cuts the muscle off from its nerve supply.",
-   "Denervation atrophy appears within weeks, with fibrillation potentials on EMG."
+   "الإجابة الصحيحة هي (A) Denervation of muscle fibers.",
+   "في إصابة العصبون الحركي السفلي ينقطع التعصيب التrophic عن الألياف العضلية، فتضمر (atrophy) بسرعة وتظهر عليها انقباضات ليفية (fasciculations) مع ارتخاء وضعف المنعكسات."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The transmitter is absent, not excessive, when the nerve is cut."
+    "reason": "زيادة الأستيل كولين لا تسبب ضموراً، والإصابة تقطع إفرازه أصلاً."
    },
    {
     "label": "C",
-    "reason": "Synaptic delay has nothing to do with the trophic state of the muscle."
+    "reason": "زيادة التأخر المشبكي لا تسبب ضموراً عضلياً."
    },
    {
     "label": "D",
-    "reason": "Cortical inhibition is an upper motor neuron effect, giving only mild disuse atrophy."
+    "reason": "التثبيط القشري يؤثر على العصبون الحركي العلوي لا السفلي."
    }
   ],
   "keyPoints": [
-   "Lower motor neuron lesion: flaccid paralysis, areflexia, fasciculation and rapid denervation atrophy."
+   "LMN lesion = atrophy + fasciculations + flaccid weakness + loss of reflexes."
   ]
  },
  "cns-f2029-072": {
   "right": [
-   "In a right hemisection the already crossed corticospinal fibers are cut.",
-   "Spinothalamic fibers from the left ascend on the right and are cut with them."
+   "الإجابة الصحيحة هي (C) Right spastic paralysis and left loss of pain.",
+   "في نصف آفة النخاع الصدرية اليمنى (Brown-Séquard) ينقطع السبيل القشري النخاعي الأيمن فيحدث شلل تشنجي في نفس الجانب أسفل الآفة، وينقطع السبيل الشوكي المهادي الأيمن الذي يحمل الألم من الجانب الأيسر، فيفقد المريض الألم والحرارة في الجانب المقابل."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Both halves are reversed: weakness on the right, pain loss on the left."
+    "reason": "فقد الألم يحدث في الجانب المقابل للآفة لا في نفس جانبها."
    },
    {
     "label": "B",
-    "reason": "Vibration and position sense travel in the dorsal column, cut on the right."
+    "reason": "فقد الاهتزاز (الحس العميق) يحدث في نفس جانب الآفة، وفقد الألم في المقابل، وهذه العبارة تعكس الجانبين."
    },
    {
     "label": "D",
-    "reason": "A hemisection is one-sided and does not give bilateral paralysis."
+    "reason": "الشلل التشنجي في نفس الجانب مع فقد الألم في المقابل هو الصورة الكاملة، لا العكس."
    }
   ],
   "keyPoints": [
-   "Brown-Sequard: ipsilateral weakness and dorsal column loss, contralateral pain and temperature loss."
+   "Brown-Séquard: نفس الجانب = شلل تشنجي + فقد حس عميق. المقابل = فقد ألم وحرارة."
   ]
  },
  "cns-f2029-073": {
   "right": [
-   "The intralaminar nuclei lie within the internal medullary lamina of the thalamus.",
-   "They project diffusely to the cortex, making them part of the arousal system."
+   "الإجابة الصحيحة هي (C) Intralaminar nuclei.",
+   "الأنوية بين الصفائحية (intralaminar nuclei) في المهاد، وأهمها النواة المهادية الوسطى (centromedian)، تنشط القشرة المخية عبر اتصالاتها بالجهاز الشبكي وتشارك في اليقظة والانتباه."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The medial geniculate body is the auditory relay."
+    "reason": "الجسم الركبي الإنسي محطة سمعية."
    },
    {
     "label": "B",
-    "reason": "The lateral geniculate body is the visual relay."
+    "reason": "الجسم الركبي الوحشي محطة بصرية."
    },
    {
     "label": "D",
-    "reason": "The ventroposteromedial nucleus relays somatosensory input from the face."
+    "reason": "النواة البطنية الخلفية الإنسية محطة حسية للوجه."
    }
   ],
   "keyPoints": [
-   "Intralaminar and midline thalamic nuclei project diffusely to the cortex and support arousal."
+   "intralaminar nuclei = arousal وalertness."
   ]
  },
  "cns-f2029-074": {
@@ -3865,232 +3865,232 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-075": {
   "right": [
-   "Dreaming happens in REM sleep, when the EEG is desynchronized.",
-   "That is low voltage, mixed frequency activity that looks like the waking record."
+   "الإجابة الصحيحة هي (C) Low voltage rapid waves.",
+   "مرحلة النوم الحالم (REM) تتميز في رسم المخ بموجات منخفضة الجهد سريعة تشبه اليقظة (desynchronized)، مع حركات عين سريعة وارتخاء عضلي."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "High voltage delta waves define slow wave sleep, where dreams are poorly recalled."
+    "reason": "موجات دلتا عالية الجهد صفة النوم العميق (slow wave sleep)، وفيه لا يكون الحلم واضحاً."
    },
    {
     "label": "B",
-    "reason": "Theta activity belongs to light sleep, stages 1 and 2."
+    "reason": "موجات ثيتا تظهر في النوم الخفيف (stage 1-2) لا في REM بشكل أساسي."
    },
    {
     "label": "D",
-    "reason": "Alpha rhythm is the pattern of relaxed wakefulness with the eyes closed."
+    "reason": "موجات ألفا تظهر في اليقظة المريحة بالعينين مغمضتين."
    }
   ],
   "keyPoints": [
-   "REM sleep: low voltage fast EEG, rapid eye movements, muscle atonia and dreaming."
+   "REM = low voltage fast waves + rapid eye movements + atonia."
   ]
  },
  "cns-f2029-076": {
   "right": [
-   "The locus coeruleus is the main noradrenergic nucleus of the brainstem.",
-   "Its fibers project widely to the cortex as part of the arousal system."
+   "الإجابة الصحيحة هي (C) Norepinephrine - Reduced wakefulness.",
+   "الموضع الأزرق (locus coeruleus) في الجسر هو المصدر الرئيسي للنورأدرينالين في المخ، وإصابته تقلل اليقظة والانتباه وتسبب نعاساً، لأن هذا الناقل ينشط القشرة ويحافظ على اليقظة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Serotonin comes from the raphe nuclei, not the locus coeruleus."
+    "reason": "السيروتونين يأتي من نوى الرافة (raphe nuclei) لا من الموضع الأزرق."
    },
    {
     "label": "B",
-    "reason": "Dopamine comes from the substantia nigra and the ventral tegmental area."
+    "reason": "الدوبامين يأتي من المادة السوداء والمنطقة السقفية الجانبية، لا من الموضع الأزرق."
    },
    {
     "label": "D",
-    "reason": "Acetylcholine for arousal comes from the pedunculopontine and basal forebrain nuclei."
+    "reason": "الأستيل كولين يأتي من نوى جذع الدماغ والقاعدة الأمامية، لا من الموضع الأزرق."
    }
   ],
   "keyPoints": [
-   "Arousal: noradrenaline from locus coeruleus, serotonin from raphe, acetylcholine from brainstem."
+   "locus coeruleus = norepinephrine = اليقظة والانتباه."
   ]
  },
  "cns-f2029-077": {
   "right": [
-   "Slow wave sleep, stages 3 and 4, is defined by high voltage delta waves.",
-   "Breathing is regular and the muscles are relaxed."
+   "الإجابة الصحيحة هي (B) Predominance of the high voltage Delta waves in EEG.",
+   "النوم البطيء (slow wave sleep) هو المرحلتان الثالثة والرابعة، وتتميز بموجات دلتا عالية الجهد منخفضة التردد على رسم المخ، مع انتظام النبض والتنفس وانخفاض التوتر العضلي."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Dreams that are remembered belong to REM sleep."
+    "reason": "الأحلام التي تُتذكر تحدث في REM، لا في النوم البطيء."
    },
    {
     "label": "C",
-    "reason": "Irregular heart and respiratory rates are a feature of REM sleep."
+    "reason": "عدم انتظام النبض والتنفس صفة REM، أما النوم البطيء فمنتظم."
    },
    {
     "label": "D",
-    "reason": "Profound muscle hypotonia or atonia is characteristic of REM sleep."
+    "reason": "الارتخاء العضلي الشديد (atonia) صفة REM، لا النوم البطيء."
    }
   ],
   "keyPoints": [
-   "Slow wave sleep: delta waves, regular breathing. REM: fast EEG, atonia, vivid dreams."
+   "slow wave sleep = delta waves + انتظام ذاتي. REM = atonia + عدم انتظام."
   ]
  },
  "cns-f2029-078": {
   "right": [
-   "The reticular activating system keeps the cortex awake by an ascending brainstem projection.",
-   "Interrupting it removes the tonic drive to the cortex, so consciousness falls."
+   "الإجابة الصحيحة هي (B) Coma or reduced consciousness.",
+   "الجهاز الشبكي الصاعد المنشط (RAS) في جذع الدماغ هو المسؤول عن تنشيط القشرة والحفاظ على الوعي؛ فآفته تقطع هذا التنشيط فيدخل المريض في غيبوبة أو ينخفض مستوى وعيه."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "REM sleep is generated in the pons, and this lesion does not increase it."
+    "reason": "زيادة نوم REM تحدث بآفات مناطق جذع الدماغ المخصصة له، لا بآفة RAS كاملة."
    },
    {
     "label": "C",
-    "reason": "More dreaming is the opposite of the reduced consciousness seen here."
+    "reason": "زيادة الأحلام ليست نتيجة آفة RAS."
    },
    {
     "label": "D",
-    "reason": "Insomnia comes from excessive arousal, not from losing it."
+    "reason": "الأرق يحدث بفرط نشاط RAS لا بآفته."
    }
   ],
   "keyPoints": [
-   "Ascending reticular activating system: tonic cortical arousal, so its lesion produces coma."
+   "RAS lesion = coma / reduced consciousness."
   ]
  },
  "cns-f2029-079": {
   "right": [
-   "Dopamine acts on D2 receptors on the striatal neurons of the indirect pathway.",
-   "It inhibits them, which reduces the inhibition they place on the external pallidum."
+   "الإجابة الصحيحة هي (C) It inhibits the indirect pathway, reducing its inhibitory output.",
+   "الدوبامين يؤثر على مستقبلات D2 في العقد القاعدية فيثبط العصبونات الشوكية المتوسطة التي تسير في السبيل غير المباشر، فيقل تثبيطها للمهاد، أي يقلل المخرجات المثبطة ويسهل الحركة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Promoting the indirect pathway is what happens when dopamine is lost, as in Parkinson's."
+    "reason": "تنشيط السبيل غير المباشر يثبط الحركة، والدوبامين يقلل هذا التثبيط لا يزيده."
    },
    {
     "label": "B",
-    "reason": "Dopamine is the main modulator of this pathway, so it has a large effect."
+    "reason": "الدوبامين له تأثير واضح على السبيل غير المباشر عبر مستقبلات D2."
    },
    {
     "label": "D",
-    "reason": "Dopamine inhibits the indirect pathway rather than exciting it."
+    "reason": "إثارة السبيل غير المباشر تزيد تثبيط المهاد وتعوق الحركة، وهذا عكس تأثير الدوبامين."
    }
   ],
   "keyPoints": [
-   "Dopamine excites the direct pathway through D1 and inhibits the indirect, favouring movement."
+   "dopamine: D1 يزيد السبيل المباشر، D2 يثبط غير المباشر → النتيجة تسهيل الحركة."
   ]
  },
  "cns-f2029-080": {
   "right": [
-   "The external segment of the globus pallidus is the first relay of the indirect pathway.",
-   "It receives inhibitory input from the striatum and inhibits the subthalamic nucleus."
+   "الإجابة الصحيحة هي (B) Suppressing the output of the subthalamic nucleus.",
+   "الكرة الشاحبة الخارجية (globus pallidus externus, GPe) تستقبل من الجسم المخطط وترسل أليافاً مثبطة إلى النواة تحت المهاد (subthalamic nucleus)، فتقلل نشاطها؛ وهذا هو دورها في السبيل غير المباشر."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Inhibiting the thalamus is the work of the internal pallidum and substantia nigra pars reticulata."
+    "reason": "تثبيط المهاد وظيفة الكرة الشاحبة الداخلية (GPi) والمادة السوداء الشبكية، لا GPe."
    },
    {
     "label": "C",
-    "reason": "The direct pathway bypasses the external pallidum entirely, so it cannot suppress it."
+    "reason": "GPe لا تعزز السبيل المباشر؛ السبيل المباشر يمر عبر GPi/SNr مباشرة."
    },
    {
     "label": "D",
-    "reason": "The external pallidum is not part of the direct pathway."
+    "reason": "تثبيط السبيل المباشر ليس وظيفتها؛ دورها في السبيل غير المباشر."
    }
   ],
   "keyPoints": [
-   "Indirect pathway: striatum inhibits external pallidum, which inhibits the subthalamic nucleus."
+   "GPe → تثبيط STN. GPi → تثبيط المهاد (المخرج النهائي)."
   ]
  },
  "cns-f2029-081": {
   "right": [
-   "The deep cerebellar nuclei send their output through the superior cerebellar peduncle.",
-   "The dentate and interposed nuclei project to the red nucleus and thalamus."
+   "الإجابة الصحيحة هي (A) Red nucleus.",
+   "الأنوية المخيخية العميقة (deep cerebellar nuclei) ترسل مخرجاتها عبر السويقة المخيخية العلوية إلى النواة الحمراء (red nucleus) والمهاد؛ فالنواة الحمراء تستقبل مباشرة من المخيخ."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The lateral geniculate nucleus is the visual relay from the optic tract."
+    "reason": "الجسم الركبي الوحشي محطة بصرية في المهاد، ولا يستقبل من المخيخ."
    },
    {
     "label": "C",
-    "reason": "The caudate nucleus receives cortical input, not cerebellar output."
+    "reason": "النواة المذنبة جزء من العقد القاعدية، ومخرجات المخيخ تصلها عبر المهاد لا مباشرة."
    },
    {
     "label": "D",
-    "reason": "The subthalamic nucleus receives cortical input through the indirect pathway."
+    "reason": "النواة تحت المهاد جزء من العقد القاعدية، ولا تستقبل مخرجات المخيخ المباشرة."
    }
   ],
   "keyPoints": [
-   "Cerebellar output: dentate and interposed to red nucleus and thalamus; fastigial to vestibular nuclei."
+   "deep cerebellar nuclei → red nucleus (عبر superior peduncle)."
   ]
  },
  "cns-f2029-082": {
   "right": [
-   "The cerebellar cortex receives input from the same side and influences that side.",
-   "Its representation is ipsilateral and somatotopic, legs in the vermis."
+   "الإجابة الصحيحة هي (C) Ipsilateral and somatotopically organized.",
+   "المخيخ يمثل الجسم في نفس الجانب (ipsilateral) لأن أليافه الصاعدة تتصالب مرتين فتعود إلى نفس الجانب، والتمثيل فيه منظم موضعياً (somatotopic) في الفصوص الثلاثة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Strictly contralateral representation is the pattern of the cerebral cortex, not the cerebellum."
+    "reason": "التمثيل المخيخي ليس مقابلاً (contralateral)؛ هذا وصف القشرة الحركية."
    },
    {
     "label": "B",
-    "reason": "The cerebellum receives sensory input but its output is motor."
+    "reason": "المخيخ يستقبل حساً ويصدر حركة، ولا يقتصر على المدخلات الحسية."
    },
    {
     "label": "D",
-    "reason": "The vermis handles the axis, but the hemispheres handle the limbs."
+    "reason": "التمثيل يشمل الأطراف والجذع، لا العضلات المحورية وحدها."
    }
   ],
   "keyPoints": [
-   "Cerebellum is ipsilateral and somatotopic; the cerebral cortex is contralateral."
+   "cerebellum = ipsilateral + somatotopic."
   ]
  },
  "cns-f2029-084": {
   "right": [
-   "Explaining an earthquake draws on general knowledge about the world, which is semantic memory.",
-   "It is declarative and stored independently of when and where it was learned."
+   "الإجابة الصحيحة هي (C) Semantic.",
+   "الذاكرة الدلالية (semantic memory) هي معرفة الحقائق والمفاهيم العامة، كشرح ما هو الزلزال وكيف يحدث، دون ارتباط بزمان أو مكان محددين، وتُخزن في القشرة الصدغية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Episodic memory is the memory of a specific event with its time and place."
+    "reason": "الذاكرة العرضية (episodic) تخص أحداثاً شخصية بزمان ومكان، كتذكر يوم معين."
    },
    {
     "label": "B",
-    "reason": "Procedural memory is the memory for skills, such as riding a bicycle."
+    "reason": "الذاكرة الإجرائية (procedural) تخص المهارات الحركية كقيادة الدراجة."
    },
    {
     "label": "D",
-    "reason": "Short-term memory holds a small amount of information for seconds."
+    "reason": "الذاكرة قصيرة المدى تحفظ معلومات لثوانٍ، ولا تخزن معرفة عامة ثابتة."
    }
   ],
   "keyPoints": [
-   "Semantic memory: facts and general knowledge. Episodic memory: events with their context."
+   "semantic = حقائق ومفاهيم. episodic = أحداث شخصية. procedural = مهارات."
   ]
  },
  "cns-f2029-085": {
   "right": [
-   "Fine detail and colour are analysed in the occipitotemporal cortex, along the ventral stream.",
-   "That pathway carries the information needed to identify an object."
+   "الإجابة الصحيحة هي (D) Ventral stream to occipito-temporal cortex.",
+   "المسار البطني (ventral stream) يمتد من القشرة البصرية الأولية إلى الفص الصدغي القذالي، ووظيفته تحليل التفاصيل الدقيقة والألوان والتعرف على الأشياء (ماذا نرى)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The dorsal stream to the parietal cortex handles where an object is."
+    "reason": "المسار الظهري إلى الجدارية يخص تحديد المكان والحركة (أين)، لا التفاصيل واللون."
    },
    {
     "label": "B",
-    "reason": "The projection to the superior colliculus serves visual reflexes and eye movements."
+    "reason": "الألياف إلى الأكيمة العلوية تخص المنعكسات البصرية وتوجيه العين، لا تحليل التفاصيل."
    },
    {
     "label": "C",
-    "reason": "Fibers to the pretectal area serve the pupillary light reflex."
+    "reason": "الألياف إلى المنطقة أمام السقفية تخص منعكس الضوء، لا الإدراك البصري."
    }
   ],
   "keyPoints": [
-   "Ventral stream to the temporal lobe identifies objects; the dorsal stream locates them."
+   "ventral (ماذا) = تفاصيل ولون. dorsal (أين) = مكان وحركة."
   ]
  },
  "cns-f2029-086": {
@@ -4118,209 +4118,209 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-087": {
   "right": [
-   "Photopic vision uses the cones, which are concentrated in the fovea.",
-   "Three cone types with different photopigments give colour discrimination."
+   "الإجابة الصحيحة هي (B) Discrimination of color and details.",
+   "الرؤية النهارية (photopic) تعتمد على المخاريط (cones) في مركز الشبكية، وهي مسؤولة عن تمييز الألوان وتفاصيل الصورة وحدتها العالية، وتعمل في الإضاءة الجيدة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "High sensitivity to dim light is the property of rods."
+    "reason": "الحساسية العالية للضوء الخافت صفة العصي (rods) في الرؤية الليلية."
    },
    {
     "label": "C",
-    "reason": "High convergence is the rod pathway, where many rods share one ganglion cell."
+    "reason": "التقارب العالي (convergence) صفة مسار العصي، أما المخاريط فتقاربها قليل."
    },
    {
     "label": "D",
-    "reason": "The periphery is rod territory; cones dominate the central retina."
+    "reason": "المخاريط تتجمع في مركز الشبكية (fovea)، والعصي تغلب في المحيط."
    }
   ],
   "keyPoints": [
-   "Cones: colour and detail in bright light, concentrated in the fovea. Rods: dim light."
+   "cones = photopic = لون وتفاصيل. rods = scotopic = ضوء خافت."
   ]
  },
  "cns-f2029-088": {
   "right": [
-   "The attenuation reflex is a polysynaptic arc that runs through the brainstem.",
-   "The motor command returns through the facial and trigeminal nerves."
+   "الإجابة الصحيحة هي (C) It has a latency period due to multiple synapses.",
+   "منعكس التوهين (attenuation reflex) يمر بمسار متعدد المشابك (قوقعة → نوى جذع الدماغ → العصب الوجهي أو الخامس → عضلتا الركاب وشد الطبلة)، فتصل زمن تأخيره إلى عشرات الأجزاء من الثانية، وهذا لا يكفي للحماية من صوت انفجار مفاجئ."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The reflex damps transmission across the whole frequency range, not only high frequencies."
+    "reason": "المنعكس يخفض انتقال الترددات المنخفضة أكثر، لكن هذا ليس سبب فشله أمام الانفجار."
    },
    {
     "label": "B",
-    "reason": "The arc is a brainstem reflex and does not need cortical processing."
+    "reason": "المنعكس منعكس جذعي لا يحتاج معالجة قشرية."
    },
    {
     "label": "D",
-    "reason": "The reflex acts on the middle ear muscles, not on the hair cells."
+    "reason": "المنعكس يعمل على الخلايا الشعرية الخارجية أساساً، لا الداخلية."
    }
   ],
   "keyPoints": [
-   "It takes tens of milliseconds, so the blast is over before the muscles act."
+   "attenuation reflex = متعدد المشابك = تأخير = لا يحمي من الانفجار المفاجئ."
   ]
  },
  "cns-f2029-089": {
   "right": [
-   "The hair cells of the organ of Corti convert basilar membrane movement into a signal.",
-   "Bending the stereocilia opens the transduction channels in the cell membrane."
+   "الإجابة الصحيحة هي (C) Transduce mechanical energy of sound into nerve signals.",
+   "الخلايا الشعرية في عضو كورتي تحول الطاقة الميكانيكية لاهتزاز الغشاء القاعدي إلى إشارات عصبية، بانحراف الأهداب الساكنة وفتح قنوات ميكانيكية تسبب إزالة استقطاب وإطلاق الناقل العصبي."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Hair cells have a resting potential of about -60 to -70 mV."
+    "reason": "جهد الراحة في الخلايا الشعرية نحو -60 mV لا -90 mV، والخلية تزيل استقطابها بالصوت."
    },
    {
     "label": "B",
-    "reason": "The transduction current is carried by potassium flowing in from the endolymph."
+    "reason": "التنبيه يحدث بانحراف الأهداب وزيادة دخول البوتاسيوم لا بخروجه."
    },
    {
     "label": "D",
-    "reason": "The auditory nerve fibers are myelinated, and not every hair cell has one."
+    "reason": "الألياف السمعية الصادرة من الخلايا الشعرية الداخلية مُميَّلة (myelinated) في معظمها."
    }
   ],
   "keyPoints": [
-   "Organ of Corti hair cells transduce the mechanical energy of sound into receptor potentials."
+   "hair cells = mechanotransduction: اهتزاز → فتح قنوات K → depolarization."
   ]
  },
  "cns-f2029-091": {
   "right": [
-   "Bowman's membrane is the anterior limiting lamina, beneath the corneal epithelium.",
-   "It is condensed anterior stroma, formed into a homogeneous layer."
+   "الإجابة الصحيحة هي (A) It is the anterior layer of the corneal stroma.",
+   "غشاء بومان (Bowman's membrane) هو الطبقة الأمامية المتخصصة من سدى القرنية (corneal stroma)، يتكون من صفائح كولاجينية غير منتظمة، ولا يتجدد إذا تضرر فيبقى ندبة."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "It is not a true basement membrane, though it lies beneath the epithelium."
+    "reason": "هو ليس غشاءً قاعدياً حقيقياً، بل طبقة سدوية متخصصة."
    },
    {
     "label": "C",
-    "reason": "It is not elastic tissue, and it does not recoil or stretch."
+    "reason": "لا يحتوي أليافاً مرنة تجعله شديد المرونة؛ هو صلب قليل المرونة."
    },
    {
     "label": "D",
-    "reason": "The basement membrane of the corneal endothelium is Descemet's membrane."
+    "reason": "الغشاء القاعدي السميك للبطانة القرنية هو غشاء ديسيميه (Descemet's membrane) في الخلف."
    }
   ],
   "keyPoints": [
-   "Cornea: Bowman's membrane anteriorly, Descemet's membrane posteriorly as the endothelium's basement membrane."
+   "Bowman = الطبقة الأمامية للسدى. Descemet = الغشاء القاعدي للبطانة."
   ]
  },
  "cns-f2029-092": {
   "right": [
-   "The retinal pigment epithelium regenerates the visual pigment after each photon is absorbed.",
-   "That regeneration uses enzymes of the smooth endoplasmic reticulum."
+   "الإجابة الصحيحة هي (B) Smooth endoplasmic reticulum.",
+   "العمى الليلي مع خلل تجديد الرودوبسين يشير إلى خلل في ظهارة الشبكية المصبوغة (RPE)، التي تحتوي شبكة إندوبلازمية ملساء غزيرة لتخزين فيتامين A وإعادة تكوين الرودوبسين، ولا تحتوي على العصي والمخاريط."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Tight junctions between pigment cells form the outer blood-retinal barrier."
+    "reason": "الارتباطات المحكمة بين الخلايا تشكل الحاجز الدموي الشبكي، وخللها لا يسبب عمى ليلياً انتقائياً."
    },
    {
     "label": "C",
-    "reason": "The lysosomes of the apical cytoplasm phagocytose shed photoreceptor outer segments."
+    "reason": "الجسيمات الحالة (lysosomes) تخص الهضم داخل الخلوي ولا علاقة لها بتجديد الرودوبسين."
    },
    {
     "label": "D",
-    "reason": "Melanin granules absorb stray light; they do not regenerate visual pigment."
+    "reason": "حبيبات الميلانين تحمي من الضوء الزائد ولا تشارك في تجديد الرودوبسين."
    }
   ],
   "keyPoints": [
-   "Pigment epithelium: smooth endoplasmic reticulum for pigment regeneration, lysosomes for shedding, melanin for absorption."
+   "RPE = smooth ER غزير لتخزين فيتامين A وإعادة تصنيع rhodopsin."
   ]
  },
  "cns-f2029-093": {
   "right": [
-   "The cerebellum compares the intended movement with sensory feedback.",
-   "It adjusts the descending command before and during the movement."
+   "الإجابة الصحيحة هي (C) Modifying output based on sensory feedback.",
+   "المخيخ يقارن الحركة المقصودة (نسخة من الأوامر الحركية) مع التغذية الراجعة الحسية الفعلية، ويعدّل مخرجاته إلى النوى الحركية والقشرة لتصحيح الخطأ أثناء الحركة نفسها."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The cerebellum influences tone, but that is not how it corrects a movement."
+    "reason": "المخيخ لا يزيد التوتر العضلي مباشرة؛ يعدل النشاط عبر النوى الحركية العلوية."
    },
    {
     "label": "B",
-    "reason": "It modifies cortical output rather than suppressing it altogether."
+    "reason": "المخيخ لا يكبح الأوامر الحركية القشرية، بل يعدلها."
    },
    {
     "label": "D",
-    "reason": "It modulates spinal reflexes rather than blocking them completely."
+    "reason": "المنعكسات النخاعية لا يحجبها المخيخ، بل يضبط شدتها وتوقيتها."
    }
   ],
   "keyPoints": [
-   "Cerebellum: compares intention with feedback and corrects the motor command while the movement runs."
+   "cerebellum = مقارنة النية بالتنفيذ وتصحيح الحركة أثناءها."
   ]
  },
  "cns-f2029-094": {
   "right": [
-   "The corticospinal tract carries the command for precise, fractionated movement.",
-   "It works especially on the distal muscles, so individual fingers move independently."
+   "الإجابة الصحيحة هي (C) Controlling precise, fractionated movements.",
+   "السبيل القشري النخاعي (corticospinal tract) هو المسار الرئيسي للحركة الإرادية الدقيقة، وينزل عبر المحفظة الداخلية والهرمين، وينتهي على العصبونات الحركية ألفا المسؤولة عن الحركات الانتقائية للأصابع واليد."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Balance in response to head movement is the work of the vestibulospinal pathway."
+    "reason": "ضبط الاتزان استجابة لحركة الرأس وظيفة السبيل الدهليزي النخاعي."
    },
    {
     "label": "B",
-    "reason": "Rhythmic locomotion depends mainly on spinal pattern generators modulated by the brainstem."
+    "reason": "تنسيق الحركة الإيقاعية وظيفة المسارات الشبكية والمخيخية."
    },
    {
     "label": "D",
-    "reason": "Autonomic responses during exercise are controlled by the hypothalamus and the brainstem."
+    "reason": "الاستجابات الذاتية أثناء الرياضة تنظمها المسارات الذاتية تحت المهادية."
    }
   ],
   "keyPoints": [
-   "Corticospinal tract: voluntary, precise, fractionated movement, strongest for the distal muscles."
+   "corticospinal = fine fractionated movements، خصوصاً اليد والأصابع."
   ]
  },
  "cns-f2029-095": {
   "right": [
-   "Nodding moves the head in the sagittal plane, which is angular acceleration.",
-   "That is detected by the anterior and posterior semicircular canals."
+   "الإجابة الصحيحة هي (C) Crista of semicircular canal.",
+   "إيماء الرأس (flexion وextension) حركة زاوية في المستوى السهمي، وهي تنبه القنوات الهلالية (semicircular canals) التي تستجيب لتسارع زاوي، وتقع نهاياتها في النتوء المعيني (crista ampullaris)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The macula of the utricle responds to linear acceleration and tilt."
+    "reason": "بقعة الكييس (utricle macula) تستجيب للتسارع الخطي الأفقي، لا لإيماء الرأس."
    },
    {
     "label": "B",
-    "reason": "The macula of the saccule responds to linear acceleration in the vertical plane."
+    "reason": "بقعة الركاب (saccule macula) تستجيب للتسارع الخطي الرأسي."
    },
    {
     "label": "D",
-    "reason": "The cochlea is the auditory receptor and has no vestibular function."
+    "reason": "القوقعة عضو سمع، لا علاقة له بإحساس وضع الرأس."
    }
   ],
   "keyPoints": [
-   "Nodding: sagittal rotation, so the anterior and posterior canal cristae. Linear acceleration: the maculae."
+   "cristae = تسارع زاوي. maculae = تسارع خطي."
   ]
  },
  "cns-f2029-096": {
   "right": [
-   "Bending the stereocilia toward the kinocilium opens the transduction channels.",
-   "Potassium flows in from the endolymph, and the cell depolarizes."
+   "الإجابة الصحيحة هي (B) Depolarization with increased firing.",
+   "انحراف الأهداب الساكنة نحو الهدب الواحد (kinocilium) يفتح قنوات البوتاسيوم الميكانيكية فيدخل البوتاسيوم إلى الخلية، فتُزال استقطابها ويزيد إفراز الناقل العصبي، فيزداد تفريغ العصب الدهليزي."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Hyperpolarization with reduced firing happens when the stereocilia bend away from the kinocilium."
+    "reason": "فرط الاستقطاب ونقص التفريغ يحدث عند الانحراف في الاتجاه المعاكس."
    },
    {
     "label": "C",
-    "reason": "The membrane potential changes; that change is the receptor potential."
+    "reason": "الانحراف يغير جهد الغشاء، وليس بلا تأثير."
    },
    {
     "label": "D",
-    "reason": "Vestibular nerve discharge increases rather than being inhibited by this bending."
+    "reason": "التنبيه يزيد تفريغ العصب الدهليزي لا يثبطه."
    }
   ],
   "keyPoints": [
-   "Stereocilia toward the kinocilium: depolarization and more firing. Away: hyperpolarization and less firing."
+   "نحو kinocilium = depolarization + زيادة التفريغ. العكس = hyperpolarization."
   ]
  },
  "cns-f2029-097": {
