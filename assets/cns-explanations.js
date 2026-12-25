@@ -3405,25 +3405,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-055": {
   "right": [
-   "The roof of the orbit is mainly the orbital plate of the frontal bone.",
-   "The lesser wing of the sphenoid lies behind it at the orbital apex."
+   "الإجابة الصحيحة هي (C) Lesser wing of sphenoid.",
+   "الجناح الصغير للعظم الوتدي (lesser wing of sphenoid) يشكل سقف الحجاج ويثبت فيه الجزء الأمامي من الجافية، وكسره بعد رض مباشر على الوجه قد يصيب العصب البصري في القناة البصرية ويفقد الرؤية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The zygomatic bone forms the lateral wall and lateral part of the floor."
+    "reason": "العظم الوجني (zygomatic) يشكل الوجنة والجدار الوحشي للحجاج، وكسره يسبب انخفاض الوجنة لا إصابة العصب البصري."
    },
    {
     "label": "B",
-    "reason": "The lacrimal bone forms the anterior part of the medial wall."
+    "reason": "العظم الدمعي (lacrimal) صغير في الجدار الإنسي للحجاج ولا يلامس العصب البصري."
    },
    {
     "label": "D",
-    "reason": "The greater wing of the sphenoid forms the lateral wall behind the zygomatic."
+    "reason": "الجناح الكبير للعظم الوتدي يشكل الجدار الوحشي والجزء الخلفي من أرضية الحجاج، ولا يحمل العصب البصري."
    }
   ],
   "keyPoints": [
-   "Orbital roof: frontal bone and lesser wing of the sphenoid. Lateral wall: greater wing."
+   "lesser wing of sphenoid = سقف الحجاج + القناة البصرية."
   ]
  },
  "cns-f2029-056": {
