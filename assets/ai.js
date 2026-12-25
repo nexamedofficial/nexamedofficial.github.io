@@ -247,7 +247,7 @@
     '.ai-chip-x{font:inherit;font-size:.95rem;line-height:1;padding:2px 6px;color:inherit;background:none;border:0;cursor:pointer;opacity:.7}',
     '.ai-box{display:flex;align-items:flex-end;gap:8px;padding:7px 7px 7px 9px;border:1px solid var(--gold-line,rgba(212,175,55,.45));border-radius:20px;background:var(--surface-input,rgba(255,255,255,.06))}',
     '.ai-plus{flex:0 0 auto;width:36px;height:36px;font-size:1.3rem;line-height:1;color:var(--gold,#d4af37);background:rgba(140,160,180,.12);border:1px solid var(--gold-line-soft,rgba(212,175,55,.35));border-radius:50%;cursor:pointer}',
-    '.ai-input{flex:1 1 auto;min-width:0;font:inherit;font-size:1rem;line-height:1.45;padding:7px 3px;min-height:36px;max-height:140px;resize:none;color:var(--ink,#eef3f8);background:none;border:0;outline:none}',
+    '.ai-input{flex:1 1 auto;min-width:0;font:inherit;font-size:1rem;line-height:1.45;padding:7px 3px;min-height:36px;max-height:140px;resize:none;color:var(--ink,#eef3f8);background:none;border:0;outline:none;text-align:start}',
     '.ai-input::placeholder{color:var(--ink-faint,#8fa3b8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
     '.ai-send{flex:0 0 auto;width:36px;height:36px;font-size:1rem;font-weight:800;color:#17240f;background:linear-gradient(180deg,var(--gold-hi,#e8c65a),var(--gold-lo,#b8901f));border:1px solid var(--gold-line,rgba(212,175,55,.45));border-radius:50%;cursor:pointer}',
     /* speaking a question: the mic sits beside the box, the language chip beside it, and
