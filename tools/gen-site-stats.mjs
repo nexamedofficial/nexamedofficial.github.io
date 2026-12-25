@@ -8,8 +8,30 @@ const ROOT = new URL('../', import.meta.url);
 const read = (p) => readFileSync(new URL(p, ROOT), 'utf8');
 
 function arrayFrom(file) {
+  // Read the first top-level array in the file: a bank file may carry a second
+  // assignment (window.QUIZ_BLOCKS) after the questions, so the last bracket is
+  // not the end of the array.
   const s = read(file);
-  return JSON.parse(s.slice(s.indexOf('['), s.lastIndexOf(']') + 1));
+  const start = s.indexOf('[');
+  let depth = 0;
+  let inStr = false;
+  let esc = false;
+  for (let i = start; i < s.length; i += 1) {
+    const c = s[i];
+    if (inStr) {
+      if (esc) esc = false;
+      else if (c === '\\') esc = true;
+      else if (c === '"') inStr = false;
+      continue;
+    }
+    if (c === '"') inStr = true;
+    else if (c === '[') depth += 1;
+    else if (c === ']') {
+      depth -= 1;
+      if (depth === 0) return JSON.parse(s.slice(start, i + 1));
+    }
+  }
+  throw new Error('no array found in ' + file);
 }
 
 const general = arrayFrom('assets/general-questions.js');
