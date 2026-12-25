@@ -49,6 +49,17 @@
   .as-band strong { font-size: clamp(1.05rem,2.4vw,1.3rem); color: var(--ink); letter-spacing: -.01em; }
   .as-band span.as-band-text { font-size: .9rem; line-height: 1.55; color: var(--muted); max-width: 62ch; }
   .as-band .as-band-go { margin-top: 6px; font-size: .86rem; font-weight: 800; color: var(--gold); }
+
+  /* the Anki shelf: the same cards as the book shelf, with the deck's card count
+     and a download button on each one */
+  .anki-empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:12px;padding:22px 18px;
+    text-align:center;background:rgb(var(--wash) / .02)}
+  .anki-empty strong{display:block;font-size:1rem;font-weight:800;margin:0 0 6px}
+  .anki-empty span{display:block;font-size:.9rem;line-height:1.6;color:var(--muted);max-width:46ch;margin:0 auto}
+  .anki-get{align-self:flex-start;margin-top:8px;display:inline-flex;align-items:center;gap:6px;
+    border:1px solid var(--gold-line);border-radius:999px;padding:5px 12px;
+    font-size:.78rem;font-weight:800;letter-spacing:.02em;color:var(--gold)}
+  .vsub-card:hover .anki-get,.vsub-card:focus-visible .anki-get{background:var(--gold-soft)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/materials/","url":"https://nexamedofficial.github.io/materials/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
 <script src="/assets/install.js?v=3" defer></script>
@@ -236,6 +247,7 @@
 <a class="vsub-card" href="/assets/materials/tropical-medicine/NEXAMED-Tropical-Medicine-Summaries-Inside-Lessons.pdf" download><strong>Tropical Medicine Summaries Inside Lessons</strong><span class="vsub-count">PDF &middot; 15.1 MB</span><span class="vsub-docs">Tropical Medicine</span></a>
 </div></section>
 </div>
+<!-- anki:shelf:start --><section class="videos" id="anki"><div class="videos-head"><span class="videos-kicker">Anki</span><h2>Anki <span lang="ar" dir="rtl">الأنكي</span></h2><p class="videos-note">No decks yet.</p></div><div class="vsub-grid"><div class="anki-empty"><strong>No decks on the shelf yet.</strong><span>Anki decks land here as .apkg files, each with the number of cards inside it and a download button.</span></div></div></section><!-- anki:shelf:end -->
 </main>
 <footer class="site-footer">
   <div class="wrap">
