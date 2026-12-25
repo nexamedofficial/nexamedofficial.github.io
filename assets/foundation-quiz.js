@@ -794,8 +794,16 @@
     /* the block name no longer repeats here: the source line above the stem says it once */
     byId('questionMeta').textContent = '';
     byId('questionMeta').hidden = true;
-    /* whose question this is: the doctor's name, or that the set is compiled */
-    const sourceLine = String(q.sourceLabel || q.source || '');
+    /* whose question this is: the doctor's name, or that the set is compiled.
+       A question the book printed in more than one paper is named by the paper the
+       student picked, with that paper's own number, so the line never sends him to
+       a paper he is not reading. */
+    const herePaper = chosenSource();
+    const pad2 = (n) => String(n).padStart(2, '0');
+    const hereNum = (herePaper && q.numbers && q.numbers[herePaper]) ? +q.numbers[herePaper] : 0;
+    const sourceLine = hereNum
+      ? herePaper + ' Q' + pad2(hereNum) + (q.subject ? ' · ' + q.subject : '')
+      : String(q.sourceLabel || q.source || '');
     let sourceEl = document.getElementById('questionSource');
     if (!sourceEl) {
       sourceEl = document.createElement('p');
@@ -831,10 +839,10 @@
          so a card read under one paper still shows that the book printed it twice */
       if (Array.isArray(q.papers) && q.papers.length > 1) {
         /* the paper being read right now, so the note names the other printings only */
-        const here = chosenSource() || q.source;
+        const here = herePaper || q.source;
         const others = q.papers
           .filter((paper) => paper !== here)
-          .map((paper) => (q.numbers && q.numbers[paper] ? paper + ' Q' + q.numbers[paper] : paper));
+          .map((paper) => (q.numbers && q.numbers[paper] ? paper + ' Q' + pad2(q.numbers[paper]) : paper));
         if (others.length) {
           const alsoEl = document.createElement('span');
           alsoEl.className = 'q-important';
