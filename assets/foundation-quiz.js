@@ -818,7 +818,8 @@
         const chip = document.createElement('button');
         chip.type = 'button';
         chip.className = 'q-diff q-diff--tap' + (d.pct < 50 ? ' q-diff--hard' : (d.pct >= 80 ? ' q-diff--easy' : ''));
-        chip.textContent = d.pct + '%';
+        const bandWord = String(d.band || (d.pct >= 80 ? 'easy' : d.pct >= 50 ? 'medium' : 'hard'));
+        chip.textContent = d.pct + '% \u00b7 ' + bandWord;
         chip.title = 'The share of students expected to answer this correctly.';
         chip.setAttribute('aria-expanded', 'false');
         const why = String(q.difficultyWhy || '').trim();
