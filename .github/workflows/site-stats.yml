@@ -11,6 +11,8 @@ on:
       - 'assets/tropical-end-bank-questions.js'
       - 'assets/cns-questions.js'
       - 'assets/concept-2-questions.js'
+      - 'assets/id1-questions.js'
+      - 'assets/id1-past-questions.js'
       - 'tools/gen-site-stats.mjs'
   workflow_dispatch:
 
@@ -29,12 +31,27 @@ jobs:
         run: node tools/gen-site-stats.mjs
       - name: Commit if the count moved
         run: |
-          if git diff --quiet -- assets/data/site-stats.json; then
-            echo "count unchanged"
-            exit 0
-          fi
           git config user.name "NEXAMED"
           git config user.email "nexamed2030@gmail.com"
-          git add assets/data/site-stats.json
-          git commit -m "site stats: question count from the data"
-          git push
+          # The count is generated from the data, so each attempt rebuilds it on top
+          # of whatever main is now: a push that lands while this job runs can no
+          # longer make the job fail, and a count already written by someone else
+          # ends the job quietly.
+          for attempt in 1 2 3; do
+            git fetch origin "${GITHUB_REF_NAME}"
+            git reset --hard "origin/${GITHUB_REF_NAME}"
+            node tools/gen-site-stats.mjs
+            if git diff --quiet -- assets/data/site-stats.json; then
+              echo "count unchanged"
+              exit 0
+            fi
+            git add assets/data/site-stats.json
+            git commit -m "site stats: question count from the data"
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "count pushed"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "the count could not be pushed after three tries"
+          exit 1
