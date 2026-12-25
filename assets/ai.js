@@ -250,6 +250,20 @@
     '.ai-input{flex:1 1 auto;min-width:0;font:inherit;font-size:1rem;line-height:1.45;padding:7px 3px;min-height:36px;max-height:140px;resize:none;color:var(--ink,#eef3f8);background:none;border:0;outline:none}',
     '.ai-input::placeholder{color:var(--ink-faint,#8fa3b8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
     '.ai-send{flex:0 0 auto;width:36px;height:36px;font-size:1rem;font-weight:800;color:#17240f;background:linear-gradient(180deg,var(--gold-hi,#e8c65a),var(--gold-lo,#b8901f));border:1px solid var(--gold-line,rgba(212,175,55,.45));border-radius:50%;cursor:pointer}',
+    /* speaking a question: the mic sits beside the box, the language chip beside it, and
+       the transcript lands in the same input the student types in, so he can edit it and
+       still has to tap send himself */
+    '.ai-mic,.ai-lang{flex:0 0 auto;height:36px;font:inherit;color:var(--gold,#d4af37);background:rgba(140,160,180,.12);border:1px solid var(--gold-line-soft,rgba(212,175,55,.35));cursor:pointer}',
+    '.ai-mic{width:36px;border-radius:50%;display:grid;place-items:center;padding:0}',
+    '.ai-mic svg{width:18px;height:18px}',
+    '.ai-lang{min-width:38px;padding:0 8px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.04em}',
+    '.ai-mic[aria-pressed="true"]{color:#2a1408;background:linear-gradient(180deg,#e8c65a,#c9a22b);border-color:#e8c65a;animation:ai-mic-pulse 1.4s ease-in-out infinite}',
+    '.ai-lang[aria-pressed="true"]{color:var(--ink,#eef3f8);background:rgba(212,175,55,.22)}',
+    '.ai-mic[hidden],.ai-lang[hidden]{display:none}',
+    '@keyframes ai-mic-pulse{0%,100%{box-shadow:0 0 0 0 rgba(232,198,90,.55)}50%{box-shadow:0 0 0 7px rgba(232,198,90,0)}}',
+    '@media (prefers-reduced-motion:reduce){.ai-mic[aria-pressed="true"]{animation:none}}',
+    /* a phone composer now holds five controls: keep the input usable by tightening the row */
+    '@media (max-width:430px){.ai-box{gap:6px;padding:6px 6px 6px 7px}.ai-mic,.ai-lang,.ai-plus,.ai-send{height:34px}.ai-mic,.ai-plus,.ai-send{width:34px}.ai-lang{min-width:32px;padding:0 6px;font-size:.68rem}}',
     '.ai-send[disabled],.ai-plus[disabled]{opacity:.55;cursor:progress}',
     '.ai-examples{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}' +
     '.ai-examples[hidden]{display:none}' +
@@ -324,6 +338,11 @@
       '<div class="ai-box">' +
         '<button type="button" class="ai-plus" aria-label="Attach a photo or a PDF" aria-haspopup="menu">+</button>' +
         '<textarea class="ai-input" rows="1" enterkeyhint="send" aria-label="Your message"></textarea>' +
+        '<button type="button" class="ai-lang" aria-label="Language for speaking your question" aria-pressed="false" title="Speak in Arabic or English">EN</button>' +
+        '<button type="button" class="ai-mic" aria-label="Speak your question" aria-pressed="false" title="Speak your question">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">' +
+          '<rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/>' +
+          '</svg></button>' +
         '<button class="ai-send" type="submit" aria-label="Send">\u2192</button>' +
       '</div>' +
       '<input type="file" accept="image/*" capture="environment" hidden>' +
@@ -378,6 +397,8 @@
         return true;
       })(form.querySelector('.ai-input')),
       send: form.querySelector('.ai-send'),
+      mic: form.querySelector('.ai-mic'),
+      lang: form.querySelector('.ai-lang'),
       head: head,
       refresh: head.querySelector('.ai-refresh'),
       photoInput: form.querySelectorAll('input[type=file]')[0],
@@ -411,6 +432,144 @@
     ui.status.textContent = text || '';
     if (resting) ui.status.classList.add('ai-status--resting');
     else ui.status.classList.remove('ai-status--resting');
+  }
+
+  /* ---------- speaking a question instead of typing it ----------
+     The browser's own recogniser, never a server and never a paid API. The transcript
+     goes into the same input the student types in, so he can fix a word before sending;
+     nothing here calls send(), and the send tap stays his. */
+  var SPEECH_LANGS = { en: 'en-US', ar: 'ar-EG' };
+  var speech = {
+    recognition: null,
+    listening: false,
+    lang: 'en',
+    base: '',          // what was already typed when he pressed the mic
+    finalText: '',     // settled text from this recording
+    supported: !!(window.SpeechRecognition || window.webkitSpeechRecognition)
+  };
+
+  function speechCtor() {
+    return window.SpeechRecognition || window.webkitSpeechRecognition || null;
+  }
+
+  function paintSpeech() {
+    if (!ui || !ui.mic) return;
+    ui.mic.setAttribute('aria-pressed', speech.listening ? 'true' : 'false');
+    ui.mic.setAttribute('aria-label', speech.listening ? 'Stop listening' : 'Speak your question');
+    ui.mic.title = speech.listening ? 'Stop listening' : 'Speak your question';
+    if (ui.lang) {
+      ui.lang.textContent = speech.lang === 'ar' ? '\u0639' : 'EN';
+      ui.lang.setAttribute('aria-pressed', speech.lang === 'ar' ? 'true' : 'false');
+      ui.lang.title = speech.lang === 'ar' ? 'Speaking Arabic \u2014 tap for English' : 'Speaking English \u2014 tap for Arabic';
+      ui.lang.setAttribute('aria-label', ui.lang.title);
+    }
+  }
+
+  function stopSpeaking() {
+    if (speech.recognition && speech.listening) {
+      try { speech.recognition.stop(); } catch (e) { /* already stopped */ }
+    }
+    speech.listening = false;
+    paintSpeech();
+  }
+
+  function startSpeaking() {
+    if (!speech.supported) {
+      setStatus('This browser has no speech recognition, so a question has to be typed here. Chrome, Edge and Safari can all listen.');
+      return;
+    }
+    if (!ui) return;
+    stopSpeaking();
+    var Ctor = speechCtor();
+    var rec = new Ctor();
+    rec.lang = SPEECH_LANGS[speech.lang] || 'en-US';
+    rec.continuous = true;
+    rec.interimResults = true;
+    rec.maxAlternatives = 1;
+    speech.base = String(ui.input.value || '');
+    speech.finalText = '';
+    rec.onresult = function (event) {
+      var settled = '';
+      var interim = '';
+      for (var k = event.resultIndex; k < event.results.length; k += 1) {
+        var piece = event.results[k][0] ? event.results[k][0].transcript : '';
+        if (event.results[k].isFinal) settled += piece;
+        else interim += piece;
+      }
+      if (settled) speech.finalText = (speech.finalText + ' ' + settled).replace(/\s+/g, ' ').trim();
+      var spoken = (speech.finalText + ' ' + interim).replace(/\s+/g, ' ').trim();
+      var joined = (speech.base ? speech.base.replace(/\s+$/, '') + ' ' : '') + spoken;
+      ui.input.value = joined;
+      try {
+        ui.input.style.height = 'auto';
+        ui.input.style.height = Math.min(ui.input.scrollHeight, 140) + 'px';
+      } catch (e) { /* height is cosmetic */ }
+    };
+    rec.onerror = function (event) {
+      var code = event && event.error ? event.error : '';
+      if (code === 'not-allowed' || code === 'service-not-allowed') {
+        setStatus('The browser blocked the microphone. Allow it for this site in the address bar, then tap the mic again.');
+      } else if (code === 'no-speech') {
+        setStatus('Nothing was heard. Tap the mic and speak again.');
+      } else if (code === 'audio-capture') {
+        setStatus('No microphone was found on this device.');
+      } else if (code === 'network') {
+        setStatus('The browser could not reach its speech service. Typing still works.');
+      } else if (code !== 'aborted') {
+        setStatus('The microphone stopped. Tap the mic to try again.');
+      }
+      speech.listening = false;
+      paintSpeech();
+    };
+    rec.onend = function () {
+      var wasListening = speech.listening;
+      speech.listening = false;
+      paintSpeech();
+      if (wasListening) {
+        if (!String(ui.input.value || '').trim()) setStatus('Nothing was heard. Tap the mic and speak again.');
+        else setStatus('Heard it. Fix anything the recogniser got wrong, then tap send.');
+      }
+    };
+    speech.recognition = rec;
+    speech.listening = true;
+    paintSpeech();
+    setStatus('Listening in ' + (speech.lang === 'ar' ? 'Arabic' : 'English') + '. Tap the mic to stop.');
+    try {
+      rec.start();
+    } catch (err) {
+      speech.listening = false;
+      paintSpeech();
+      setStatus('The microphone could not start. Tap the mic again.');
+    }
+  }
+
+  function wireSpeech() {
+    if (!ui || !ui.mic) return;
+    if (!speech.supported) {
+      /* no recogniser: the controls stay out of the way and the reason is said once,
+         when he reaches for them, never as a permanent line over the composer */
+      ui.mic.hidden = true;
+      if (ui.lang) ui.lang.hidden = true;
+      return;
+    }
+    paintSpeech();
+    ui.mic.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (speech.listening) { stopSpeaking(); setStatus('Stopped. Edit the words, then tap send.'); }
+      else startSpeaking();
+    });
+    if (ui.lang) {
+      ui.lang.addEventListener('click', function (e) {
+        e.preventDefault();
+        speech.lang = speech.lang === 'ar' ? 'en' : 'ar';
+        paintSpeech();
+        if (speech.listening) { stopSpeaking(); startSpeaking(); }
+        else setStatus('Speaking ' + (speech.lang === 'ar' ? 'Arabic' : 'English') + '. Tap the mic when you are ready.');
+      });
+    }
+    /* leaving the conversation, or starting a new one, must not leave a live mic */
+    ui.refresh && ui.refresh.addEventListener('click', stopSpeaking);
+    window.addEventListener('pagehide', stopSpeaking);
   }
 
   function lock(on) {
@@ -933,7 +1092,8 @@
 
     if (ui.refresh) ui.refresh.addEventListener('click', function (e) { e.preventDefault(); newConversation(); });
 
-    ui.form.addEventListener('submit', function (e) { e.preventDefault(); send(); });
+    ui.form.addEventListener('submit', function (e) { e.preventDefault(); stopSpeaking(); send(); });
+    wireSpeech();
 
     i.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(); }
