@@ -796,34 +796,21 @@
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(mark);
       }
-      /* the estimate the site already carries, unchanged */
+      /* one number, no label word: the share of students who answer this correctly,
+         fixed by the question's band, and tappable because a phone cannot hover */
       if (q.difficulty && typeof q.difficulty.pct === 'number') {
         const d = q.difficulty;
-        const chip = document.createElement('span');
-        chip.className = 'q-diff' + (d.pct < 50 ? ' q-diff--hard' : (d.pct >= 80 ? ' q-diff--easy' : ''));
-        chip.textContent = d.pct + '% \u00b7 ' + String(d.band || '');
-        chip.title = 'The share of students expected to answer this correctly, set by the difficulty label: 85% easy, 60% medium, 35% hard.';
-        sourceEl.appendChild(document.createTextNode(' '));
-        sourceEl.appendChild(chip);
-      }
-      /* and how hard it is by the written rule, with the clause that decided it */
-      if (q.difficultyLabel) {
-        const label = String(q.difficultyLabel);
-        const why = String(q.difficultyWhy || '');
         const chip = document.createElement('button');
         chip.type = 'button';
-        chip.className = 'q-diff q-diff--' + label + ' q-diff--tap';
-        chip.textContent = label.charAt(0).toUpperCase() + label.slice(1);
-        const reason = 'Difficulty: ' + label + (why ? ' \u2014 ' + why : '') + '.';
-        chip.title = reason + ' The rule: easy is straight recall of one fact the notes state plainly; ' +
-          'medium is separating two close options, or applying one fact to a short scenario; ' +
-          'hard is a figure, two steps, or a clinical vignette where the finding is not named.';
+        chip.className = 'q-diff q-diff--tap' + (d.pct < 50 ? ' q-diff--hard' : (d.pct >= 80 ? ' q-diff--easy' : ''));
+        chip.textContent = d.pct + '%';
+        chip.title = 'The share of students expected to answer this correctly.';
         chip.setAttribute('aria-expanded', 'false');
-        /* the reason sits under the card header and opens on a tap, because a phone cannot hover */
+        const why = String(q.difficultyWhy || '').trim();
         const whyBox = document.createElement('p');
         whyBox.className = 'q-why';
         whyBox.hidden = true;
-        whyBox.textContent = reason;
+        whyBox.textContent = 'Why ' + d.pct + '%: ' + why + (/[.!?]$/.test(why) ? '' : '.');
         chip.addEventListener('click', () => {
           const open = whyBox.hidden;
           whyBox.hidden = !open;
@@ -831,7 +818,7 @@
         });
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(chip);
-        if (sourceEl.parentNode) sourceEl.parentNode.insertBefore(whyBox, sourceEl.nextSibling);
+        if (why && sourceEl.parentNode) sourceEl.parentNode.insertBefore(whyBox, sourceEl.nextSibling);
       }
       sourceEl.hidden = false;
     } else {
