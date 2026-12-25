@@ -793,13 +793,27 @@
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(mark);
       }
-      /* an estimate of how hard this one is, shown only where the bank carries one */
+      /* the estimate the site already carries, unchanged */
       if (q.difficulty && typeof q.difficulty.pct === 'number') {
         const d = q.difficulty;
         const chip = document.createElement('span');
         chip.className = 'q-diff' + (d.pct < 50 ? ' q-diff--hard' : (d.pct >= 80 ? ' q-diff--easy' : ''));
         chip.textContent = d.pct + '% \u00b7 ' + String(d.band || '');
         chip.title = 'Estimated difficulty from past exams and the book: the higher the percentage, the easier the question.';
+        sourceEl.appendChild(document.createTextNode(' '));
+        sourceEl.appendChild(chip);
+      }
+      /* and how hard it is by the written rule, with the clause that decided it */
+      if (q.difficultyLabel) {
+        const label = String(q.difficultyLabel);
+        const why = String(q.difficultyWhy || '');
+        const chip = document.createElement('span');
+        chip.className = 'q-diff q-diff--' + label;
+        chip.textContent = label.charAt(0).toUpperCase() + label.slice(1);
+        chip.title = 'Difficulty: ' + label + (why ? ' \u2014 ' + why : '') +
+          '. The rule: easy is straight recall of one fact the notes state plainly; ' +
+          'medium is separating two close options, or applying one fact to a short scenario; ' +
+          'hard is a figure, two steps, or a clinical vignette where the finding is not named.';
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(chip);
       }
