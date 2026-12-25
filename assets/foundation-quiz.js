@@ -799,7 +799,7 @@
         const chip = document.createElement('span');
         chip.className = 'q-diff' + (d.pct < 50 ? ' q-diff--hard' : (d.pct >= 80 ? ' q-diff--easy' : ''));
         chip.textContent = d.pct + '% \u00b7 ' + String(d.band || '');
-        chip.title = 'Estimated difficulty from past exams and the book: the higher the percentage, the easier the question.';
+        chip.title = 'The share of students expected to answer this correctly, set by the difficulty label: 85% easy, 60% medium, 35% hard.';
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(chip);
       }
