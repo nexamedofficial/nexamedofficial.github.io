@@ -96,8 +96,32 @@
     '@media print{body>*:not(.nx-doc-stage){display:none!important}' +
       '.nx-doc-stage{position:static!important;left:auto!important;top:auto!important;z-index:auto!important;display:block!important}' +
       '.nx-sheet{break-after:page;page-break-after:always;box-shadow:none}' +
-      '.nx-sheet:last-child{break-after:auto;page-break-after:auto}@page{size:A4;margin:0}}'
-  ].join('');
+      '.nx-sheet:last-child{break-after:auto;page-break-after:auto}@page{size:A4;margin:0}}',
+      /* the house sheet: the same header, footer and gold rule as the site, on the
+       site's own night field. These rules come last so they settle every colour the
+       light sheet set above, without touching the layout. */
+    '.nx-sheet{background:#06131d;color:#f0fbf9}',
+    '.nx-sheet-head{border-bottom:1px solid rgba(229,188,94,.32)}',
+    '.nx-sheet-head b{color:#f0c56c}',
+    '.nx-sheet-head span{color:rgba(240,197,108,.75)}',
+    '.nx-sheet-foot{color:rgba(240,197,108,.75);border-top:1px solid rgba(229,188,94,.28)}',
+    '.nx-doc-title{color:#f0fbf9}',
+    '.nx-doc-rule{background:#f0c56c}',
+    '.nx-sheet-body{color:#e6f1f4}',
+    '.nx-sheet-body h4{color:#f0c56c}',
+    '.nx-sheet-body strong{color:#ffffff}',
+    /* the bullet and the list number are drawn as content: on the night field they
+       keep the body ink, or they sit there in the light sheet\'s near-black and vanish */
+    '.nx-sheet[dir="ltr"] .nx-sheet-body ul>li::before,.nx-sheet[dir="rtl"] .nx-sheet-body ul>li::before,' +
+      '.nx-sheet[dir="ltr"] .nx-sheet-body ol>li::before,.nx-sheet[dir="rtl"] .nx-sheet-body ol>li::before{color:#e6f1f4}',
+    '.nx-sheet-body table{border-color:rgba(229,188,94,.28)}',
+    '.nx-sheet-body th{background:rgba(240,197,108,.14);color:#f0c56c}',
+    '.nx-sheet-body td{border-color:rgba(229,188,94,.22);color:#e6f1f4}',
+    '.nx-sheet-body code{background:rgba(255,255,255,.08);color:#f0fbf9}',
+    '.nx-sheet-body a{color:#f0c56c}',
+    '.nx-sheet-body hr{border-color:rgba(229,188,94,.28)}',
+    '.nx-sheet-body blockquote{border-color:rgba(229,188,94,.45);color:#cfdadd}',
+].join('');
 
   function injectCSS() {
     if (document.getElementById('nx-doc-style')) return;
@@ -475,6 +499,10 @@
     injectCSS();
     applyScale(scale || 1);
     opts = opts || {};
+    /* the sheet carries a direction even when the caller does not name one: the
+       bullets and the list numbers hang off it, so a page built without it loses
+       them */
+    if (!opts.dir) opts.dir = dirFor(contentRoot ? contentRoot.textContent : '');
     var stage = document.createElement('div');
     stage.className = 'nx-doc-stage';
     document.body.appendChild(stage);
@@ -871,7 +899,7 @@
       }
       var el = sheets[i].el;
       if (onProgress) onProgress(i + 1, sheets.length);
-      return window.html2canvas(el, { scale: 2, backgroundColor: '#ffffff', logging: false, useCORS: true })
+      return window.html2canvas(el, { scale: 2, backgroundColor: '#06131d', logging: false, useCORS: true })
         .then(function (canvas) {
           var img = canvas.toDataURL('image/jpeg', 0.9);
           if (i) pdf.addPage();
