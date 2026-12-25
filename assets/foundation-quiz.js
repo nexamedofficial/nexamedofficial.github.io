@@ -344,7 +344,8 @@
     const e = filtered(byId('examSubject').value, byId('examSource').value).length;
     paintStatusCounts();
     const statusPhrase = status === 'all' ? '' : status === 'unused' ? ' you have not tried yet' : status === 'incorrect' ? ' you got wrong' : ' you bookmarked';
-    byId('practiceCount').textContent = `${p} question${p === 1 ? '' : 's'}${statusPhrase} in this selection. Questions are shuffled for practice.`;
+    byId('practiceCount').textContent = `${p} question${p === 1 ? '' : 's'}${statusPhrase} in this selection. ` +
+      (window.QUIZ_BANK_ORDER === true ? "They run in the book's order." : 'Questions are shuffled for practice.');
     byId('startPractice').disabled = p === 0;
     const lengthValue = byId('examLength').value;
     const wanted = lengthValue === 'all' ? e : Math.min(Number(lengthValue), e);
@@ -1052,7 +1053,7 @@
   const startPractice = () => {
     const list = filtered(byId('practiceSubject').value, byId('practiceSource').value);
     if (!list.length) return;
-    state.mode = 'practice'; state.list = window.QUIZ_ORDERED === true ? inBlockOrder(list) : fisherYates(list); state.index = 0; state.answers = {}; state.reviewed = false;
+    state.mode = 'practice'; state.list = window.QUIZ_BANK_ORDER === true ? list.slice() : (window.QUIZ_ORDERED === true ? inBlockOrder(list) : fisherYates(list)); state.index = 0; state.answers = {}; state.reviewed = false;
     const chosen = byId('practiceSubject');
     state.topicLabel = chosen && chosen.value !== 'all' ? chosen.value : (scopeLabel && !chosen ? scopeLabel : '');
     saveLastSet(); resumeRow.hidden = true;
