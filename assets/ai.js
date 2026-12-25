@@ -337,12 +337,12 @@
       '<div class="ai-examples" hidden></div>' +
       '<div class="ai-box">' +
         '<button type="button" class="ai-plus" aria-label="Attach a photo or a PDF" aria-haspopup="menu">+</button>' +
-        '<textarea class="ai-input" rows="1" enterkeyhint="send" aria-label="Your message"></textarea>' +
-        '<button type="button" class="ai-lang" aria-label="Language for speaking your question" aria-pressed="false" title="Speak in Arabic or English">EN</button>' +
+        '<textarea class="ai-input" rows="1" dir="auto" enterkeyhint="send" aria-label="Your message"></textarea>' +
         '<button type="button" class="ai-mic" aria-label="Speak your question" aria-pressed="false" title="Speak your question">' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">' +
           '<rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/>' +
           '</svg></button>' +
+        '<button type="button" class="ai-lang" aria-label="Language for speaking your question" aria-pressed="false" title="Speak in Arabic or English">EN</button>' +
         '<button class="ai-send" type="submit" aria-label="Send">\u2192</button>' +
       '</div>' +
       '<input type="file" accept="image/*" capture="environment" hidden>' +
@@ -482,6 +482,10 @@
     stopSpeaking();
     var Ctor = speechCtor();
     var rec = new Ctor();
+    /* each start gets its own recogniser: an old one's onend must not switch off the
+       state of the one that replaced it, which is how a language switch left the mic
+       looking live when it was not */
+    speech.recognition = rec;
     rec.lang = SPEECH_LANGS[speech.lang] || 'en-US';
     rec.continuous = true;
     rec.interimResults = true;
@@ -506,6 +510,7 @@
       } catch (e) { /* height is cosmetic */ }
     };
     rec.onerror = function (event) {
+      if (speech.recognition !== rec) return;
       var code = event && event.error ? event.error : '';
       if (code === 'not-allowed' || code === 'service-not-allowed') {
         setStatus('The browser blocked the microphone. Allow it for this site in the address bar, then tap the mic again.');
@@ -522,6 +527,7 @@
       paintSpeech();
     };
     rec.onend = function () {
+      if (speech.recognition !== rec) return;
       var wasListening = speech.listening;
       speech.listening = false;
       paintSpeech();
@@ -530,7 +536,6 @@
         else setStatus('Heard it. Fix anything the recogniser got wrong, then tap send.');
       }
     };
-    speech.recognition = rec;
     speech.listening = true;
     paintSpeech();
     setStatus('Listening in ' + (speech.lang === 'ar' ? 'Arabic' : 'English') + '. Tap the mic to stop.');

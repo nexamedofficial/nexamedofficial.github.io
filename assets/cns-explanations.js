@@ -9633,28 +9633,25 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "cns-final-exam-2-048": {
-  "answer": "c",
   "right": [
-   "Two-point discrimination is carried by the dorsal column system, not the anterolateral.",
-   "Thick myelinated fibers ascend in the fasciculus gracilis and cuneatus."
+   "الإجابة الصحيحة هي (C) Dorsal column.",
+   "تمييز نقطتين متقاربتين (two-point discrimination) وظيفة الحس الجسدي الدقيق الذي يسلك المسار العمودي الخلفي (dorsal column – medial lemniscus)، أما الإحساس بالألم فمحفوظ لأن الألم يسلك المسار الأمامي الجانبي (anterolateral) وهو سليم. فإصابة العمود الخلفي تفسر فقد تمييز النقطتين مع بقاء الألم."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The anterolateral system carries pain, temperature and crude touch."
+    "reason": "المسار الأمامي الجانبي يحمل الألم والحرارة، ولو كان مصاباً لفقد المريض الإحساس بالألم، وهو محفوظ هنا."
    },
    {
     "label": "B",
-    "reason": "The spinoreticular tract is part of the anterolateral system."
+    "reason": "المسار الشبكي الشوكي جزء من الجهاز الأمامي الجانبي ويخص الألم المنتشر، لا التمييز الدقيق."
    },
    {
     "label": "D",
-    "reason": "The spinomesencephalic tract projects to the periaqueductal grey for pain control."
+    "reason": "المسار السقيفي المتوسطي يخص الألم أيضاً، ولا علاقة له بتمييز النقطتين."
    }
   ],
-  "keyPoints": [
-   "Dorsal column: fine touch, vibration, position and two-point discrimination."
-  ]
+  "keyPoints": []
  },
  "cns-final-exam-2-049": {
   "answer": "d",
@@ -9704,28 +9701,25 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "cns-final-exam-2-053": {
-  "answer": "b",
   "right": [
-   "The lateral corticospinal tract carries the crossed fibers from the motor cortex.",
-   "It ends on motor neurons of the distal limb muscles."
+   "الإجابة الصحيحة هي (B) Fine distal limb movements.",
+   "المسار القشري النخاعي الجانبي ينزل بعد تصالب الأهرامات في الحبل الجانبي ويغذي العضلات البعيدة الدقيقة في الأطراف، خاصة عضلات اليد والأصابع، وهي الحركات الإرادية الدقيقة. أما العضلات المحورية فيغذيها المسار القشري النخاعي الأمامي."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Control of axial muscles belongs to the anterior corticospinal tract."
+    "reason": "العضلات المحورية يغذيها المسار القشري النخاعي الأمامي (anterior corticospinal tract)، لا الجانبي."
    },
    {
     "label": "C",
-    "reason": "Reflex postural adjustments are made by the reticulospinal and vestibulospinal tracts."
+    "reason": "تعديلات الوضع المنعكسة وظيفة المسارات خارج الهرمية وجذع الدماغ."
    },
    {
     "label": "D",
-    "reason": "Balance and coordination are cerebellar and vestibular functions, not corticospinal."
+    "reason": "الاتزان والتنسيق وظيفة المخيخ والجهاز الدهليزي."
    }
   ],
-  "keyPoints": [
-   "The anterior corticospinal tract stays uncrossed until the segment and serves axial muscles."
-  ]
+  "keyPoints": []
  },
  "cns-complete-bank-028": {
   "right": [
@@ -9774,27 +9768,26 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "cns-complete-bank-087": {
-  "answer": "d",
   "right": [
-   "Adduction of the eye is produced by the medial rectus muscle.",
-   "If the medial rectus is weak, the eye cannot adduct properly."
+   "الإجابة الصحيحة هي (D) Lateral rectus.",
+   "عدم القدرة على تقريب العين (adduction) تعني ضعف المستقيمة الإنسية المعصبة بالعصب الثالث، أو تغلب العضلة التي تسحب العين إلى الخارج. المستقيمة الوحشية (lateral rectus) هي المضاد المباشر للتقريب، ومعصبة بالسادس، وفرط عملها يمنع التقريب، وهي الخيار (D) على البطاقة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The superior oblique depresses and abducts; it is not the antagonist of adduction."
+    "reason": "المائلة العلوية تخفض وتدير للداخل وتشارك في التقريب، لا تعاديه."
    },
    {
     "label": "B",
-    "reason": "The inferior rectus is itself an adductor when the eye is abducted."
+    "reason": "المستقيمة السفلية تخفض وتقرّب، فليست ضد التقريب."
    },
    {
     "label": "C",
-    "reason": "The superior rectus is also an adductor in the abducted position."
+    "reason": "المستقيمة العلوية ترفع وتقرّب، فليست ضد التقريب."
    }
   ],
   "keyPoints": [
-   "Horizontal movement: medial rectus adducts, lateral rectus abducts, and they are antagonists."
+   "مضاد التقريب = المستقيمة الوحشية (lateral rectus)، معصبة بالعصب السادس."
   ]
  }
 };
