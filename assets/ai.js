@@ -267,7 +267,7 @@
     '.ai-send[disabled],.ai-plus[disabled]{opacity:.55;cursor:progress}',
     /* the four quick starts: inside the composer, above the input, so a student
        can pick one instead of typing, and the assistant answers straight away */
-    '.ai-starts{margin:0 0 10px}',
+    '.ai-starts{flex:0 0 auto;margin:0 0 10px}',
     '.ai-starts[hidden]{display:none}',
     '.ai-starts-label{margin:0 0 4px;font-size:8.4px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold,#d4af37);font-weight:700}',
     '.ai-starts-lead{margin:0 0 9px;font-size:13px;line-height:1.4;color:var(--ink,#eef3f8);font-weight:600}',
@@ -334,6 +334,28 @@
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">' +
       '<path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4h-4"/></svg></button>';
 
+    /* the quick starts sit above the conversation and stay there: a student can tap
+       one again after the answer, so they belong to the panel, not to the composer */
+    var startsEl = document.createElement('div');
+    startsEl.className = 'ai-starts';
+    startsEl.innerHTML =
+        '<p class="ai-starts-label">Start here</p>' +
+        '<p class="ai-starts-lead">What would you like help with?</p>' +
+        '<div class="ai-start-grid">' +
+          '<button type="button" class="ai-start" data-intent="Make my study schedule">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>' +
+            '<span>Study schedule</span></button>' +
+          '<button type="button" class="ai-start" data-intent="Choose my priorities">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h6"/><path d="m16 16 2 2 3.5-3.5"/></svg>' +
+            '<span>My priorities</span></button>' +
+          '<button type="button" class="ai-start" data-intent="Explain a medical concept">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 5.5v15"/><path d="M8 8h7M8 11.5h5"/></svg>' +
+            '<span>Explain a concept</span></button>' +
+          '<button type="button" class="ai-start" data-intent="Improve my recall">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4h-4"/><path d="M12 8v4l2.5 1.5"/></svg>' +
+            '<span>Improve recall</span></button>' +
+        '</div>';
+
     var threadEl = document.createElement('div');
     threadEl.className = 'ai-thread';
     threadEl.setAttribute('role', 'log');
@@ -351,24 +373,6 @@
         '<button type="button" data-kind="pdf" role="menuitem">A PDF</button>' +
       '</div>' +
       '<div class="ai-examples" hidden></div>' +
-      '<div class="ai-starts">' +
-        '<p class="ai-starts-label">Start here</p>' +
-        '<p class="ai-starts-lead">What would you like help with?</p>' +
-        '<div class="ai-start-grid">' +
-          '<button type="button" class="ai-start" data-intent="Make my study schedule">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>' +
-            '<span>Study schedule</span></button>' +
-          '<button type="button" class="ai-start" data-intent="Choose my priorities">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h6"/><path d="m16 16 2 2 3.5-3.5"/></svg>' +
-            '<span>My priorities</span></button>' +
-          '<button type="button" class="ai-start" data-intent="Explain a medical concept">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 5.5v15"/><path d="M8 8h7M8 11.5h5"/></svg>' +
-            '<span>Explain a concept</span></button>' +
-          '<button type="button" class="ai-start" data-intent="Improve my recall">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4h-4"/><path d="M12 8v4l2.5 1.5"/></svg>' +
-            '<span>Improve recall</span></button>' +
-        '</div>' +
-      '</div>' +
       '<div class="ai-box">' +
         '<button type="button" class="ai-plus" aria-label="Attach a photo or a PDF" aria-haspopup="menu">+</button>' +
         '<textarea class="ai-input" rows="1" dir="auto" enterkeyhint="send" aria-label="Your message"></textarea>' +
@@ -389,6 +393,7 @@
     status.setAttribute('aria-live', 'polite');
 
     host.appendChild(head);
+    host.appendChild(startsEl);
     host.appendChild(threadEl);
     host.appendChild(form);
     host.appendChild(status);
@@ -420,7 +425,7 @@
       menu: form.querySelector('.ai-menu'),
       plus: form.querySelector('.ai-plus'),
       examples: form.querySelector('.ai-examples'),
-      starts: form.querySelector('.ai-starts'),
+      starts: startsEl,
       input: form.querySelector('.ai-input'),
       /* a phone composer has no room for both languages: one short line, never clipped */
       _ph: (function (el) {
@@ -454,7 +459,6 @@
       if (m.role === 'user') addMine(m.content, null, false);
       else addTheirs(m.content);
     });
-    if (ui.starts) ui.starts.hidden = thread.length > 0;
     var panelEl = ui.host && ui.host.closest ? ui.host.closest('.nx-ai-panel') : null;
     if (panelEl) panelEl.classList.toggle('nx-ai-panel--compact', thread.length === 0);
     if (!thread.length) {
@@ -1145,7 +1149,6 @@
         ui.input.value = String(b.getAttribute('data-intent') || b.textContent || '').trim();
         ui.input.dispatchEvent(new Event('input', { bubbles: true }));
         send();
-        ui.starts.hidden = true;
       });
     }
     wireSpeech();
