@@ -9751,27 +9751,26 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "cns-complete-bank-076": {
-  "answer": "c",
   "right": [
-   "TENS relieves pain by stimulating the thick A-beta fibers of the skin.",
-   "They close the gate in the dorsal horn and reduce nociceptive transmission."
+   "الإجابة الصحيحة هي (C) Stimulation of A-beta without A-delta.",
+   "التحفيز الكهربائي للأعصاب عبر الجلد (TENS) ينبه الألياف الكبيرة A-beta، وهذه الألياف تغلق «البوابة» في القرن الخلفي للنخاع فتقل انتقال إشارات الألم القادمة بالألياف الصغيرة A-delta وC، وهذا هو جوهر نظرية بوابة التحكم."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Stimulating A-delta fibers carries pain rather than relieving it."
+    "reason": "تنبيه A-delta وحدها ينقل الألم الحاد ولا يغلقه؛ البوابة تُغلق بالألياف الكبيرة."
    },
    {
     "label": "B",
-    "reason": "Recruiting A-delta as well would add nociceptive input and work against the effect."
+    "reason": "إذا نُبهت A-delta مع A-beta بقيت إشارة الألم حاضرة، والمطلوب تنبيه الألياف الكبيرة دون الصغيرة."
    },
    {
     "label": "D",
-    "reason": "TENS acts locally through the dorsal horn gate; it does not block serotonin."
+    "reason": "TENS لا يحجب السيروتونين؛ آليته نخاعية عبر بوابة التحكم لا دوائية على ناقل مركزي."
    }
   ],
   "keyPoints": [
-   "TENS works by gate control, stimulating A-beta touch fibers without the pain fibers."
+   "TENS = تنبيه A-beta → إغلاق بوابة القرن الخلفي (gate control)."
   ]
  },
  "cns-complete-bank-087": {
