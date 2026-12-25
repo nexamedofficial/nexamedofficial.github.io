@@ -9729,27 +9729,26 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "cns-complete-bank-028": {
-  "answer": "b",
   "right": [
-   "A congenital lumbar protrusion with meninges, CSF and cord tissue is a meningomyelocele.",
-   "Neural tissue in the sac separates it from a meningocele."
+   "الإجابة الصحيحة هي (B) Meningomyelocele.",
+   "كيس الفتق القطني في الوليد هنا يحتوي على السحايا والسائل المخي الشوكي ونسيج الحبل الشوكي، ووجود النسيج العصبي داخل الكيس هو الذي يجعله قيلة سحائية شوكية (meningomyelocele)؛ وهي أشهر أنواع القيلة النخاعية وأشدها لأن الحبل الشوكي نفسه يشارك في الكيس ويتعرض للتمزق والعدوى."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "A syringomyelocele is a meningomyelocele with the cord hollowed out."
+    "reason": "القيلة النخاعية الجوفية (syringomyelocele) تكون السحايا والحبل مع تجويف مركزي متمدد داخل الحبل، وليست مجرد نسيج حبل شوكي داخل الكيس."
    },
    {
     "label": "C",
-    "reason": "A meningocele contains only meninges and fluid."
+    "reason": "القيلة السحائية (meningocele) تكون هي الصحيحة فقط لو كان الكيس يحتوي على السحايا والسائل المخي الشوكي وحدهما دون أي نسيج عصبي، وهذا ليس ما يقوله هذا السؤال."
    },
    {
     "label": "D",
-    "reason": "A hydrocele is fluid around the testis."
+    "reason": "القيلة المائية (hydrocele) تجمع سائل مصلي حول الخصية، ولا علاقة لها بعيوب الأنبوب العصبي في أسفل الظهر."
    }
   ],
   "keyPoints": [
-   "Meningocele: meninges and fluid only. Meningomyelocele: neural tissue in the sac as well."
+   "نسيج عصبي داخل كيس الفتق القطني = meningomyelocele؛ سحايا وسائل مخي شوكي فقط = meningocele."
   ]
  },
  "cns-complete-bank-076": {
