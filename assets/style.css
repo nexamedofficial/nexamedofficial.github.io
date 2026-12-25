@@ -3377,6 +3377,9 @@ body.exam-focus #questionView { display: block !important; margin: 0 !important;
 .q-diff--hard { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 42%, transparent); background: color-mix(in srgb, var(--gold) 10%, transparent); }
 .q-diff--easy { color: #7fd6b6; border-color: rgb(127 214 182 / .35); background: rgb(127 214 182 / .08); }
 .q-diff--medium { color: #e2c48a; border-color: rgb(226 196 138 / .38); background: rgb(226 196 138 / .10); }
+.q-diff--tap { font-family: inherit; appearance: none; cursor: pointer; }
+.q-diff--tap:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.q-why { margin: 7px 0 0; color: var(--muted); font-size: .74rem; line-height: 1.5; }
 
 /* tap a figure to see it at the size it was cropped; nothing is upscaled */
 .question-figure img { cursor: zoom-in; }

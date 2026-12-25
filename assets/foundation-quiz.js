@@ -782,6 +782,9 @@
       const title = byId('questionText');
       if (title && title.parentNode) title.parentNode.insertBefore(sourceEl, title);
     }
+    /* a reason opened on the previous question must not follow the student here */
+    const staleWhy = sourceEl.parentNode && sourceEl.parentNode.querySelector('.q-why');
+    if (staleWhy) staleWhy.remove();
     if (sourceLine) {
       sourceEl.textContent = 'Source: ' + sourceLine;
       /* a question that also sits in a past paper carries one small mark, not a filter */
@@ -807,15 +810,28 @@
       if (q.difficultyLabel) {
         const label = String(q.difficultyLabel);
         const why = String(q.difficultyWhy || '');
-        const chip = document.createElement('span');
-        chip.className = 'q-diff q-diff--' + label;
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'q-diff q-diff--' + label + ' q-diff--tap';
         chip.textContent = label.charAt(0).toUpperCase() + label.slice(1);
-        chip.title = 'Difficulty: ' + label + (why ? ' \u2014 ' + why : '') +
-          '. The rule: easy is straight recall of one fact the notes state plainly; ' +
+        const reason = 'Difficulty: ' + label + (why ? ' \u2014 ' + why : '') + '.';
+        chip.title = reason + ' The rule: easy is straight recall of one fact the notes state plainly; ' +
           'medium is separating two close options, or applying one fact to a short scenario; ' +
           'hard is a figure, two steps, or a clinical vignette where the finding is not named.';
+        chip.setAttribute('aria-expanded', 'false');
+        /* the reason sits under the card header and opens on a tap, because a phone cannot hover */
+        const whyBox = document.createElement('p');
+        whyBox.className = 'q-why';
+        whyBox.hidden = true;
+        whyBox.textContent = reason;
+        chip.addEventListener('click', () => {
+          const open = whyBox.hidden;
+          whyBox.hidden = !open;
+          chip.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
         sourceEl.appendChild(document.createTextNode(' '));
         sourceEl.appendChild(chip);
+        if (sourceEl.parentNode) sourceEl.parentNode.insertBefore(whyBox, sourceEl.nextSibling);
       }
       sourceEl.hidden = false;
     } else {
