@@ -272,7 +272,7 @@
     '.ai-starts-label{margin:0 0 4px;font-size:8.4px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold,#d4af37);font-weight:700}',
     '.ai-starts-lead{margin:0 0 9px;font-size:13px;line-height:1.4;color:var(--ink,#eef3f8);font-weight:600}',
     '.ai-start-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}',
-    '.ai-start{display:grid;grid-template-columns:16px 1fr;align-items:center;gap:8px;text-align:left;height:50px;padding:8px 10px;font:inherit;font-size:10.6px;line-height:1.35;font-weight:600;color:var(--ink,#eef3f8);background:linear-gradient(160deg,rgba(239,182,74,.09),rgba(6,34,44,.5));border:1px solid var(--gold-line-soft,rgba(229,188,94,.22));border-radius:12px;cursor:pointer}',
+    '.ai-start{display:grid;grid-template-columns:16px 1fr;align-items:center;gap:8px;text-align:left;height:50px;padding:8px 10px;font:inherit;font-size:10.6px;line-height:1.35;font-weight:600;white-space:nowrap;color:var(--ink,#eef3f8);background:linear-gradient(160deg,rgba(239,182,74,.09),rgba(6,34,44,.5));border:1px solid var(--gold-line-soft,rgba(229,188,94,.22));border-radius:12px;cursor:pointer}',
     '.ai-start:hover{border-color:var(--gold-line,rgba(229,188,94,.42))}',
     '.ai-start svg{width:16px;height:16px;color:var(--gold,#d4af37)}',
     '.ai-start span{display:block;min-width:0}',
@@ -291,6 +291,11 @@
     /* the panel */
     '.nx-ai-panel{position:fixed;z-index:2147483000;right:22px;bottom:96px;width:380px;height:min(560px,72vh);display:flex;flex-direction:column;padding:12px 14px 10px;border:1px solid var(--gold-line,rgba(212,175,55,.45));border-radius:18px;background:var(--surface-menu,var(--bg,#0b1a26));box-shadow:0 24px 60px rgba(0,0,0,.45)}',
     '.nx-ai-panel[hidden]{display:none}',
+    /* a fresh panel has nothing to show in the thread yet: it opens the height of its
+       own content instead of leaving a tall empty box above the quick starts */
+    '.nx-ai-panel.nx-ai-panel--compact{height:auto;max-height:min(560px,72vh)}',
+    '.nx-ai-panel.nx-ai-panel--compact .ai-thread{display:none}',
+    '@media (max-width:760px){.nx-ai-panel.nx-ai-panel--compact{height:auto;max-height:86vh}}',
     '.nx-ai-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 2px 8px}',
     '.nx-ai-title{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#d4af37);font-weight:700}',
     '.nx-ai-actions{display:inline-flex;align-items:center;gap:6px}',
@@ -352,16 +357,16 @@
         '<div class="ai-start-grid">' +
           '<button type="button" class="ai-start" data-intent="Make my study schedule">' +
             '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>' +
-            '<span>Make my study schedule</span></button>' +
+            '<span>Study schedule</span></button>' +
           '<button type="button" class="ai-start" data-intent="Choose my priorities">' +
             '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h6"/><path d="m16 16 2 2 3.5-3.5"/></svg>' +
-            '<span>Choose my priorities</span></button>' +
+            '<span>My priorities</span></button>' +
           '<button type="button" class="ai-start" data-intent="Explain a medical concept">' +
             '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 5.5v15"/><path d="M8 8h7M8 11.5h5"/></svg>' +
-            '<span>Explain a medical concept</span></button>' +
+            '<span>Explain a concept</span></button>' +
           '<button type="button" class="ai-start" data-intent="Improve my recall">' +
             '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4h-4"/><path d="M12 8v4l2.5 1.5"/></svg>' +
-            '<span>Improve my recall</span></button>' +
+            '<span>Improve recall</span></button>' +
         '</div>' +
       '</div>' +
       '<div class="ai-box">' +
@@ -450,6 +455,8 @@
       else addTheirs(m.content);
     });
     if (ui.starts) ui.starts.hidden = thread.length > 0;
+    var panelEl = ui.host && ui.host.closest ? ui.host.closest('.nx-ai-panel') : null;
+    if (panelEl) panelEl.classList.toggle('nx-ai-panel--compact', thread.length === 0);
     if (!thread.length) {
       setStatus('اسأل أي حاجة عن المادة… / Ask anything from the material.');
     } else {
