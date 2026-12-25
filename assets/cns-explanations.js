@@ -5268,186 +5268,186 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-wafedeen-033": {
   "right": [
-   "A receptor potential is a local graded depolarization whose amplitude follows the stimulus.",
-   "It dies out over a short distance instead of propagating."
+   "الإجابة الصحيحة هي (A) Receptor potentials are graded non-propagated responses, whereas action potentials are all-or-none propagated responses.",
+   "جهد المستقبل (receptor potential) استجابة متدرجة تزيد سعتها بشدة المنبه وتنتقل بضعف مع المسافة، أما جهد الفعل فاستجابة كل أو لا شيء تنتقل دون نقصان على طول الليف."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The all or none property belongs to the action potential."
+    "reason": "الكل أو لا شيء صفة جهد الفعل، لا جهد المستقبل."
    },
    {
     "label": "C",
-    "reason": "Receptor potentials spread electronically and decrement; they do not propagate without loss."
+    "reason": "الانتقال دون نقصان صفة جهد الفعل، وجهد المستقبل يضعف مع المسافة."
    },
    {
     "label": "D",
-    "reason": "Receptor potentials are generated in sensory receptors, not in motor neurons."
+    "reason": "جهود المستقبل تنشأ في النهايات الحسية، لا في العصبونات الحركية."
    }
   ],
   "keyPoints": [
-   "Receptor potential: graded and local. Action potential: all or none and propagated."
+   "receptor potential = graded + decremental. action potential = all-or-none + propagated."
   ]
  },
  "cns-wafedeen-034": {
   "right": [
-   "Slow, burning, dull-aching pain is carried by unmyelinated C fibers.",
-   "They conduct at about 1 m/s and end in the superficial dorsal horn."
+   "الإجابة الصحيحة هي (D) Unmyelinated C fibers.",
+   "الألم البطيء الحارق الموجع تنقله ألياف C غير المغمدة بالمايلين، وقطرها صغير وسرعتها بطيئة، ويصل الإحساس متأخراً وغير محدد الموضع."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "A-alpha fibers are the thickest, carrying motor commands and proprioception."
+    "reason": "ألياف A-alpha كبيرة ممغدة تنقل الحس العميق والوضع، لا الألم."
    },
    {
     "label": "B",
-    "reason": "A-beta fibers carry touch and pressure, not slow burning pain."
+    "reason": "ألياف A-beta تنقل اللمس والضغط الخفيف."
    },
    {
     "label": "C",
-    "reason": "A-delta fibers carry fast, sharp, pricking pain, not the slow ache."
+    "reason": "ألياف A-delta تنقل الألم السريع الحاد الوخزي."
    }
   ],
   "keyPoints": [
-   "C fibers carry slow burning pain, A-delta fibers fast sharp pain, A-beta fibers touch."
+   "C fibers = slow burning pain. A-delta = fast sharp pain."
   ]
  },
  "cns-wafedeen-035": {
   "right": [
-   "Sound localization compares arrival time and intensity at the two ears.",
-   "The first place where the two sides meet is the superior olivary complex."
+   "الإجابة الصحيحة هي (C) Superior olivary nucleus.",
+   "النواة الزيتونية العلوية (superior olivary nucleus) أول محطة تستقبل إشارات من القوقعتين، وهي التي تحسب فرق الزمن وفرق الشدة بين الأذنين، وهذا أساس تحديد موقع الصوت في الفراغ."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The cochlear nucleus receives input from one ear only."
+    "reason": "النواة القوقعية تستقبل من الأذن نفسها فقط، ولا تقارن بين الأذنين."
    },
    {
     "label": "B",
-    "reason": "The inferior colliculus integrates auditory information above the binaural comparison."
+    "reason": "الأكيمة السفلية محطة سمعية علوية تشارك في المنعكسات السمعية، لا في تحديد الموقع بدقة أولية."
    },
    {
     "label": "D",
-    "reason": "The medial geniculate body is the thalamic relay to the auditory cortex."
+    "reason": "الجسم الركبي الإنسي محطة مهادية نهائية قبل القشرة، لا يحسب فروق التوقيت."
    }
   ],
   "keyPoints": [
-   "Sound localization begins in the superior olivary complex, the first binaural comparison."
+   "sound localization = superior olivary nucleus (أول مقارنة بين الأذنين)."
   ]
  },
  "cns-wafedeen-036": {
   "right": [
-   "The premotor area lies in front of the primary motor cortex.",
-   "It prepares the movement, assembling the program and adjusting posture in anticipation."
+   "الإجابة الصحيحة هي (A) Planning of voluntary movement and postural adjustments.",
+   "المنطقة أمام الحركية (premotor area, area 6) تخطط للحركة الإرادية وتنسقها مع تعديلات الوضع، وتستقبل مدخلات من القشرة الجدارية والمخيخ قبل تنفيذ الحركة في المنطقة الحركية الأولية."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "Execution of isolated movements is the work of the primary motor cortex."
+    "reason": "تنفيذ الحركة المعزولة وظيفة المنطقة الحركية الأولية (area 4)."
    },
    {
     "label": "C",
-    "reason": "Balance is regulated by the cerebellum and the vestibular system."
+    "reason": "تنظيم الاتزان وظيفة المخيخ والجهاز الدهليزي."
    },
    {
     "label": "D",
-    "reason": "Visual processing belongs to the occipital cortex, not the premotor area."
+    "reason": "المعالجة البصرية في الفص القذالي، لا في القشرة أمام الحركية."
    }
   ],
   "keyPoints": [
-   "It then hands the command to area 4 for execution."
+   "premotor = التخطيط. primary motor = التنفيذ."
   ]
  },
  "cns-wafedeen-037": {
   "right": [
-   "The frontal eye field lies in the middle frontal gyrus.",
-   "It corresponds to area 8 of the frontal lobe."
+   "الإجابة الصحيحة هي (D) Middle frontal gyrus.",
+   "منطقة المجال البصري الجبهي (frontal eye field, area 8) تقع في التلفيف الجبهي الأوسط، وتتحكم في حركات العين الإرادية المقترنة نحو الجانب المقابل."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The precentral gyrus is the primary motor cortex for the body."
+    "reason": "التلفيف قبل المركزي يحوي المنطقة الحركية الأولية لا مجال العين."
    },
    {
     "label": "B",
-    "reason": "The paracentral gyrus is on the medial surface and carries the leg area."
+    "reason": "التلفيف المجاور المركزي على السطح الإنسي ويخص الطرف السفلي."
    },
    {
     "label": "C",
-    "reason": "The superior frontal gyrus carries the supplementary motor area on its medial part."
+    "reason": "التلفيف الجبهي العلوي يخص وظائف تنفيذية عليا، لا حركات العين الإرادية."
    }
   ],
   "keyPoints": [
-   "Frontal eye field: middle frontal gyrus, area 8, conjugate gaze to the opposite side."
+   "frontal eye field = middle frontal gyrus (area 8)."
   ]
  },
  "cns-wafedeen-038": {
   "right": [
-   "The tunnel of Corti is the space between the inner and outer hair cells.",
-   "Its walls are the pillar cells standing on the basilar membrane."
+   "الإجابة الصحيحة هي (B) Pillar cells.",
+   "الخلايا العمودية (pillar cells) في عضو كورتي تشكل الجدران المثلثة لنفق كورتي (tunnel of Corti)، وتتصل قممها لتكوين النفق الذي تمر فيه الألياف العصبية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Pharyngeal cells are not part of the organ of Corti."
+    "reason": "لا توجد خلايا بهذا الاسم في عضو كورتي."
    },
    {
     "label": "C",
-    "reason": "Outer hair cells sit lateral to the tunnel, not in its walls."
+    "reason": "الخلايا الشعرية الخارجية تقع على الجانب الوحشي من نفق كورتي، لا تشكل جدرانه."
    },
    {
     "label": "D",
-    "reason": "Inner hair cells sit medial to the tunnel, not in its walls."
+    "reason": "الخلايا الشعرية الداخلية تقع على الجانب الإنسي، ولا تشكل النفق."
    }
   ],
   "keyPoints": [
-   "Tunnel of Corti is bounded by the inner and outer pillar cells."
+   "tunnel of Corti = pillar cells."
   ]
  },
  "cns-wafedeen-039": {
   "right": [
-   "Each lateral ventricle drains through its interventricular foramen, the foramen of Monro.",
-   "That opening leads into the third ventricle at the midline."
+   "الإجابة الصحيحة هي (B) Interventricular foramen.",
+   "الثقبة بين البطينين (interventricular foramen of Monro) تصل البطين الجانبي بالبطين الثالث، ويمر فيها السائل المخي الشوكي والضفيرة المشيمية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The cerebral aqueduct connects the third ventricle to the fourth."
+    "reason": "القناة المخية (cerebral aqueduct) تصل البطين الثالث بالرابع، لا بالجانبي."
    },
    {
     "label": "C",
-    "reason": "The central canal runs from the fourth ventricle down into the spinal cord."
+    "reason": "القناة المركزية داخل النخاع المستطيل والنخاع الشوكي، ولا تصل البطينين."
    },
    {
     "label": "D",
-    "reason": "The foramen of Luschka is a lateral aperture of the fourth ventricle."
+    "reason": "ثقبة لوشكا (foramen of Luschka) مخرج من البطين الرابع إلى الحيز تحت العنكبوتي."
    }
   ],
   "keyPoints": [
-   "CSF path: lateral ventricles, foramen of Monro, third ventricle, aqueduct, fourth ventricle."
+   "lateral → third = interventricular foramen. third → fourth = aqueduct."
   ]
  },
  "cns-wafedeen-040": {
   "right": [
-   "The apical processes of the pigment cells wrap the photoreceptor outer segments.",
-   "They phagocytose the discs shed each day, and that renewal keeps the photoreceptors working."
+   "الإجابة الصحيحة هي (B) Phagocytosis of shed outer segment membranous discs of rods and cones.",
+   "النتوءات القمية لخلايا ظهارة الشبكية المصبوغة (RPE) تحيط بالأجزاء الخارجية للعصي والمخاريط وتبتلع الأقراص الغشائية المتقشرة يومياً، وهي خطوة ضرورية لتجديد المستقبلات الضوئية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Basal infoldings are on the choroidal side of the cell and serve transport."
+    "reason": "الطيات القاعدية (basal infoldings) في القاعدة وتخص نقل السوائل، لا النتوءات القمية."
    },
    {
     "label": "C",
-    "reason": "Tight junctions between adjacent cells form the outer blood-retinal barrier."
+    "reason": "الارتباطات المحكمة بين الخلايا تشكل الحاجز الدموي الشبكي، ولا تخص النتوءات القمية."
    },
    {
     "label": "D",
-    "reason": "Melanin synthesis happens in the cytoplasm and serves light absorption."
+    "reason": "تصنيع الميلانين وظيفة الخلايا نفسها لكنه ليس وظيفة النتوءات القمية المحيطة بالمستقبلات."
    }
   ],
   "keyPoints": [
-   "RPE apical processes phagocytose shed photoreceptor discs; tight junctions form the outer blood-retinal barrier."
+   "RPE apical processes = phagocytosis of shed photoreceptor discs."
   ]
  },
  "cns-wafedeen-041": {
@@ -5498,278 +5498,274 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-wafedeen-043": {
   "right": [
-   "Cones carry photopic vision, the bright-light, colour-sensitive system.",
-   "They come in three types, each with a different photopigment."
+   "الإجابة الصحيحة هي (B) Cones mediate photopic high-acuity color vision.",
+   "المخاريط تعمل في الإضاءة الجيدة، وتمنح حدة بصرية عالية ورؤية ملونة، وتتركز في النقرة المركزية، بينما العصي للرؤية الليلية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Muller's law is a general principle of sensory coding."
+    "reason": "قانون مولر يخص نوع الطاقة العصبية لا الفرق بين المخاريط والعصي."
    },
    {
     "label": "C",
-    "reason": "Chemical decomposition of the photopigment is how every photoreceptor responds to light."
+    "reason": "تحلل الصبغة بالضوء صفة مشتركة بين النوعين، ولا تميز أحدهما."
    },
    {
     "label": "D",
-    "reason": "The fovea contains cones only; rods are absent there."
+    "reason": "النقرة المركزية تخلو من العصي وتحتوي المخاريط فقط."
    }
   ],
   "keyPoints": [
-   "Cones: colour and acuity in bright light, concentrated in the fovea. Rods: dim light."
+   "cones = photopic + color + acuity. rods = scotopic."
   ]
  },
  "cns-wafedeen-044": {
   "right": [
-   "A blow to the eye mechanically stimulates the photoreceptors and optic fibers.",
-   "The brain reports light because the optic pathway can produce only that sensation."
+   "الإجابة الصحيحة هي (A) Müller's law of specific nerve energies.",
+   "قانون مولر للطاقات النوعية: الإحساس يعتمد على العضو الحسي المنبه لا على نوع المنبه؛ فضربة على العين تنبه شبكية العين فيُدرك المريض وميضاً من الضوء."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "That names the stimulus but does not explain why the sensation is light."
+    "reason": "الضغط ينبه الشبكية نفسها، وليس العصب البصري وحده هو مصدر الإحساس بالضوء."
    },
    {
     "label": "C",
-    "reason": "The consensual light reflex is a pupillary response, not the flashes."
+    "reason": "منعكس الضوء المتعاطف يخص تضيق الحدقة، لا إدراك الوميض."
    },
    {
     "label": "D",
-    "reason": "Photoreceptors do not fire action potentials, so that does not explain it."
+    "reason": "المستقبلات الضوئية تولد جهداً متدرجاً لا جهد فعل، والوميض نتيجة تنبيه الشبكية ككل."
    }
   ],
   "keyPoints": [
-   "Any stimulus to the optic pathway reads as light: Muller's law of specific energies."
+   "المنبه الميكانيكي على العين = إحساس ضوئي = law of specific nerve energies."
   ]
  },
  "cns-wafedeen-045": {
   "right": [
-   "The round window is the pressure release for the cochlea.",
-   "When the stapes pushes the oval window inward, the round window bulges outward."
+   "الإجابة الصحيحة هي (B) Prevention of fluid displacement and sound wave transmission.",
+   "الغشاء الطبلي الثانوي (secondary tympanic membrane) يغطي النافذة المستديرة ويسمح بإزاحة السائل داخل القوقعة عند اهتزاز النافذة البيضية؛ فإن لم يتحرك انحبس السائل وتعطل انتقال الموجة الصوتية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Overlap of sound waves is not a physiological event in the cochlea."
+    "reason": "تداخل الموجات الصوتية لا ينتج عن ثبات الغشاء، بل عن انعكاسات مختلفة."
    },
    {
     "label": "C",
-    "reason": "Transmission fails when the fluids cannot move, so it is not normal."
+    "reason": "الانتقال الطبيعي يحتاج حركة الغشاء، فثباته يمنعه لا يحققه."
    },
    {
     "label": "D",
-    "reason": "The tympanic membrane is not the limiting structure in this situation."
+    "reason": "اهتزاز الطبلة يقل لا يزيد، لكن الأثر الأساسي هو تعطل إزاحة السائل."
    }
   ],
   "keyPoints": [
-   "Without that, the incompressible fluid cannot move and the sound is not transmitted."
+   "round window (secondary tympanic membrane) = يسمح بإزاحة السائل القوقعي."
   ]
  },
  "cns-wafedeen-046": {
   "right": [
-   "The hair cells of the maculae have their stereocilia in the otolithic membrane.",
-   "That is a gelatinous layer carrying crystals of calcium carbonate."
+   "الإجابة الصحيحة هي (B) Embedded in the gelatinous otolithic membrane containing calcium carbonate crystals.",
+   "في بقعة الكييس والركاب (macula of utricle and saccule) تغرس الأهداب الساكنة والهدب الواحد في غشاء جيلاتيني يحوي بلورات كربونات الكالسيوم (otoconia)، فيزيد وزنه فيستجيب لتسارع الجاذبية والحركة الخطية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The hairs are not free; they are covered by the otolithic membrane."
+    "reason": "الأهداب ليست حرة؛ هي مغروسة في الغشاء الحصوي."
    },
    {
     "label": "C",
-    "reason": "The membrane sits above the epithelium rather than the hairs being bathed in endolymph."
+    "reason": "اللمف الداخلي يحيط بالتركيب لكنه لا يغمر الأهداب دون غشاء حصوي."
    },
    {
     "label": "D",
-    "reason": "Both type I and type II hair cells are present in the maculae."
+    "reason": "البقعة تحوي النوعين الأول والثاني من الخلايا الشعرية، لا النوع الثاني وحده."
    }
   ],
   "keyPoints": [
-   "Maculae: hair cells in the otolithic membrane with calcium carbonate crystals, sensing linear acceleration."
+   "macula = stereocilia في otolithic membrane مع otoconia."
   ]
  },
  "cns-wafedeen-047": {
   "right": [
-   "A tonic or slowly adapting receptor keeps firing while the stimulus lasts.",
-   "That suits it to signalling a steady state rather than a change."
+   "الإجابة الصحيحة هي (C) Tonic receptor.",
+   "المستقبلات المستمرة (tonic receptors) تظل تفرغ جهود فعل طوال مدة استمرار المنبه، فتعطي معلومات عن مدة استمراره، بخلاف المستقبلات المتكيفة سريعاً."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "A phasic receptor fires at the onset and offset of a stimulus."
+    "reason": "المستقبلات الطورية (phasic) تستجيب للتغير فقط وتتوقف مع استمرار المنبه."
    },
    {
     "label": "B",
-    "reason": "A rapidly adapting receptor fires briefly and then stops, like the Pacinian corpuscle."
+    "reason": "المتكيفة سريعاً تتوقف عن التفريغ بسرعة، فلا تناسب وصف الاستمرار."
    },
    {
     "label": "D",
-    "reason": "Mechanoreceptor is a broad class including both adapting types."
+    "reason": "المستقبل الميكانيكي تصنيف بحسب نوع المنبه، وليس كلها مستمراً."
    }
   ],
   "keyPoints": [
-   "Tonic receptors signal a sustained stimulus; phasic receptors signal change."
+   "tonic = تفريغ مستمر طوال المنبه. phasic = تفريغ عند التغير فقط."
   ]
  },
  "cns-wafedeen-048": {
   "right": [
-   "REM sleep is marked by complete atonia of the skeletal muscles.",
-   "That atonia comes from inhibition of the alpha motor neurons from the brainstem."
+   "الإجابة الصحيحة هي (B) Complete skeletal muscle atonia.",
+   "في نوم حركة العين السريعة (REM) يحدث ارتخاء عضلي كامل بسبب تثبيط العصبونات الحركية في النخاع، مع حركات عين سريعة وموجات مخ منخفضة الجهد سريعة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The growth hormone peak occurs in slow wave sleep, not REM."
+    "reason": "قمة هرمون النمو تحدث في النوم العميق (slow wave)، لا في REM."
    },
    {
     "label": "C",
-    "reason": "High voltage delta waves belong to slow wave sleep, not REM."
+    "reason": "موجات دلتا عالية الجهد صفة النوم البطيء."
    },
    {
     "label": "D",
-    "reason": "Heart rate and breathing are irregular in REM, not regular."
+    "reason": "معدل النبض والتنفس في REM غير منتظم، لا منتظم."
    }
   ],
   "keyPoints": [
-   "The eyes move rapidly and the EEG is desynchronized."
+   "REM = atonia + rapid eye movements + low voltage fast EEG."
   ]
  },
  "cns-wafedeen-049": {
   "right": [
-   "For near vision the ciliary muscle contracts, which slackens the zonule.",
-   "The lens becomes more convex, increasing its refractive power."
+   "الإجابة الصحيحة هي (A) Contraction of the ciliary muscle.",
+   "في منعكس التكيّف للرؤية القريبة تنقبض العضلة الهدبية (ciliary muscle) فتسترخي ألياف المنطقة وتزيد تحدب العدسة، مع تضيق الحدقة وتقارب العينين."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "Relaxation of the ciliary muscle is what happens for distant vision."
+    "reason": "استرخاء العضلة الهدبية يحدث للرؤية البعيدة، فيقل تحدب العدسة."
    },
    {
     "label": "C",
-    "reason": "The curvature of the lens increases for near vision, it does not decrease."
+    "reason": "نقص التحدب يقلل قوة الانكسار ويحدث في الرؤية البعيدة، لا القريبة."
    },
    {
     "label": "D",
-    "reason": "The pupil constricts during accommodation, it does not dilate."
+    "reason": "توسع الحدقة يحدث في الإضاءة الخافتة، أما التكيّف فيصاحبه تضيق."
    }
   ],
   "keyPoints": [
-   "Near vision: ciliary muscle contracts, zonule slackens, lens convex, pupil constricts, eyes converge."
+   "accommodation: انقباض العضلة الهدبية + تضيق الحدقة + تقارب."
   ]
  },
  "cns-complete-bank-001": {
   "right": [
-   "The supplementary motor area lies on the medial surface of the superior frontal gyrus.",
-   "It programs complex sequences of movement, especially bilateral ones."
+   "الإجابة الصحيحة هي (D) Supplementary motor area.",
+   "المنطقة الحركية الإضافية (supplementary motor area) على السطح الإنسي للفص الجبهي تنسق الحركات الثنائية المعقدة وتخطط تسلسلها، كما تشارك في بدء الحركة الإرادية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Area 4 executes the movement rather than coordinating the sequence."
+    "reason": "المنطقة الحركية الأولية (4) تنفذ الحركات المعزولة لكل طرف على حدة."
    },
    {
     "label": "B",
-    "reason": "The premotor area prepares movement and posture; sequencing belongs to the supplementary area."
+    "reason": "المنطقة أمام الحركية (6) تخطط للحركة وتضبط الوضع، لكن تنسيق الحركات الثنائية المعقدة وظيفة المنطقة الإضافية."
    },
    {
     "label": "C",
-    "reason": "The prefrontal cortex works at planning and judgement, not the motor sequence itself."
+    "reason": "القشرة الجبهية قبل الجبهية تخص السلوك والتخطيط المعرفي، لا تنسيق الحركات الثنائية."
    }
   ],
   "keyPoints": [
-   "Supplementary motor area: complex bilateral sequences. Premotor area: preparation. Area 4: execution."
+   "SMA = تنسيق الحركات الثنائية المعقدة."
   ]
  },
  "cns-complete-bank-002": {
   "right": [
-   "Two-point discrimination is sharpest where receptor density is highest.",
-   "That means the fingertips and the lips above all."
+   "الإجابة الصحيحة هي (C) Lip / Fingertip.",
+   "أصغر عتبة مكانية للّمس (two-point discrimination) في الشفة وأطراف الأصابع، لأن كثافة المستقبلات ومساحة التمثيل القشري فيها أكبر ما يمكن."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The back has large receptive fields and is one of the poorest sites."
+    "reason": "الظهر أكبر عتبة مكانية بسبب قلة كثافة المستقبلات فيه."
    },
    {
     "label": "B",
-    "reason": "The leg also has large receptive fields and poor discrimination."
+    "reason": "الساق عتبتها أكبر بكثير من الشفة والأصابع."
    },
    {
     "label": "D",
-    "reason": "The arm is better than the back but far behind the fingertip."
+    "reason": "الذراع عتبتها متوسطة وأكبر من الأصابع."
    }
   ],
   "keyPoints": [
-   "Two-point discrimination is best at the fingertips and lips, worst on the back."
+   "أصغر two-point threshold = الشفة وأطراف الأصابع."
   ]
  },
  "cns-complete-bank-003": {
   "right": [
-   "The philtrum develops from the intermaxillary segment of the frontonasal process.",
-   "The intermaxillary segment is itself a derivative of the frontonasal process."
+   "الإجابة الصحيحة هي (A) Intermaxillary segment.",
+   "النثرة (philtrum) في الشفة العليا تنتج من الجزء بين الفكين (intermaxillary segment) للناتئ الجبهي الأنفي، وهو نفسه الذي يعطي الحنك الأولي والقواطع المركزية."
   ],
   "optionRationales": [
    {
-    "label": "A",
-    "reason": "The intermaxillary segment forms the philtrum, and belongs to the frontonasal process."
-   },
-   {
     "label": "B",
-    "reason": "The lateral nasal process forms the ala of the nose."
+    "reason": "الناتئ الأنفي الوحشي يعطي جناح الأنف، لا النثرة."
    },
    {
     "label": "C",
-    "reason": "The maxillary process forms the lateral parts of the upper lip."
+    "reason": "الناتئ الفكي العلوي يعطي بقية الشفة العليا والحنك الثانوي، لا النثرة."
    }
   ],
   "keyPoints": [
-   "Frontonasal process gives the intermaxillary segment, which gives the philtrum and premaxilla."
+   "philtrum = intermaxillary segment."
   ]
  },
  "cns-complete-bank-004": {
   "right": [
-   "The facial artery is an anterior branch of the external carotid.",
-   "It arises just above the lingual artery and runs over the mandible to the face."
+   "الإجابة الصحيحة هي (A) External carotid artery.",
+   "الشريان الوجهي (facial artery) فرع أمامي رئيسي من الشريان السباتي الظاهر في الرقبة، يخرج فوق الشريان اللساني ويلتف على حافة الفك السفلي."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The internal carotid supplies the brain and the orbit, not the face."
+    "reason": "الشريان السباتي الباطن لا يعطي فروعاً في الرقبة."
    },
    {
     "label": "C",
-    "reason": "The subclavian supplies the upper limb and part of the neck."
+    "reason": "الشريان تحت الترقوة يغذي الطرف العلوي والدماغ الخلفي، لا الوجه."
    },
    {
     "label": "D",
-    "reason": "The common carotid is the trunk that divides into the internal and external carotid."
+    "reason": "الشريان السباتي المشترك ينقسم إلى ظاهر وباطن، والوجهي فرع من الظاهر."
    }
   ],
   "keyPoints": [
-   "Facial artery: an anterior branch of the external carotid."
+   "facial artery = فرع أمامي من external carotid."
   ]
  },
  "cns-complete-bank-005": {
   "right": [
-   "Semantic memory is declarative memory for facts, stored in the cortex.",
-   "Its formation depends on long-term potentiation at cortical and hippocampal synapses."
+   "الإجابة الصحيحة هي (A) Includes long-term potentiation mechanisms.",
+   "تخزين الذاكرة الدلالية طويل المدى يعتمد على التقوية طويلة المدى (LTP) في الحصين والقشرة، أي تغيير دائم في قوة المشابك، وهذا هو الأساس الجزيئي للتثبيت."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "A fact can be learned at once, so slow acquisition is not its property."
+    "reason": "الذاكرة الدلالية قد تُكتسب بسرعة أحياناً، و«البطء» ليس وصفاً مميزاً لها."
    },
    {
     "label": "C",
-    "reason": "Semantic memories can be forgotten, so durability is not absolute."
+    "reason": "الذاكرة الدلالية يمكن أن تُنسى أو تتشوه، فلا يصح القول إنها لا تُنسى."
    },
    {
     "label": "D",
-    "reason": "Motor skills are procedural memory, not semantic memory at all."
+    "reason": "تعلم المهارات الحركية ذاكرة إجرائية، لا دلالية."
    }
   ],
   "keyPoints": [
-   "Semantic memory is declarative, stored through long-term potentiation; motor skills are procedural."
+   "semantic memory تعتمد على LTP كأساس للتثبيت."
   ]
  },
  "cns-complete-bank-006": {
@@ -5797,370 +5793,370 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-007": {
   "right": [
-   "The glossopharyngeal nerve carries taste from the posterior third of the tongue.",
-   "It also carries general sensation from that region, and the gag reflex."
+   "الإجابة الصحيحة هي (B) Loss of taste and general sensation from the posterior one-third of the tongue.",
+   "العصب البلعومي اللساني (IX) يحمل الذوق من الثلث الخلفي للسان والحس العام منه، ويمر في الثقبة الوداجية؛ فورم هذه المنطقة يصيب هذه الوظائف."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Difficulty closing the eye is a facial nerve sign, not glossopharyngeal."
+    "reason": "إغلاق العين من وظيفة العصب الوجهي (VII)، وليس جزءاً من الثقبة الوداجية."
    },
    {
     "label": "C",
-    "reason": "Deviation of the tongue is a hypoglossal sign, not glossopharyngeal."
+    "reason": "انحراف اللسان نحو جهة الشلل علامة إصابة العصب تحت اللسان (XII)، الذي يخرج من قناته لا من الثقبة الوداجية."
    },
    {
     "label": "D",
-    "reason": "Facial sensory loss is a trigeminal sign, not glossopharyngeal."
+    "reason": "فقد الحس الوجهي يخص ثلاثي التوائم (V)، لا IX."
    }
   ],
   "keyPoints": [
-   "Glossopharyngeal: taste and sensation from the posterior third of the tongue."
+   "IX: ذوق وحس الثلث الخلفي للسان + الثقبة الوداجية."
   ]
  },
  "cns-complete-bank-008": {
   "right": [
-   "Myasthenia gravis is caused by antibodies against the nicotinic acetylcholine receptors.",
-   "They attack the postsynaptic motor endplate, so working receptors fall."
+   "الإجابة الصحيحة هي (C) Autoimmune destruction of nicotinic ACh receptors in the postsynaptic membrane.",
+   "الوهن العضلي الوبيل (myasthenia gravis) مرض مناعي ذاتي تنتج فيه أجسام مضادة ضد مستقبلات الأستيل كولين النيكوتينية في الصفيحة الانتهائية، فتقل الاستجابة وتظهر قابلية للتعب مع تكرار الحركة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The amount of acetylcholine released is normal; the problem is postsynaptic."
+    "reason": "نقص الأستيل كولين في الشق ليس الآلية؛ الإفراز طبيعي والمشكلة في المستقبلات."
    },
    {
     "label": "B",
-    "reason": "A fall in acetylcholinesterase would strengthen transmission, and inhibiting it is the treatment."
+    "reason": "نقص إنزيم الأستيل كولين إستيراز يزيد الناقل ويحسّن الوهن، لا يسببه."
    },
    {
     "label": "D",
-    "reason": "Loss of dopamine is the lesion of Parkinsonism, not myasthenia."
+    "reason": "فقد الدوبامين يخص مرض باركنسون، لا الوهن العضلي."
    }
   ],
   "keyPoints": [
-   "Myasthenia gravis: antibodies against the postsynaptic nicotinic receptors, giving fatigable weakness."
+   "MG = antibodies ضد nicotinic ACh receptors بعد المشبك."
   ]
  },
  "cns-complete-bank-009": {
   "right": [
-   "The two vertebral arteries ascend through the foramina transversaria of the cervical vertebrae.",
-   "They enter through the foramen magnum and join at the pons."
+   "الإجابة الصحيحة هي (A) Vertebral arteries.",
+   "الشريان القاعدي (basilar artery) يتكون من اتحاد الشريانين الفقريين عند الحد السفلي للجسر، ويسير في الثلم البطني للجسر حتى ينقسم إلى الشريانين المخيين الخلفيين."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The posterior cerebral arteries are the terminal branches of the basilar artery."
+    "reason": "الشريانان المخيان الخلفيان فرعان من القاعدي، لا أصل له."
    },
    {
     "label": "C",
-    "reason": "The anterior communicating artery is part of the circle of Willis."
+    "reason": "الشريان الموصّل الأمامي جزء من دائرة ويليس الأمامية، بعيد عن القاعدي."
    },
    {
     "label": "D",
-    "reason": "The middle cerebral arteries arise from the internal carotid, not the vertebral."
+    "reason": "الشريانان المخيان الأوسطان فرعان من السباتي الباطن."
    }
   ],
   "keyPoints": [
-   "Basilar artery: union of the two vertebral arteries at the pons."
+   "basilar = اتحاد الشريانين الفقريين."
   ]
  },
  "cns-complete-bank-010": {
   "right": [
-   "The anterior horn cells are the lower motor neurons of the spinal cord.",
-   "Destroying them removes the final common path to the muscle."
+   "الإجابة الصحيحة هي (C) Flaccid muscle weakness and atrophy.",
+   "خلايا القرن الأمامي هي العصبونات الحركية السفلى؛ فتدميرها يقطع التعصيب عن العضلة فيحدث ضعف رخو (flaccid) وضمور سريع مع نقص المنعكسات وانقباضات ليفية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Exaggerated tendon reflexes are an upper motor neuron sign, not a lower one."
+    "reason": "فرط المنعكسات علامة إصابة العصبون الحركي العلوي، لا السفلي."
    },
    {
     "label": "B",
-    "reason": "Spasticity is also an upper motor neuron sign, not a lower one."
+    "reason": "التشنج (spasticity) علامة إصابة العصبون الحركي العلوي."
    },
    {
     "label": "D",
-    "reason": "An extensor plantar reflex comes from a corticospinal lesion, not here."
+    "reason": "منعكس بابينسكي الممتد علامة إصابة السبيل القشري النخاعي، لا القرن الأمامي."
    }
   ],
   "keyPoints": [
-   "Lower motor neuron: flaccid weakness, atrophy, fasciculation, absent reflexes."
+   "anterior horn lesion = LMN: flaccid weakness + atrophy + hyporeflexia."
   ]
  },
  "cns-complete-bank-011": {
   "right": [
-   "The cerebellar tonsils are supplied by the posterior inferior cerebellar artery.",
-   "That artery branches from the vertebral artery, not the basilar."
+   "الإجابة الصحيحة هي (A) Posterior Inferior Cerebellar Artery.",
+   "الشريان المخيخي السفلي الخلفي (PICA) فرع من الشريان الفقري ويغذي الجزء السفلي من المخيخ ولوزتيه، وهو المسؤول عن متلازمة والينبرغ عند انسداده."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The anterior inferior cerebellar artery supplies the anterior inferior cerebellum and pontomedullary region."
+    "reason": "الشريان المخيخي السفلي الأمامي (AICA) فرع من القاعدي ويغذي الجزء الأمامي السفلي، لا اللوزتين."
    },
    {
     "label": "C",
-    "reason": "The posterior cerebral artery supplies the occipital lobe and the inferior temporal surface."
+    "reason": "الشريان المخي الخلفي يغذي الفص القذالي."
    },
    {
     "label": "D",
-    "reason": "The anterior cerebral artery supplies the medial surface of the cerebral hemisphere."
+    "reason": "الشريان المخي الأمامي يغذي السطح الإنسي للمخ."
    }
   ],
   "keyPoints": [
-   "It also supplies the lateral medulla, so occlusion gives lateral medullary syndrome."
+   "cerebellar tonsils ← PICA."
   ]
  },
  "cns-complete-bank-012": {
   "right": [
-   "The leg and foot area of the motor cortex lies in the paracentral lobule.",
-   "A lesion there gives weakness of the opposite leg and foot."
+   "الإجابة الصحيحة هي (D) Paracentral lobule.",
+   "تمثيل الطرف السفلي في القشرة الحركية يقع في الجزء العلوي الإنسي من نصف الكرة، أي الفصيص المجاور المركزي (paracentral lobule)، وفيه يمثل القدم والساق على السطح الإنسي."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The upper end of the postcentral gyrus is sensory, not motor."
+    "reason": "الجزء العلوي من التلفيف بعد المركزي قشرة حسية، لا حركية."
    },
    {
     "label": "B",
-    "reason": "Wernicke's area is a language area in the temporal lobe."
+    "reason": "منطقة فرنيكه للكلام الحسي في الفص الصدغي."
    },
    {
     "label": "C",
-    "reason": "The lower end of the precentral gyrus represents the face and hand."
+    "reason": "الجزء السفلي من التلفيف قبل المركزي يمثل الوجه واللسان والحنجرة."
    }
   ],
   "keyPoints": [
-   "The paracentral lobule carries the leg and foot areas of motor and sensory cortex."
+   "الطرف السفلي في القشرة = paracentral lobule (السطح الإنسي)."
   ]
  },
  "cns-complete-bank-013": {
   "right": [
-   "Sensation from the leg and foot is represented in the paracentral lobule.",
-   "That sensory strip lies just behind the central sulcus."
+   "الإجابة الصحيحة هي (A) Paracentral lobule.",
+   "فقد الحس الجسدي من الساق والقدم في الجهة المقابلة يعني إصابة المنطقة الحسية الممثلة للطرف السفلي، وهي الفصيص المجاور المركزي على السطح الإنسي، في الجزء الخلفي منه."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The lower end of the postcentral gyrus represents the face."
+    "reason": "الجزء السفلي من التلفيف بعد المركزي يمثل الوجه واليد، لا القدم."
    },
    {
     "label": "C",
-    "reason": "The lower end of the precentral gyrus is motor for the face."
+    "reason": "الجزء السفلي من التلفيف قبل المركزي حركي لا حسي."
    },
    {
     "label": "D",
-    "reason": "The upper end of the precentral gyrus is motor for the leg, not sensory."
+    "reason": "الجزء العلوي من التلفيف قبل المركزي حركي، وفقد الحس لا ينتج عن إصابته."
    }
   ],
   "keyPoints": [
-   "Medial surface: leg and foot for both sensation and movement. Lateral: face and hand."
+   "حس الطرف السفلي = paracentral lobule (خلف الشق المركزي)."
   ]
  },
  "cns-complete-bank-014": {
   "right": [
-   "The parasympathetic fibers of the oculomotor nerve synapse in the ciliary ganglion.",
-   "They supply the ciliary muscle and the constrictor pupillae."
+   "الإجابة الصحيحة هي (D) Loss of accommodation in the left eye.",
+   "الألياف نظيرة الودية في العصب المحرك للعين تعصب العضلة الهدبية والمصرة؛ فإصابة العصب الأيسر تمنع انقباض العضلة الهدبية في العين اليسرى، فيفقد التكيّف (accommodation) في نفس الجانب."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Vision depends on the optic nerve, not the oculomotor nerve."
+    "reason": "العصب المحرك للعين لا يحمل أليافاً بصرية، فلا يسبب فقد رؤية."
    },
    {
     "label": "B",
-    "reason": "The same applies to the left eye: the optic pathway is not damaged."
+    "reason": "فقد الرؤية ينتج عن إصابة العصب البصري أو الشبكية، لا الثالث."
    },
    {
     "label": "C",
-    "reason": "The lesion is on the left, so the right eye keeps its accommodation."
+    "reason": "الإصابة في العصب الأيسر تؤثر على العين اليسرى نفسها، لا اليمنى."
    }
   ],
   "keyPoints": [
-   "Oculomotor parasympathetics supply the ciliary muscle for accommodation and the pupillary constrictor."
+   "III left lesion = فقد التكيّف في العين اليسرى + حدقة متسعة ثابتة."
   ]
  },
  "cns-complete-bank-015": {
   "right": [
-   "The primary somatosensory cortex is granular cortex, unlike motor cortex.",
-   "Layers II and IV are thick and densely packed with granule cells."
+   "الإجابة الصحيحة هي (B) Well-developed, densely packed granular layers.",
+   "القشرة الحسية الجسدية الأولية قشرة حبيبية (granular cortex): طبقاتها الثانية والرابعة غنية بالخلايا الحبيبية الصغيرة، لأن وظيفتها استقبال الألياف الصاعدة من المهاد."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Giant Betz cells are in the motor cortex, not the sensory cortex."
+    "reason": "خلايا بيتز العملاقة في القشرة الحركية (الطبقة الخامسة)، لا الحسية."
    },
    {
     "label": "C",
-    "reason": "Well-developed pyramidal layers are the mark of motor cortex, not sensory."
+    "reason": "تطور الطبقات الهرمية صفة القشرة الحركية."
    },
    {
     "label": "D",
-    "reason": "Agranular cortex is motor cortex, not the sensory cortex."
+    "reason": "القشرة عديمة الحبيبات (agranular) هي القشرة الحركية."
    }
   ],
   "keyPoints": [
-   "That is because layer IV is where the thalamic sensory fibers terminate."
+   "sensory cortex = granular. motor cortex = agranular."
   ]
  },
  "cns-complete-bank-016": {
   "right": [
-   "The dentate nucleus is the largest and most lateral of the deep cerebellar nuclei.",
-   "It sits in the white matter of each cerebellar hemisphere."
+   "الإجابة الصحيحة هي (D) Dentate nucleus.",
+   "النواة المسننة (dentate nucleus) هي أكبر الأنوية المخيخية وأكثرها وحشية، وتقع في مركز نصف الكرة المخيخي، وتخص حركة الأطراف وتعلم المهارات."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The fastigial nucleus is the most medial of the four."
+    "reason": "النواة السقفية (fastigial) هي الأكثر إنسية وقريبة من خط الوسط."
    },
    {
     "label": "B",
-    "reason": "The emboliform nucleus lies between the globose and the dentate."
+    "reason": "النواة السدادية (emboliform) تقع بين المسننة والسقفية، وليست الأكثر وحشية."
    },
    {
     "label": "C",
-    "reason": "The globose nucleus lies medial to the emboliform, not lateral."
+    "reason": "النواة الكرية (globose) تقع إنسي المسننة."
    }
   ],
   "keyPoints": [
-   "Cerebellar nuclei from medial to lateral: fastigial, globose, emboliform, dentate."
+   "من الإنسي إلى الوحشي: fastigial → globose → emboliform → dentate."
   ]
  },
  "cns-complete-bank-017": {
   "right": [
-   "Dysmetria and intention tremor in the limbs point to a cerebellar hemisphere lesion.",
-   "Each hemisphere controls the limb on the same side of the body."
+   "الإجابة الصحيحة هي (A) Cerebellar hemisphere.",
+   "خلل القياس (dysmetria) والرعاش القصدي (intention tremor) في طرف واحد علامة إصابة نصف الكرة المخيخي في نفس الجانب، لأن المخيخ يعدل الحركة الإرادية أثناء تنفيذها."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "Basal ganglia disease gives rigidity, bradykinesia and a resting tremor."
+    "reason": "إصابة العقد القاعدية تسبب بطئاً وصلابة ورعاشاً ساكناً، لا رعاشاً قصدياً."
    },
    {
     "label": "C",
-    "reason": "A premotor lesion disturbs the planning of movement, giving apraxia rather than dysmetria."
+    "reason": "إصابة المنطقة أمام الحركية تسبب تعذر أداء لا خلل قياس."
    },
    {
     "label": "D",
-    "reason": "A lesion of area 4 causes weakness, not dysmetria."
+    "reason": "إصابة المنطقة الحركية الأولية تسبب ضعفاً حقيقياً في القوة."
    }
   ],
   "keyPoints": [
-   "Cerebellar hemisphere lesion: ipsilateral dysmetria, intention tremor and dysdiadochokinesia."
+   "intention tremor + dysmetria = cerebellar hemisphere (ipsilateral)."
   ]
  },
  "cns-complete-bank-018": {
   "right": [
-   "A high-pitched sound vibrates the short, stiff fibers at the base.",
-   "That is near the oval window, at the base of the cochlea."
+   "الإجابة الصحيحة هي (A) Short stiff fibers at the base of the basilar membrane.",
+   "الألياف القاعدية قصيرة وسميكة ومشدودة، فتتجاوب مع الترددات العالية، وهذا أساس نظرية المكان في تحليل الصوت."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The apex of the basilar membrane responds to low-pitched sounds."
+    "reason": "قمة الغشاء القاعدي تحوي أليافاً طويلة مرتخية تتجاوب مع الترددات المنخفضة."
    },
    {
     "label": "C",
-    "reason": "The tympanic membrane transmits sound to the ossicles; it does not analyse pitch."
+    "reason": "الغشاء الطبلي ينقل الصوت إلى العظيمات، ولا يحلل التردد."
    },
    {
     "label": "D",
-    "reason": "The malleus is one of the ossicles and conducts sound without analysing it."
+    "reason": "المطرقة عظيمة منقلة للصوت، وليست محللاً للتردد."
    }
   ],
   "keyPoints": [
-   "The apex carries the long, flaccid fibers that answer low pitches."
+   "base = high pitch. apex = low pitch."
   ]
  },
  "cns-complete-bank-019": {
   "right": [
-   "The basilar membrane is a sheet of dense fibroelastic tissue.",
-   "Its fibers radiate from the spiral lamina to the spiral ligament."
+   "الإجابة الصحيحة هي (D) Dense fibroelastic connective tissue fibers.",
+   "الغشاء القاعدي (basilar membrane) يتكون من ألياف نسيج ضام ليفي مرن كثيف تمتد عرضياً بين الحافة الحلزونية العظمية والسنخ، وتزداد طولاً نحو القمة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The membrane separates the cochlear duct from the scala tympani."
+    "reason": "موقعه بين القناة الطبلية والقناة القوقعية، لا في القناة الدهليزية."
    },
    {
     "label": "B",
-    "reason": "Irregular collagen fibers describe loose connective tissue, not this membrane."
+    "reason": "أليافه منتظمة عرضياً لا غير منتظمة، وانتظامها أساس تحليل التردد."
    },
    {
     "label": "C",
-    "reason": "There is no smooth muscle in the basilar membrane at all."
+    "reason": "لا يحتوي أليافاً عضلية ملساء، بل ألياف نسيج ضام مرن."
    }
   ],
   "keyPoints": [
-   "Its graded width and stiffness make each region answer a different frequency."
+   "basilar membrane = dense fibroelastic fibers منتظمة عرضياً."
   ]
  },
  "cns-complete-bank-020": {
   "right": [
-   "The primary visual cortex around the calcarine sulcus receives the optic radiation.",
-   "It carries out the first cortical analysis of the image."
+   "الإجابة الصحيحة هي (A) Perception and orientation detection of retinal visual signals.",
+   "القشرة البصرية الأولية (area 17) حول الشق المهادي تستقبل الإشارات من الجسم الركبي الوحشي، وتدرك الخطوط والحواف واتجاهاتها، أي تحلل الصورة الأولية."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "Word meaning is handled by Wernicke's area and the angular gyrus."
+    "reason": "تفسير معنى الكلمات وظيفة مناطق الترابط البصرية اللفظية (angular gyrus)."
    },
    {
     "label": "C",
-    "reason": "Three-dimensional spatial analysis belongs to the dorsal stream and the parietal association cortex."
+    "reason": "التحليل المكاني ثلاثي الأبعاد في المسار الظهري والمناطق الجدارية."
    },
    {
     "label": "D",
-    "reason": "Colour recognition is handled further along the ventral stream."
+    "reason": "تمييز الألوان يبدأ في V4 ضمن مناطق الترابط البصري، لا في القشرة الأولية وحدها."
    }
   ],
   "keyPoints": [
-   "V1 detects edges and orientation; the dorsal stream handles space, the ventral stream form."
+   "V1 = تحليل الحواف والاتجاهات. المناطق الترابطية = المعنى والألوان والعمق."
   ]
  },
  "cns-complete-bank-021": {
   "right": [
-   "The nucleus accumbens, in the ventral striatum, is the centre of the reward circuit.",
-   "It is the main target of dopaminergic fibers from the ventral tegmental area."
+   "الإجابة الصحيحة هي (B) Nucleus Accumbens.",
+   "النواة المتكئة (nucleus accumbens) في الجسم المخطط البطني هي مركز المكافأة والمتعة في الدماغ، وتتلقى أليافاً دوبامينية من المنطقة السقفية الجانبية."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The hippocampus is concerned with memory, not with reward."
+    "reason": "الحصين يخص الذاكرة والتوجه المكاني."
    },
    {
     "label": "C",
-    "reason": "The cerebellum coordinates movement and has no part in reward."
+    "reason": "المخيخ يخص التنسيق الحركي."
    },
    {
     "label": "D",
-    "reason": "The posterior hypothalamus regulates autonomic function and temperature, not reward."
+    "reason": "تحت المهاد الخلفي يخص وظائف ذاتية وتنظيم الحرارة، لا المكافأة."
    }
   ],
   "keyPoints": [
-   "Its activation produces pleasure and drives approach behaviour."
+   "nucleus accumbens = reward وpleasure."
   ]
  },
  "cns-complete-bank-022": {
   "right": [
-   "The sympathetic trunk lies on the prevertebral fascia behind the carotid sheath.",
-   "It runs through the carotid triangle, so it is one of its contents."
+   "الإجابة الصحيحة هي (C) Sympathetic trunk.",
+   "الجذع الودي (sympathetic trunk) يقع خلف الشريان السباتي داخل غمد السباتي في المثلث السباتي، وهو من محتويات هذا المثلث."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The facial nerve runs in the parotid gland and over the face."
+    "reason": "العصب الوجهي داخل القناة الوجهية في العظم الصدغي."
    },
    {
     "label": "B",
-    "reason": "The hypoglossal nerve crosses the carotid triangle on its way to the tongue."
+    "reason": "العصب تحت اللسان يمر أعلى وأمام المثلث السباتي، تحت العضلة ذات البطنين."
    },
    {
     "label": "D",
-    "reason": "The nerve to mylohyoid lies on the mandible in the mylohyoid groove."
+    "reason": "العصب إلى العضلة الضرسية اللامية في منطقة تحت الفك، لا المثلث السباتي."
    }
   ],
   "keyPoints": [
-   "Carotid triangle: carotid vessels, internal jugular vein, vagus, accessory and hypoglossal nerves."
+   "carotid triangle يحوي: carotid sheath ومحتواها + sympathetic trunk."
   ]
  },
  "cns-complete-bank-023": {
@@ -6188,25 +6184,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-024": {
   "right": [
-   "Cones carry photopic vision and give colour discrimination in bright light.",
-   "They come in three types, each with its own photopigment."
+   "الإجابة الصحيحة هي (A) Cones mediate photopic color vision.",
+   "المخاريط تعمل في الضوء الساطع وتمنح رؤية ملونة وحدة عالية، وتتركز في النقرة المركزية."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The macula is cone-dominated, and rods are sparse there."
+    "reason": "العصي تخلو من النقرة المركزية وتغلب في المحيط."
    },
    {
     "label": "C",
-    "reason": "Cones concentrate centrally and fall off sharply toward the periphery."
+    "reason": "المخاريط تتركز في المركز لا في المحيط."
    },
    {
     "label": "D",
-    "reason": "Rods depolarize in the dark and hyperpolarize to light, exactly as cones do."
+    "reason": "كلا النوعين يفرط استقطابه بالضوء، والعصي أيضاً تفرط استقطابها في الضوء لا في الظلام."
    }
   ],
   "keyPoints": [
-   "Cones: colour, acuity and the fovea. Rods: dim light and the periphery."
+   "cones = photopic + color + central."
   ]
  },
  "cns-complete-bank-025": {
@@ -6280,48 +6276,48 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-029": {
   "right": [
-   "Bilateral hippocampal damage prevents the consolidation of new declarative memories.",
-   "The patient cannot record new events or facts after the lesion."
+   "الإجابة الصحيحة هي (D) Consolidation of recent declarative memory.",
+   "التلف الثنائي للحصينين والفصين الصدغيين يمنع تثبيت الذكريات التصريحية الجديدة (anterograde amnesia)، بينما تبقى الذاكرة الإجرائية والذكريات القديمة سليمة."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Motor coordination is a cerebellar function, not a hippocampal one."
+    "reason": "التنسيق الحركي وظيفة المخيخ والعقد القاعدية."
    },
    {
     "label": "B",
-    "reason": "Visual fields depend on the optic pathway and the occipital cortex."
+    "reason": "المجالات البصرية تخص الفص القذالي والمسارات البصرية."
    },
    {
     "label": "C",
-    "reason": "Somatic sensation is handled by the somatosensory cortex and the thalamus."
+    "reason": "الحس الجسدي يخص القشرة الحسية الجسدية."
    }
   ],
   "keyPoints": [
-   "The hippocampus consolidates declarative memory; the temporal lobes do not store it."
+   "bilateral hippocampi = فقد تثبيت الذاكرة التصريحية الجديدة."
   ]
  },
  "cns-complete-bank-030": {
   "right": [
-   "The descending pain suppression system runs from the periaqueductal grey to raphe magnus.",
-   "From there it descends to the dorsal horn, inhibiting nociceptive neurons."
+   "الإجابة الصحيحة هي (A) Periaqueductal gray and Nucleus Raphe Magnus.",
+   "تنشيط المسارات الهابطة المثبطة للألم يتم عبر المادة الرمادية حول القناة (PAG) والنواة الرافة الكبيرة (raphe magnus) التي ترسل أليافاً سيروتونينية إلى القرن الخلفي للنخاع."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "A-beta fibers act in the dorsal horn gate, not in the descending pathway."
+    "reason": "ألياف A-beta لا تُستهدف دوائياً في هذا المسار؛ هي ألياف لمسية."
    },
    {
     "label": "C",
-    "reason": "Inhibiting the raphe magnus would remove the analgesia rather than produce it."
+    "reason": "تثبيط النواة الرافة الكبيرة يزيد الألم، لا ينتج تسكيناً."
    },
    {
     "label": "D",
-    "reason": "The pathway increases serotonin release in the cord; it does not decrease it."
+    "reason": "نقص السيروتونين يقلل التثبيط الهابط ويزيد الألم."
    }
   ],
   "keyPoints": [
-   "Descending analgesia: periaqueductal grey to nucleus raphe magnus to the dorsal horn."
+   "analgesia = تنشيط PAG + raphe magnus → تثبيط القرن الخلفي."
   ]
  },
  "cns-complete-bank-031": {
