@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v23";
+var VERSION = "v24";
 /* one shell cache, not one per version: an upgrade overwrites entries in place
    instead of holding two copies of the whole site on his phone, and an install
    that dies half way leaves everything it already had still there. */
@@ -233,6 +233,20 @@ function trimPdfs(cache) {
 }
 
 
+
+/* a page that cannot fail: no network, no cache entry needed */
+function bareOffline() {
+  var html = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'
+    + '<meta name="viewport" content="width=device-width,initial-scale=1"><title>NEXAMED</title>'
+    + '<style>html,body{margin:0;background:#06131d;color:#f0fbf9;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}'
+    + 'body{min-height:100dvh;display:grid;place-items:center;text-align:center;padding:24px}'
+    + 'h1{font-size:1.25rem;margin:0 0 8px}p{color:#9db4bb;margin:0 0 18px}'
+    + 'a{display:inline-block;padding:10px 18px;border-radius:10px;background:#c9a227;color:#06131d;text-decoration:none;font-weight:600}'
+    + '</style></head><body><div><h1>\u0627\u0644\u0646\u062a \u0645\u0642\u0637\u0648\u0639</h1>'
+    + '<p>\u0627\u0644\u0635\u0641\u062d\u0629 \u062f\u064a \u0645\u0634 \u0645\u062d\u0641\u0648\u0638\u0629 \u0639\u0644\u0649 \u0627\u0644\u062c\u0647\u0627\u0632. \u0627\u0641\u062a\u062d\u0647\u0627 \u0648\u0627\u0644\u0646\u062a \u0634\u063a\u0627\u0644 \u0645\u0631\u0629 \u0648\u0627\u062d\u062f\u0629 \u0648\u0647\u062a\u0641\u0636\u0644 \u0645\u062a\u0627\u062d\u0629 \u0628\u0639\u062f \u0643\u062f\u0647 \u0628\u062f\u0648\u0646 \u0646\u062a.</p>'
+    + '<a href="/">\u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629</a></div></body></html>';
+  return new Response(html, { status: 200, headers: { "content-type": "text/html; charset=utf-8" } });
+}
 /* With the network gone, a page that was never opened still has to show the site and
    not a page that says the address does not exist. The request is tried as it came,
    then with and without its trailing slash, then its directory index, then the
@@ -246,7 +260,12 @@ function pageFromCache(request, url) {
   keys.push("/");
   var i = 0;
   function next() {
-    if (i >= keys.length) return caches.match("/offline.html");
+    if (i >= keys.length) {
+      /* last resort: even if the offline page itself was never stored (an install
+         that died half way), the student gets the site and a retry, never the
+         browser's "no internet" page */
+      return caches.match("/offline.html").then(function (hit) { return hit || bareOffline(); });
+    }
     var key = keys[i++];
     return caches.match(key, { ignoreSearch: true }).then(function (hit) {
       return hit || next();
