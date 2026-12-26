@@ -300,12 +300,23 @@ async function wire() {
     ev.preventDefault();
     const email = $('inEmail').value.trim();
     if (!email) { msg($('msgSignIn'), 'Type your email first, then tap the link again.', 'error'); return; }
-    const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: location.origin + '/account/reset/' });
+    /* say something the moment the link is tapped: a student who taps and sees
+       nothing taps again, and the second request is the one that gets refused */
+    msg($('msgSignIn'), 'Sending a reset link to ' + email + ' \u2026', 'ok');
+    let error = null;
+    try {
+      const out = await supabase.auth.resetPasswordForEmail(email, { redirectTo: location.origin + '/account/reset/' });
+      error = out && out.error;
+    } catch (err) {
+      error = err || { message: 'The request did not go through. Check the connection and try again.' };
+    }
     if (error && /rate limit/i.test(String(error.message || ''))) {
       msg($('msgSignIn'), 'Too many emails have gone out from the site just now. Try again in a few minutes.', 'error');
       return;
     }
-    msg($('msgSignIn'), error ? error.message : 'A reset link is on its way to that address.', error ? 'error' : 'ok');
+    msg($('msgSignIn'), error
+      ? String(error.message || 'The request did not go through. Try again in a minute.')
+      : 'A reset link is on its way to ' + email + '. Open it to choose a new password.', error ? 'error' : 'ok');
   });
 
   const signOut = $('btnSignOut');
