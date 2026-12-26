@@ -1226,6 +1226,48 @@
     document.head.appendChild(s);
   }
 
+
+  /* ------------------------------------------------------------ connection
+     A student on a train loses the network mid-chapter. Nothing on the page
+     should look broken: a slim bar says the site is running from the device,
+     and it goes away by itself the moment the network is back. Online, this
+     adds no element and changes nothing. */
+  function startConnection() {
+    var bar = null;
+    var CSS = ".nx-offline{position:fixed;left:0;right:0;bottom:0;z-index:2147482000;"
+      + "display:flex;align-items:center;gap:8px;padding:9px 14px calc(9px + env(safe-area-inset-bottom,0px));"
+      + "background:#0b1f2b;color:#f0fbf9;font:500 12.5px/1.4 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;"
+      + "border-top:1px solid rgba(201,162,39,.45);box-shadow:0 -6px 18px rgba(0,0,0,.35)}"
+      + ".nx-offline .dot{width:7px;height:7px;border-radius:50%;background:#c9a227;flex:0 0 auto}"
+      + ".nx-offline span{flex:1 1 auto}"
+      + ".nx-offline button{background:none;border:0;color:#9db4bb;font:inherit;padding:2px 4px;cursor:pointer}";
+    function style() {
+      if (document.getElementById("nx-offline-css")) return;
+      var st = document.createElement("style");
+      st.id = "nx-offline-css"; st.textContent = CSS;
+      (document.head || document.documentElement).appendChild(st);
+    }
+    function hide() { if (bar && bar.parentNode) { bar.parentNode.removeChild(bar); } bar = null; }
+    function show() {
+      if (bar || document.getElementById("nx-install-bar")) { /* still show: different message */ }
+      style();
+      if (bar) return;
+      bar = document.createElement("div");
+      bar.className = "nx-offline";
+      bar.setAttribute("role", "status");
+      bar.innerHTML = '<i class="dot"></i><span>\u0623\u0646\u062a \u063a\u064a\u0631 \u0645\u062a\u0635\u0644 \u2014 \u0627\u0644\u0635\u0641\u062d\u0627\u062a \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0644\u064a \u0641\u062a\u062d\u062a\u0647\u0627 \u0628\u062a\u0641\u062a\u062d \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u0632</span>'
+        + '<button type="button" aria-label="\u0625\u063a\u0644\u0627\u0642">\u2715</button>';
+      bar.querySelector("button").addEventListener("click", hide);
+      document.body.appendChild(bar);
+    }
+    function sync() {
+      if (navigator.onLine === false) { show(); } else { hide(); }
+    }
+    window.addEventListener("offline", sync);
+    window.addEventListener("online", sync);
+    sync();
+  }
+
   function init() {
     startBanner();
     startAccountLine();
@@ -1234,6 +1276,7 @@
     startStats();
     startMenu();
     startWorker();
+    startConnection();
     startPush();
     restorePlace();
   }

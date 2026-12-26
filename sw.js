@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v22";
+var VERSION = "v23";
 /* one shell cache, not one per version: an upgrade overwrites entries in place
    instead of holding two copies of the whole site on his phone, and an install
    that dies half way leaves everything it already had still there. */
@@ -22,8 +22,8 @@ var SHELL = "nexamed-shell";
 var CODE = "nexamed-code-v1";
 var MEDIA = "nexamed-media-v1";
 var PDFS = "nexamed-pdf-v1";
-var PDF_MAX_BYTES = 6 * 1024 * 1024;
-var PDF_BUDGET_BYTES = 40 * 1024 * 1024;
+var PDF_MAX_BYTES = 12 * 1024 * 1024;
+var PDF_BUDGET_BYTES = 120 * 1024 * 1024;
 /* the whole site: every page plus the CSS and JS those pages load. Generated into
    assets/precache-list.js; the books are deliberately not in it. */
 importScripts("/assets/precache-list.js");
