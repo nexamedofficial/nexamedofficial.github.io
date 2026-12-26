@@ -35,14 +35,14 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>إرسال إشعار</h1>
-  <p class="sub">بيوصل للموبايلات اللي فعّلت الإشعارات، حتى لو الموقع مقفول.</p>
+  <h1>Send a notification</h1>
+  <p class="sub">It reaches the phones that turned notifications on, even when the site is closed.</p>
 
-  <label>العنوان</label>
+  <label>Title</label>
   <div class="fixed-title" id="title">NEXAMED</div>
 
-  <label for="body">الرسالة</label>
-  <textarea id="body" maxlength="200" placeholder="مثال: ملخصات الأسبوع التالت نزلت على الموقع."></textarea>
+  <label for="body">Message</label>
+  <textarea id="body" maxlength="200" placeholder="For example: the week three summaries are on the site."></textarea>
 
   <style>
     .opt{color:#8fa3b8;font-weight:400}
@@ -52,8 +52,8 @@
     .fixed-title{font:inherit;font-size:1rem;letter-spacing:.14em;color:#d4af37;padding:.7rem .9rem;border:1px solid rgba(212,175,55,.35);border-radius:.7rem;background:rgba(212,175,55,.06)}
   </style>
 
-  <label for="pass">كلمة السر <span class="opt">(لو حطيت واحدة)</span></label>
-  <input id="pass" type="password" autocomplete="off" placeholder="اتركها فاضية لو مفيش كلمة سر">
+  <label for="pass">Password <span class="opt">(if you set one)</span></label>
+  <input id="pass" type="password" autocomplete="off" placeholder="Leave it empty if there is no password">
 
   <div class="preview">
     <h4 id="pv-title">NEXAMED</h4>
@@ -61,18 +61,18 @@
   </div>
 
   <div class="row">
-    <button id="send" type="button">ابعت للكل</button>
+    <button id="send" type="button">Send to everyone</button>
   </div>
 
   <p class="count" id="count"></p>
   <p class="status" id="status"></p>
-  <p class="hint">الإرسال بيتبعت على دفعات من الصفحة دي. سيب الصفحة دي مفتوحة لحد ما يقول خلص.</p>
+  <p class="hint">Sending runs in batches from this page. Keep this page open until it says it is done.</p>
   <div class="own-pass">
-    <h3>كلمة السر بتاعتك</h3>
-    <p class="hint">اللينك السري هو الحماية الحقيقية. لو عايز قفل زيادة، حدد كلمة سر هنا، وتقدر تغيّرها في أي وقت. لو سبتها فاضية، اللينك لوحده كفاية للإرسال.</p>
-    <label for="newpass">كلمة سر جديدة</label>
-    <input id="newpass" type="password" autocomplete="new-password" placeholder="اكتب كلمة السر الجديدة">
-    <button id="savepass" type="button" class="ghost">احفظ كلمة السر</button>
+    <h3>Password yours</h3>
+    <p class="hint">The secret link is the real protection. If you want a second lock, set a password here; you can change it at any time. If you leave it empty, The link alone is enough to send.</p>
+    <label for="newpass">New password</label>
+    <input id="newpass" type="password" autocomplete="new-password" placeholder="Type the new password">
+    <button id="savepass" type="button" class="ghost">Save password</button>
     <p id="passstate" class="count"></p>
   </div>
 </div>
@@ -87,7 +87,7 @@
   var passstate = document.getElementById("passstate");
 
   function showPassState(set) {
-    passstate.textContent = set ? "كلمة السر متحددة، ومطلوبة مع كل إرسال." : "مفيش كلمة سر متحددة، واللينك لوحده كافي.";
+    passstate.textContent = set ? "Password is set, and it is asked for on every send." : "No password is set, and the link alone is enough.";
   }
   fetch(API + "/push/state").then(function (r) { return r.json(); }).then(function (d) {
     if (d && d.ok) showPassState(!!d.pass);
@@ -102,11 +102,11 @@
       body: JSON.stringify({ secret: SECRET, pass: v })
     }).then(function (r) { return r.json(); }).then(function (d) {
       savepass.disabled = false;
-      if (!d || !d.ok) { say("مافيش حفظ. جرّب تاني."); return; }
+      if (!d || !d.ok) { say("Nothing was saved. Try again."); return; }
       newpass.value = "";
       showPassState(!!d.set);
-      say(d.set ? "اتحفظت كلمة السر، وهتحتاجها مع كل إرسال." : "اتشالت كلمة السر، واللينك لوحده كافي دلوقتي.");
-    }).catch(function () { savepass.disabled = false; say("الاتصال قطع. جرّب تاني."); });
+      say(d.set ? "Password saved. You will need it on every send." : "Password removed. The link alone is enough now.");
+    }).catch(function () { savepass.disabled = false; say("The connection dropped. Try again."); });
   });
   var title = document.getElementById("title");
   var body = document.getElementById("body");
@@ -128,7 +128,7 @@
 
   function loadCount() {
     fetch(API + "/push/count").then(function (r) { return r.json(); }).then(function (d) {
-      if (d && d.ok) count.textContent = "المشتركون دلوقتي: " + d.count;
+      if (d && d.ok) count.textContent = "Subscribers right now: " + d.count;
     }).catch(function () { count.textContent = ""; });
   }
   loadCount();
@@ -136,7 +136,7 @@
 
   send.addEventListener("click", function () {
     var p = String(pass.value || "").trim();
-    if (!body.value.trim()) { say("اكتب الرسالة الأول."); body.focus(); return; }
+    if (!body.value.trim()) { say("Write a message first."); body.focus(); return; }
 
     send.disabled = true;
     var total = 0, gone = 0, cursor = "", rounds = 0;
@@ -151,28 +151,28 @@
       }).then(function (r) { return r.json(); }).then(function (d) {
         if (!d || !d.ok) {
           send.disabled = false;
-          if (d && d.reason === "auth") { say("كلمة السر مش مظبوطة."); if (pass) pass.focus(); return; }
-          say("الإرسال مافيش نجح. جرّب تاني.");
+          if (d && d.reason === "auth") { say("Password That is not right."); if (pass) pass.focus(); return; }
+          say("The send did not go through. Try again.");
           return;
         }
         total += d.sent || 0;
         gone += d.gone || 0;
-        say("اتبعث لـ <b>" + total + "</b> لحد دلوقتي…");
+        say("Sent to <b>" + total + "</b> so far…");
         if (d.next) { cursor = d.next; step(); return; }
         finish();
       }).catch(function () {
         send.disabled = false;
-        say("الاتصال قطع. اللي اتبعت خلاص اتبعت، جرّب تاني لو محتاج.");
+        say("The connection dropped. What was sent is already sent; try again if you need to.");
       });
     }
 
     function finish() {
       send.disabled = false;
-      say("خلص: اتبعت لـ <b>" + total + "</b> جهاز" + (gone ? " · " + gone + " اشتراك قديم اتمسح" : "") + ".");
+      say("Done: sent to <b>" + total + "</b> device" + (gone ? " · " + gone + " an old subscription was cleared" : "") + ".");
       loadCount();
     }
 
-    say("جاري الإرسال…");
+    say("Sending…");
     step();
   });
 })();
