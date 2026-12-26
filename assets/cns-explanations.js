@@ -2232,25 +2232,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-052": {
   "right": [
-   "الإجابة الصحيحة هي (B) Right-sided spastic paralysis below T10.",
-   "السبيل القشري النخاعي الجانبي يتصالب في النخاع المستطيل، فالآفة في نصف النخاع الأيسر تقطع الألياف القادمة من نصف الكرة الأيمن، فيحدث شلل تشنجي في الجانب الأيمن أسفل مستوى الآفة، مع فقد الحس العميق في نفس الجانب وفقد الألم والحرارة في الجانب المقابل (Brown-Séquard)."
+   "The correct answer is (B) Right-sided spastic paralysis below T10.",
+   "The lateral corticospinal tract crosses in the medulla, so a lesion in the left half of the cord cuts the fibres coming from the right hemisphere, giving spastic paralysis on the right side below the level of the lesion, with loss of deep sensation on the same side and loss of pain and temperature on the opposite side (Brown-Séquard)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشلل التشنجي يظهر في الجانب المقابل للآفة لأن المسار الهرمي متصالب."
+    "reason": "Spastic paralysis appears on the side opposite the lesion because the pyramidal pathway is crossed."
    },
    {
     "label": "C",
-    "reason": "الشلل الثنائي الرخو يحدث في إصابات القرن الأمامي أو الأعصاب المحيطية، لا في نصف آفة النخاع."
+    "reason": "Bilateral flaccid paralysis occurs with lesions of the anterior horn or the peripheral nerves, not with a hemisection of the cord."
    },
    {
     "label": "D",
-    "reason": "الشلل الرخو يخص العصبون الحركي السفلي، وهنا العصبون الحركي السفلي سليم تحت الآفة."
+    "reason": "Flaccid paralysis belongs to the lower motor neuron, and here the lower motor neuron below the lesion is intact."
    }
   ],
   "keyPoints": [
-   "hemisection = شلل تشنجي في الجانب المقابل أسفل الآفة."
+   "hemisection gives spastic paralysis on the side opposite the lesion, below its level."
   ]
  },
  "cns-f2029-001": {
@@ -2278,48 +2278,48 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-002": {
   "right": [
-   "الإجابة الصحيحة هي (D) Foliate tree-like.",
-   "الشكل يوضح سطح المخ من الأسفل، والعلامة (M) تشير إلى المخيخ (cerebellum). والقطع النسيجي للمخيخ يظهر على شكل شجرة الأوراق (arbor vitae): المادة البيضاء تتفرع بين صفائح المادة الرمادية (folia) فتعطي المنظر الشجري الورقي المميز."
+   "The correct answer is (D) Foliate tree-like.",
+   "The figure shows the inferior surface of the brain, and the marker (M) points to the cerebellum. A histological section of the cerebellum looks like a leafy tree (arbor vitae): the white matter branches between the plates of gray matter (the folia), which gives the characteristic tree-like appearance."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "القرون على شكل H صفة المادة الرمادية في النخاع الشوكي في مقطع عرضي، لا المخيخ."
+    "reason": "H-shaped horns are the gray matter of the spinal cord in cross section, not the cerebellum."
    },
    {
     "label": "B",
-    "reason": "الصفائح الحلزونية (spiral lamellae) صفة القوقعة في الأذن الداخلية، وليست في المخيخ."
+    "reason": "Spiral lamellae are a feature of the cochlea of the inner ear, not the cerebellum."
    },
    {
     "label": "C",
-    "reason": "الكتل المتناثرة (scattered masses) لا تصف تركيب المخيخ المنظم في صفائح."
+    "reason": "Scattered masses do not describe the orderly plate-like structure of the cerebellum."
    }
   ],
   "keyPoints": [
-   "cerebellum في مقطع = arbor vitae (foliate tree-like)."
+   "the cerebellum in section = arbor vitae (foliate tree-like)."
   ]
  },
  "cns-f2029-003": {
   "right": [
-   "الإجابة الصحيحة هي (B) Comparison of intended and actual movement.",
-   "النواة المسننة (dentate nucleus) وقشرة المخيخ الجانبية تقارنان الحركة المقصودة بالحركة الفعلية أثناء تنفيذها وتصححان الخطأ لحظياً؛ وإصابتها تسبب رعاشاً قصدياً (intention tremor) وخلل القياس (dysmetria)."
+   "The correct answer is (B) Comparison of intended and actual movement.",
+   "The dentate nucleus and the lateral cerebellar cortex compare the intended movement with the movement actually being made and correct the error as it happens; damage to them causes intention tremor and dysmetria."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "بدء الحركة الإرادية وظيفة القشرة الحركية والعقد القاعدية والمنطقة الحركية الإضافية."
+    "reason": "Initiating voluntary movement is the work of the motor cortex, the basal ganglia and the supplementary motor area."
    },
    {
     "label": "C",
-    "reason": "توليد القوة العضلية من وظائف القشرة الحركية والعصبون الحركي السفلي، لا المخيخ."
+    "reason": "Generating muscle power is a function of the motor cortex and the lower motor neuron, not the cerebellum."
    },
    {
     "label": "D",
-    "reason": "تنشيط العصبونات الحركية جاما وظيفة الجهاز الشبكي والمغازل العضلية، لا النواة المسننة."
+    "reason": "Activating gamma motor neurons is the work of the reticular system and the muscle spindles, not the dentate nucleus."
    }
   ],
   "keyPoints": [
-   "dentate = comparison وتصحيح الحركة أثناء تنفيذها → dysmetria وintention tremor."
+   "dentate = comparison and correction of movement while it is made, giving dysmetria and intention tremor."
   ]
  },
  "cns-f2029-004": {
@@ -2347,44 +2347,44 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-005": {
   "right": [
-   "الإجابة الصحيحة هي (B) Left primary motor cortex.",
-   "الضعف الحركي في الجانب الأيمن مع فرط المنعكسات وإيجابية بابينسكي هو شلل مركزي (upper motor neuron lesion)، والسبب فيه قطع السبيل القشري النخاعي الأيسر في طريقه، وأشهر مواضعه القشرة الحركية الأولية اليسرى في منطقة تغذية الشريان المخي المتوسط."
+   "The correct answer is (B) Left primary motor cortex.",
+   "Weakness on the right side with increased reflexes and an extensor plantar response is an upper motor neuron lesion, caused by cutting the left corticospinal tract along its course; its commonest site is the left primary motor cortex in the territory of the middle cerebral artery."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "آفة النواة المسننة اليسرى تسبب ترنحاً وضعف تنسيق في الجانب الأيسر، لا شللاً تشنجياً في الأيمن."
+    "reason": "A lesion of the left dentate nucleus causes ataxia and poor coordination on the left side, not spastic paralysis on the right."
    },
    {
     "label": "C",
-    "reason": "القشرة الحسية اليمنى تسبب فقد حس في الجانب الأيسر، لا ضعفاً حركياً في الأيمن."
+    "reason": "The right sensory cortex causes loss of sensation on the left side, not weakness on the right."
    },
    {
     "label": "D",
-    "reason": "المنطقة الحركية الإضافية اليسرى تسبب تعذر أداء (apraxia) لا شللاً كاملاً بفرط منعكسات وبابينسكي."
+    "reason": "The left supplementary motor area causes apraxia, not complete paralysis with increased reflexes and an extensor plantar response."
    }
   ],
   "keyPoints": [
-   "شلل مركزي أيمن بفرط منعكسات = آفة العصبون الحركي العلوي في النصف الأيسر، وغالباً القشرة الحركية."
+   "right-sided spastic weakness with increased reflexes = an upper motor neuron lesion in the left hemisphere, usually the motor cortex."
   ]
  },
  "cns-f2029-006": {
   "right": [
-   "الإجابة الصحيحة هي (A) Giant pyramidal neurons in the ganglionic layer.",
-   "المنطقة المصابة في السؤال السابق هي القشرة الحركية الأولية، وسمتها النسيجية خلايا بيتز الهرمية العملاقة (Betz cells) الموجودة في الطبقة العقدية (ganglionic layer = layer V)، وهي أكبر عصبونات هرمية في المخ."
+   "The correct answer is (A) Giant pyramidal neurons in the ganglionic layer.",
+   "The area damaged in the previous question is the primary motor cortex, whose histological hallmark is the giant Betz cells in the ganglionic layer (layer V), the largest pyramidal neurons in the brain."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "عصبونات كاخال الأفقية (horizontal neurons of Cajal) توجد في الطبقة الجزيئية الأولى، لا في القشرة الحركية."
+    "reason": "The horizontal neurons of Cajal are found in the first, molecular layer, not in the motor cortex."
    },
    {
     "label": "C",
-    "reason": "الطبقتان الحبيبيتان المتطورتان صفة القشرة الحسية الحبيبية (granular)، والقشرة الحركية عديمة الحبيبات."
+    "reason": "Well developed granular layers are a feature of the granular sensory cortex, and the motor cortex is agranular."
    },
    {
     "label": "D",
-    "reason": "الطبقة متعددة الأشكال (polymorphic, layer VI) موجودة في القشرة الحركية ولا تغيب."
+    "reason": "The polymorphic layer (layer VI) is present in the motor cortex and does not disappear."
    }
   ],
   "keyPoints": [
@@ -2393,71 +2393,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-007": {
   "right": [
-   "الإجابة الصحيحة هي (B) Superior petrosal.",
-   "الجيب الصخري العلوي (superior petrosal sinus) يجري في الثلم على الحد العلوي للجزء الصخري من العظم الصدغي، ويصل الجيب الكهفي بالجيب المستعرض."
+   "The correct answer is (B) Superior petrosal.",
+   "The superior petrosal sinus runs in the groove on the upper border of the petrous part of the temporal bone and connects the cavernous sinus with the transverse sinus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الجيب الصخري السفلي يجري على الحد السفلي للجزء الصخري، لا العلوي."
+    "reason": "The inferior petrosal sinus runs on the lower border of the petrous part, not the upper."
    },
    {
     "label": "C",
-    "reason": "الجيب المستقيم في ملتقى الجافية في خط الوسط، بعيد عن العظم الصدغي."
+    "reason": "The straight sinus lies at the junction of the falx and tentorium in the midline, far from the temporal bone."
    },
    {
     "label": "D",
-    "reason": "الجيب الكهفي على جانبي السرج التركي، ولا يجري على حافة الصخرة."
+    "reason": "The cavernous sinus lies on either side of the sella turcica and does not run on the petrous ridge."
    }
   ],
   "keyPoints": [
-   "superior petrosal = الحد العلوي للصخرة. inferior petrosal = الحد السفلي."
+   "superior petrosal = the upper border of the petrous bone; inferior petrosal = the lower border."
   ]
  },
  "cns-f2029-008": {
   "right": [
-   "الإجابة الصحيحة هي (C) Sigmoid.",
-   "الجيب السيني (sigmoid sinus) هو الذي يستمر في النهاية كالوريد الوداجي الباطن (internal jugular vein) عند الثقبة الوداجية، ويقع خلف الناتئ الحلمي تحت الخشاء، فعدوى الخشاء (mastoiditis) قد تسبب خثره."
+   "The correct answer is (C) Sigmoid.",
+   "The sigmoid sinus is the one that finally continues as the internal jugular vein at the jugular foramen; it lies behind the mastoid process, so mastoiditis can cause it to thrombose."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الجيب المستعرض يقع أعلى، على طول الحد الصخري العلوي والخط القذالي، ولا يتحول مباشرة إلى الوريد الوداجي."
+    "reason": "The transverse sinus lies higher, along the upper petrous border and the occipital line, and does not turn directly into the jugular vein."
    },
    {
     "label": "B",
-    "reason": "الجيب المستقيم في خط الوسط عند ملتقى الجافية، ولا يصل إلى الثقبة الوداجية."
+    "reason": "The straight sinus lies in the midline at the junction of the falx and tentorium and does not reach the jugular foramen."
    },
    {
     "label": "D",
-    "reason": "الجيب القذالي صغير في خط الوسط على العظم القذالي، ولا يستمر في الوريد الوداجي."
+    "reason": "The occipital sinus is small and midline on the occipital bone and does not continue as the jugular vein."
    }
   ],
   "keyPoints": [
-   "sigmoid sinus → internal jugular vein عبر jugular foramen."
+   "sigmoid sinus continues as the internal jugular vein through the jugular foramen."
   ]
  },
  "cns-f2029-009": {
   "right": [
-   "الإجابة الصحيحة هي (C) Trochlear.",
-   "العصب البكري (trochlear, IV) هو العصب الوحيد الذي يخرج من ظهر جذع الدماغ، ويثقب الجافية عند نقطة تقاطع الحد الحر والحد المثبت للخيمة المخيخية (tentorium cerebelli)، وهو أرفع الأعصاب خروجاً من الجمجمة من ناحية الموضع الخلفي."
+   "The correct answer is (C) Trochlear.",
+   "The trochlear nerve (IV) is the only nerve that leaves the back of the brainstem, and it pierces the dura at the point where the free and attached borders of the tentorium cerebelli cross; it leaves the skull further back than any other nerve."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب البصري يخرج من القناة البصرية في الحفرة القحفية الأمامية، لا من الخيمة."
+    "reason": "The optic nerve leaves through the optic canal in the anterior cranial fossa, not through the tentorium."
    },
    {
     "label": "B",
-    "reason": "العصب المحرك للعين يخرج من الشق الحجاجي العلوي، ولا يثقب الخيمة."
+    "reason": "The oculomotor nerve leaves through the superior orbital fissure and does not pierce the tentorium."
    },
    {
     "label": "D",
-    "reason": "العصب المبعد يخرج من الشق الحجاجي العلوي أيضاً، ولا يمر بالخيمة."
+    "reason": "The abducent nerve also leaves through the superior orbital fissure and does not pass through the tentorium."
    }
   ],
   "keyPoints": [
-   "trochlear = يثقب dura عند تقاطع حدود tentorium."
+   "the trochlear nerve pierces the dura where the borders of the tentorium cross."
   ]
  },
  "cns-f2029-010": {
@@ -2485,163 +2485,163 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-012": {
   "right": [
-   "الإجابة الصحيحة هي (C) Vagus.",
-   "النواة المنفردة (solitary nucleus / nucleus of the tractus solitarius) في النخاع المستطيل هي المنشأ العميق للألياف الحسية الذوقية والذاتية للعصب المبهم (vagus)، وتستقبل أيضاً ألياف العصبين السابع والتاسع."
+   "The correct answer is (C) Vagus.",
+   "The solitary nucleus in the medulla is the deep origin of the gustatory and visceral sensory fibres of the vagus, and it also receives fibres of the seventh and ninth nerves."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الإضافي (XI) عصب حركي خالص للعضلة القصية الترقوية الحلمية وشبه المنحرفة، ولا منشأ حسياً له في النواة المنفردة."
+    "reason": "The accessory nerve (XI) is purely motor to sternocleidomastoid and trapezius and has no sensory origin in the solitary nucleus."
    },
    {
     "label": "B",
-    "reason": "العصب ثلاثي التوائم له نواته الحسية الرئيسية ونواة السبيل الذوقي الخاصة به، لا النواة المنفردة."
+    "reason": "The trigeminal nerve has its own principal sensory nucleus and its own gustatory tract nucleus, not the solitary nucleus."
    },
    {
     "label": "D",
-    "reason": "العصب تحت اللسان (XII) حركي خالص لعضلات اللسان، ومنشؤه نواة تحت اللسان."
+    "reason": "The hypoglossal nerve (XII) is purely motor to the tongue muscles, and its origin is the hypoglossal nucleus."
    }
   ],
   "keyPoints": [
-   "solitary nucleus = المنشأ العميق للألياف الحسية للـ vagus (ومعها VII وIX)."
+   "the solitary nucleus is the deep origin of the sensory fibres of the vagus, and with it those of VII and IX."
   ]
  },
  "cns-f2029-013": {
   "right": [
-   "الإجابة الصحيحة هي (D) Hypoglossal.",
-   "العصب تحت اللسان (hypoglossal, XII) هو العصب الوحيد الذي يحمل أليافاً حركية جسدية عامة (general somatic efferent) فقط، لأنه يعصب عضلات اللسان المشتقة من الشقوق القحفية الجسدية، ولا يحمل أي ألياف حسية أو ذاتية."
+   "The correct answer is (D) Hypoglossal.",
+   "The hypoglossal nerve (XII) is the only nerve that carries general somatic efferent fibres alone, because it supplies the tongue muscles derived from the somatic occipital somites and carries no sensory or autonomic fibres."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الوجهي يحمل أليافاً حركية للعضلات التعبيرية مع ألياف حسية ذوقية وألياف ذاتية للغدد الدمعية واللعابية، فليس حركياً خالصاً."
+    "reason": "The facial nerve carries motor fibres to the muscles of expression along with gustatory sensory fibres and autonomic fibres to the lacrimal and salivary glands, so it is not purely motor."
    },
    {
     "label": "B",
-    "reason": "العصب الإضافي يحمل أليافاً حركية جسدية عامة لكنه ليس عصباً قحفياً خالصاً في منشئه، وله جزء شوكي."
+    "reason": "The accessory nerve carries general somatic efferent fibres, but it is not purely cranial in origin; it has a spinal part."
    },
    {
     "label": "C",
-    "reason": "العصب المحرك للعين يحمل مع الألياف الحركية الجسدية أليافاً ذاتية نظيرة الودي للحدقة، فليس خالصاً."
+    "reason": "The oculomotor nerve carries parasympathetic fibres to the pupil along with its somatic motor fibres, so it is not purely motor."
    }
   ],
   "keyPoints": [
-   "XII = GSE فقط. III وVII وIX وX تحمل أليافاً ذاتية معها."
+   "XII = GSE only; III, VII, IX and X carry autonomic fibres with them."
   ]
  },
  "cns-f2029-014": {
   "right": [
-   "الإجابة الصحيحة هي (A) Septum pellucidum.",
-   "الحاجز الشفاف (septum pellucidum) صفيحة رقيقة من مادة بيضاء تفصل بين القرن الأمامي للبطين الجانبي الأيمن والأيسر، فتشكل الجدار الإنسي (medial wall) للقرن الأمامي."
+   "The correct answer is (A) Septum pellucidum.",
+   "The septum pellucidum is a thin sheet of white matter that separates the anterior horn of the right lateral ventricle from the left, forming the medial wall of the anterior horn."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "رأس النواة المذنبة (head of caudate) يشكل الجدار الوحشي للقرن الأمامي، لا الإنسي."
+    "reason": "The head of the caudate forms the lateral wall of the anterior horn, not the medial wall."
    },
    {
     "label": "C",
-    "reason": "ركبة الجسم الثفني (genu) تشكل الجدار الأمامي والعلوي للقرن."
+    "reason": "The genu of the corpus callosum forms the anterior and superior wall of the horn."
    },
    {
     "label": "D",
-    "reason": "المهاد يشكل أرضية الجزء المركزي والقرن الخلفي، لا الجدار الإنسي للقرن الأمامي."
+    "reason": "The thalamus forms the floor of the central part and the posterior horn, not the medial wall of the anterior horn."
    }
   ],
   "keyPoints": [
-   "septum pellucidum = الجدار الإنسي للقرن الأمامي."
+   "septum pellucidum = the medial wall of the anterior horn."
   ]
  },
  "cns-f2029-016": {
   "right": [
-   "الإجابة الصحيحة هي (D) Its amplitude can be varied by increasing stimulus intensity.",
-   "جهد المستقبل (receptor potential) استجابة متدرجة (graded) تزيد سعتها بزيادة شدة المنبه، ولا تتبع قانون الكل أو لا شيء، وهذا ما يميزها عن جهد الفعل."
+   "The correct answer is (D) Its amplitude can be varied by increasing stimulus intensity.",
+   "The receptor potential is a graded response whose amplitude rises with the strength of the stimulus and does not follow the all-or-none law, which is what distinguishes it from the action potential."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المخدر الموضعي يحجب قنوات الصوديوم في الألياف العصبية فيمنع جهود الفعل، لكنه لا يحجب توليد جهد المستقبل في النهاية الحسية."
+    "reason": "A local anaesthetic blocks the sodium channels of the nerve fibres and so prevents action potentials, but it does not block the receptor potential at the sensory ending."
    },
    {
     "label": "B",
-    "reason": "الكل أو لا شيء (all or none) صفة جهد الفعل، لا جهد المستقبل المتدرج."
+    "reason": "All or none is a property of the action potential, not of the graded receptor potential."
    },
    {
     "label": "C",
-    "reason": "فترة الامتناع المطلق (absolute refractory period) صفة جهد الفعل، ولا توجد في الاستجابة المتدرجة."
+    "reason": "The absolute refractory period is a property of the action potential and is not found in a graded response."
    }
   ],
   "keyPoints": [
-   "receptor potential = graded، سعته تتبع شدة المنبه."
+   "receptor potential = graded, its amplitude follows the strength of the stimulus."
   ]
  },
  "cns-f2029-017": {
   "right": [
-   "الإجابة الصحيحة هي (B) Rate of change of muscle length.",
-   "ألياف كيس النواة (nuclear bag fibers) تُعصب بألياف Ia وتستجيب للتغير السريع في طول العضلة، أي للسرعة (dynamic response)، وتشارك في منعكس التمدد الديناميكي."
+   "The correct answer is (B) Rate of change of muscle length.",
+   "The nuclear bag fibres are supplied by Ia fibres and respond to rapid change in muscle length, that is to velocity (the dynamic response), and they take part in the dynamic stretch reflex."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الطول الساكن (static length) تنقله ألياف سلسلة النواة (nuclear chain fibers) ذات الاستجابة الساكنة."
+    "reason": "Static length is signalled by the nuclear chain fibres, whose response is static."
    },
    {
     "label": "C",
-    "reason": "شد العضلة (tension) يقيسه عضو وتر جولجي (Golgi tendon organ) بألياف Ib، لا المغزل."
+    "reason": "Muscle tension is measured by the Golgi tendon organ through Ib fibres, not by the spindle."
    },
    {
     "label": "D",
-    "reason": "حس وضع المفصل تنقله مستقبلات المفاصل والأربطة، لا المغزل العضلي."
+    "reason": "Joint position sense is signalled by joint and ligament receptors, not the muscle spindle."
    }
   ],
   "keyPoints": [
-   "nuclear bag = dynamic (rate of change). nuclear chain = static length."
+   "nuclear bag = dynamic (rate of change); nuclear chain = static length."
   ]
  },
  "cns-f2029-018": {
   "right": [
-   "الإجابة الصحيحة هي (B) Mantle.",
-   "في تطور النخاع الشوكي تتكون ثلاث طبقات: الطبقة البطانية الداخلية (ependymal)، والطبقة العبائية (mantle layer) الوسطى التي تعطي المادة الرمادية، والطبقة الهامشية (marginal layer) الخارجية التي تعطي المادة البيضاء."
+   "The correct answer is (B) Mantle.",
+   "In the development of the spinal cord three layers form: the inner ependymal layer, the middle mantle layer, which gives the gray matter, and the outer marginal layer, which gives the white matter."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الطبقة الهامشية (marginal) تعطي المادة البيضاء، لأن محاور الألياف تنمو فيها."
+    "reason": "The marginal layer gives the white matter, because the axons grow into it."
    },
    {
     "label": "C",
-    "reason": "الصفيحة السقفية (roof plate) منطقة رقيقة في السطح الظهري تشارك في تكوين الصفيحة السقفية، لا في المادة الرمادية كلها."
+    "reason": "The roof plate is a thin region on the dorsal surface that helps form the roof plate itself, not all of the gray matter."
    },
    {
     "label": "D",
-    "reason": "الصفيحة الأرضية (floor plate) في السطح البطني، وتشارك في توجيه المحاور لا في تكوين المادة الرمادية."
+    "reason": "The floor plate is on the ventral surface and helps guide axons rather than forming the gray matter."
    }
   ],
   "keyPoints": [
-   "mantle → grey matter. marginal → white matter."
+   "mantle gives gray matter; marginal gives white matter."
   ]
  },
  "cns-f2029-019": {
   "right": [
-   "الإجابة الصحيحة هي (D) Anterior communicating.",
-   "الشكل يوضح دائرة ويليس من الأسفل، والسهمان يشيران إلى الشريانين المخيين الأماميين (anterior cerebral arteries) وهما يسيران للأمام في الشق الطولي، والشريان القصير الذي يصل بينهما هو الشريان الموصّل الأمامي (anterior communicating artery)."
+   "The correct answer is (D) Anterior communicating.",
+   "The figure shows the circle of Willis from below; the two arrows point to the anterior cerebral arteries running forward in the longitudinal fissure, and the short artery joining them is the anterior communicating artery."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشريان المخي الخلفي يصل الجسر بالدماغ الخلفي في الجزء الخلفي من الدائرة، ولا يصل بين الشريانين المشار إليهما."
+    "reason": "The posterior cerebral artery connects the midbrain with the hindbrain at the back of the circle and does not join the two arteries indicated."
    },
    {
     "label": "B",
-    "reason": "الشريان الموصّل الخلفي يصل الشريان السباتي الباطن بالشريان المخي الخلفي، لا المخيين الأماميين ببعضهما."
+    "reason": "The posterior communicating artery joins the internal carotid to the posterior cerebral artery, not the two anterior cerebral arteries to each other."
    },
    {
     "label": "C",
-    "reason": "الشريان المخي الأمامي هو أحد الشريانين المشار إليهما، لا الشريان الواصل بينهما."
+    "reason": "The anterior cerebral artery is one of the two arteries indicated, not the artery joining them."
    }
   ],
   "keyPoints": [
-   "anterior communicating = يصل الشريانين المخيين الأماميين."
+   "anterior communicating artery joins the two anterior cerebral arteries."
   ]
  },
  "cns-f2029-020": {
@@ -2669,71 +2669,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-021": {
   "right": [
-   "الإجابة الصحيحة هي (A) Great auricular.",
-   "العصب الأذني الكبير (great auricular nerve) من الضفيرة العنقية (C2-C3) يعبر على العضلة القصية الترقوية الحلمية ويغذي الجلد فوق زاوية الفك السفلي والغدة النكفية والأذن السفلية."
+   "The correct answer is (A) Great auricular.",
+   "The great auricular nerve comes from the cervical plexus (C2 and C3), crosses sternocleidomastoid and supplies the skin over the angle of the mandible, the parotid gland and the lower part of the ear."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الفرع الفكي السفلي من ثلاثي التوائم (V3) يغذي جلد الذقن والشفة السفلى والمنطقة الصدغية، لا الجلد فوق زاوية الفك."
+    "reason": "The mandibular branch of the trigeminal (V3) supplies the skin of the chin, the lower lip and the temporal region, not the skin over the angle of the mandible."
    },
    {
     "label": "C",
-    "reason": "العصب الوجهي عصب حركي للعضلات التعبيرية، وليس له فرع جلدي حسي."
+    "reason": "The facial nerve is motor to the muscles of expression and has no sensory cutaneous branch."
    },
    {
     "label": "D",
-    "reason": "الفرع الفكي العلوي (V2) يغذي الجلد أمام الأذن والصدغ والوجنة، لا زاوية الفك."
+    "reason": "The maxillary branch (V2) supplies the skin in front of the ear, the temple and the cheek, not the angle of the mandible."
    }
   ],
   "keyPoints": [
-   "great auricular (C2-C3) = جلد زاوية الفك والأذن السفلية."
+   "great auricular (C2 and C3) supplies the skin of the angle of the mandible and the lower ear."
   ]
  },
  "cns-f2029-022": {
   "right": [
-   "الإجابة الصحيحة هي (C) Located deep in the dermis of the skin.",
-   "جسيم باتشيني (Pacinian corpuscle) مستقبل ضغط عميق (deep pressure) محفظ، يقع في الأدمة العميقة وتحت الجلد، ويتكون من كبسولة متعددة الطبقات حول نهاية عصبية مفردة."
+   "The correct answer is (C) Located deep in the dermis of the skin.",
+   "The Pacinian corpuscle is an encapsulated deep pressure receptor lying in the deep dermis and under the skin, made of a multi-layered capsule around a single nerve ending."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "خلايا شفان المرتبة عرضياً صفة جسيم ميسنر (Meissner's corpuscle) في الأدمة السطحية، لا باتشيني."
+    "reason": "Schwann cells arranged transversely are a feature of Meissner's corpuscle in the superficial dermis, not the Pacinian corpuscle."
    },
    {
     "label": "B",
-    "reason": "جسيم باتشيني حسي خالص، ولا يحمل تعصيباً حركياً."
+    "reason": "The Pacinian corpuscle is purely sensory and carries no motor innervation."
    },
    {
     "label": "D",
-    "reason": "هو محفظ (encapsulated) بطبقات متعددة، وليس غير محفظ كالنهايات العصبية الحرة."
+    "reason": "It is encapsulated with many layers, not unencapsulated like free nerve endings."
    }
   ],
   "keyPoints": [
-   "Pacinian = ضغط عميق، محفظ، في الأدمة العميقة."
+   "Pacinian corpuscle = deep pressure, encapsulated, in the deep dermis."
   ]
  },
  "cns-f2029-024": {
   "right": [
-   "الإجابة الصحيحة هي (A) Large stellate motor neurons in the ventral horn of cervical segments from C3 to C5.",
-   "النواة الحجابية (phrenic nucleus) تقع في القرن الأمامي للقطع العنقية C3-C5، وتحتوي عصبونات حركية كبيرة نجمية تعصب الحجاب الحاجز عبر العصب الحجابي."
+   "The correct answer is (A) Large stellate motor neurons in the ventral horn of cervical segments from C3 to C5.",
+   "The phrenic nucleus lies in the anterior horn of cervical segments C3 to C5 and contains large stellate motor neurons that supply the diaphragm through the phrenic nerve."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "العصبونات الصغيرة في القرن الخلفي للقطع الصدرية حسية، ولا تعصب الحجاب."
+    "reason": "The small neurons of the posterior horn in thoracic segments are sensory and do not supply the diaphragm."
    },
    {
     "label": "C",
-    "reason": "العصبونات أحادية القطب الكاذبة في العقد الجذرية الظهرية حسية، ولا توجد في القرن الأمامي."
+    "reason": "Pseudounipolar neurons in the dorsal root ganglia are sensory and are not found in the anterior horn."
    },
    {
     "label": "D",
-    "reason": "النواة الحجابية تحتوي عصبونات حركية كبيرة لا صغيرة، لأنها تعصب عضلة كبيرة كالحجاب."
+    "reason": "The phrenic nucleus holds large motor neurons, not small ones, because it supplies a large muscle, the diaphragm."
    }
   ],
   "keyPoints": [
-   "phrenic nucleus = C3-C5، عصبونات حركية كبيرة في القرن الأمامي."
+   "phrenic nucleus = C3 to C5, large motor neurons in the anterior horn."
   ]
  },
  "cns-f2029-025": {
@@ -2830,25 +2830,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-023": {
   "right": [
-   "الإجابة الصحيحة هي (C) Located on the dorsal root of the spinal nerve fibers.",
-   "الشكل يوضح مقطعاً عرضياً للنخاع الشوكي، والتركيب عند (N) هو العقدة الجذرية الظهرية (spinal / dorsal root ganglion): كتلة بيضية تقع على الجذر الخلفي، وداخلها عصبون واحد بزائدة واحدة تتفرع على شكل حرف T، وهذا هو العصبون أحادي القطب الكاذب (pseudounipolar) المميز للعقد الحسية."
+   "The correct answer is (C) Located on the dorsal root of the spinal nerve fibers.",
+   "The figure shows a cross section of the spinal cord, and the structure at (N) is the dorsal root ganglion: an oval mass on the dorsal root containing a neuron with a single process that branches in a T shape, the pseudounipolar neuron characteristic of sensory ganglia."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المحفظة النسيجية الرقيقة تحيط بالعقدة الذاتية، أما العقدة الجذرية الظهرية فمحفظتها سميكة وتخترقها حواجز سميكة."
+    "reason": "A thin connective capsule surrounds an autonomic ganglion, while the dorsal root ganglion has a thick capsule with thick septa running through it."
    },
    {
     "label": "B",
-    "reason": "الخلايا الصغيرة النجمية الكثيرة صفة العقدة الذاتية (autonomic ganglion)، أما خلايا العقدة الجذرية فكبيرة مستديرة أحادية القطب كاذبة."
+    "reason": "Many small stellate cells are a feature of the autonomic ganglion, while the cells of the dorsal root ganglion are large, round and pseudounipolar."
    },
    {
     "label": "D",
-    "reason": "في العقدة الجذرية الظهرية تمر ألياف مُميَّلة لكن الألياف نفسها ليست وصفاً للتركيب عند (N) في الشكل، بل موضعه على الجذر الظهري هو ما يظهر."
+    "reason": "Myelinated fibres do pass through the dorsal root ganglion, but the fibres are not what describes the structure at (N); its position on the dorsal root is what the figure shows."
    }
   ],
   "keyPoints": [
-   "الشكل: عقدة على الجذر الظهري = spinal ganglion، وخلاياها pseudounipolar."
+   "a ganglion on the dorsal root = spinal ganglion, with pseudounipolar cells."
   ]
  },
  "cns-f2029-028": {
@@ -9611,25 +9611,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-011": {
   "right": [
-   "الإجابة الصحيحة هي (A) Medial geniculate body.",
-   "الشكل يوضح جذع الدماغ من الخلف بعد إزالة المخيخ، والسهم الأخضر يشير إلى الجسم الركبي الإنسي (medial geniculate body)، وهو المحطة المهادية للسبيل السمعي الذي ينتهي في القشرة السمعية بالفص الصدغي."
+   "The correct answer is (A) Medial geniculate body.",
+   "The figure shows the brainstem from behind after removal of the cerebellum, and the green arrow points to the medial geniculate body, the thalamic station of the auditory pathway that ends in the auditory cortex of the temporal lobe."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الجسم الركبي الوحشي (lateral geniculate body) يقع وحشي الجسم الإنسي، وهو محطة السبيل البصري لا السمعي."
+    "reason": "The lateral geniculate body lies lateral to the medial one and is the station of the visual, not the auditory, pathway."
    },
    {
     "label": "C",
-    "reason": "الحديبة الرمادية (tuber cinereum) جزء من تحت المهاد في أرضية البطين الثالث، وأمام السويقتين المخيتين، لا في الموضع المشار إليه."
+    "reason": "The tuber cinereum is part of the hypothalamus in the floor of the third ventricle, in front of the cerebral peduncles, not at the site indicated."
    },
    {
     "label": "D",
-    "reason": "القشرة البصرية في الفص القذالي، وهي محطة نهائية لا تركيباً يشير إليه السهم في جذع الدماغ."
+    "reason": "The visual cortex is in the occipital lobe, an end station, not a structure of the brainstem the arrow could point to."
    }
   ],
   "keyPoints": [
-   "medial geniculate body = محطة السبيل السمعي. lateral geniculate = البصري."
+   "medial geniculate body = the station of the auditory pathway; lateral geniculate = the visual one."
   ]
  },
  "cns-final-exam-2-048": {
@@ -9702,21 +9702,21 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-053": {
   "right": [
-   "الإجابة الصحيحة هي (B) Fine distal limb movements.",
-   "المسار القشري النخاعي الجانبي ينزل بعد تصالب الأهرامات في الحبل الجانبي ويغذي العضلات البعيدة الدقيقة في الأطراف، خاصة عضلات اليد والأصابع، وهي الحركات الإرادية الدقيقة. أما العضلات المحورية فيغذيها المسار القشري النخاعي الأمامي."
+   "The correct answer is (B) Fine distal limb movements.",
+   "The lateral corticospinal tract descends in the lateral column after the decussation of the pyramids and supplies the fine distal muscles of the limbs, especially those of the hand and fingers, which carry out fine voluntary movement. The axial muscles are supplied by the anterior corticospinal tract."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العضلات المحورية يغذيها المسار القشري النخاعي الأمامي (anterior corticospinal tract)، لا الجانبي."
+    "reason": "The axial muscles are supplied by the anterior corticospinal tract, not the lateral one."
    },
    {
     "label": "C",
-    "reason": "تعديلات الوضع المنعكسة وظيفة المسارات خارج الهرمية وجذع الدماغ."
+    "reason": "Reflex postural adjustments are the work of the extrapyramidal tracts and the brainstem."
    },
    {
     "label": "D",
-    "reason": "الاتزان والتنسيق وظيفة المخيخ والجهاز الدهليزي."
+    "reason": "Balance and coordination are the work of the cerebellum and the vestibular system."
    }
   ],
   "keyPoints": []
