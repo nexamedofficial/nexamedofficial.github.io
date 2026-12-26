@@ -428,6 +428,72 @@
     }
     panel.appendChild(list);
 
+    /* the Offline block: is the site on this device, how much of it is stored,
+       and one button to take it back off. Filled in when the menu opens, so the
+       numbers are the ones the browser holds right now. */
+    var offCSS = ".nav-offline{margin:10px 0 2px;padding:12px 4px 4px;border-top:1px solid rgba(157,180,187,.18)}"
+      + ".nav-offline-title{margin:0 0 6px;font:600 11px/1 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;"
+      + "letter-spacing:.16em;text-transform:uppercase;color:#9db4bb}"
+      + ".nav-offline-line{margin:0 0 8px;font:400 12.5px/1.45 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:#c7d7db}"
+      + ".nav-offline-clear{width:100%;margin:2px 0 4px;padding:9px 12px;border-radius:9px;"
+      + "border:1px solid rgba(157,180,187,.3);background:none;color:#f0fbf9;"
+      + "font:500 12.5px system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;cursor:pointer}"
+      + ".nav-offline-clear:hover{border-color:rgba(201,162,39,.6)}";
+    if (!document.getElementById("nx-offline-menu-css")) {
+      var offStyle = document.createElement("style");
+      offStyle.id = "nx-offline-menu-css"; offStyle.textContent = offCSS;
+      (document.head || document.documentElement).appendChild(offStyle);
+    }
+    var offBox = document.createElement("div");
+    offBox.className = "nav-offline";
+    offBox.innerHTML = '<p class="nav-offline-title">Offline</p>'
+      + '<p class="nav-offline-line" data-off="state">Checking this device\u2026</p>'
+      + '<p class="nav-offline-line" data-off="count"></p>'
+      + '<button type="button" class="nav-offline-clear" data-off="clear">Clear the saved copy</button>';
+    panel.appendChild(offBox);
+
+    function standalone() {
+      try {
+        if (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) return true;
+      } catch (err) { /* old browser */ }
+      return window.navigator.standalone === true;
+    }
+    function paintOffline() {
+      var stateEl = offBox.querySelector('[data-off="state"]');
+      var countEl = offBox.querySelector('[data-off="count"]');
+      if (!stateEl || !countEl) return;
+      stateEl.textContent = standalone()
+        ? "Installed on this device: it opens from your home screen."
+        : "Opens in this browser. Add it to your home screen to keep it as an app.";
+      if (!("caches" in window)) { countEl.textContent = ""; return; }
+      countEl.textContent = "Counting what is saved\u2026";
+      caches.keys().then(function (names) {
+        var jobs = names.map(function (n) {
+          return caches.open(n).then(function (c) { return c.keys(); }).then(function (ks) { return ks.length; }).catch(function () { return 0; });
+        });
+        return Promise.all(jobs);
+      }).then(function (counts) {
+        var total = counts.reduce(function (a, b) { return a + b; }, 0);
+        countEl.textContent = total
+          ? total + " pages and files are saved on this device."
+          : "Nothing is saved yet. Open a page or a question bank while online and it stays.";
+      }).catch(function () { countEl.textContent = ""; });
+    }
+    offBox.querySelector('[data-off="clear"]').addEventListener("click", function () {
+      var stateEl = offBox.querySelector('[data-off="state"]');
+      var countEl = offBox.querySelector('[data-off="count"]');
+      if (!("caches" in window)) return;
+      caches.keys().then(function (names) {
+        return Promise.all(names.map(function (n) { return caches.delete(n); }));
+      }).then(function () {
+        try { localStorage.removeItem("nx-offline-ready-v1"); } catch (err) { /* private mode */ }
+        if (countEl) countEl.textContent = "Cleared. The next visit saves it again.";
+        if (stateEl) stateEl.textContent = standalone() ? "Installed on this device." : "Opens in this browser.";
+      }).catch(function () {
+        if (countEl) countEl.textContent = "Could not clear it in this browser.";
+      });
+    });
+
     var button = document.createElement("button");
     button.type = "button";
     button.className = "nav-toggle";
@@ -446,6 +512,7 @@
 
     function open() {
       panel.hidden = false;
+      try { paintOffline(); } catch (err) { /* the block is optional */ }
       button.setAttribute("aria-expanded", "true");
       document.body.classList.add("nav-open");
     }
@@ -1268,6 +1335,96 @@
     sync();
   }
 
+
+  /* ---------------------------------------------------------- ready offline
+     Once, and only once, after the site has actually put itself on the device:
+     a short note that it will open without the network, with the link in the
+     hand. Never while the student is already offline, and never twice. */
+  function startOfflineReady() {
+    var KEY = "nx-offline-ready-v1";
+    try { if (localStorage.getItem(KEY)) return; } catch (err) { return; }
+    if (navigator.onLine === false) return;
+    if (!("serviceWorker" in navigator) || !("caches" in window)) return;
+
+    var CSS = ".nx-ready{position:fixed;inset:0;z-index:2147483001;display:grid;place-items:center;padding:20px;"
+      + "background:rgba(6,19,29,.74);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}"
+      + ".nx-ready-card{width:100%;max-width:26rem;background:#0b1f2b;color:#f0fbf9;border:1px solid rgba(201,162,39,.35);"
+      + "border-radius:16px;padding:22px 20px 18px;box-shadow:0 18px 50px rgba(0,0,0,.45);"
+      + "font:15px/1.55 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif}"
+      + ".nx-ready-card h2{margin:0 0 8px;font-size:1.06rem;line-height:1.35}"
+      + ".nx-ready-card p{margin:0 0 16px;color:#9db4bb;font-size:13.5px}"
+      + ".nx-ready-actions{display:grid;gap:8px}"
+      + ".nx-ready-primary{width:100%;padding:11px 14px;border:0;border-radius:10px;background:#c9a227;color:#06131d;"
+      + "font:600 13.5px system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;cursor:pointer}"
+      + ".nx-ready-ghost{width:100%;padding:10px 14px;border:1px solid rgba(157,180,187,.35);border-radius:10px;"
+      + "background:none;color:#f0fbf9;font:500 13.5px system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;cursor:pointer}";
+    function style() {
+      if (document.getElementById("nx-ready-css")) return;
+      var st = document.createElement("style");
+      st.id = "nx-ready-css"; st.textContent = CSS;
+      (document.head || document.documentElement).appendChild(st);
+    }
+    function remember() { try { localStorage.setItem(KEY, "1"); } catch (err) { /* private mode */ } }
+    function show() {
+      if (document.querySelector(".nx-ready")) return;
+      style();
+      var wrap = document.createElement("div");
+      wrap.className = "nx-ready";
+      wrap.setAttribute("role", "dialog");
+      wrap.setAttribute("aria-modal", "true");
+      wrap.setAttribute("aria-labelledby", "nx-ready-title");
+      wrap.innerHTML = '<div class="nx-ready-card"><h2 id="nx-ready-title">The site now works offline</h2>'
+        + '<p>You can open it without internet from this browser. If you add it to your home screen, it works there too.</p>'
+        + '<div class="nx-ready-actions"><button type="button" class="nx-ready-primary">Copy site link</button>'
+        + '<button type="button" class="nx-ready-ghost">Got it</button></div></div>';
+      var primary = wrap.querySelector(".nx-ready-primary");
+      var ghost = wrap.querySelector(".nx-ready-ghost");
+      function done() { remember(); if (wrap.parentNode) wrap.parentNode.removeChild(wrap); }
+      primary.addEventListener("click", function () {
+        var link = location.origin + "/";
+        var ok = function () { primary.textContent = "Link copied"; setTimeout(done, 900); };
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(link).then(ok).catch(function () { fallback(); });
+          } else { fallback(); }
+        } catch (err) { fallback(); }
+        function fallback() {
+          var box = document.createElement("textarea");
+          box.value = link; box.setAttribute("readonly", "");
+          box.style.position = "fixed"; box.style.opacity = "0";
+          document.body.appendChild(box); box.select();
+          try { document.execCommand("copy"); } catch (err) { /* nothing else to try */ }
+          document.body.removeChild(box); ok();
+        }
+      });
+      ghost.addEventListener("click", done);
+      wrap.addEventListener("keydown", function (e) { if (e.key === "Escape") done(); });
+      document.body.appendChild(wrap);
+      try { primary.focus(); } catch (err) { /* nothing to focus */ }
+    }
+    /* the shell is on the device when the worker controls the page and the cache
+       holds a real part of the site, not just the page that started the install */
+    function ready() {
+      return navigator.serviceWorker.ready.then(function () {
+        return caches.keys().then(function (names) {
+          var shell = names.filter(function (n) { return n.indexOf("nexamed-shell") === 0; })[0] || names[0];
+          if (!shell) return 0;
+          return caches.open(shell).then(function (c) { return c.keys(); }).then(function (ks) { return ks.length; }).catch(function () { return 0; });
+        });
+      }).catch(function () { return 0; });
+    }
+    var tries = 0;
+    function tick() {
+      if (navigator.onLine === false) return;
+      ready().then(function (count) {
+        if (count >= 40) { if (navigator.onLine !== false) show(); return; }
+        tries += 1;
+        if (tries < 20) setTimeout(tick, 3000);
+      });
+    }
+    setTimeout(tick, 2000);
+  }
+
   function init() {
     startBanner();
     startAccountLine();
@@ -1277,6 +1434,7 @@
     startMenu();
     startWorker();
     startConnection();
+    startOfflineReady();
     startPush();
     restorePlace();
   }
