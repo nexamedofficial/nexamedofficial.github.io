@@ -63,6 +63,8 @@
 </style>
 <style>
 .nx-exam{margin:0 0 8px;scroll-margin-top:84px}
+.sp.nx-focus h1,.sp.nx-focus .lede,.sp.nx-focus .sp-nav,.sp.nx-focus #exams,.sp.nx-focus #nxSpots,.sp.nx-focus .nx-intro,.sp.nx-focus .nx-help{display:none}
+.nx-open{display:block;text-align:right;font-size:.8rem;opacity:.7;margin:6px 0 0}
 .nx-card{border:1px solid var(--line-2);border-radius:14px;padding:14px;margin:0 0 12px;background:var(--surface-tile-c)}
 .nx-card h3{margin:0 0 4px;font-size:1.02rem}
 .nx-meta{margin:0 0 10px;font-size:.86rem;opacity:.72}
@@ -85,7 +87,7 @@
   background:transparent;border:1px solid var(--line-2);border-radius:10px}
 .nx-input:focus{outline:2px solid currentColor;outline-offset:1px;opacity:.95}
 .nx-nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
-.nx-end{display:block;margin:14px auto 0;padding:6px 10px;font:inherit;font-size:.82rem;opacity:.65;
+.nx-end{display:block;margin:14px auto 0;padding:6px 10px;font:inherit;font-size:.82rem;opacity:.85;
   background:none;border:0;border-bottom:1px dashed currentColor;cursor:pointer}
 .nx-res{margin:0 0 10px}
 .nx-res h3{margin:0 0 4px}
@@ -130,8 +132,9 @@
 <p class="lede">76 spots from three CNS practical papers. Look at the image or read the question, answer it yourself, then open the answer.</p>
 <nav class="sp-nav" aria-label="Sets"><a href="#exams">Exams</a><a href="#set1">Practical CNS 1 · 27 spots</a><a href="#set2">Practical Mock 2 · 27 spots</a><a href="#set3">Practical Mock 3 · 22 spots</a></nav>
 <h2 id="exams">Exams</h2>
-<p class="q">Three timed exams, one per paper. Write your answer for every spot; marking comes after you submit, with the image and the model answer side by side. Your attempt is kept if you leave, and the clock keeps running.</p>
+<p class="q nx-intro">Three timed exams, one per paper. Write your answer for every spot; marking comes after you submit, with the image and the model answer side by side. Your attempt is kept if you leave, and the clock keeps running.</p>
 <div id="nxExam" class="nx-exam"></div>
+<div id="nxSpots">
 <h2 id="set1">Practical CNS 1</h2>
 <article class="spot" id="s1ana01"><p class="no">PRACTICAL CNS 1 · ANATOMY · SPOT 1</p><div class="multi"><a class="full" href="/assets/practical/cns/set1-ana-spot01.jpg" target="_blank" rel="noopener" aria-label="Open Practical CNS 1 spot 1 image at full size"><img src="/assets/practical/cns/set1-ana-spot01.jpg" alt="Practical CNS 1 spot 1" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/cns/set1-ana-spot01.jpg" target="_blank" rel="noopener">Open full size</a></p><details><summary>Show model answer</summary><ul class="ans-list"><li>Optic canal</li><li>Optic nerve &amp; Ophthalmic artery</li></ul></details></article>
 <article class="spot" id="s1ana02"><p class="no">PRACTICAL CNS 1 · ANATOMY · SPOT 2</p><div class="multi"><a class="full" href="/assets/practical/cns/set1-ana-spot02.jpg" target="_blank" rel="noopener" aria-label="Open Practical CNS 1 spot 2 image at full size"><img src="/assets/practical/cns/set1-ana-spot02.jpg" alt="Practical CNS 1 spot 2" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/cns/set1-ana-spot02.jpg" target="_blank" rel="noopener">Open full size</a></p><details><summary>Show model answer</summary><ul class="ans-list"><li>Cavernous sinus</li><li>Abducent nerve</li></ul></details></article>
@@ -211,6 +214,7 @@
 <article class="spot" id="s3phy04"><p class="no">PRACTICAL MOCK 3 · PHYSIOLOGY · SPOT 4</p><div class="multi"><a class="full" href="/assets/practical/cns/set3-phy-spot04.jpg" target="_blank" rel="noopener" aria-label="Open Practical Mock 3 spot 4 image at full size"><img src="/assets/practical/cns/set3-phy-spot04.jpg" alt="Practical Mock 3 spot 4" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/cns/set3-phy-spot04.jpg" target="_blank" rel="noopener">Open full size</a></p><details><summary>Show model answer</summary><ul class="ans-list"><li>C</li><li>B</li><li>Accommodation reflex</li></ul></details></article>
 <article class="spot" id="s3phy05"><p class="no">PRACTICAL MOCK 3 · PHYSIOLOGY · SPOT 5</p><div class="multi"><a class="full" href="/assets/practical/cns/set3-phy-spot05.jpg" target="_blank" rel="noopener" aria-label="Open Practical Mock 3 spot 5 image at full size"><img src="/assets/practical/cns/set3-phy-spot05.jpg" alt="Practical Mock 3 spot 5" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/cns/set3-phy-spot05.jpg" target="_blank" rel="noopener">Open full size</a></p><details><summary>Show model answer</summary><ul class="ans-list"><li>A</li><li>Weak in the closure of left eye (Orbicularis oculi paralysis)</li></ul></details></article>
 <article class="spot" id="s3phy06"><p class="no">PRACTICAL MOCK 3 · PHYSIOLOGY · SPOT 6</p><div class="multi"><a class="full" href="/assets/practical/cns/set3-phy-spot06.jpg" target="_blank" rel="noopener" aria-label="Open Practical Mock 3 spot 6 image at full size"><img src="/assets/practical/cns/set3-phy-spot06.jpg" alt="Practical Mock 3 spot 6" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/cns/set3-phy-spot06.jpg" target="_blank" rel="noopener">Open full size</a></p><details><summary>Show model answer</summary><ul class="ans-list"><li>A</li><li>B</li><li>Cerebellar lesion (neo cerebral syndrome)</li></ul></details></article>
+</div>
 </div></main>
 
 

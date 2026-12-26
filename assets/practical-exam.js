@@ -98,6 +98,7 @@
   /* ---------- home ---------- */
   function renderHome() {
     stopTimer();
+    focusMode(false);
     mount.innerHTML = '';
     var saved = read();
     if (saved && !saved.submitted && saved.endsAt <= Date.now()) { state = saved; submit(true); return; }
@@ -155,6 +156,19 @@
 
   /* ---------- exam ---------- */
   function stopTimer() { if (timer) { clearInterval(timer); timer = null; } }
+  function focusMode(on) {
+    var sp = document.querySelector('.sp');
+    if (sp) sp.classList.toggle('nx-focus', !!on);
+  }
+  function imageLink(src, alt, cls) {
+    var a = el('a', 'nx-open');
+    a.href = src; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open full size';
+    var img = el('img', cls);
+    img.src = src; img.alt = alt; img.loading = 'lazy';
+    var wrap = document.createElement('div');
+    wrap.appendChild(img); wrap.appendChild(a);
+    return wrap;
+  }
 
   function renderExam() {
     stopTimer();
@@ -168,9 +182,7 @@
     mount.appendChild(bar);
 
     var body = el('div', 'nx-q');
-    var img = el('img', 'nx-img');
-    img.src = spot.img; img.alt = set.title + ' spot ' + spot.n; img.loading = 'eager';
-    body.appendChild(img);
+    body.appendChild(imageLink(spot.img, set.title + ' spot ' + spot.n, 'nx-img'));
 
     var saved = state.answers[spot.id] || [];
     spot.answers.forEach(function (a, i) {
@@ -211,7 +223,8 @@
       clock.className = 'nx-clock' + (left < 60000 ? ' is-low' : '');
       if (left <= 0) { stopTimer(); submit(true); }
     }, 1000);
-    mount.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    focusMode(true);
+    window.scrollTo(0, 0);
   }
 
   function finish() {
@@ -251,6 +264,7 @@
   /* ---------- result / review ---------- */
   function renderResult(expired) {
     stopTimer();
+    focusMode(true);
     autoMark();
     write();
     var set = setOf(state.setId);
@@ -281,9 +295,7 @@
       if (filter === 'todo' && !todo) return;
       var card = el('article', 'nx-rspot' + (missed ? ' is-missed' : ''));
       card.appendChild(el('p', 'nx-rno', spot.subject + ' · spot ' + spot.n));
-      var im = el('img', 'nx-img nx-img-sm');
-      im.src = spot.img; im.alt = 'spot ' + spot.n; im.loading = 'lazy';
-      card.appendChild(im);
+      card.appendChild(imageLink(spot.img, 'spot ' + spot.n, 'nx-img nx-img-sm'));
       spot.answers.forEach(function (ans, i) {
         var row = el('div', 'nx-part' + (m[i] === 'c' ? ' is-c' : m[i] === 'w' ? ' is-w' : ''));
         var you = el('p', 'nx-you');
