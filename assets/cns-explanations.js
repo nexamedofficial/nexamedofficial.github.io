@@ -7840,71 +7840,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-013": {
   "right": [
-   "الإجابة الصحيحة هي (D) Melatonin.",
-   "الغدة الصنوبرية تصنع الميلاتونين من السيروتونين في الظلام، وترتفع نسبته ليلاً لتنظيم الإيقاع اليومي ودورة النوم واليقظة."
+   "The correct answer is (D) Melatonin.",
+   "The pineal gland makes melatonin from serotonin in the dark, and its level rises at night to regulate the daily rhythm and the sleep-wake cycle."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "السيروتونين مادة أولية للميلاتونين، لا الهرمون المنظم للإيقاع الليلي."
+    "reason": "Serotonin is the precursor of melatonin, not the hormone that regulates the night rhythm."
    },
    {
     "label": "B",
-    "reason": "الدوبامين لا يفرز من الصنوبرية بهذا الدور."
+    "reason": "Dopamine is not secreted by the pineal gland in this role."
    },
    {
     "label": "C",
-    "reason": "الكورتيزول يفرز من قشرة الكظر بإيقاع صباحي، لا من الصنوبرية."
+    "reason": "Cortisol is secreted by the adrenal cortex with a morning rhythm, not by the pineal gland."
    }
   ],
   "keyPoints": [
-   "melatonin = الصنوبرية ليلاً = تنظيم الإيقاع اليومي."
+   "melatonin comes from the pineal gland at night and regulates the daily rhythm."
   ]
  },
  "cns-complete-bank-2-014": {
   "right": [
-   "الإجابة الصحيحة هي (A) Bifid tongue.",
-   "الثلثان الأماميان للسان يتكونان من اندماج الناتئين اللسانيين الوحشيين مع الحدبة المتوسطة؛ وفشل اندماجهما يترك شقاً في خط الوسط يظهر كلسان مشقوق (bifid tongue)."
+   "The correct answer is (A) Bifid tongue.",
+   "The anterior two thirds of the tongue form by fusion of the lateral lingual swellings with the tuberculum impar, and failure of that fusion leaves a midline cleft that shows as a bifid tongue."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "اللسان ثلاثي الشقوق ينتج من خلل في الحدبة المتوسطة، لا من فشل اندماج الناتئين."
+    "reason": "A trifid tongue comes from a fault of the tuberculum impar, not from failure of the swellings to fuse."
    },
    {
     "label": "C",
-    "reason": "التصاق اللسان ينتج من قصر اللجام."
+    "reason": "Ankyloglossia comes from a short frenulum."
    },
    {
     "label": "D",
-    "reason": "صغر اللسان (microglossia) نقص نمو، لا خلل اندماج."
+    "reason": "Microglossia is underdevelopment, not a fusion fault."
    }
   ],
   "keyPoints": [
-   "bifid tongue = فشل اندماج lateral lingual swellings."
+   "a bifid tongue is failure of fusion of the lateral lingual swellings."
   ]
  },
  "cns-complete-bank-2-015": {
   "right": [
-   "الإجابة الصحيحة هي (C) 120 g/day.",
-   "المخ يستهلك نحو 120 غراماً من الجلوكوز يومياً، أي نحو 60% من استهلاك الجسم كله من الجلوكوز، ويحتاج إلى تدفق مستمر لأن مخزونه من الجليكوجين محدود جداً."
+   "The correct answer is (C) 120 g/day.",
+   "The brain uses about 120 grams of glucose a day, roughly 60 percent of the body's whole glucose use, and it needs a continuous supply because its glycogen store is very small."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "60 غراماً أقل من الاستهلاك اليومي المعروف للمخ."
+    "reason": "60 grams is below the known daily use of the brain."
    },
    {
     "label": "B",
-    "reason": "90 غراماً تقدير أقل من المعتاد."
+    "reason": "90 grams is a lower estimate than usual."
    },
    {
     "label": "D",
-    "reason": "180 غراماً أعلى من الاستهلاك المعتاد، وقد يحدث في حالات خاصة كالإصابة الشديدة."
+    "reason": "180 grams is above the usual use and may occur in special states such as severe injury."
    }
   ],
   "keyPoints": [
-   "brain glucose ≈ 120 g/day."
+   "the brain uses about 120 grams of glucose a day."
   ]
  },
  "cns-complete-bank-2-016": {
@@ -7932,25 +7932,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-017": {
   "right": [
-   "الإجابة الصحيحة هي (C) Lateral surface of mastoid process and lateral half of superior nuchal line.",
-   "العضلة القصية الترقوية الحلمية تنشأ من قبضة القص والجزء الإنسي من الترقوة، وتندمج في الناتئ الحلمي وتنغرز في سطحه الوحشي والنصف الوحشي من الخط القفوي العلوي."
+   "The correct answer is (C) Lateral surface of mastoid process and lateral half of superior nuchal line.",
+   "The sternocleidomastoid arises from the manubrium of the sternum and the medial part of the clavicle, and it inserts into the mastoid process and the lateral half of the superior nuchal line."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "السطح الإنسي للناتئ الحلمي لا يعطي منغرز هذه العضلة."
+    "reason": "The medial surface of the mastoid process does not give the insertion of this muscle."
    },
    {
     "label": "B",
-    "reason": "قبضة القص أصل للعضلة لا منغرز."
+    "reason": "The manubrium of the sternum is an origin of the muscle, not an insertion."
    },
    {
     "label": "D",
-    "reason": "الرأس الترقوي أصل للعضلة لا منغرز."
+    "reason": "The clavicular head is an origin of the muscle, not an insertion."
    }
   ],
   "keyPoints": [
-   "SCM insertion = lateral mastoid + lateral half of superior nuchal line."
+   "the sternocleidomastoid inserts into the lateral mastoid and the lateral half of the superior nuchal line."
   ]
  },
  "cns-complete-bank-2-018": {
@@ -8001,232 +8001,232 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-020": {
   "right": [
-   "الإجابة الصحيحة هي (D) Motor, sensory, and parasympathetic secretomotor.",
-   "العصب الوجهي عصب مختلط: يحمل أليافاً حركية لعضلات الوجه، وحسية للذوق من الثلثين الأماميين ومن الجلد حول الأذن، وأليافاً نظيرة ودية إفرازية للغدد الدمعية واللعابية."
+   "The correct answer is (D) Motor, sensory, and parasympathetic secretomotor.",
+   "The facial nerve is a mixed nerve: it carries motor fibres to the muscles of the face, sensory fibres for taste from the anterior two thirds of the tongue and for the skin around the ear, and parasympathetic secretomotor fibres to the lacrimal and salivary glands."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب ليس حركياً فقط؛ يحمل ذوقاً وأليافاً إفرازية."
+    "reason": "The nerve is not motor only; it carries taste and secretomotor fibres."
    },
    {
     "label": "B",
-    "reason": "العصب ليس حسياً فقط؛ معظمه حركي."
+    "reason": "The nerve is not sensory only; most of it is motor."
    },
    {
     "label": "C",
-    "reason": "ينقص هذا الوصف المكون الإفرازي نظير الودي المهم في العصب."
+    "reason": "This description leaves out the parasympathetic secretomotor part, which matters in this nerve."
    }
   ],
   "keyPoints": [
-   "VII = motor + sensory (taste) + parasympathetic."
+   "the facial nerve is motor, sensory for taste, and parasympathetic."
   ]
  },
  "cns-complete-bank-2-021": {
   "right": [
-   "الإجابة الصحيحة هي (A) Palmar surface of the tips of fingers and lips.",
-   "جسيمات ميسنر (Meissner's corpuscles) مستقبلات لمس دقيقة تتركز في الحلمات الأدمية لراحتي أطراف الأصابع والشفتين، حيث الحاجة إلى أعلى تمييز مكاني."
+   "The correct answer is (A) Palmar surface of the tips of fingers and lips.",
+   "Meissner's corpuscles are fine touch receptors concentrated in the dermal papillae of the fingertips and the lips, where the need for spatial discrimination is greatest."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الظهر يفتقر إلى هذه الكثافة، ومستقبلاته أعمق وأقل تمييزاً."
+    "reason": "The back lacks this density, and its receptors are deeper and less discriminating."
    },
    {
     "label": "C",
-    "reason": "محافظ المفاصل تحوي مستقبلات عميقة لا جسيمات ميسنر."
+    "reason": "Joint capsules hold deep receptors, not Meissner's corpuscles."
    },
    {
     "label": "D",
-    "reason": "بطون العضلات تحوي مغازل عضلية وأجسام وترية."
+    "reason": "Muscle bellies hold spindles and tendon organs."
    }
   ],
   "keyPoints": [
-   "Meissner = أطراف الأصابع والشفتين."
+   "Meissner's corpuscles are at the fingertips and lips."
   ]
  },
  "cns-complete-bank-2-022": {
   "right": [
-   "الإجابة الصحيحة هي (C) Serotonin.",
-   "النواة الرافة الكبيرة (raphe magnus) ترسل أليافاً سيروتونينية إلى القرن الخلفي للنخاع، فتنبه العصبونات البينية المثبطة (المحتوية على إنكيفالين) وتقلل نقل الألم."
+   "The correct answer is (C) Serotonin.",
+   "The nucleus raphe magnus sends serotonergic fibres to the dorsal horn of the cord, exciting the inhibitory interneurons (which contain enkephalin) and reducing the transmission of pain."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الدوبامين لا يفرز من نوى الرافة، ودوره في الحركة والمكافأة."
+    "reason": "Dopamine is not released by the raphe nuclei; its role is in movement and reward."
    },
    {
     "label": "B",
-    "reason": "GABA ناقل مثبط في دوائر أخرى، لكن النواة الرافة الكبيرة سيروتونينية."
+    "reason": "GABA is an inhibitory transmitter in other circuits, but the raphe magnus is serotonergic."
    },
    {
     "label": "D",
-    "reason": "الأستيل كولين لا يفرز من هذه النواة."
+    "reason": "Acetylcholine is not released by this nucleus."
    }
   ],
   "keyPoints": [
-   "raphe magnus = serotonin → تثبيط القرن الخلفي."
+   "the raphe magnus releases serotonin and inhibits the dorsal horn."
   ]
  },
  "cns-complete-bank-2-023": {
   "right": [
-   "الإجابة الصحيحة هي (A) Serotonin / Enkephalin.",
-   "المسارات الهابطة المثبطة للألم تفرز السيروتونين من أطراف النواة الرافة الكبيرة، والإنكيفالين من العصبونات البينية في القرن الخلفي، وكلاهما يقلل إطلاق الناقل المثير من أطراف الألم."
+   "The correct answer is (A) Serotonin / Enkephalin.",
+   "The descending pain-inhibiting pathways release serotonin from the terminals of the raphe magnus and enkephalin from the interneurons of the dorsal horn, and both reduce the release of excitatory transmitter from the pain endings."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الدوبامين ليس ناقل المسارات الهابطة المثبطة للألم."
+    "reason": "Dopamine is not the transmitter of the descending pain-inhibiting pathways."
    },
    {
     "label": "C",
-    "reason": "الغلوتامات ناقل مثير يزيد نقل الألم، لا يثبطه."
+    "reason": "Glutamate is an excitatory transmitter that increases pain transmission rather than inhibiting it."
    },
    {
     "label": "D",
-    "reason": "الأستيل كولين لا يشارك في هذه المسارات كوسيط تثبيطي."
+    "reason": "Acetylcholine does not take part in these pathways as an inhibitory mediator."
    }
   ],
   "keyPoints": [
-   "descending analgesia = serotonin + enkephalin."
+   "descending analgesia uses serotonin and enkephalin."
   ]
  },
  "cns-complete-bank-2-024": {
   "right": [
-   "الإجابة الصحيحة هي (B) Paracentral lobule.",
-   "القدم والساق يمثلان في الجزء الإنسي العلوي من نصفي الكرة، أي الفصيص المجاور المركزي، الذي يحوي القشرة الحركية أمام الشق والقشرة الحسية خلفه، ولهذا يجمع الوظيفتين للطرف السفلي."
+   "The correct answer is (B) Paracentral lobule.",
+   "The foot and the leg are represented on the upper medial part of the hemispheres, the paracentral lobule, which holds the motor cortex in front of the sulcus and the sensory cortex behind it, so it carries both functions for the lower limb."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الجزء السفلي من التلفيف قبل المركزي يمثل الوجه واللسان."
+    "reason": "The lower part of the precentral gyrus represents the face and tongue."
    },
    {
     "label": "C",
-    "reason": "الجزء السفلي من التلفيف بعد المركزي حسي للوجه، لا حركي للقدم."
+    "reason": "The lower part of the postcentral gyrus is sensory for the face, not motor for the foot."
    },
    {
     "label": "D",
-    "reason": "التلفيف الصدغي العلوي سمعي."
+    "reason": "The superior temporal gyrus is auditory."
    }
   ],
   "keyPoints": [
-   "الطرف السفلي حركة وحساً = paracentral lobule."
+   "the lower limb, motor and sensory, is represented in the paracentral lobule."
   ]
  },
  "cns-complete-bank-2-025": {
   "right": [
-   "الإجابة الصحيحة هي (D) Paracentral lobule.",
-   "تمثيل الساق والقدم الحركي يقع في الفصيص المجاور المركزي على السطح الإنسي، أمام الشق المركزي، وهو امتداد التلفيف قبل المركزي على السطح الإنسي."
+   "The correct answer is (D) Paracentral lobule.",
+   "The motor representation of the leg and foot lies in the paracentral lobule on the medial surface, in front of the central sulcus, as the medial continuation of the precentral gyrus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الجزء السفلي من التلفيف قبل المركزي يمثل الوجه واللسان لا الساق."
+    "reason": "The lower part of the precentral gyrus represents the face and tongue, not the leg."
    },
    {
     "label": "B",
-    "reason": "الجزء السفلي من التلفيف بعد المركزي حسي، لا حركي."
+    "reason": "The lower part of the postcentral gyrus is sensory, not motor."
    },
    {
     "label": "C",
-    "reason": "التلفيف الصدغي العلوي سمعي."
+    "reason": "The superior temporal gyrus is auditory."
    }
   ],
   "keyPoints": [
-   "motor leg = paracentral lobule."
+   "the motor leg area is the paracentral lobule."
   ]
  },
  "cns-complete-bank-2-026": {
   "right": [
-   "الإجابة الصحيحة هي (B) Well-developed granular cell layers.",
-   "القشرة الحسية الجسدية الأولية قشرة حبيبية: الطبقتان الثانية والرابعة غنيتان بالخلايا الحبيبية الصغيرة لاستقبال الألياف الصاعدة من المهاد."
+   "The correct answer is (B) Well-developed granular cell layers.",
+   "The primary somatic sensory cortex is granular cortex: its second and fourth layers are rich in small granule cells for receiving the ascending fibres from the thalamus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "خلايا بيتز العملاقة في القشرة الحركية."
+    "reason": "The giant Betz cells are in the motor cortex."
    },
    {
     "label": "C",
-    "reason": "القشرة عديمة الحبيبات هي القشرة الحركية."
+    "reason": "Agranular cortex is the motor cortex."
    },
    {
     "label": "D",
-    "reason": "الطبقة السادسة موجودة في القشرة الحسية ولا تغيب."
+    "reason": "The sixth layer is present in the sensory cortex and does not disappear."
    }
   ],
   "keyPoints": [
-   "sensory = granular. motor = agranular."
+   "sensory cortex is granular; motor cortex is agranular."
   ]
  },
  "cns-complete-bank-2-027": {
   "right": [
-   "الإجابة الصحيحة هي (A) Inner and outer sensory hair cells supported by pillar and phalangeal cells.",
-   "عضو كورتي يتكون من صف من الخلايا الشعرية الداخلية وثلاثة صفوف خارجية، تستند على خلايا عمودية (pillar) وخلايا سلامية (phalangeal) وعلى الغشاء القاعدي."
+   "The correct answer is (A) Inner and outer sensory hair cells supported by pillar and phalangeal cells.",
+   "The organ of Corti consists of one row of inner hair cells and three rows of outer hair cells, resting on pillar and phalangeal cells and on the basilar membrane."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الثقبة الحلزونية والشريط الوعائي تراكيب أخرى في القوقعة، لا مكونات عضو كورتي."
+    "reason": "The spiral foramen and the stria vascularis are other structures of the cochlea, not parts of the organ of Corti."
    },
    {
     "label": "C",
-    "reason": "الخلايا السلامية خلايا داعمة، وأهدابها ليست هي المستقبلات الحسية."
+    "reason": "The phalangeal cells are supporting cells, and their cilia are not the sensory receptors."
    },
    {
     "label": "D",
-    "reason": "الكأس (cupula) في النتوء المعيني بالجهاز الدهليزي، لا في عضو كورتي."
+    "reason": "The cupula is in the crista of the vestibular system, not in the organ of Corti."
    }
   ],
   "keyPoints": [
-   "organ of Corti = hair cells + pillar + phalangeal cells على الغشاء القاعدي."
+   "the organ of Corti is hair cells with pillar and phalangeal cells on the basilar membrane."
   ]
  },
  "cns-complete-bank-2-028": {
   "right": [
-   "الإجابة الصحيحة هي (C) A gelatinous proteoglycan mass embedding stereocilia and kinocilia.",
-   "الكأس (cupula) في النتوء المعيني كتلة جيلاتينية من البروتيوغليكان تغمر الأهداب الساكنة والهدب الواحد، وتنحرف مع حركة اللمف الداخلي فتنبه الخلايا الشعرية."
+   "The correct answer is (C) A gelatinous proteoglycan mass embedding stereocilia and kinocilia.",
+   "The cupula in the crista is a gelatinous proteoglycan mass that covers the stereocilia and the kinocilium and bends with the movement of the endolymph, stimulating the hair cells."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الطبقة المخروطية المحتوية على حصيات (otoliths) هي الغشاء الحصوي في البقعة، لا الكأس."
+    "reason": "The layer containing the otoliths is the otolithic membrane of the macula, not the cupula."
    },
    {
     "label": "B",
-    "reason": "الكأس في القنوات الهلالية، لا في القوقعة."
+    "reason": "The cupula is in the semicircular canals, not in the cochlea."
    },
    {
     "label": "D",
-    "reason": "الكأس تركيب جيلاتيني وليس طبقة من اللمف الداخلي."
+    "reason": "The cupula is a gelatinous structure, not a layer of endolymph."
    }
   ],
   "keyPoints": [
-   "cupula = gelatinous mass في crista. otolithic membrane = في macula."
+   "the cupula is the gelatinous mass of the crista; the otolithic membrane belongs to the macula."
   ]
  },
  "cns-complete-bank-2-029": {
   "right": [
-   "الإجابة الصحيحة هي (A) Fovea centralis.",
-   "النقرة المركزية (fovea centralis) في مركز البقعة تحتوي أعلى كثافة من المخاريط وأقل تشتت للضوء، فتعطي أقصى حدة بصرية ورؤية ملونة."
+   "The correct answer is (A) Fovea centralis.",
+   "The fovea centralis at the centre of the macula holds the highest density of cones with the least light scatter, so it gives the greatest visual acuity and colour vision."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "القرص البصري مخرج العصب البصري ولا يحوي مستقبلات، وهو بقعة عمياء."
+    "reason": "The optic disc is the exit of the optic nerve and holds no receptors; it is the blind spot."
    },
    {
     "label": "C",
-    "reason": "حدود البقعة أقل كثافة من المخاريط من مركزها."
+    "reason": "The edge of the macula has a lower cone density than its centre."
    },
    {
     "label": "D",
-    "reason": "الشبكية المحيطية تغلب فيها العصي وحدتها البصرية منخفضة."
+    "reason": "The peripheral retina is dominated by rods and has low acuity."
    }
   ],
   "keyPoints": [
-   "أعلى حدة بصرية = fovea centralis (مخاريط فقط)."
+   "the greatest visual acuity is at the fovea centralis, which holds cones only."
   ]
  },
  "cns-complete-bank-2-030": {
@@ -8277,71 +8277,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-033": {
   "right": [
-   "الإجابة الصحيحة هي (D) Primary fissure.",
-   "الشق الأولي (primary fissure) على السطح العلوي للمخيخ يفصل الفص الأمامي عن الفص الخلفي."
+   "The correct answer is (D) Primary fissure.",
+   "The primary fissure on the upper surface of the cerebellum separates the anterior lobe from the posterior lobe."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشق الخلفي الوحشي يفصل الفص الخلفي عن الفصيص المرفرفي العقدي."
+    "reason": "The posterolateral fissure separates the posterior lobe from the flocculonodular lobe."
    },
    {
     "label": "B",
-    "reason": "الشق الأفقي يفصل السطح العلوي عن السفلي في نصف الكرة، وليس حداً بين الفصين الأمامي والخلفي."
+    "reason": "The horizontal fissure separates the upper from the lower surface of the hemisphere, not the anterior from the posterior lobe."
    },
    {
     "label": "C",
-    "reason": "الشق خلف اللوزة تفصيل تشريحي في السطح السفلي، لا الفاصل بين الفصين."
+    "reason": "The retrotonsillar fissure is an anatomical detail of the lower surface, not the divider between the lobes."
    }
   ],
   "keyPoints": [
-   "primary fissure = بين الفص الأمامي والخلفي."
+   "the primary fissure separates the anterior and posterior lobes."
   ]
  },
  "cns-complete-bank-2-034": {
   "right": [
-   "الإجابة الصحيحة هي (D) Posterolateral fissure.",
-   "الشق الخلفي الوحشي (posterolateral fissure) يفصل الفصيص المرفرفي العقدي (flocculonodular lobe) عن بقية المخيخ، وهو أول شق يظهر في التطور."
+   "The correct answer is (D) Posterolateral fissure.",
+   "The posterolateral fissure separates the flocculonodular lobe from the rest of the cerebellum, and it is the first fissure to appear in development."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشق الأفقي يفصل السطحين العلوي والسفلي، لا الفصيص الدهليزي."
+    "reason": "The horizontal fissure separates the upper and lower surfaces, not the vestibular lobe."
    },
    {
     "label": "B",
-    "reason": "الشق الأولي يفصل الفص الأمامي عن الخلفي."
+    "reason": "The primary fissure separates the anterior from the posterior lobe."
    },
    {
     "label": "C",
-    "reason": "الشق خلف اللوزة تفصيل موضعي، لا الفاصل الرئيسي."
+    "reason": "The retrotonsillar fissure is a local detail, not the main divider."
    }
   ],
   "keyPoints": [
-   "posterolateral fissure = flocculonodular lobe."
+   "the posterolateral fissure marks off the flocculonodular lobe."
   ]
  },
  "cns-complete-bank-2-035": {
   "right": [
-   "الإجابة الصحيحة هي (D) Oculomotor nerve.",
-   "العضلة المستقيمة الإنسية تعصب من العصب المحرك للعين (III)، وهو الذي يحرك العين للداخل (adduction)."
+   "The correct answer is (D) Oculomotor nerve.",
+   "The medial rectus is supplied by the oculomotor nerve (III), which turns the eye inwards (adduction)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب المبعد يعصب المستقيمة الوحشية."
+    "reason": "The abducent nerve supplies the lateral rectus."
    },
    {
     "label": "B",
-    "reason": "العصب البكري يعصب المائلة العلوية."
+    "reason": "The trochlear nerve supplies the superior oblique."
    },
    {
     "label": "C",
-    "reason": "العصب الوجهي لا يعصب عضلات العين."
+    "reason": "The facial nerve does not supply the eye muscles."
    }
   ],
   "keyPoints": [
-   "medial rectus = III."
+   "the medial rectus is supplied by the third nerve."
   ]
  },
  "cns-complete-bank-2-036": {
@@ -8369,48 +8369,48 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-037": {
   "right": [
-   "الإجابة الصحيحة هي (B) Exaggerated deep tendon reflexes.",
-   "في إصابة العصبون الحركي العلوي يفقد السبيل القشري تأثيره المثبط على المنعكسات النخاعية، فتصبح المنعكسات الوترية مبالغاً فيها مع تشنج وبابينسكي."
+   "The correct answer is (B) Exaggerated deep tendon reflexes.",
+   "In an upper motor neuron lesion the corticospinal tract loses its inhibitory effect on the spinal reflexes, so the tendon reflexes become exaggerated with spasticity and a Babinski sign."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الضمور الشديد علامة إصابة العصبون الحركي السفلي، أما UMN فيسبب ضموراً بطيئاً بالاستعمال."
+    "reason": "Severe atrophy is a sign of a lower motor neuron lesion, while an upper motor neuron lesion causes slow atrophy from disuse."
    },
    {
     "label": "C",
-    "reason": "منعكس أخمصي طبيعي ليس علامة UMN؛ العلامة هي بابينسكي الممتد."
+    "reason": "A normal plantar response is not an upper motor neuron sign; the sign is an extensor Babinski response."
    },
    {
     "label": "D",
-    "reason": "الانقباضات الليفية علامة إصابة العصبون الحركي السفلي."
+    "reason": "Fasciculations are a sign of a lower motor neuron lesion."
    }
   ],
   "keyPoints": [
-   "UMN = hyperreflexia + spasticity + Babinski."
+   "upper motor neuron: exaggerated reflexes, spasticity and Babinski."
   ]
  },
  "cns-complete-bank-2-038": {
   "right": [
-   "الإجابة الصحيحة هي (A) Lateral surface of mastoid process.",
-   "العضلة القصية الترقوية الحلمية تنغرز في السطح الوحشي للناتئ الحلمي والنصف الوحشي من الخط القفوي العلوي."
+   "The correct answer is (A) Lateral surface of mastoid process.",
+   "The sternocleidomastoid inserts into the lateral surface of the mastoid process and the lateral half of the superior nuchal line."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "قبضة القص موضع أصل العضلة، لا انغرازها."
+    "reason": "The manubrium of the sternum is the origin of the muscle, not its insertion."
    },
    {
     "label": "C",
-    "reason": "السطح الإنسي للناتئ الحلمي لا يعطي منغرز هذه العضلة."
+    "reason": "The medial surface of the mastoid process does not give the insertion of this muscle."
    },
    {
     "label": "D",
-    "reason": "الترقوة موضع أصل العضلة."
+    "reason": "The clavicle is an origin of the muscle."
    }
   ],
   "keyPoints": [
-   "SCM insertion = lateral mastoid surface."
+   "the sternocleidomastoid inserts on the lateral surface of the mastoid."
   ]
  },
  "cns-complete-bank-2-039": {
