@@ -1255,7 +1255,7 @@
       bar = document.createElement("div");
       bar.className = "nx-offline";
       bar.setAttribute("role", "status");
-      bar.innerHTML = '<i class="dot"></i><span>\u0623\u0646\u062a \u063a\u064a\u0631 \u0645\u062a\u0635\u0644 \u2014 \u0627\u0644\u0635\u0641\u062d\u0627\u062a \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0644\u064a \u0641\u062a\u062d\u062a\u0647\u0627 \u0628\u062a\u0641\u062a\u062d \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u0632</span>'
+      bar.innerHTML = '<i class="dot"></i><span>\u0623\u0646\u062a \u063a\u064a\u0631 \u0645\u062a\u0635\u0644 \u2014 \u0627\u0644\u0635\u0641\u062d\u0627\u062a \u0627\u0644\u0645\u062d\u0641\u0648\u0638\u0629 \u0628\u062a\u0641\u062a\u062d \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u0632</span>'
         + '<button type="button" aria-label="\u0625\u063a\u0644\u0627\u0642">\u2715</button>';
       bar.querySelector("button").addEventListener("click", hide);
       document.body.appendChild(bar);
