@@ -7311,25 +7311,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-079": {
   "right": [
-   "الإجابة الصحيحة هي (B) Dorsal column - medial lemniscal pathway.",
-   "تمييز نقطتين يعتمد على الحس الجسدي الدقيق الذي يسلك العمود الخلفي والسبيل اللمنيسكي الإنسي إلى القشرة الحسية، وهو المسار الذي يحمل أعلى قدرة على التمييز المكاني."
+   "The correct answer is (B) Dorsal column - medial lemniscal pathway.",
+   "Two-point discrimination depends on fine bodily sensation, which travels in the dorsal column and the medial lemniscus to the sensory cortex, the pathway with the greatest spatial discrimination."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "«مسافات متساوية» ليست مساراً، والعبارة لا تصف نظاماً حسياً."
+    "reason": "Equal distances is not a pathway, and the phrase describes no sensory system."
    },
    {
     "label": "C",
-    "reason": "المسار البطني الجانبي (الشوكي المهادي) ينقل الألم والحرارة الخشنة، وتمييزه المكاني ضعيف."
+    "reason": "The ventrolateral (spinothalamic) pathway carries pain and crude temperature, and its spatial discrimination is poor."
    },
    {
     "label": "D",
-    "reason": "السبيل الشبكي الشوكي يخص الألم المنتشر والتنبيه، لا التمييز الدقيق."
+    "reason": "The spinoreticular tract serves diffuse pain and arousal, not fine discrimination."
    }
   ],
   "keyPoints": [
-   "two-point discrimination = dorsal column–medial lemniscus."
+   "two-point discrimination runs in the dorsal column and medial lemniscus."
   ]
  },
  "cns-complete-bank-080": {
@@ -7403,94 +7403,94 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-084": {
   "right": [
-   "الإجابة الصحيحة هي (A) Pain and temperature sensations on the contralateral side below the lesion.",
-   "السبيل الشوكي المهادي الجانبي يحمل الألم والحرارة ويعبر خط الوسط في النخاع بعد دخوله بمستويين تقريباً؛ فإصابته من جهة تفقد الألم والحرارة في الجهة المقابلة أسفل مستوى الآفة."
+   "The correct answer is (A) Pain and temperature sensations on the contralateral side below the lesion.",
+   "The lateral spinothalamic tract carries pain and temperature and crosses the midline in the cord about two segments above entry, so a lesion on one side loses pain and temperature on the opposite side below the level of the lesion."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "اللمس في نفس الجانب لا يفقد بآفة السبيل الشوكي المهادي."
+    "reason": "Touch on the same side is not lost with a spinothalamic lesion."
    },
    {
     "label": "C",
-    "reason": "فقد اللمس في الجانبين لا ينتج عن آفة أحادية في هذا السبيل."
+    "reason": "Loss of touch on both sides does not follow a one-sided lesion of this tract."
    },
    {
     "label": "D",
-    "reason": "الاهتزاز يسلك العمود الخلفي، ولا يتأثر بآفة السبيل الشوكي المهادي."
+    "reason": "Vibration travels in the dorsal column and is not affected by a spinothalamic lesion."
    }
   ],
   "keyPoints": [
-   "lateral spinothalamic lesion = فقد ألم وحرارة في الجهة المقابلة أسفل الآفة."
+   "a lateral spinothalamic lesion loses pain and temperature on the opposite side below the lesion."
   ]
  },
  "cns-complete-bank-085": {
   "right": [
-   "الإجابة الصحيحة هي (C) Glossopharyngeal nerve.",
-   "اللوزة الحنكية تتغذى حسياً من العصب البلعومي اللساني (IX) عبر الفرع اللوزي، وهذا العصب نفسه يعصب الأذن الوسطى عبر الفرع الطبلي؛ فالألم بعد استئصال اللوزتين يُنقل إلى الأذن على نفس المسار."
+   "The correct answer is (C) Glossopharyngeal nerve.",
+   "The palatine tonsil receives its sensation from the glossopharyngeal nerve through the tonsillar branch, and the same nerve supplies the middle ear through its tympanic branch, so pain after tonsillectomy is referred to the ear along that pathway."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب المبهم يعصب الحلق والحنجرة لكنه لا يحمل حس اللوزة الرئيسي."
+    "reason": "The vagus supplies the pharynx and larynx but does not carry the main sensation of the tonsil."
    },
    {
     "label": "B",
-    "reason": "العصب الوجهي لا يعصب اللوزة ولا الأذن الوسطى."
+    "reason": "The facial nerve supplies neither the tonsil nor the middle ear."
    },
    {
     "label": "D",
-    "reason": "ثلاثي التوائم يعصب الوجه والجلد حول الأذن، لا مخاطية الأذن الوسطى."
+    "reason": "The trigeminal supplies the face and the skin around the ear, not the mucosa of the middle ear."
    }
   ],
   "keyPoints": [
-   "ألم الأذن بعد استئصال اللوزتين = glossopharyngeal (IX)."
+   "ear pain after tonsillectomy is referred through the glossopharyngeal nerve."
   ]
  },
  "cns-complete-bank-086": {
   "right": [
-   "الإجابة الصحيحة هي (B) Taste sensation in the anterior 2/3 of the tongue.",
-   "العصب الوجهي يحمل الذوق من الثلثين الأماميين للسان عبر حبل الطبلة، فإصابته تفقد هذا الحس، إضافة إلى شلل عضلات الوجه التعبيرية."
+   "The correct answer is (B) Taste sensation in the anterior 2/3 of the tongue.",
+   "The facial nerve carries taste from the anterior two thirds of the tongue through the chorda tympani, so its lesion loses this sensation, together with paralysis of the muscles of facial expression."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "عضلات الحنجرة يعصبها العصب المبهم عبر فرعه الحنجري الراجع."
+    "reason": "The laryngeal muscles are supplied by the vagus through its recurrent laryngeal branch."
    },
    {
     "label": "C",
-    "reason": "البطن الأمامي للعضلة ذات البطنين يعصبه العصب الفكي السفلي (V3)."
+    "reason": "The anterior belly of the digastric is supplied by the mandibular nerve (V3)."
    },
    {
     "label": "D",
-    "reason": "حس جلد الجفن من فروع ثلاثي التوائم، لا الوجهي."
+    "reason": "Sensation of the eyelid skin comes from branches of the trigeminal, not the facial nerve."
    }
   ],
   "keyPoints": [
-   "VII = ذوق الثلثين الأماميين + عضلات الوجه التعبيرية."
+   "the facial nerve carries taste from the anterior two thirds of the tongue and supplies the muscles of facial expression."
   ]
  },
  "cns-complete-bank-088": {
   "right": [
-   "الإجابة الصحيحة هي (B) Trigeminal, Glossopharyngeal, and Vagus nerves.",
-   "الغشاء الطبلي يتغذى حسياً من ثلاثة أعصاب: الفرع الأذني الصدغي من ثلاثي التوائم للجزء الأمامي والجلد المحيط، والفرع الأذني من البلعومي اللساني للجزء الداخلي، والفرع الأذني من المبهم للسطح الخارجي والجزء الخلفي."
+   "The correct answer is (B) Trigeminal, Glossopharyngeal, and Vagus nerves.",
+   "The tympanic membrane receives sensation from three nerves: the auriculotemporal branch of the trigeminal for the front and the surrounding skin, the auricular branch of the glossopharyngeal for the inner part, and the auricular branch of the vagus for the outer surface and the back."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الوجهي لا يحمل حساً جلدياً للأذن، فيذكر مع المبهم خطأً."
+    "reason": "The facial nerve carries no cutaneous sensation for the ear, so naming it with the vagus is wrong."
    },
    {
     "label": "C",
-    "reason": "العصب البصري حسي للرؤية، ولا علاقة له بالأذن."
+    "reason": "The optic nerve is sensory for vision and has nothing to do with the ear."
    },
    {
     "label": "D",
-    "reason": "العصب الدهليزي القوقعي حسي للسمع والتوازن، لا للألم الجلدي."
+    "reason": "The vestibulocochlear nerve is sensory for hearing and balance, not for skin pain."
    }
   ],
   "keyPoints": [
-   "الطبلة: V3 + IX + X."
+   "the tympanic membrane is supplied by V3, IX and X."
   ]
  },
  "cns-complete-bank-089": {
@@ -7518,140 +7518,140 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-090": {
   "right": [
-   "الإجابة الصحيحة هي (C) A single process that bifurcates into central and peripheral axons.",
-   "العصبون في العقدة الشوكية عصبون أحادي القطب كاذب: له جسم مستدير وزائدة واحدة تتفرع على شكل حرف T إلى فرع مركزي يدخل النخاع وفرع محيطي يذهب إلى المستقبل."
+   "The correct answer is (C) A single process that bifurcates into central and peripheral axons.",
+   "The neuron of the spinal ganglion is pseudounipolar: it has a rounded body and one process that divides in a T shape into a central branch entering the cord and a peripheral branch reaching the receptor."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "«طبقة غير مكتملة» عبارة لا تصف العصبون ولا وظيفته."
+    "reason": "Incomplete layer is a phrase that describes neither the neuron nor its function."
    },
    {
     "label": "B",
-    "reason": "طبقة الخلايا الليفية المحيطة ليست صفة العصبون نفسه."
+    "reason": "The layer of fibrous cells around it is not a property of the neuron itself."
    },
    {
     "label": "D",
-    "reason": "العقدة الشوكية حسية، ولا تؤدي وظيفة حركية."
+    "reason": "The spinal ganglion is sensory and carries out no motor function."
    }
   ],
   "keyPoints": [
-   "spinal ganglion neuron = pseudounipolar (T-shaped process)."
+   "the spinal ganglion neuron is pseudounipolar with a T-shaped process."
   ]
  },
  "cns-complete-bank-091": {
   "right": [
-   "الإجابة الصحيحة هي (B) After-discharge in neuronal circuits.",
-   "استمرار التوتر العضلي بعد انتهاء التنبيه في رسم الانقباض الواحدة يعكس الاستمرار بعد التنبيه (after-discharge)، أي استمرار تفريغ العصبونات في الدائرة العصبية بعد زوال المنبه."
+   "The correct answer is (B) After-discharge in neuronal circuits.",
+   "The persistence of muscle tension after the stimulus ends in the record of a single contraction reflects after-discharge, that is, neurons in the circuit continue firing after the stimulus has gone."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "التغذية المتبادلة تخص تثبيط العضلة المضادة أثناء الانقباض، لا استمرار التوتر بعده."
+    "reason": "Reciprocal innervation concerns inhibition of the antagonist muscle during contraction, not the tension continuing after it."
    },
    {
     "label": "C",
-    "reason": "الإشعاع انتشار التنبيه إلى عصبونات مجاورة، ولا يفسر استمرار الاستجابة زمنياً."
+    "reason": "Irradiation is the spread of excitation to neighbouring neurons and does not explain a response continuing in time."
    },
    {
     "label": "D",
-    "reason": "التداخل نقص الاستجابة عند تنبيه مدخلين متداخلين، لا استمرارها."
+    "reason": "Occlusion is the reduced response when two overlapping inputs are stimulated, not a continuing one."
    }
   ],
   "keyPoints": [
-   "استمرار التension بعد التنبيه = after-discharge."
+   "tension continuing after the stimulus is after-discharge."
   ]
  },
  "cns-complete-bank-2-001": {
   "right": [
-   "الإجابة الصحيحة هي (D) Dorsal column tract.",
-   "تمييز نقطتين يحتاج حساً دقيقاً عالي التنظيم المكاني، وهو الذي يسلك العمود الخلفي (dorsal column) والسبيل اللمنيسكي الإنسي إلى القشرة الحسية."
+   "The correct answer is (D) Dorsal column tract.",
+   "Two-point discrimination needs fine sensation with high spatial organisation, which travels in the dorsal column and the medial lemniscus to the sensory cortex."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "السبيل المخيخي الشوكي الخلفي ينقل الحس العميق غير الواعي إلى المخيخ، ولا يصل إلى القشرة."
+    "reason": "The posterior spinocerebellar tract carries unconscious deep sensation to the cerebellum and does not reach the cortex."
    },
    {
     "label": "B",
-    "reason": "السبيل الشوكي المهادي الأمامي ينقل اللمس الخشن، وتمييزه المكاني ضعيف."
+    "reason": "The anterior spinothalamic tract carries crude touch, and its spatial discrimination is poor."
    },
    {
     "label": "C",
-    "reason": "السبيل المخيخي الشوكي الأمامي للمخيخ، لا للإدراك القشري."
+    "reason": "The anterior spinocerebellar tract goes to the cerebellum, not to cortical perception."
    }
   ],
   "keyPoints": [
-   "two-point discrimination = dorsal column."
+   "two-point discrimination travels in the dorsal column."
   ]
  },
  "cns-complete-bank-2-002": {
   "right": [
-   "الإجابة الصحيحة هي (C) Spinocerebellar tract.",
-   "المغازل العضلية وعضو وتر جولجي يرسلان معلومات عن طول العضلة وتوترها إلى المخيخ عبر السبل المخيخية الشوكية (spinocerebellar tracts)، وهي حس عميق غير واعٍ."
+   "The correct answer is (C) Spinocerebellar tract.",
+   "The muscle spindles and the Golgi tendon organ send information about muscle length and tension to the cerebellum through the spinocerebellar tracts, which is unconscious deep sensation."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العمود الخلفي ينقل الحس العميق الواعي إلى القشرة، لا معلومات التنسيق المخيخي."
+    "reason": "The dorsal column carries conscious deep sensation to the cortex, not the information the cerebellum uses for coordination."
    },
    {
     "label": "B",
-    "reason": "السبيل الشوكي المهادي للألم والحرارة واللمس."
+    "reason": "The spinothalamic tract serves pain, temperature and touch."
    },
    {
     "label": "D",
-    "reason": "السبيل الشبكي الشوكي للتنبيه والألم المنتشر."
+    "reason": "The spinoreticular tract serves arousal and diffuse pain."
    }
   ],
   "keyPoints": [
-   "muscle spindle + Golgi tendon organ → spinocerebellar tracts → cerebellum."
+   "muscle spindles and Golgi tendon organs reach the cerebellum through the spinocerebellar tracts."
   ]
  },
  "cns-complete-bank-2-003": {
   "right": [
-   "الإجابة الصحيحة هي (D) It is characterized by a lowered pain threshold than normal.",
-   "فرط التألم الأولي (primary hyperalgesia) يحدث في موقع الإصابة نفسها بسبب تحسس النهايات العصبية الطرفية، فتقل عتبة الألم ويصبح المنبه المؤلم أشد إيلاماً."
+   "The correct answer is (D) It is characterized by a lowered pain threshold than normal.",
+   "Primary hyperalgesia occurs at the site of injury itself through sensitisation of the peripheral nerve endings, so the pain threshold falls and a painful stimulus hurts more."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المنطقة المحيطة بالاحمرار (flare) تخص فرط التألم الثانوي."
+    "reason": "The flare around the redness belongs to secondary hyperalgesia."
    },
    {
     "label": "B",
-    "reason": "فرط التألم يعني ألماً مبالغاً مع انخفاض العتبة، لا بدونها."
+    "reason": "Hyperalgesia means exaggerated pain with a lowered threshold, not without one."
    },
    {
     "label": "C",
-    "reason": "التحسس المركزي يفسر فرط التألم الثانوي، لا الأولي."
+    "reason": "Central sensitisation explains secondary hyperalgesia, not primary."
    }
   ],
   "keyPoints": [
-   "primary hyperalgesia = عتبة أقل في موقع الإصابة (peripheral sensitization)."
+   "primary hyperalgesia is a lowered threshold at the site of injury through peripheral sensitisation."
   ]
  },
  "cns-complete-bank-2-004": {
   "right": [
-   "الإجابة الصحيحة هي (D) Primary motor area.",
-   "المنطقة الحركية الأولية (area 4) هي المسؤولة عن تنفيذ الحركات الإرادية الدقيقة المعزولة الماهرة، إذ تحمل خلاياها الهرمية الكبيرة أوامر مباشرة إلى العصبونات الحركية السفلى."
+   "The correct answer is (D) Primary motor area.",
+   "The primary motor area (area 4) carries out fine skilled isolated voluntary movement, as its large pyramidal cells send commands directly to the lower motor neurons."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المنطقة الحركية الإضافية تخطط للتسلسل والحركات الثنائية، لا للحركة المعزولة الدقيقة."
+    "reason": "The supplementary motor area plans sequences and bilateral movements, not an isolated fine movement."
    },
    {
     "label": "B",
-    "reason": "منطقة الترابط الحسي الجسدي حسية لا حركية."
+    "reason": "The somatic sensory association area is sensory, not motor."
    },
    {
     "label": "C",
-    "reason": "المنطقة أمام الحركية (6) تخطط وتضبط الوضع قبل التنفيذ."
+    "reason": "The premotor area (6) plans and adjusts posture before execution."
    }
   ],
   "keyPoints": [
-   "fine skilled isolated movement = area 4."
+   "fine skilled isolated movement belongs to area 4."
   ]
  },
  "cns-complete-bank-2-005": {
@@ -7679,71 +7679,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-006": {
   "right": [
-   "الإجابة الصحيحة هي (D) Glycine.",
-   "الجليسين هو الناقل المثبط الرئيسي في النخاع الشوكي، ويعمل على العصبونات البينية المثبطة والخلايا الرينشو، فيخفض استثارة العصبونات الحركية."
+   "The correct answer is (D) Glycine.",
+   "Glycine is the main inhibitory transmitter of the spinal cord; it acts on the inhibitory interneurons and the Renshaw cells and lowers the excitability of the motor neurons."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "السيروتونين ناقل مثير في معظم مسارات النخاع الصاعدة ومسارات الألم."
+    "reason": "Serotonin is excitatory in most ascending spinal and pain pathways."
    },
    {
     "label": "B",
-    "reason": "الأستيل كولين ناقل مثير عند الصفيحة الانتهائية."
+    "reason": "Acetylcholine is excitatory at the end plate."
    },
    {
     "label": "C",
-    "reason": "النورأدرينالين ناقل مثير في المسارات الصاعدة والودية."
+    "reason": "Noradrenaline is excitatory in the ascending and sympathetic pathways."
    }
   ],
   "keyPoints": [
-   "spinal inhibitory transmitter = glycine (وGABA في المستوى الأعلى)."
+   "the spinal inhibitory transmitter is glycine, with GABA at higher levels."
   ]
  },
  "cns-complete-bank-2-007": {
   "right": [
-   "الإجابة الصحيحة هي (D) Theobromine.",
-   "الثيوبرومين (theobromine) من مشتقات الزانثين مثل الكافيين، يثبط فوسفودايستراز ويزيد cAMP داخل العصبون، فيرفع الاستثارة وإفراز الناقل العصبي."
+   "The correct answer is (D) Theobromine.",
+   "Theobromine is a xanthine like caffeine; it inhibits phosphodiesterase and raises cAMP inside the neuron, which increases excitability and transmitter release."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الحُماض يثبط الاستثارة العصبية وقد يسبب غيبوبة."
+    "reason": "Acidosis depresses neuronal excitability and may cause coma."
    },
    {
     "label": "B",
-    "reason": "الأدوية المنومة تثبط الاستثارة، وهي عكس المطلوب."
+    "reason": "Sedative drugs depress excitability, the opposite of what is asked."
    },
    {
     "label": "C",
-    "reason": "نقص الأكسجين يثبط الاستثارة ويؤدي إلى فقد الوعي."
+    "reason": "Lack of oxygen depresses excitability and leads to loss of consciousness."
    }
   ],
   "keyPoints": [
-   "زانثينات (caffeine, theobromine) = زيادة الاستثارة عبر تثبيط PDE."
+   "xanthines such as caffeine and theobromine raise excitability by inhibiting phosphodiesterase."
   ]
  },
  "cns-complete-bank-2-008": {
   "right": [
-   "الإجابة الصحيحة هي (D) Lateral hypothalamic nucleus.",
-   "النواة الجانبية في تحت المهاد هي مركز الجوع (feeding center)؛ وتدميرها الثنائي يزيل الدافع للأكل فيسبب فقد شهية شديداً ونقص وزن حتى الموت."
+   "The correct answer is (D) Lateral hypothalamic nucleus.",
+   "The lateral nucleus of the hypothalamus is the feeding centre; destroying it on both sides removes the drive to eat, so severe loss of appetite and weight loss follow, even to death."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "النواة الأمامية تخص تنظيم الحرارة والوظائف نظيرة الودية."
+    "reason": "The anterior nucleus serves temperature regulation and parasympathetic function."
    },
    {
     "label": "B",
-    "reason": "النواة البطنية الجانبية تخص الحركة عبر اتصالاتها بالعقد القاعدية."
+    "reason": "The ventrolateral nucleus serves movement through its connections with the basal ganglia."
    },
    {
     "label": "C",
-    "reason": "النواة البطنية الإنسية مركز الشبع، وتدميرها يسبب فرط أكل لا فقد شهية."
+    "reason": "The ventromedial nucleus is the satiety centre, and destroying it causes overeating rather than loss of appetite."
    }
   ],
   "keyPoints": [
-   "lateral hypothalamus = الجوع. ventromedial = الشبع."
+   "the lateral hypothalamus is hunger; the ventromedial nucleus is satiety."
   ]
  },
  "cns-complete-bank-2-009": {
@@ -7794,48 +7794,48 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-011": {
   "right": [
-   "الإجابة الصحيحة هي (D) Cerebrocerebellum.",
-   "المخيخ المخي (cerebrocerebellum) هو الجزء الوحشي من نصفي الكرة، ويتصل بالقشرة المخية عبر النوى الجسرية، ووظيفته تخطيط الحركات المعقدة وبرمجتها وتوقيتها قبل التنفيذ."
+   "The correct answer is (D) Cerebrocerebellum.",
+   "The cerebrocerebellum is the lateral part of the cerebellar hemispheres; it connects with the cerebral cortex through the pontine nuclei and plans, programs and times complex movements before they are carried out."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المخيخ الشوكي (spinocerebellum) يضبط تناسق الحركة أثناء تنفيذها وتصحيحها."
+    "reason": "The spinocerebellum adjusts the coordination of movement during execution and corrects it."
    },
    {
     "label": "B",
-    "reason": "المخيخ الدهليزي يخص التوازن وحركات العين."
+    "reason": "The vestibulocerebellum serves balance and eye movements."
    },
    {
     "label": "C",
-    "reason": "العمود الخلفي مسار حسي في النخاع، وليس قسماً مخيخياً."
+    "reason": "The dorsal column is a sensory pathway in the cord, not a part of the cerebellum."
    }
   ],
   "keyPoints": [
-   "cerebrocerebellum = planning وprogramming وtiming."
+   "the cerebrocerebellum plans, programs and times movement."
   ]
  },
  "cns-complete-bank-2-012": {
   "right": [
-   "الإجابة الصحيحة هي (B) Touch receptors.",
-   "مستقبلات اللمس السطحية مثل جسيم ميسنر تتكيف سريعاً، فتفريغها يقل بسرعة مع استمرار المنبه، وتعطي معلومات عن التغير لا عن الاستمرار."
+   "The correct answer is (B) Touch receptors.",
+   "Superficial touch receptors such as Meissner's corpuscle adapt rapidly, so their firing falls quickly while the stimulus continues, and they report change rather than duration."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "مستقبلات الألم (nociceptors) من النوع المستمر، تظل تفرغ مع استمرار المنبه."
+    "reason": "Pain receptors are tonic and keep firing while the stimulus continues."
    },
    {
     "label": "C",
-    "reason": "المستقبلات الضاغطة في الأوعية مستمرة التفريغ."
+    "reason": "The stretch receptors in the vessels fire continuously."
    },
    {
     "label": "D",
-    "reason": "المغازل العضلية مستمرة وتفرغ طوال استمرار التمدد."
+    "reason": "Muscle spindles are tonic and fire throughout a maintained stretch."
    }
   ],
   "keyPoints": [
-   "rapidly adapting = touch (Meissner/Pacinian). tonic = pain/baroreceptors/spindles."
+   "rapidly adapting receptors are touch receptors such as Meissner's and Pacinian; tonic ones are pain, baroreceptors and spindles."
   ]
  },
  "cns-complete-bank-2-013": {
@@ -9769,25 +9769,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-087": {
   "right": [
-   "الإجابة الصحيحة هي (D) Lateral rectus.",
-   "عدم القدرة على تقريب العين (adduction) تعني ضعف المستقيمة الإنسية المعصبة بالعصب الثالث، أو تغلب العضلة التي تسحب العين إلى الخارج. المستقيمة الوحشية (lateral rectus) هي المضاد المباشر للتقريب، ومعصبة بالسادس، وفرط عملها يمنع التقريب، وهي الخيار (D) على البطاقة."
+   "The correct answer is (D) Lateral rectus.",
+   "Inability to adduct the eye means weakness of the medial rectus, supplied by the third nerve, or overaction of the muscle that pulls the eye outwards. The lateral rectus is the direct opponent of adduction, is supplied by the sixth nerve, and its overaction prevents adduction, which is option (D) on the card."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المائلة العلوية تخفض وتدير للداخل وتشارك في التقريب، لا تعاديه."
+    "reason": "The superior oblique depresses and intorts the eye and takes part in adduction rather than opposing it."
    },
    {
     "label": "B",
-    "reason": "المستقيمة السفلية تخفض وتقرّب، فليست ضد التقريب."
+    "reason": "The inferior rectus depresses and adducts, so it is not against adduction."
    },
    {
     "label": "C",
-    "reason": "المستقيمة العلوية ترفع وتقرّب، فليست ضد التقريب."
+    "reason": "The superior rectus elevates and adducts, so it is not against adduction."
    }
   ],
   "keyPoints": [
-   "مضاد التقريب = المستقيمة الوحشية (lateral rectus)، معصبة بالعصب السادس."
+   "the opponent of adduction is the lateral rectus, supplied by the sixth nerve."
   ]
  }
 };
