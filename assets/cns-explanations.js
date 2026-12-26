@@ -1772,44 +1772,44 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-028": {
   "right": [
-   "الإجابة الصحيحة هي (B) Collateral eminence.",
-   "في القرن السفلي للبطين الجانبي يشكل الانتفاخ الجانبي (collateral eminence) أرضية القرن، وهو بروز ناتج عن التلفيف المجاور للحصين (parahippocampal gyrus) في الفص الصدغي."
+   "The correct answer is (B) Collateral eminence.",
+   "In the inferior horn of the lateral ventricle the collateral eminence forms the floor of the horn; it is a ridge raised by the parahippocampal gyrus of the temporal lobe."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشريط الانتهائي (stria terminalis) يجري في السقف والجدار الإنسي للقرن السفلي، لا في أرضيته."
+    "reason": "The stria terminalis runs in the roof and medial wall of the inferior horn, not in its floor."
    },
    {
     "label": "C",
-    "reason": "الطاقية (tapetum) من ألياف الجسم الثفني وتشكل سقف القرن السفلي وجداره الجانبي."
+    "reason": "The tapetum is made of fibres of the corpus callosum and forms the roof and lateral wall of the inferior horn."
    },
    {
     "label": "D",
-    "reason": "ذيل النواة المذنبة (tail of caudate) يشكل جزءاً من سقف القرن السفلي."
+    "reason": "The tail of the caudate nucleus forms part of the roof of the inferior horn."
    }
   ],
   "keyPoints": [
-   "floor of inferior horn = collateral eminence. سقفه = tapetum + tail of caudate + stria terminalis."
+   "floor of the inferior horn = collateral eminence; its roof = tapetum, tail of caudate and stria terminalis."
   ]
  },
  "cns-final-exam-2-029": {
   "right": [
-   "الإجابة الصحيحة هي (B) Posterior.",
-   "الإشعاع البصري (optic radiation / geniculocalcarine tract) يسير في الإشعاع المهادي الخلفي (posterior thalamic radiation) من الجسم الركبي الوحشي إلى القشرة القذالية."
+   "The correct answer is (B) Posterior.",
+   "The optic radiation (geniculocalcarine tract) runs in the posterior thalamic radiation from the lateral geniculate body to the occipital cortex."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الإشعاع المهادي الأمامي يحمل أليافاً بين المهاد والفص الجبهي، لا الألياف البصرية."
+    "reason": "The anterior thalamic radiation carries fibres between the thalamus and the frontal lobe, not the visual fibres."
    },
    {
     "label": "C",
-    "reason": "الإشعاع العلوي يحمل أليافاً حسية جسدية إلى القشرة الجدارية."
+    "reason": "The superior radiation carries somatosensory fibres to the parietal cortex."
    },
    {
     "label": "D",
-    "reason": "الإشعاع السفلي يحمل أليافاً سمعية إلى القشرة الصدغية."
+    "reason": "The inferior radiation carries auditory fibres to the temporal cortex."
    }
   ],
   "keyPoints": [
@@ -1818,67 +1818,67 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-030": {
   "right": [
-   "الإجابة الصحيحة هي (B) Cerebello-rubral.",
-   "السويقة المخيخية العلوية (superior cerebellar peduncle) تحمل الألياف الصادرة (efferent) من المخيخ، أهمها الألياف المخيخية الحمراء (cerebello-rubral) والمخيخية المهادية من النواة المسننة إلى النواة الحمراء والمهاد."
+   "The correct answer is (B) Cerebello-rubral.",
+   "The superior cerebellar peduncle carries the efferent fibres of the cerebellum, above all the cerebello-rubral and cerebello-thalamic fibres from the dentate nucleus to the red nucleus and the thalamus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المخيخية الجسرية المخيخية ألياف واردة تدخل عبر السويقة الوسطى، لا صادرة."
+    "reason": "The ponto-cerebellar fibres are afferent and enter through the middle peduncle, not efferent."
    },
    {
     "label": "C",
-    "reason": "المخيخية الدهليزية تخرج عبر السويقة السفلية، لا العلوية."
+    "reason": "The vestibulo-cerebellar fibres leave through the inferior peduncle, not the superior."
    },
    {
     "label": "D",
-    "reason": "القشرية الجسرية المخيخية ألياف واردة من القشرة إلى المخيخ عبر النوى الجسرية."
+    "reason": "The cortico-ponto-cerebellar fibres are afferent, running from the cortex to the cerebellum through the pontine nuclei."
    }
   ],
   "keyPoints": [
-   "superior peduncle = الصادر الرئيسي (dentato-rubro-thalamic)."
+   "superior peduncle = the main output (dentato-rubro-thalamic)."
   ]
  },
  "cns-final-exam-2-031": {
   "right": [
-   "الإجابة الصحيحة هي (B) Hypoglossal.",
-   "العصب تحت اللسان (hypoglossal, XII) هو العصب الحركي للسان، ويخرج من الجمجمة عبر قناته الخاصة (hypoglossal canal) في العظم القذالي؛ وإصابته تمنع بروز اللسان وتزيحه نحو جهة الإصابة."
+   "The correct answer is (B) Hypoglossal.",
+   "The hypoglossal nerve (XII) is the motor nerve of the tongue; it leaves the skull through its own canal (the hypoglossal canal) in the occipital bone, and damage to it prevents the tongue from protruding and deviates it towards the side of the lesion."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الثقبة الوداجية (jugular foramen) تمر بها الأعصاب IX وX وXI والوريد الوداجي الباطن."
+    "reason": "The jugular foramen transmits nerves IX, X and XI and the internal jugular vein."
    },
    {
     "label": "C",
-    "reason": "الثقبة البيضية (ovale) يخرج منها العصب الفكي السفلي (V3)."
+    "reason": "The foramen ovale transmits the mandibular nerve (V3)."
    },
    {
     "label": "D",
-    "reason": "الثقبة المدورة (rotundum) يخرج منها العصب الفكي العلوي (V2)."
+    "reason": "The foramen rotundum transmits the maxillary nerve (V2)."
    }
   ],
   "keyPoints": [
-   "XII = hypoglossal canal. لسان مزيح نحو جهة الإصابة."
+   "XII = hypoglossal canal; the tongue deviates towards the side of the lesion."
   ]
  },
  "cns-final-exam-2-032": {
   "right": [
-   "الإجابة الصحيحة هي (D) First.",
-   "الفك السفلي (mandible) يتكون من القوس البلعومي الأول، وهو أيضاً مصدر عظيمتي المطرقة والسندان وعضلات المضغ؛ فصغر الفك الشديد (micrognathia) في الوليد يشير إلى خلل في القوس الأول."
+   "The correct answer is (D) First.",
+   "The mandible comes from the first pharyngeal arch, which is also the source of the malleus and incus and of the muscles of mastication; severe micrognathia in a newborn therefore points to a fault in the first arch."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "القوس الثاني يعطي الركاب والناتئ الإبري والقرن السفلي من العظم اللامي، لا الفك السفلي."
+    "reason": "The second arch gives the stapes, the styloid process and the lesser horn of the hyoid, not the mandible."
    },
    {
     "label": "B",
-    "reason": "القوس الثالث يعطي القرن العلوي والجسم السفلي للعظم اللامي."
+    "reason": "The third arch gives the greater horn and the lower body of the hyoid."
    },
    {
     "label": "C",
-    "reason": "القوس الرابع يعطي غضاريف الحنجرة والعضلات البلعومية السفلية."
+    "reason": "The fourth arch gives the laryngeal cartilages and the lower pharyngeal muscles."
    }
   ],
   "keyPoints": [
@@ -1887,255 +1887,255 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-033": {
   "right": [
-   "الإجابة الصحيحة هي (C) Cleft upper lip.",
-   "الشفة العليا تتكون من اندماج الناتئين الفكيين العلويين (maxillary processes) مع الناتئين الأنفيين الإنسيين (medial nasal processes)؛ وفشل هذا الاندماج ينتج شق الشفة العلوي (cleft upper lip)."
+   "The correct answer is (C) Cleft upper lip.",
+   "The upper lip forms by fusion of the maxillary processes with the medial nasal processes; failure of that fusion produces a cleft upper lip."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشق الوجهي المائل (oblique facial cleft) ينتج من فشل اندماج الناتئ الفكي العلوي مع الناتئ الأنفي الوحشي."
+    "reason": "An oblique facial cleft results from failure of the maxillary process to fuse with the lateral nasal process."
    },
    {
     "label": "B",
-    "reason": "صغر الفم (microstomia) ينتج من فرط اندماج الناتئين الفكيين، لا من فشل اندماجهما مع الأنفيين."
+    "reason": "Microstomia results from excessive fusion of the two maxillary processes, not from their failure to fuse with the nasal processes."
    },
    {
     "label": "D",
-    "reason": "كبر الفم (macrostomia) ينتج من فشل اندماج الناتئين الفكيين العلوي والسفلي في الخد."
+    "reason": "Macrostomia results from failure of the maxillary and mandibular processes to fuse in the cheek."
    }
   ],
   "keyPoints": [
-   "maxillary + medial nasal failure = cleft upper lip."
+   "failure of the maxillary and medial nasal processes = cleft upper lip."
   ]
  },
  "cns-final-exam-2-034": {
   "right": [
-   "الإجابة الصحيحة هي (B) Primary somatosensory area.",
-   "التلفيف بعد المركزي (postcentral gyrus) هو موضع القشرة الحسية الجسدية الأولية (primary somatosensory area, S1) في الفص الجداري، وتستقبل الألياف الصاعدة من المهاد عبر الإشعاع المهادي العلوي."
+   "The correct answer is (B) Primary somatosensory area.",
+   "The postcentral gyrus is the site of the primary somatosensory area (S1) in the parietal lobe, and it receives the ascending fibres from the thalamus through the superior thalamic radiation."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "منطقة الترابط الحسي الجسدي تقع خلف S1 في الفص الجداري العلوي، لا في التلفيف بعد المركزي نفسه."
+    "reason": "The somatosensory association area lies behind S1 in the superior parietal lobe, not in the postcentral gyrus itself."
    },
    {
     "label": "C",
-    "reason": "منطقة فرنيكه للكلام الحسي في التلفيف الصدغي العلوي الخلفي."
+    "reason": "Wernicke's area for sensory speech is in the posterior superior temporal gyrus."
    },
    {
     "label": "D",
-    "reason": "منطقة الترابط السمعي في الفص الصدغي."
+    "reason": "The auditory association area is in the temporal lobe."
    }
   ],
   "keyPoints": [
-   "postcentral gyrus = S1. precentral gyrus = M1."
+   "postcentral gyrus = S1; precentral gyrus = M1."
   ]
  },
  "cns-final-exam-2-035": {
   "right": [
-   "الإجابة الصحيحة هي (A) Uncus.",
-   "الشق الأنفي (rhinal sulcus) هو الحد الوحشي للـ uncus والجزء الأمامي من التلفيف المجاور للحصين، ويفصل بينهما وبين بقية الفص الصدغي."
+   "The correct answer is (A) Uncus.",
+   "The rhinal sulcus is the lateral boundary of the uncus and the anterior part of the parahippocampal gyrus, separating them from the rest of the temporal lobe."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الفصيص المجاور المركزي (paracentral lobule) على السطح الإنسي أعلى، ولا يشقه الشق الأنفي."
+    "reason": "The paracentral lobule is on the medial surface above, and the rhinal sulcus does not separate it."
    },
    {
     "label": "C",
-    "reason": "التلفيف المجاور للحصين يقع إنسي الشق الأنفي لا وحشيه، فالشق لا يشكل حده الوحشي كله."
+    "reason": "The parahippocampal gyrus lies medial to the rhinal sulcus, not lateral to it, so the sulcus does not form its whole lateral boundary."
    },
    {
     "label": "D",
-    "reason": "التلفيف القذالي الصدغي يفصله الشق القذالي الصدغي، لا الشق الأنفي."
+    "reason": "The occipito-temporal gyrus is separated by the occipito-temporal sulcus, not the rhinal one."
    }
   ],
   "keyPoints": [
-   "rhinal sulcus = الحد الوحشي للـ uncus."
+   "rhinal sulcus = the lateral boundary of the uncus."
   ]
  },
  "cns-final-exam-2-036": {
   "right": [
-   "الإجابة الصحيحة هي (B) Optic chiasma.",
-   "الحفرة بين السويقتين (interpeduncular fossa) تقع بين السويقتين المخيتين في الحفرة القحفية المتوسطة، ويحدها من الأمام التصالب البصري (optic chiasma) ومن الخلف الحد العلوي للجسر."
+   "The correct answer is (B) Optic chiasma.",
+   "The interpeduncular fossa lies between the two cerebral peduncles in the middle cranial fossa; it is bounded in front by the optic chiasma and behind by the upper border of the pons."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشريط البصري (optic tract) يحد الحفرة من الجانبين، لا من الأمام."
+    "reason": "The optic tract bounds the fossa on the sides, not in front."
    },
    {
     "label": "C",
-    "reason": "السويقة المخية (crus cerebri) تشكل الجدار الجانبي للحفرة."
+    "reason": "The crus cerebri forms the lateral wall of the fossa."
    },
    {
     "label": "D",
-    "reason": "الحد العلوي للجسر يشكل الحد الخلفي للحفرة، لا الأمامي."
+    "reason": "The upper border of the pons forms the posterior boundary of the fossa, not the anterior one."
    }
   ],
   "keyPoints": [
-   "interpeduncular fossa: أماماً optic chiasma، خلفاً upper border of pons."
+   "interpeduncular fossa: in front the optic chiasma, behind the upper border of the pons."
   ]
  },
  "cns-final-exam-2-037": {
   "right": [
-   "الإجابة الصحيحة هي (C) Vibration of short basilar fibers at the base of cochlea.",
-   "الألياف القاعدية من الغشاء القاعدي (basilar membrane) عند قاعدة القوقعة قصيرة وسميكة ومشدودة، فتتجاوب مع الترددات العالية، وهذا أساس نظرية المكان (place theory) في تحليل الصوت."
+   "The correct answer is (C) Vibration of short basilar fibers at the base of cochlea.",
+   "The basilar fibres at the base of the cochlea are short, thick and taut, so they respond to high frequencies; this is the basis of the place theory of sound analysis."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "انعكاس الموجات عند النافذة البيضية لا يحلل التردد؛ التحليل يحدث على الغشاء القاعدي."
+    "reason": "Reflection of the waves at the oval window does not analyse frequency; the analysis happens on the basilar membrane."
    },
    {
     "label": "B",
-    "reason": "الألياف الطويلة في قمة القوقعة تتجاوب مع الترددات المنخفضة، لا العالية."
+    "reason": "The long fibres at the apex of the cochlea respond to low frequencies, not high ones."
    },
    {
     "label": "D",
-    "reason": "إزاحة الغشاء القاعدي تحدث مع كل صوت، ولا تفسر وحده تمييز التردد العالي."
+    "reason": "Displacement of the basilar membrane happens with every sound and does not by itself explain the discrimination of high frequency."
    }
   ],
   "keyPoints": [
-   "base = short stiff fibers = high pitch. apex = long fibers = low pitch."
+   "base = short stiff fibres = high pitch; apex = long fibres = low pitch."
   ]
  },
  "cns-final-exam-2-038": {
   "right": [
-   "الإجابة الصحيحة هي (B) The protection from very loud sounds.",
-   "آفة في جذع الدماغ عند مستوى العصبين الخامس والسابع تصيب العصب الوجهي (VII) ومنه فرعه لعضلة الركاب (stapedius)؛ فارتخاء الركاب يزيل منعكس الحماية من الأصوات العالية فيصبح المريض مصاباً برهاب الأصوات (hyperacusis)."
+   "The correct answer is (B) The protection from very loud sounds.",
+   "A lesion in the brainstem at the level of the fifth and seventh nerves damages the facial nerve (VII) and with it its branch to stapedius; the stapedius then relaxes, the reflex that protects against loud sounds is lost, and the patient has hyperacusis."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "حركة ألياف الغشاء القاعدي وظيفة قوقعية داخلية، لا يعصبها العصب الوجهي."
+    "reason": "Movement of the basilar membrane fibres is a cochlear function and is not supplied by the facial nerve."
    },
    {
     "label": "C",
-    "reason": "تحديد موقع الصوت وظيفة النوى السمعية العلوية في الجسر، لا العصب الوجهي."
+    "reason": "Localisation of sound is a function of the superior auditory nuclei in the pons, not the facial nerve."
    },
    {
     "label": "D",
-    "reason": "تمييز حدة الصوت (pitch) وظيفة القوقعة والغشاء القاعدي، لا العصب الوجهي."
+    "reason": "Discriminating pitch is a function of the cochlea and the basilar membrane, not the facial nerve."
    }
   ],
   "keyPoints": [
-   "VII → stapedius → حماية من الأصوات العالية؛ إصابته = hyperacusis."
+   "VII to stapedius protects against loud sounds; damage gives hyperacusis."
   ]
  },
  "cns-final-exam-2-039": {
   "right": [
-   "الإجابة الصحيحة هي (B) They are large stellate cells representing the lower motor neurons.",
-   "القرن الأمامي للمادة الرمادية في النخاع يحوي العصبونات الحركية السفلى (lower motor neurons)، وهي خلايا كبيرة نجمية الشكل متعددة الأقطاب، تخرج محاورها في الجذور الأمامية لتعصب العضلات الإرادية."
+   "The correct answer is (B) They are large stellate cells representing the lower motor neurons.",
+   "The anterior horn of the spinal gray matter contains the lower motor neurons: large, multipolar, stellate cells whose axons leave in the anterior roots to supply the voluntary muscles."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "محاور عصبونات القرن الأمامي تخرج في الجذور الأمامية (ventral roots)، لا في الجذور الظهرية الحسية."
+    "reason": "The axons of anterior horn neurons leave in the ventral roots, not in the sensory dorsal roots."
    },
    {
     "label": "C",
-    "reason": "القرن الأمامي ينقسم إلى مجموعتين رئيسيتين إنسية ووحشية، لا أربع مجموعات."
+    "reason": "The anterior horn is divided into two main groups, medial and lateral, not four groups."
    },
    {
     "label": "D",
-    "reason": "النواة الحجابية (phrenic nucleus) تقع في القطع العنقية C3–C5، لا في التضخم القطني العجزي."
+    "reason": "The phrenic nucleus lies in the cervical segments C3 to C5, not in the lumbar enlargement."
    }
   ],
   "keyPoints": [
-   "anterior horn = large stellate lower motor neurons، محاورها في ventral roots."
+   "anterior horn = large stellate lower motor neurons whose axons run in the ventral roots."
   ]
  },
  "cns-final-exam-2-040": {
   "right": [
-   "الإجابة الصحيحة هي (B) Zonule fibers are secreted by the ciliary epithelium.",
-   "ألياف المنطقة (zonule of Zinn) التي تعلق العدسة بالجسم الهدبي تفرزها الخلايا الظهارية غير المصبوغة للجسم الهدبي (ciliary epithelium) وتفرز أيضاً الخلط المائي."
+   "The correct answer is (B) Zonule fibers are secreted by the ciliary epithelium.",
+   "The zonule of Zinn, which suspends the lens from the ciliary body, is secreted by the non-pigmented epithelial cells of the ciliary body, which also secrete the aqueous humour."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الحاجز الدموي المائي يتكون من ارتباطات محكمة بين الخلايا غير المصبوغة (non-pigmented)، لا المصبوغة."
+    "reason": "The blood-aqueous barrier is formed by tight junctions between the non-pigmented cells, not the pigmented ones."
    },
    {
     "label": "C",
-    "reason": "سدى الجسم الهدبي (ciliary stroma) نسيج ضام رخو غني بالأوعية الدموية، لا نسيج كثيف قليل الأوعية."
+    "reason": "The ciliary stroma is loose connective tissue rich in blood vessels, not dense tissue with few vessels."
    },
    {
     "label": "D",
-    "reason": "الطبقة المصبوغة من الظهارة الهدبية تتجه نحو السدى (stroma) في الأمام، والطبقة غير المصبوغة هي التي تواجه الغرفة الخلفية."
+    "reason": "The pigmented layer of the ciliary epithelium faces the stroma in front, and the non-pigmented layer faces the posterior chamber."
    }
   ],
   "keyPoints": [
-   "zonule fibers تُفرز من ciliary epithelium. blood-aqueous barrier = tight junctions بين non-pigmented cells."
+   "zonule fibres are secreted by the ciliary epithelium; the blood-aqueous barrier is the tight junctions between the non-pigmented cells."
   ]
  },
  "cns-final-exam-2-041": {
   "right": [
-   "الإجابة الصحيحة هي (C) A junctional complex between the photoreceptor cells and Müller's cells.",
-   "الغشاء المحدد الخارجي (outer limiting membrane) للشبكية ليس غشاءً حقيقياً، بل ارتباطات مركبة (junctional complexes) بين النهايات الداخلية للمستقبلات الضوئية وخلايا مولر (Müller cells)."
+   "The correct answer is (C) A junctional complex between the photoreceptor cells and Müller's cells.",
+   "The outer limiting membrane of the retina is not a true membrane but junctional complexes between the inner ends of the photoreceptors and the Müller cells."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الغشاء القاعدي الذي تفرزه ظهارة الشبكية المصبوغة هو غشاء بروك (Bruch's membrane)، لا المحدد الخارجي."
+    "reason": "The basement membrane secreted by the pigmented retinal epithelium is Bruch's membrane, not the outer limiting membrane."
    },
    {
     "label": "B",
-    "reason": "الارتباطات المحكمة بين خلايا الشعيرات تشكل الحاجز الدموي الشبكي (blood-retinal barrier)."
+    "reason": "The tight junctions between the capillary endothelial cells form the blood-retinal barrier."
    },
    {
     "label": "D",
-    "reason": "الصفيحة القاعدية لخلايا مولر تشكل الغشاء المحدد الداخلي (inner limiting membrane)."
+    "reason": "The basal lamina of the Müller cells forms the inner limiting membrane."
    }
   ],
   "keyPoints": [
-   "outer limiting membrane = junctional complexes بين photoreceptors وMüller cells."
+   "outer limiting membrane = junctional complexes between photoreceptors and Müller cells."
   ]
  },
  "cns-final-exam-2-042": {
   "right": [
-   "الإجابة الصحيحة هي (D) Reissner's membrane.",
-   "غشاء رايسنر (Reissner's / vestibular membrane) يفصل القناة الدهليزية (scala vestibuli) عن القناة القوقعية (cochlear duct)، وتمزقه يخلط اللمف المحيطي باللمفي الداخلي فيسبب الصمم والدوار."
+   "The correct answer is (D) Reissner's membrane.",
+   "Reissner's membrane (the vestibular membrane) separates the scala vestibuli from the cochlear duct, and tearing it mixes the perilymph with the endolymph and causes deafness and vertigo."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الغشاء القاعدي (basilar membrane) يفصل القناة الطبلية عن القناة القوقعية، لا الدهليزية عن القوقعية."
+    "reason": "The basilar membrane separates the scala tympani from the cochlear duct, not the scala vestibuli from it."
    },
    {
     "label": "B",
-    "reason": "الغشاء السقفي (tectorial membrane) يغطي الخلايا الشعرية داخل عضو كورتي، ولا يفصل بين قناتين."
+    "reason": "The tectorial membrane covers the hair cells inside the organ of Corti and does not separate two scalae."
    },
    {
     "label": "C",
-    "reason": "الغشاء الحصوي (otolithic membrane) في بقع الجهاز الدهليزي، لا في القوقعة."
+    "reason": "The otolithic membrane lies in the maculae of the vestibular system, not in the cochlea."
    }
   ],
   "keyPoints": [
-   "Reissner's membrane = بين scala vestibuli وscala media."
+   "Reissner's membrane lies between the scala vestibuli and the scala media."
   ]
  },
  "cns-final-exam-2-043": {
   "right": [
-   "الإجابة الصحيحة هي (C) Its stereocilia are embedded in the cupula.",
-   "الخلايا الشعرية من النوع الثاني (type II hair cells) في النتوء المعيني (crista ampullaris) أسطوانية الشكل، تنتهي أليافها العصبية بنهايات طبقية (bouton)، وتغرس أهدابها الساكنة (stereocilia) في الكأس الجيلاتيني (cupula) الذي ينحرف مع حركة اللمف الداخلي."
+   "The correct answer is (C) Its stereocilia are embedded in the cupula.",
+   "Type II hair cells in the crista ampullaris are cylindrical, their nerve fibres end in boutons, and their stereocilia are embedded in the gelatinous cupula, which bends with the movement of the endolymph."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشكل القاروري (flask-shaped) صفة الخلايا الشعرية من النوع الأول، لا الثاني."
+    "reason": "The flask shape is a feature of type I hair cells, not type II."
    },
    {
     "label": "B",
-    "reason": "النهايات العصبية الكأسية (calyceal) تحيط بالخلايا من النوع الأول، أما النوع الثاني فنهاياته طبقية."
+    "reason": "Calyceal nerve endings surround type I cells, while type II cells have bouton endings."
    },
    {
     "label": "D",
-    "reason": "الخلايا الشعرية تحمل هدباً واحداً (kinocilium) إلى جانب الأهداب الساكنة، فلا يصح نفي وجوده."
+    "reason": "Hair cells carry one kinocilium beside the stereocilia, so it is not true that it is absent."
    }
   ],
   "keyPoints": [
-   "type I = flask + calyx. type II = cylindrical + bouton، stereocilia في الـ cupula."
+   "type I = flask shaped with a calyx; type II = cylindrical with boutons, stereocilia in the cupula."
   ]
  },
  "cns-final-exam-2-044": {
@@ -2163,71 +2163,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-045": {
   "right": [
-   "الإجابة الصحيحة هي (A) Vanillylmandelic acid.",
-   "ورم القواتم (pheochromocytoma) يفرز الكاتيكولامينات (أدرينالين ونورأدرينالين)، وتُطرح نواتج استقلابها في البول، وأهمها حمض الفانيليل مانديلك (VMA) الذي يُقاس لتشخيص الورم ومتابعته."
+   "The correct answer is (A) Vanillylmandelic acid.",
+   "Pheochromocytoma secretes catecholamines (adrenaline and noradrenaline), whose breakdown products are excreted in the urine; the most important is vanillylmandelic acid (VMA), measured to diagnose and follow the tumour."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "حمض الهوموفانيليك (HVA) ناتج استقلاب الدوبامين، ويرتفع في الأورام العصبية مثل الورم الأرومي العصبي."
+    "reason": "Homovanillic acid (HVA) is a dopamine metabolite and rises in neural tumours such as neuroblastoma."
    },
    {
     "label": "C",
-    "reason": "حمض 5-هيدروكسي إندول أسيتيك (5-HIAA) ناتج استقلاب السيروتونين، ويرتفع في متلازمة السرطان الشبيه بالسرطان (carcinoid)."
+    "reason": "5-hydroxyindoleacetic acid (5-HIAA) is a serotonin metabolite and rises in carcinoid syndrome."
    },
    {
     "label": "D",
-    "reason": "حمض الهوموجنتيزيك يرتفع في مرض ألكابتونيوريا (alkaptonuria) الناتج عن خلل استقلاب التيروزين."
+    "reason": "Homogentisic acid rises in alkaptonuria, which comes from a fault in tyrosine metabolism."
    }
   ],
   "keyPoints": [
-   "pheochromocytoma → VMA في البول."
+   "pheochromocytoma gives raised urinary VMA."
   ]
  },
  "cns-final-exam-2-046": {
   "right": [
-   "الإجابة الصحيحة هي (C) Straight.",
-   "الجيب المستقيم (straight sinus) يتكون من اتحاد الجيب السهمي السفلي (inferior sagittal sinus) والوريد المخي الكبير (great cerebral vein of Galen)، ويسير في ملتقى الجافية (falx cerebri مع tentorium) ليصب في الملتقى (confluens sinuum)."
+   "The correct answer is (C) Straight.",
+   "The straight sinus is formed by the union of the inferior sagittal sinus and the great cerebral vein of Galen, and it runs at the junction of the falx cerebri with the tentorium to drain into the confluens sinuum."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الجيب المستعرض (transverse) يتكون عند الملتقى من الجيب السهمي العلوي والجيب المستقيم."
+    "reason": "The transverse sinus is formed at the confluence from the superior sagittal sinus and the straight sinus."
    },
    {
     "label": "B",
-    "reason": "الجيب السيني (sigmoid) هو استمرار للجيب المستعرض في الحفرة القحفية الخلفية."
+    "reason": "The sigmoid sinus is the continuation of the transverse sinus in the posterior cranial fossa."
    },
    {
     "label": "D",
-    "reason": "الجيب الكهفي (cavernous) يقع على جانبي السرج التركي ولا يتكون من هذين الوعائين."
+    "reason": "The cavernous sinus lies on either side of the sella turcica and is not formed from these two vessels."
    }
   ],
   "keyPoints": [
-   "inferior sagittal + great cerebral vein = straight sinus."
+   "inferior sagittal sinus + great cerebral vein = straight sinus."
   ]
  },
  "cns-final-exam-2-050": {
   "right": [
-   "الإجابة الصحيحة هي (D) Supplementary motor area.",
-   "المنطقة الحركية الإضافية (supplementary motor area, area 6 medial) مسؤولة عن بدء الحركات الإرادية وتنظيم تسلسل الحركات المتعددة والثنائية اليدين، فإصابتها تسبب تعذر الأداء الحركي (apraxia) مع قوة عضلية طبيعية."
+   "The correct answer is (D) Supplementary motor area.",
+   "The supplementary motor area (area 6 on the medial surface) is responsible for initiating voluntary movement and for organising sequences of multiple and bimanual movements, so damage to it causes apraxia with normal muscle power."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المنطقة الحركية الأولية (area 4) إصابتها تسبب ضعفاً حقيقياً (hemiparesis) لا تعذر أداء."
+    "reason": "Damage to the primary motor area (area 4) causes true weakness (hemiparesis), not apraxia."
    },
    {
     "label": "B",
-    "reason": "منطقة المجال البصري الجبهي (area 8) تتحكم في حركات العين الإرادية، لا في تسلسل الحركات."
+    "reason": "The frontal eye field (area 8) controls voluntary eye movements, not movement sequences."
    },
    {
     "label": "C",
-    "reason": "القشرة الجبهية الجانبية تخص التخطيط والحكم والسلوك، لا بدء الحركة المتسلسلة."
+    "reason": "The lateral prefrontal cortex serves planning, judgement and behaviour, not the initiation of sequenced movement."
    }
   ],
   "keyPoints": [
-   "SMA = بدء الحركة + تسلسل الحركات الثنائية. إصابتها = apraxia مع قوة سليمة."
+   "SMA = initiation of movement and sequencing of bimanual movements; damage gives apraxia with intact power."
   ]
  },
  "cns-final-exam-2-052": {
@@ -9634,21 +9634,21 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-048": {
   "right": [
-   "الإجابة الصحيحة هي (C) Dorsal column.",
-   "تمييز نقطتين متقاربتين (two-point discrimination) وظيفة الحس الجسدي الدقيق الذي يسلك المسار العمودي الخلفي (dorsal column – medial lemniscus)، أما الإحساس بالألم فمحفوظ لأن الألم يسلك المسار الأمامي الجانبي (anterolateral) وهو سليم. فإصابة العمود الخلفي تفسر فقد تمييز النقطتين مع بقاء الألم."
+   "The correct answer is (C) Dorsal column.",
+   "Two-point discrimination is a function of fine touch, which travels in the dorsal column and medial lemniscus pathway; pain is preserved because it travels in the anterolateral pathway, which is intact. So a lesion of the dorsal column explains the loss of two-point discrimination with pain preserved."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المسار الأمامي الجانبي يحمل الألم والحرارة، ولو كان مصاباً لفقد المريض الإحساس بالألم، وهو محفوظ هنا."
+    "reason": "The anterolateral pathway carries pain and temperature, and if it were damaged the patient would lose pain, which is preserved here."
    },
    {
     "label": "B",
-    "reason": "المسار الشبكي الشوكي جزء من الجهاز الأمامي الجانبي ويخص الألم المنتشر، لا التمييز الدقيق."
+    "reason": "The spinoreticular tract is part of the anterolateral system and serves diffuse pain, not fine discrimination."
    },
    {
     "label": "D",
-    "reason": "المسار السقيفي المتوسطي يخص الألم أيضاً، ولا علاقة له بتمييز النقطتين."
+    "reason": "The spinotectal tract also serves pain and has nothing to do with two-point discrimination."
    }
   ],
   "keyPoints": []
@@ -9679,25 +9679,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-051": {
   "right": [
-   "الإجابة الصحيحة هي (B) Overlap of discharge zone of postsynaptic neurons.",
-   "الظاهرة الموصوفة هي التداخل (occlusion): العصبونان قبل المشبكيين يغذيان نفس العصبونات بعد المشبك، فمناطق إفرازهما متداخلة، ولذلك تكون الاستجابة عند تنبيههما معاً أقل من مجموع الاستجابتين المنفصلتين لأن جزءاً من المسار مشترك."
+   "The correct answer is (B) Overlap of discharge zone of postsynaptic neurons.",
+   "The phenomenon described is occlusion: the two presynaptic neurons supply the same postsynaptic neurons, so their discharge zones overlap, and stimulating them together gives less than the sum of the two separate responses because part of the pathway is shared."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "جهود الفعل لا تتجمع بالفعل، لكن هذا لا يفسر نقص الاستجابة عن المجموع؛ النقص سببه اشتراك المسار العصبي."
+    "reason": "Action potentials do not in fact sum, but that does not explain the response being less than the sum; the sharing of the pathway does."
    },
    {
     "label": "C",
-    "reason": "الـ EPSPs المثيرة لا تلغي بعضها هنا؛ التنبيهان كلاهما مثير ولا يوجد تثبيط."
+    "reason": "The excitatory postsynaptic potentials do not cancel one another here; both stimuli are excitatory and there is no inhibition."
    },
    {
     "label": "D",
-    "reason": "التجميع الزمني يخص تكرار التنبيه في العصبون نفسه، ولا علاقة له بتنبية عصبونين مختلفين معاً."
+    "reason": "Temporal summation concerns repeated stimulation of the same neuron and has nothing to do with stimulating two different neurons together."
    }
   ],
   "keyPoints": [
-   "occlusion = تداخل مناطق الإفراز، فالاستجابة أقل من مجموع الاستجابتين."
+   "occlusion = overlapping discharge zones, so the response is less than the sum of the two."
   ]
  },
  "cns-final-exam-2-053": {
