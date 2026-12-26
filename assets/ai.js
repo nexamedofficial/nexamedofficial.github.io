@@ -761,7 +761,7 @@
      next to the limit, so a clinical sentence ("the patient can't ... , send him for a
      scan") is left alone. */
   var SELF_TALK = [
-    /(?:مقدرتش|مش\s*(?:قادر|قادرة|هقدر|متاح|بامكاني|بإمكاني|بستطيع|باستطيع)|لا\s*أستطيع|لا\s*يمكنني|غير\s*متاح|معنديش|مفيش\s*عندي|مش\s*متوفر|آسف|اسف|للأسف)[^.!?؟\n]{0,70}(?:ملف|ملفات|فايل|pdf|بي\s*دي\s*اف|word|ورد|تحميل|تنزيل)/i,
+    /(?:مقدرتش|مش\s*(?:قادر|قادرة|هقدر|متاح|بامكاني|بإمكاني|بستطيع|باستطيع)|لا\s*أستطيع|لا\s*يمكنني|غير\s*متاح|معنديش|مفيش\s*عندي|مش\s*متوفر|آسف|اسف|للأسف)[^.!?؟\n]{0,70}(?:ملف|files|فايل|pdf|بي\s*دي\s*اف|word|ورد|تحميل|تنزيل)/i,
     /(?:copy|paste|نسخ|لصق)[^.!?؟\n]{0,70}(?:word|ورد|ملف|pdf|\bfile\b)/i,
     /(?:i\s*(?:can't|cannot|can\s*not|am\s*not\s*able|'m\s*not\s*able|don't\s*have|do\s*not\s*have)|unable\s*to|not\s*able\s*to)[^.!?\n]{0,70}(?:file|files|pdf|attachment|download|upload)/i,
     /(?:send|attach)[^.!?\n]{0,25}(?:file|files|pdf)/i,
@@ -1243,7 +1243,7 @@
     'قارن': 'compare', 'مقارنه': 'comparison', 'اشرح': 'explain', 'فسر': 'explain', 'وضح': 'explain', 'عرف': 'definition',
     'اذكر': 'list', 'عدد': 'list', 'انواع': 'types', 'نوع': 'type', 'وظيفه': 'function', 'وظيفته': 'function', 'فايده': 'importance', 'اهميه': 'importance',
     'اسباب': 'causes', 'سبب': 'cause', 'اعراض': 'symptoms', 'علامات': 'signs', 'علامه': 'sign', 'تشخيص': 'diagnosis',
-    'علاج': 'treatment', 'مضاعفات': 'complications', 'وقايه': 'prevention', 'خطوات': 'steps', 'مراحل': 'stages',
+    'Treatment': 'treatment', 'مضاعفات': 'complications', 'وقايه': 'prevention', 'خطوات': 'steps', 'مراحل': 'stages',
     'مكونات': 'structure', 'تركيب': 'structure', 'تعريف': 'definition', 'معني': 'meaning', 'درجه': 'degree', 'معدل': 'rate',
     /* examination and the abdomen */
     'فحص': 'examination', 'جس': 'palpation', 'بتحس': 'palpation', 'تحس': 'palpation', 'لمس': 'palpation',
@@ -1326,7 +1326,7 @@
     ['الفرق بين', 'difference'], ['افرق بين', 'difference'], ['بتفرق بين', 'difference'], ['بين', ''],
     ['يعني ايه', ''], ['يعني اي', ''], ['ايه معني', 'meaning'], ['ايه هي', ''], ['ايه هو', ''],
     ['بتحسها ازاي', 'palpation how'], ['بتحسه ازاي', 'palpation how'], ['بتتشخص ازاي', 'diagnosis'],
-    ['اسبابها ايه', 'causes'], ['علاجها ايه', 'treatment'], ['بيحصل ليه', 'why causes'], ['بتحصل ليه', 'why causes'],
+    ['اسبابها ايه', 'causes'], ['Treatmentها ايه', 'treatment'], ['بيحصل ليه', 'why causes'], ['بتحصل ليه', 'why causes'],
     ['بتتكون ازاي', 'formation'], ['بيتكون ازاي', 'formation'], ['بتشتغل ازاي', 'mechanism function']
   ];
   var AR_PHRASES_N = AR_PHRASES.map(function (p) { return [arNorm(p[0]), p[1]]; });

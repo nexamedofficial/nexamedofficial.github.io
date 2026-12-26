@@ -211,7 +211,7 @@
   }
 
   /* The title of the file is the subject, not the sentence he typed: "اشرحلي الاستسقاء
-     بالتفصيل: التعريف والأسباب" becomes "الاستسقاء". Eight words at most. */
+     بالتفصيل: Definition والأسباب" becomes "الاستسقاء". Eight words at most. */
   function subjectOf(q) {
     var t = String(q || '').replace(/[*_`>#]/g, ' ').replace(/\s+/g, ' ').trim();
     t = t.split('\n')[0].trim();
@@ -471,7 +471,7 @@
      downloads the file must never be told inside it that the assistant could not make
      one. Anything of that kind is dropped before the page is laid out. */
   var SELF_TALK = [
-    /(?:مقدرتش|مش\s*(?:قادر|قادرة|هقدر|متاح|بامكاني|بإمكاني|بستطيع|باستطيع)|لا\s*أستطيع|لا\s*يمكنني|غير\s*متاح|معنديش|مفيش\s*عندي|مش\s*متوفر|آسف|اسف|للأسف)[^.!?؟\n]{0,70}(?:ملف|ملفات|فايل|pdf|بي\s*دي\s*اف|word|ورد|تحميل|تنزيل)/i,
+    /(?:مقدرتش|مش\s*(?:قادر|قادرة|هقدر|متاح|بامكاني|بإمكاني|بستطيع|باستطيع)|لا\s*أستطيع|لا\s*يمكنني|غير\s*متاح|معنديش|مفيش\s*عندي|مش\s*متوفر|آسف|اسف|للأسف)[^.!?؟\n]{0,70}(?:ملف|files|فايل|pdf|بي\s*دي\s*اف|word|ورد|تحميل|تنزيل)/i,
     /(?:copy|paste|نسخ|لصق)[^.!?؟\n]{0,70}(?:word|ورد|ملف|pdf|\bfile\b)/i,
     /(?:i\s*(?:can't|cannot|can\s*not|am\s*not\s*able|'m\s*not\s*able|don't\s*have|do\s*not\s*have)|unable\s*to|not\s*able\s*to)[^.!?\n]{0,70}(?:file|files|pdf|attachment|download|upload)/i,
     /(?:send|attach)[^.!?\n]{0,25}(?:file|files|pdf)/i,
