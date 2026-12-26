@@ -8236,7 +8236,7 @@ window.QUIZ_EXPLANATIONS = {
   ],
   "optionRationales": [
    {
-    "label": "B",
+    "label": "A",
     "reason": "Blood-tinged CSF suggests a subarachnoid haemorrhage or a traumatic tap, not meningitis."
    },
    {
@@ -8351,11 +8351,11 @@ window.QUIZ_EXPLANATIONS = {
   ],
   "optionRationales": [
    {
-    "label": "B",
+    "label": "A",
     "reason": "A meningocele contains meninges and fluid only, with no neural tissue."
    },
    {
-    "label": "C",
+    "label": "B",
     "reason": "A syringomyelocele is a rare variant with a hollowed-out cord."
    },
    {
@@ -8834,15 +8834,15 @@ window.QUIZ_EXPLANATIONS = {
   ],
   "optionRationales": [
    {
-    "label": "B",
+    "label": "A",
     "reason": "The frontal lobe is the target of the anterior thalamic radiation."
    },
    {
-    "label": "C",
+    "label": "B",
     "reason": "The parietal lobe receives the superior thalamic radiation, not the optic radiation."
    },
    {
-    "label": "D",
+    "label": "C",
     "reason": "The temporal lobe receives the auditory radiation from the medial geniculate body."
    }
   ],
@@ -9271,7 +9271,7 @@ window.QUIZ_EXPLANATIONS = {
   ],
   "optionRationales": [
    {
-    "label": "B",
+    "label": "A",
     "reason": "The superior sagittal sinus is unpaired and runs in the midline."
    },
    {
