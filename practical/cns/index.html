@@ -61,6 +61,57 @@
 .spot .cap{font-size:.8rem;opacity:.6;margin:6px 0 0}
 .atag{display:inline-block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;opacity:.65;border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
 </style>
+<style>
+.nx-exam{margin:0 0 8px;scroll-margin-top:84px}
+.nx-card{border:1px solid var(--line-2);border-radius:14px;padding:14px;margin:0 0 12px;background:var(--surface-tile-c)}
+.nx-card h3{margin:0 0 4px;font-size:1.02rem}
+.nx-meta{margin:0 0 10px;font-size:.86rem;opacity:.72}
+.nx-note{margin:0 0 10px;font-size:.88rem;opacity:.9}
+.nx-start{margin:0 8px 0 0}
+.nx-help{margin:14px 0 26px;font-size:.85rem;opacity:.7;line-height:1.5}
+.nx-bar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;position:sticky;top:64px;z-index:4;
+  padding:10px 12px;margin:0 0 12px;border:1px solid var(--line-2);border-radius:12px;
+  background:var(--surface-tile-c);backdrop-filter:blur(6px)}
+.nx-bar-t{font-weight:800;font-size:.95rem}
+.nx-bar-p{font-size:.82rem;opacity:.72;flex:1 1 auto}
+.nx-clock{font-variant-numeric:tabular-nums;font-weight:800;font-size:1rem;letter-spacing:.02em}
+.nx-clock.is-low{color:#ff8a8a}
+.nx-q{border:1px solid var(--line-2);border-radius:14px;padding:12px;background:var(--surface-tile-c)}
+.nx-img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
+.nx-img-sm{max-width:520px;margin:0 0 10px}
+.nx-field{display:block;margin:12px 0 0}
+.nx-field-l{display:block;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 5px}
+.nx-input{width:100%;padding:11px 12px;font:inherit;font-size:.95rem;color:inherit;
+  background:transparent;border:1px solid var(--line-2);border-radius:10px}
+.nx-input:focus{outline:2px solid currentColor;outline-offset:1px;opacity:.95}
+.nx-nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.nx-end{display:block;margin:14px auto 0;padding:6px 10px;font:inherit;font-size:.82rem;opacity:.65;
+  background:none;border:0;border-bottom:1px dashed currentColor;cursor:pointer}
+.nx-res{margin:0 0 10px}
+.nx-res h3{margin:0 0 4px}
+.nx-score{font-size:1.5rem;font-weight:800;margin:2px 0 6px}
+.nx-chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.nx-chip{padding:6px 12px;border:1px solid var(--line-2);border-radius:999px;background:none;color:inherit;
+  font:inherit;font-size:.82rem;cursor:pointer;opacity:.8}
+.nx-chip.is-on{opacity:1;border-color:currentColor;font-weight:700}
+.nx-rspot{border:1px solid var(--line-2);border-radius:14px;padding:12px;margin:0 0 12px;background:var(--surface-tile-c)}
+.nx-rspot.is-missed{border-color:#ff8a8a66}
+.nx-rno{font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;opacity:.62;margin:0 0 8px}
+.nx-part{border-top:1px solid var(--line-2);padding:10px 0 0;margin:10px 0 0}
+.nx-part:first-of-type{border-top:0;margin-top:6px;padding-top:0}
+.nx-you,.nx-key{margin:0 0 5px;font-size:.9rem;line-height:1.5;display:flex;gap:8px}
+.nx-lab{flex:0 0 58px;font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;opacity:.55;padding-top:3px}
+.nx-key span:last-child{opacity:.85}
+.nx-part.is-c .nx-key span:last-child{opacity:1;font-weight:600}
+.nx-mark{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 0}
+.nx-m{padding:5px 11px;border:1px solid var(--line-2);border-radius:999px;background:none;color:inherit;
+  font:inherit;font-size:.8rem;cursor:pointer;opacity:.75}
+.nx-m.is-on{opacity:1;font-weight:700;border-color:currentColor}
+.nx-part.is-c .nx-m.is-on:first-child{background:#2f8f6b33}
+.nx-part.is-w .nx-m.is-on:last-child{background:#ff8a8a26}
+.nx-auto{font-size:.72rem;opacity:.6;font-style:normal}
+@media (max-width:520px){.nx-lab{flex-basis:52px}.nx-score{font-size:1.3rem}}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/practical/cns/","url":"https://nexamedofficial.github.io/practical/cns/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
 <script src="/assets/install.js?v=3" defer></script>
 </head>
@@ -77,7 +128,10 @@
 <main class="sp-main nx-gated"><div class="sp">
 <p class="eyebrow">NEXAMED / CNS / PRACTICAL</p><h1>CNS practical spots</h1>
 <p class="lede">76 spots from three CNS practical papers. Look at the image or read the question, answer it yourself, then open the answer.</p>
-<nav class="sp-nav" aria-label="Sets"><a href="#set1">Practical CNS 1 · 27 spots</a><a href="#set2">Practical Mock 2 · 27 spots</a><a href="#set3">Practical Mock 3 · 22 spots</a></nav>
+<nav class="sp-nav" aria-label="Sets"><a href="#exams">Exams</a><a href="#set1">Practical CNS 1 · 27 spots</a><a href="#set2">Practical Mock 2 · 27 spots</a><a href="#set3">Practical Mock 3 · 22 spots</a></nav>
+<h2 id="exams">Exams</h2>
+<p class="q">Three timed exams, one per paper. Write your answer for every spot; marking comes after you submit, with the image and the model answer side by side. Your attempt is kept if you leave, and the clock keeps running.</p>
+<div id="nxExam" class="nx-exam"></div>
 <h2 id="set1">Practical CNS 1</h2>
 <article class="spot" id="s1ana01"><p class="no">PRACTICAL CNS 1 · ANATOMY · SPOT 1</p><div class="multi"><a class="full" href="/assets/practical/cns/set1-ana-spot01.jpg" target="_blank" rel="noopener" aria-label="Open Practical CNS 1 spot 1 image at full size"><img src="/assets/practical/cns/set1-ana-spot01.jpg" alt="Practical CNS 1 spot 1" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/cns/set1-ana-spot01.jpg" target="_blank" rel="noopener">Open full size</a></p><details><summary>Show model answer</summary><ul class="ans-list"><li>Optic canal</li><li>Optic nerve &amp; Ophthalmic artery</li></ul></details></article>
 <article class="spot" id="s1ana02"><p class="no">PRACTICAL CNS 1 · ANATOMY · SPOT 2</p><div class="multi"><a class="full" href="/assets/practical/cns/set1-ana-spot02.jpg" target="_blank" rel="noopener" aria-label="Open Practical CNS 1 spot 2 image at full size"><img src="/assets/practical/cns/set1-ana-spot02.jpg" alt="Practical CNS 1 spot 2" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/cns/set1-ana-spot02.jpg" target="_blank" rel="noopener">Open full size</a></p><details><summary>Show model answer</summary><ul class="ans-list"><li>Cavernous sinus</li><li>Abducent nerve</li></ul></details></article>
@@ -175,6 +229,8 @@
 </footer>
 <script src="/assets/nexamed.js" defer></script>
 <script src="/assets/push.js?v=4" defer></script>
+<script src="/assets/practical-cns-exams.js?v=1" defer></script>
+<script src="/assets/practical-exam.js?v=1" defer></script>
 <script src="/assets/site-extras.js?v=19" defer></script>
 <script src="/assets/back.js" defer></script>
 <script src="/assets/bot.js" defer></script>
