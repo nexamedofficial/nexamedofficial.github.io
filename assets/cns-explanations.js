@@ -8415,25 +8415,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-039": {
   "right": [
-   "الإجابة الصحيحة هي (C) Dense connective tissue layer.",
-   "طبقة النسيج الضام الكثيف في فروة الرأس هي الطبقة الوعائية، لأن أوعيتها محبوسة بين حواجز ليفية، وهي سبب النزف الغزير عند الجرح."
+   "The correct answer is (C) Dense connective tissue layer.",
+   "The dense connective tissue layer of the scalp is the vascular layer, because its vessels are trapped between fibrous septa, and it is the cause of the heavy bleeding from a scalp wound."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "السفاق (aponeurosis) طبقة عضلية ليفية، لا الطبقة الوعائية."
+    "reason": "The aponeurosis is a fibrous muscular layer, not the vascular one."
    },
    {
     "label": "B",
-    "reason": "السمحاق (pericranium) غشاء يغطي العظم، لا الطبقة الوعائية."
+    "reason": "The pericranium is the membrane covering the bone, not the vascular layer."
    },
    {
     "label": "D",
-    "reason": "النسيج الرخو (loose areolar) منطقة خطر للعدوى وقليلة الأوعية."
+    "reason": "The loose areolar layer is a danger zone for infection and holds few vessels."
    }
   ],
   "keyPoints": [
-   "scalp vascular layer = dense connective tissue."
+   "the vascular layer of the scalp is its dense connective tissue layer."
   ]
  },
  "cns-complete-bank-2-040": {
@@ -8484,117 +8484,117 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-042": {
   "right": [
-   "الإجابة الصحيحة هي (C) Supratrochlear nerve.",
-   "العصب فوق البكرة (supratrochlear) فرع جلدي مباشر من الفرع العيني للعصب ثلاثي التوائم (V1)، ويغذي الجلد في الجبهة والجفن العلوي الإنسي."
+   "The correct answer is (C) Supratrochlear nerve.",
+   "The supratrochlear nerve is a direct cutaneous branch of the ophthalmic division of the trigeminal (V1), and it supplies the skin of the forehead and the medial upper eyelid."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الفكي السفلي (V3) فرع من ثلاثي التوائم لكنه ليس من الفرع العيني."
+    "reason": "The mandibular nerve (V3) is a division of the trigeminal but not of the ophthalmic part."
    },
    {
     "label": "B",
-    "reason": "العصب الفكي العلوي (V2) فرع آخر مستقل."
+    "reason": "The maxillary nerve (V2) is another separate division."
    },
    {
     "label": "D",
-    "reason": "العصب تحت الحجاج فرع من V2، لا من V1."
+    "reason": "The infraorbital nerve is a branch of V2, not of V1."
    }
   ],
   "keyPoints": [
-   "V1 cutaneous branches: supraorbital, supratrochlear, infratrochlear, external nasal, lacrimal."
+   "the cutaneous branches of V1 are the supraorbital, supratrochlear, infratrochlear, external nasal and lacrimal."
   ]
  },
  "cns-complete-bank-2-043": {
   "right": [
-   "الإجابة الصحيحة هي (D) Sensory, motor, and parasympathetic.",
-   "العصب الوجهي عصب مختلط: ألياف حركية لعضلات الوجه التعبيرية، وألياف حسية للذوق من الثلثين الأماميين للسان وللجلد حول الأذن، وألياف نظيرة ودية إفرازية للغدد الدمعية وتحت الفك وتحت اللسان."
+   "The correct answer is (D) Sensory, motor, and parasympathetic.",
+   "The facial nerve is a mixed nerve: motor fibres to the muscles of facial expression, sensory fibres for taste from the anterior two thirds of the tongue and for the skin around the ear, and parasympathetic secretomotor fibres to the lacrimal, submandibular and sublingual glands."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب ليس حسياً فقط؛ أكثره ألياف حركية."
+    "reason": "The nerve is not sensory only; most of it is motor."
    },
    {
     "label": "B",
-    "reason": "ليس حركياً فقط؛ يحمل ذوقاً وأليافاً إفرازية."
+    "reason": "It is not motor only; it carries taste and secretomotor fibres."
    },
    {
     "label": "C",
-    "reason": "ينقص هذا الوصف المكوّن الإفرازي نظير الودي."
+    "reason": "This description leaves out the parasympathetic secretomotor part."
    }
   ],
   "keyPoints": [
-   "VII = motor + sensory + parasympathetic."
+   "the facial nerve is motor, sensory and parasympathetic."
   ]
  },
  "cns-complete-bank-2-044": {
   "right": [
-   "الإجابة الصحيحة هي (A) Abducent nerve.",
-   "العصب المبعد (abducent, VI) يعصب العضلة المستقيمة الوحشية التي تبعد العين، وهو العصب الوحيد المسؤول عن الإبعاد."
+   "The correct answer is (A) Abducent nerve.",
+   "The abducent nerve (VI) supplies the lateral rectus, which abducts the eye, and it is the only nerve responsible for abduction."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "العصب البكري يعصب المائلة العلوية."
+    "reason": "The trochlear nerve supplies the superior oblique."
    },
    {
     "label": "C",
-    "reason": "العصب البلعومي اللساني لا يعصب عضلات العين."
+    "reason": "The glossopharyngeal nerve does not supply the eye muscles."
    },
    {
     "label": "D",
-    "reason": "العصب الوجهي يعصب عضلات الوجه التعبيرية."
+    "reason": "The facial nerve supplies the muscles of facial expression."
    }
   ],
   "keyPoints": [
-   "VI = lateral rectus = abduction."
+   "VI supplies the lateral rectus and abduction."
   ]
  },
  "cns-complete-bank-2-045": {
   "right": [
-   "الإجابة الصحيحة هي (C) Lateral mastoid process.",
-   "العضلة القصية الترقوية الحلمية تنغرز في السطح الوحشي للناتئ الحلمي والنصف الوحشي من الخط القفوي العلوي."
+   "The correct answer is (C) Lateral mastoid process.",
+   "The sternocleidomastoid inserts into the lateral surface of the mastoid process and the lateral half of the superior nuchal line."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الناتئ الإبري موضع أصل عضلات أخرى كالإبرية اللامية."
+    "reason": "The styloid process is the origin of other muscles such as the stylohyoid."
    },
    {
     "label": "B",
-    "reason": "السطح الإنسي للناتئ الحلمي لا يعطي منغرز هذه العضلة."
+    "reason": "The medial surface of the mastoid process does not give the insertion of this muscle."
    },
    {
     "label": "D",
-    "reason": "الرأس الترقوي أصل للعضلة، لا انغراز."
+    "reason": "The clavicular head is an origin of the muscle, not an insertion."
    }
   ],
   "keyPoints": [
-   "SCM insertion = lateral mastoid + lateral half of superior nuchal line."
+   "the sternocleidomastoid inserts into the lateral mastoid and the lateral half of the superior nuchal line."
   ]
  },
  "cns-complete-bank-2-046": {
   "right": [
-   "الإجابة الصحيحة هي (B) Tectum.",
-   "السويقة المخية (cerebral peduncle) تتكون من السويقة المخية (crus cerebri) والمادة السوداء والغطاء (tegmentum)؛ أما السقف (tectum) فيقع خلف المسال المخي ولا يدخل في تكوين السويقة."
+   "The correct answer is (B) Tectum.",
+   "The cerebral peduncle is made of the crus cerebri, the substantia nigra and the tegmentum, while the tectum lies behind the cerebral aqueduct and takes no part in forming the peduncle."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الغطاء (tegmentum) جزء من السويقة المخية."
+    "reason": "The tegmentum is part of the cerebral peduncle."
    },
    {
     "label": "C",
-    "reason": "السويقة المخية (crus cerebri) هي الجزء الأمامي من السويقة."
+    "reason": "The crus cerebri is the front part of the peduncle."
    },
    {
     "label": "D",
-    "reason": "المادة السوداء تقع بين السويقة والغطاء، وهي جزء من السويقة."
+    "reason": "The substantia nigra lies between the crus and the tegmentum and is part of the peduncle."
    }
   ],
   "keyPoints": [
-   "cerebral peduncle = crus cerebri + substantia nigra + tegmentum، لا tectum."
+   "the cerebral peduncle is the crus cerebri, substantia nigra and tegmentum, not the tectum."
   ]
  },
  "cns-complete-bank-2-047": {
@@ -8622,71 +8622,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-049": {
   "right": [
-   "الإجابة الصحيحة هي (B) Mandibular nerve.",
-   "عضلة شد الطبلة تنتج من القوس البلعومي الأول ويعصبها فرع من العصب الفكي السفلي (V3) عبر العصب الجناحي الإنسي."
+   "The correct answer is (B) Mandibular nerve.",
+   "The tensor tympani comes from the first pharyngeal arch and is supplied by a branch of the mandibular nerve (V3) through the medial pterygoid nerve."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الفكي العلوي (V2) حسي للوجه الأوسط، ولا يعصب عضلات."
+    "reason": "The maxillary nerve (V2) is sensory for the middle of the face and supplies no muscles."
    },
    {
     "label": "C",
-    "reason": "العصب الوجهي يعصب عضلة الركاب لا شد الطبلة."
+    "reason": "The facial nerve supplies the stapedius, not the tensor tympani."
    },
    {
     "label": "D",
-    "reason": "العصب الإضافي يعصب القصية الترقوية الحلمية وشبه المنحرفة."
+    "reason": "The accessory nerve supplies the sternocleidomastoid and trapezius."
    }
   ],
   "keyPoints": [
-   "tensor tympani = V3."
+   "the tensor tympani is supplied by V3."
   ]
  },
  "cns-complete-bank-2-050": {
   "right": [
-   "الإجابة الصحيحة هي (B) Inferior oblique muscle.",
-   "العضلة المائلة السفلية ترفع العين وتبعدها مع دوران خارجي، لأنها تنشأ من أرضية الحجاج وتتجه إلى السطح الوحشي العلوي للكرة."
+   "The correct answer is (B) Inferior oblique muscle.",
+   "The inferior oblique elevates and abducts the eye with extorsion, because it arises from the floor of the orbit and runs to the upper lateral surface of the globe."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المستقيمة العلوية ترفع وتقرّب."
+    "reason": "The superior rectus elevates and adducts."
    },
    {
     "label": "C",
-    "reason": "المائلة العلوية تخفض وتبعد."
+    "reason": "The superior oblique depresses and abducts."
    },
    {
     "label": "D",
-    "reason": "المستقيمة الإنسية تقرّب فقط."
+    "reason": "The medial rectus only adducts."
    }
   ],
   "keyPoints": [
-   "inferior oblique = elevation + abduction + extorsion."
+   "the inferior oblique elevates, abducts and extorts."
   ]
  },
  "cns-complete-bank-2-051": {
   "right": [
-   "الإجابة الصحيحة هي (D) Posterior auricular vein.",
-   "الوريد الوداجي الظاهر يتكون من اتحاد الفرع الخلفي للوريد خلف الفك السفلي (posterior division of retromandibular vein) مع الوريد الأذني الخلفي (posterior auricular vein) أسفل الأذن."
+   "The correct answer is (D) Posterior auricular vein.",
+   "The external jugular vein is formed by the union of the posterior division of the retromandibular vein with the posterior auricular vein below the ear."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الوريد الوجهي الأمامي يصب في الوداجي الباطن، لا في الظاهر."
+    "reason": "The anterior facial vein drains into the internal jugular, not the external."
    },
    {
     "label": "B",
-    "reason": "الوريد الوجهي المشترك يتكون من الوجهي الأمامي وخلف الفك، ويصب في الباطن."
+    "reason": "The common facial vein is formed from the anterior facial and the retromandibular and drains into the internal jugular."
    },
    {
     "label": "C",
-    "reason": "الفرع الأمامي للوريد خلف الفك يشارك في تكوين الوريد الوجهي المشترك، لا الوداجي الظاهر."
+    "reason": "The anterior division of the retromandibular takes part in forming the common facial vein, not the external jugular."
    }
   ],
   "keyPoints": [
-   "EJV = posterior division of retromandibular + posterior auricular vein."
+   "the external jugular is the posterior division of the retromandibular plus the posterior auricular vein."
   ]
  },
  "cns-complete-bank-2-052": {
@@ -8714,117 +8714,117 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-053": {
   "right": [
-   "الإجابة الصحيحة هي (C) Mandibular nerve.",
-   "القوس البلعومي الأول يعطي العصب الفكي السفلي (V3) وعضلات المضغ والمطرقة والسندان، فهو العصب المشتق من هذا القوس."
+   "The correct answer is (C) Mandibular nerve.",
+   "The first pharyngeal arch gives the mandibular nerve (V3), the muscles of mastication, the malleus and the incus, so it is the nerve derived from this arch."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الوجهي مشتق من القوس الثاني."
+    "reason": "The facial nerve is derived from the second arch."
    },
    {
     "label": "B",
-    "reason": "العصب البلعومي اللساني من القوس الثالث."
+    "reason": "The glossopharyngeal nerve comes from the third arch."
    },
    {
     "label": "D",
-    "reason": "العصب البصري ليس عصباً بلعومياً، بل من الناتئ المخي."
+    "reason": "The optic nerve is not a pharyngeal arch nerve; it comes from the optic cup."
    }
   ],
   "keyPoints": [
-   "arch 1 → V3. arch 2 → VII. arch 3 → IX."
+   "arch one gives V3, arch two gives VII, arch three gives IX."
   ]
  },
  "cns-complete-bank-2-054": {
   "right": [
-   "الإجابة الصحيحة هي (A) Horizontal fissure.",
-   "الشق الأفقي (horizontal fissure) يفصل السطح العلوي للمخيخ عن السطح السفلي في نصف الكرة."
+   "The correct answer is (A) Horizontal fissure.",
+   "The horizontal fissure separates the upper surface of the cerebellum from the lower surface of the hemisphere."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الشق الأولي يفصل الفص الأمامي عن الخلفي."
+    "reason": "The primary fissure separates the anterior from the posterior lobe."
    },
    {
     "label": "C",
-    "reason": "الشق الثانوي تفصيل بين فصوص الفص الخلفي، لا فاصل بين السطحين."
+    "reason": "The secondary fissure is a detail between lobules of the posterior lobe, not the divider between the surfaces."
    },
    {
     "label": "D",
-    "reason": "الشق الخلفي الوحشي يفصل الفصيص المرفرفي العقدي."
+    "reason": "The posterolateral fissure separates the flocculonodular lobe."
    }
   ],
   "keyPoints": [
-   "horizontal fissure = بين السطحين العلوي والسفلي."
+   "the horizontal fissure lies between the upper and lower surfaces."
   ]
  },
  "cns-complete-bank-2-055": {
   "right": [
-   "الإجابة الصحيحة هي (C) Posterior Inferior Cerebellar Artery.",
-   "الشريان المخيخي السفلي الخلفي (PICA) فرع من الشريان الفقري ويغذي الجزء السفلي من المخيخ ولوزتيه."
+   "The correct answer is (C) Posterior Inferior Cerebellar Artery.",
+   "The posterior inferior cerebellar artery is a branch of the vertebral artery supplying the lower part of the cerebellum and its tonsils."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "AICA فرع من القاعدي ويغذي الجزء الأمامي السفلي."
+    "reason": "The anterior inferior cerebellar artery is a branch of the basilar supplying the lower anterior part."
    },
    {
     "label": "B",
-    "reason": "الشريان المخيخي العلوي يغذي السطح العلوي."
+    "reason": "The superior cerebellar artery supplies the upper surface."
    },
    {
     "label": "D",
-    "reason": "الشريان المخي الخلفي يغذي الفص القذالي."
+    "reason": "The posterior cerebral artery supplies the occipital lobe."
    }
   ],
   "keyPoints": [
-   "tonsil ← PICA."
+   "the cerebellar tonsil is supplied by the posterior inferior cerebellar artery."
   ]
  },
  "cns-complete-bank-2-056": {
   "right": [
-   "الإجابة الصحيحة هي (B) Mandibular nerve.",
-   "عضلة شد الطبلة يعصبها فرع من العصب الفكي السفلي (V3)، وهي من عضلات القوس الأول."
+   "The correct answer is (B) Mandibular nerve.",
+   "The tensor tympani is supplied by a branch of the mandibular nerve (V3), and it is one of the muscles of the first arch."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب المبهم يعصب الحلق والحنجرة."
+    "reason": "The vagus supplies the pharynx and larynx."
    },
    {
     "label": "C",
-    "reason": "العصب الوجهي يعصب الركاب لا شد الطبلة."
+    "reason": "The facial nerve supplies the stapedius, not the tensor tympani."
    },
    {
     "label": "D",
-    "reason": "العصب البلعومي اللساني يعصب الإبرية البلعومية."
+    "reason": "The glossopharyngeal nerve supplies the stylopharyngeus."
    }
   ],
   "keyPoints": [
-   "tensor tympani = V3."
+   "the tensor tympani is supplied by V3."
   ]
  },
  "cns-complete-bank-2-057": {
   "right": [
-   "الإجابة الصحيحة هي (C) Trifid tongue.",
-   "الحدبة المتوسطة تشكل وسط اللسان الأمامي؛ واستطالتها غير الطبيعية تمنع اندماجاً منتظماً وتترك شقوقاً في خط الوسط فيظهر اللسان ثلاثي الشقوق."
+   "The correct answer is (C) Trifid tongue.",
+   "The tuberculum impar forms the middle of the front of the tongue; abnormal elongation of it prevents orderly fusion and leaves midline clefts, so a trifid tongue appears."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "اللسان المشقوق ينتج من فشل اندماج الناتئين الوحشيين."
+    "reason": "A bifid tongue comes from failure of fusion of the lateral swellings."
    },
    {
     "label": "B",
-    "reason": "نصف اللسان (hemiglossia) نقص نمو أحد الناتئين، لا استطالة الحدبة."
+    "reason": "Hemiglossia is underdevelopment of one swelling, not elongation of the tuberculum."
    },
    {
     "label": "D",
-    "reason": "التصاق اللسان ينتج من قصر اللجام."
+    "reason": "Ankyloglossia comes from a short frenulum."
    }
   ],
   "keyPoints": [
-   "trifid tongue = خلل tuberculum impar."
+   "a trifid tongue is a fault of the tuberculum impar."
   ]
  },
  "cns-complete-bank-2-058": {
@@ -8875,94 +8875,94 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-059": {
   "right": [
-   "الإجابة الصحيحة هي (C) Medial group.",
-   "المجموعة الإنسية من نوى القرن الأمامي توجد في كل قطع النخاع لأنها تعصب عضلات محورية (الجذع)، أما المجموعة الوحشية فتظهر في التضخمين العنقي والقطني فقط لتعصب عضلات الأطراف."
+   "The correct answer is (C) Medial group.",
+   "The medial group of the anterior horn nuclei is present at every level of the cord because it supplies the axial muscles of the trunk, while the lateral group appears only in the cervical and lumbar enlargements to supply the limb muscles."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المجموعة الوحشية موجودة في التضخمين فقط، لا في كل القطع."
+    "reason": "The lateral group is present only in the two enlargements, not at every level."
    },
    {
     "label": "B",
-    "reason": "«المجموعة البطنية» ليست تصنيفاً وظيفياً معتمداً هنا."
+    "reason": "Ventral group is not an accepted functional grouping here."
    },
    {
     "label": "D",
-    "reason": "المجموعة الظهرية تخص النوى الحسية، لا الحركية."
+    "reason": "The dorsal group belongs to the sensory nuclei, not the motor ones."
    }
   ],
   "keyPoints": [
-   "medial motor group = في كل القطع (محورية). lateral = الأطراف فقط."
+   "the medial motor group is present at all levels for the axial muscles; the lateral group serves the limbs only."
   ]
  },
  "cns-complete-bank-2-060": {
   "right": [
-   "الإجابة الصحيحة هي (C) Palmar surface of fingertips.",
-   "جسيمات ميسنر تتركز في الحلمات الأدمية لراحتي أطراف الأصابع والشفتين، حيث أعلى حساسية لمسية دقيقة."
+   "The correct answer is (C) Palmar surface of fingertips.",
+   "Meissner's corpuscles are concentrated in the dermal papillae of the fingertips and the lips, where fine touch sensitivity is greatest."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "ظهر اليد أقل كثافة بكثير من راحتها."
+    "reason": "The back of the hand is far less dense than the palm."
    },
    {
     "label": "B",
-    "reason": "الجفن حساس لكنه أقل كثافة من أطراف الأصابع."
+    "reason": "The eyelid is sensitive but less dense than the fingertips."
    },
    {
     "label": "D",
-    "reason": "الركبة منطقة ضغط لا لمس دقيق."
+    "reason": "The knee is a pressure area, not one of fine touch."
    }
   ],
   "keyPoints": [
-   "Meissner = راحة أطراف الأصابع."
+   "Meissner's corpuscles are on the palmar surface of the fingertips."
   ]
  },
  "cns-complete-bank-2-061": {
   "right": [
-   "الإجابة الصحيحة هي (D) Cochlear duct.",
-   "عضو كورتي يقع على الغشاء القاعدي داخل القناة القوقعية (scala media / cochlear duct)، وهو العضو الحسي للسمع."
+   "The correct answer is (D) Cochlear duct.",
+   "The organ of Corti sits on the basilar membrane inside the cochlear duct (scala media), and it is the sense organ of hearing."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "القناة الدهليزية أعلى القناة القوقعية ولا تحوي عضو كورتي."
+    "reason": "The scala vestibuli lies above the cochlear duct and holds no organ of Corti."
    },
    {
     "label": "B",
-    "reason": "القنوات الهلالية للتوازن، لا للسمع."
+    "reason": "The semicircular canals serve balance, not hearing."
    },
    {
     "label": "C",
-    "reason": "الأذن الوسطى تحوي العظيمات ولا تحوي عضو كورتي."
+    "reason": "The middle ear holds the ossicles and no organ of Corti."
    }
   ],
   "keyPoints": [
-   "organ of Corti = داخل cochlear duct على الغشاء القاعدي."
+   "the organ of Corti lies in the cochlear duct on the basilar membrane."
   ]
  },
  "cns-complete-bank-2-062": {
   "right": [
-   "الإجابة الصحيحة هي (B) Non-keratinized stratified columnar with goblet cells.",
-   "الملتحمة الجفنية مبطنة بظهارة عمودية مطبقة غير متقرنة تحوي خلايا كأسية تفرز المخاط لترطيب سطح العين."
+   "The correct answer is (B) Non-keratinized stratified columnar with goblet cells.",
+   "The palpebral conjunctiva is lined by non-keratinized stratified columnar epithelium with goblet cells that secrete mucus to moisten the surface of the eye."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الظهارة الحرشفية المطبقة غير المتقرنة توجد في الملتحمة الصلبة والقرنية، لا الجفنية."
+    "reason": "Non-keratinized stratified squamous epithelium is found in the bulbar conjunctiva and the cornea, not the palpebral."
    },
    {
     "label": "C",
-    "reason": "الظهارة البسيطة لا تناسب سطحاً مكشوفاً يحتاج حماية."
+    "reason": "Simple epithelium is not suited to an exposed surface that needs protection."
    },
    {
     "label": "D",
-    "reason": "الظهارة المتقرنة توجد في الجلد لا في الملتحمة."
+    "reason": "Keratinized epithelium is found in skin, not in the conjunctiva."
    }
   ],
   "keyPoints": [
-   "palpebral conjunctiva = stratified columnar غير متقرنة + goblet cells."
+   "the palpebral conjunctiva is non-keratinized stratified columnar with goblet cells."
   ]
  },
  "cns-complete-bank-2-063": {
@@ -8990,25 +8990,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-064": {
   "right": [
-   "الإجابة الصحيحة هي (D) Angular acceleration.",
-   "الخلايا الشعرية في النتوء المعيني للقنوات الهلالية تستجيب للتسارع الزاوي (الدوران) بسبب انحراف الكأس مع حركة اللمف الداخلي."
+   "The correct answer is (D) Angular acceleration.",
+   "The hair cells of the crista in the semicircular canals respond to angular (rotational) acceleration, because the cupula is deflected by the movement of the endolymph."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "التسارع الخطي تستقبله بقع الكييس والركاب."
+    "reason": "Linear acceleration is received by the maculae of the utricle and saccule."
    },
    {
     "label": "B",
-    "reason": "«السباحة» ليست نوع منبه فيزيائي."
+    "reason": "Swimming is not a physical kind of stimulus."
    },
    {
     "label": "C",
-    "reason": "«الاستلقاء» وضع لا منبه، والتسارع الخطي الرأسي تستقبله بقعة الركاب."
+    "reason": "Lying down is a position, not a stimulus, and vertical linear acceleration is received by the macula of the saccule."
    }
   ],
   "keyPoints": [
-   "crista = angular acceleration. macula = linear acceleration."
+   "cristae serve angular acceleration; maculae serve linear acceleration."
   ]
  },
  "cns-complete-bank-2-066": {
