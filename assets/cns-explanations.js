@@ -24,25 +24,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-002": {
   "right": [
-   "الإجابة الصحيحة هي (A) Falx cerebri.",
-   "الـ Falx cerebri هو الطية الجافية (dural fold) العمودية التي تنزل في الشق الطولي (longitudinal fissure) بين نصفي المخ، وتمتد من العظم الجداري إلى الجسم الثفني (corpus callosum)."
+   "The correct answer is (A) Falx cerebri.",
+   "The falx cerebri is the vertical dural fold that descends in the longitudinal fissure between the two cerebral hemispheres, running from the parietal bone down to the corpus callosum."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الـ Tentorium cerebelli طية أفقية تفصل المخ عن المخيخ، وليست عمودية بين نصفي المخ."
+    "reason": "The tentorium cerebelli is a horizontal fold separating the cerebrum from the cerebellum, not a vertical fold between the hemispheres."
    },
    {
     "label": "C",
-    "reason": "الـ Falx cerebelli صغيرة وعمودية لكنها بين نصفي المخيخ في الحفرة الخلفية، لا بين نصفي المخ."
+    "reason": "The falx cerebelli is small and vertical, but it lies between the cerebellar hemispheres in the posterior cranial fossa, not between the cerebral hemispheres."
    },
    {
     "label": "D",
-    "reason": "الـ Diaphragma sellae طية أفقية صغيرة تغطي السرج التركي (sella turcica) فوق الغدة النخامية."
+    "reason": "The diaphragma sellae is a small horizontal fold covering the sella turcica above the pituitary gland."
    }
   ],
   "keyPoints": [
-   "Falx cerebri = الطية العمودية بين نصفي المخ في الشق الطولي."
+   "Falx cerebri = the vertical fold between the cerebral hemispheres in the longitudinal fissure."
   ]
  },
  "cns-final-exam-003": {
@@ -93,136 +93,136 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-005": {
   "right": [
-   "الإجابة الصحيحة هي (A) Connective tissue layer.",
-   "طبقة النسيج الضام في فروة الرأس (connective tissue layer) تحوي الأوعية الدموية محبوسة بين حواجز ليفية كثيفة (dense fibrous septa)، فلا تستطيع الأوعية الانقباض عند القطع، ولذلك ينزف الجرح بغزارة واستمرار."
+   "The correct answer is (A) Connective tissue layer.",
+   "The connective tissue layer of the scalp holds its vessels trapped between dense fibrous septa, so the vessels cannot contract when cut, and the wound bleeds heavily and continuously."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الـ Aponeurotic layer (epicranial aponeurosis) طبقة عضلية ليفية لا تحوي الأوعية المحبوسة بالحواجز."
+    "reason": "The aponeurotic layer (epicranial aponeurosis) is a fibrous muscular sheet and does not hold vessels trapped by septa."
    },
    {
     "label": "C",
-    "reason": "الـ Loose areolar tissue هي منطقة الخطر (danger area) لأنها تسمح بانتشار العدوى، ولا تحبس الأوعية."
+    "reason": "The loose areolar tissue is the danger area because it allows infection to spread; it does not trap vessels."
    },
    {
     "label": "D",
-    "reason": "الجلد (skin) نفسه لا يفسر النزف الغزير المستمر: فيه أوعية كثيرة لكن أوعيته غير مثبتة بحواجز ليفية، فينقبض الوعاء ويتوقف النزف، بخلاف الطبقة تحته."
+    "reason": "The skin itself does not explain the heavy continuous bleeding: it has many vessels, but they are not fixed by fibrous septa, so the vessel contracts and the bleeding stops, unlike the layer beneath it."
    }
   ],
   "keyPoints": [
-   "الأوعية في طبقة النسيج الضام بفروة الرأس مثبتة بحواجز ليفية، فلا تنقبض → نزف غزير."
+   "Vessels in the connective tissue layer of the scalp are fixed by fibrous septa, so they cannot contract, and bleeding is heavy."
   ]
  },
  "cns-final-exam-006": {
   "right": [
-   "الإجابة الصحيحة هي (D) External carotid artery.",
-   "الشريان الوجهي (facial artery) فرع من الشريان السباتي الظاهر (external carotid artery)، ويخرج من فوق الشريان اللساني ثم يلتف على حافة الفك السفلي عند مقدمة العضلة الماضغة."
+   "The correct answer is (D) External carotid artery.",
+   "The facial artery is a branch of the external carotid artery; it arises above the lingual artery and then hooks over the lower border of the mandible at the anterior edge of the masseter."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشريان السباتي الباطن (internal carotid) لا يعطي فروعاً في الرقبة ولا يغذي الوجه."
+    "reason": "The internal carotid gives no branches in the neck and does not supply the face."
    },
    {
     "label": "B",
-    "reason": "الشريان السباتي المشترك (common carotid) ينقسم إلى ظاهر وباطن، والوجهي فرع من الظاهر لا من المشترك."
+    "reason": "The common carotid divides into external and internal, and the facial artery is a branch of the external, not the common."
    },
    {
     "label": "C",
-    "reason": "الجزء الأول من الشريان تحت الترقوة (subclavian) يعطي الشريان الفقري والدرقي العنقي، لا الشريان الوجهي."
+    "reason": "The first part of the subclavian gives the vertebral and thyrocervical arteries, not the facial artery."
    }
   ],
   "keyPoints": [
-   "facial artery = فرع من external carotid، يلتف على حافة الفك السفلي."
+   "facial artery = a branch of the external carotid that hooks over the lower border of the mandible."
   ]
  },
  "cns-final-exam-007": {
   "right": [
-   "الإجابة الصحيحة هي (B) Duct of the parotid gland.",
-   "قناة الغدة النكفية (parotid duct / Stensen's duct) تخترق العضلة المبوقة (buccinator) وتفتح في الدهليز الفموي مقابل الضرس الثاني العلوي."
+   "The correct answer is (B) Duct of the parotid gland.",
+   "The parotid duct (Stensen's duct) pierces the buccinator and opens into the oral vestibule opposite the upper second molar."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشريان الوجهي يعبر على الفك والوجه لكنه لا يخترق المبوقة ليفتح في الفم."
+    "reason": "The facial artery crosses the mandible and the face, but it does not pierce the buccinator to open into the mouth."
    },
    {
     "label": "C",
-    "reason": "الوريد الوجهي الأمامي وعاء دموي، وليس له فتحة في الدهليز الفموي."
+    "reason": "The anterior facial vein is a blood vessel and has no opening in the oral vestibule."
    },
    {
     "label": "D",
-    "reason": "العصب الوجهي عصب حركي للعضلات، ولا يفتح في تجويف الفم."
+    "reason": "The facial nerve is a motor nerve to muscles and does not open into the oral cavity."
    }
   ],
   "keyPoints": [
-   "parotid duct يخترق buccinator ويفتح مقابل الضرس الثاني العلوي."
+   "The parotid duct pierces the buccinator and opens opposite the upper second molar."
   ]
  },
  "cns-final-exam-008": {
   "right": [
-   "الإجابة الصحيحة هي (D) Elevation of the hyoid bone and depression of the mandible.",
-   "العضلة ذات البطنين (digastric) عندما يكون الفك السفلي ثابتاً ترفع العظم اللامي (hyoid) كما في البلع، وعندما يكون اللامي ثابتاً تخفض الفك السفلي وتساعد في فتح الفم."
+   "The correct answer is (D) Elevation of the hyoid bone and depression of the mandible.",
+   "When the mandible is fixed the digastric elevates the hyoid, as in swallowing; when the hyoid is fixed it depresses the mandible and helps open the mouth."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "خفض العظم اللامي ليس من عملها؛ وظيفتها رفعه عند البلع."
+    "reason": "Depressing the hyoid is not its action; its action is to elevate it during swallowing."
    },
    {
     "label": "B",
-    "reason": "لا ترفع الفك السفلي؛ رفع الفك وظيفة المضغات (masseter, temporalis, medial pterygoid)."
+    "reason": "It does not elevate the mandible; elevation of the mandible is the work of the muscles of mastication (masseter, temporalis, medial pterygoid)."
    },
    {
     "label": "C",
-    "reason": "خفض اللامي مع رفع الفك عكس وظيفتها تماماً."
+    "reason": "Depressing the hyoid while elevating the mandible is the exact opposite of its action."
    }
   ],
   "keyPoints": [
-   "digastric: ترفع اللامي عند ثبات الفك، وتخفض الفك عند ثبات اللامي."
+   "digastric: elevates the hyoid when the mandible is fixed, and depresses the mandible when the hyoid is fixed."
   ]
  },
  "cns-final-exam-009": {
   "right": [
-   "الإجابة الصحيحة هي (A) Carotid triangle.",
-   "الأعصاب القحفية الأخيرة الثلاثة (IX, X, XI) تظهر من الثقبة الممزقة الخلفية (jugular foramen) وتهبط في المثلث السباتي (carotid triangle) من مثلثات الرقبة الأمامية."
+   "The correct answer is (A) Carotid triangle.",
+   "The last three cranial nerves (IX, X, XI) emerge from the jugular foramen and descend in the carotid triangle of the anterior triangle of the neck."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "المثلث تحت الذقني (submental) في خط الوسط تحت الفك، ولا تمر فيه هذه الأعصاب."
+    "reason": "The submental triangle is in the midline under the chin, and these nerves do not pass through it."
    },
    {
     "label": "C",
-    "reason": "المثلث الخلفي (posterior triangle) يحوي الضفيرة العضدية والشريان تحت الترقوة، لا IX وX وXI في مسارها الرئيسي."
+    "reason": "The posterior triangle contains the brachial plexus and the subclavian artery, not IX, X and XI in their main course."
    },
    {
     "label": "D",
-    "reason": "المثلث ذو البطنين (digastric) يحوي الغدة تحت الفك، وليس مسار الأعصاب الثلاثة."
+    "reason": "The digastric triangle contains the submandibular gland, not the course of the three nerves."
    }
   ],
   "keyPoints": [
-   "الأعصاب IX وX وXI تهبط في المثلث السباتي بعد الـ jugular foramen."
+   "Nerves IX, X and XI descend in the carotid triangle after the jugular foramen."
   ]
  },
  "cns-final-exam-010": {
   "right": [
-   "الإجابة الصحيحة هي (D) Digastric triangle.",
-   "الغدة اللعابية تحت الفك (submandibular gland) تقع في المثلث ذي البطنين (digastric triangle) أسفل الجسم الأوسط للفك السفلي، بين البطن الأمامي والخلفي للعضلة ذات البطنين."
+   "The correct answer is (D) Digastric triangle.",
+   "The submandibular gland lies in the digastric triangle below the body of the mandible, between the anterior and posterior bellies of the digastric muscle."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المثلث السباتي يحوي الشريان السباتي المشترك والوريد الوداجي الباطن، لا الغدة تحت الفك."
+    "reason": "The carotid triangle contains the common carotid artery and the internal jugular vein, not the submandibular gland."
    },
    {
     "label": "B",
-    "reason": "المثلث تحت الذقني في خط الوسط أمام العظم اللامي."
+    "reason": "The submental triangle is in the midline in front of the hyoid bone."
    },
    {
     "label": "C",
-    "reason": "المثلث الخلفي خلف العضلة القصية الترقوية الحلمية."
+    "reason": "The posterior triangle lies behind the sternocleidomastoid."
    }
   ],
   "keyPoints": [
@@ -277,25 +277,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-013": {
   "right": [
-   "الإجابة الصحيحة هي (A) Olfactory nerve.",
-   "الصفيحة المصفوية (cribriform plate) للعظم الغربالي يمر فيها العصب الشمي (olfactory nerve, I) من حفرة الأنف إلى الحفرة القحفية الأمامية، وكسرها يمزق خيوط العصب فيفقد المريض الشم (anosmia) وقد يحدث تسرب للسائل المخي."
+   "The correct answer is (A) Olfactory nerve.",
+   "The olfactory nerve (I) passes through the cribriform plate of the ethmoid from the nasal cavity into the anterior cranial fossa; a fracture of the plate tears the nerve filaments, so the patient loses smell (anosmia) and cerebrospinal fluid may leak."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "العصب البلعومي اللساني (IX) يخرج من الثقبة الممزقة الخلفية في الحفرة القحفية الخلفية، بعيداً عن الصفيحة المصفوية."
+    "reason": "The glossopharyngeal nerve (IX) leaves through the jugular foramen in the posterior cranial fossa, far from the cribriform plate."
    },
    {
     "label": "C",
-    "reason": "العصب الفكي العلوي (V2) يخرج من الثقبة المدورة (foramen rotundum) في الحفرة المتوسطة."
+    "reason": "The maxillary nerve (V2) leaves through the foramen rotundum in the middle cranial fossa."
    },
    {
     "label": "D",
-    "reason": "العصب المبهم (X) يخرج من الثقبة الممزقة الخلفية أيضاً، لا من الصفيحة المصفوية."
+    "reason": "The vagus (X) also leaves through the jugular foramen, not through the cribriform plate."
    }
   ],
   "keyPoints": [
-   "cribriform plate → olfactory nerve (I) → anosmia بعد كسر الحفرة القحفية الأمامية."
+   "cribriform plate leads to the olfactory nerve (I) and to anosmia after a fracture of the anterior cranial fossa."
   ]
  },
  "cns-final-exam-014": {
@@ -323,44 +323,44 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-015": {
   "right": [
-   "الإجابة الصحيحة هي (D) Foramen rotundum.",
-   "الفرع الفكي العلوي للعصب ثلاثي التوائم (maxillary nerve, V2) يخرج من الحفرة القحفية المتوسطة عبر الثقبة المدورة (foramen rotundum) إلى الجناح الجناحي الحنكي (pterygopalatine fossa)."
+   "The correct answer is (D) Foramen rotundum.",
+   "The maxillary nerve (V2) leaves the middle cranial fossa through the foramen rotundum to reach the pterygopalatine fossa."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الثقبة البيضية (foramen ovale) يخرج منها الفرع الفكي السفلي (V3)."
+    "reason": "The mandibular branch (V3) leaves through the foramen ovale."
    },
    {
     "label": "B",
-    "reason": "الثقبة العوراء (foramen cecum) أمام الصفيحة المصفوية وتحمل وريداً صغيراً، ولا تعبر فيها أعصاب V2."
+    "reason": "The foramen cecum lies in front of the cribriform plate and carries a small vein; V2 does not pass through it."
    },
    {
     "label": "C",
-    "reason": "الثقبة الممزقة (foramen lacerum) في قاع الحفرة المتوسطة ولا يعبرها عصب V2."
+    "reason": "The foramen lacerum is in the floor of the middle cranial fossa, and V2 does not pass through it."
    }
   ],
   "keyPoints": [
-   "V1 = superior orbital fissure، V2 = foramen rotundum، V3 = foramen ovale."
+   "V1 = superior orbital fissure, V2 = foramen rotundum, V3 = foramen ovale."
   ]
  },
  "cns-final-exam-016": {
   "right": [
-   "الإجابة الصحيحة هي (A) Abducent nerve.",
-   "العصب المبعد (abducent nerve, VI) يعصب العضلة المستقيمة الوحشية (lateral rectus) وحدها، وهي التي تبعد العين (abduction)."
+   "The correct answer is (A) Abducent nerve.",
+   "The abducent nerve (VI) supplies the lateral rectus alone, the muscle that abducts the eye."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "العصب المحرك للعين (III) يعصب بقية العضلات المستقيمة والمائلة السفلية ورافع الجفن، لا المستقيمة الوحشية."
+    "reason": "The oculomotor nerve (III) supplies the other recti, the inferior oblique and levator palpebrae superioris, not the lateral rectus."
    },
    {
     "label": "C",
-    "reason": "العصب البكري (IV) يعصب العضلة المائلة العلوية (superior oblique) وحدها."
+    "reason": "The trochlear nerve (IV) supplies the superior oblique alone."
    },
    {
     "label": "D",
-    "reason": "العصب البصري (II) عصب حسي للرؤية، وليس له عمل حركي."
+    "reason": "The optic nerve (II) is sensory for vision and has no motor action."
    }
   ],
   "keyPoints": [
@@ -369,21 +369,21 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-017": {
   "right": [
-   "الإجابة الصحيحة هي (A) Depression and abduction.",
-   "العضلة المائلة العلوية (superior oblique) تمر عبر البكرة (trochlea) فتنحرف قوة شدها، فينتج عنها خفض العين (depression) مع إبعادها (abduction)، مع دوران داخلي (intorsion)."
+   "The correct answer is (A) Depression and abduction.",
+   "The superior oblique passes through the trochlea, which changes the line of its pull, so it produces depression of the eye with abduction, together with intorsion."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الرفع مع الإبعاد وظيفة المائلة السفلية (inferior oblique)."
+    "reason": "Elevation with abduction is the action of the inferior oblique."
    },
    {
     "label": "C",
-    "reason": "الخفض مع التقريب وظيفة المستقيمة السفلية (inferior rectus)."
+    "reason": "Depression with adduction is the action of the inferior rectus."
    },
    {
     "label": "D",
-    "reason": "الرفع مع التقريب وظيفة المستقيمة العلوية (superior rectus)."
+    "reason": "Elevation with adduction is the action of the superior rectus."
    }
   ],
   "keyPoints": [
@@ -392,90 +392,90 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-018": {
   "right": [
-   "الإجابة الصحيحة هي (B) Glossopharyngeal nerve.",
-   "السطح المخاطي الداخلي لطبلة الأذن (inner mucosal surface of tympanic membrane) يتغذى حسياً من العصب البلعومي اللساني (IX) عبر فرعه الطبلي (tympanic nerve / Jacobson's nerve)."
+   "The correct answer is (B) Glossopharyngeal nerve.",
+   "The inner mucosal surface of the tympanic membrane is supplied by the glossopharyngeal nerve (IX) through its tympanic branch (Jacobson's nerve)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب المبهم (X) يعصب السطح الخارجي للطبلة عبر الفرع الأذني (auricular branch / Arnold's nerve)، لا السطح المخاطي الداخلي."
+    "reason": "The vagus (X) supplies the outer surface of the membrane through the auricular branch (Arnold's nerve), not the inner mucosal surface."
    },
    {
     "label": "C",
-    "reason": "العصب الوجهي (VII) لا يعصب الطبلة حسياً."
+    "reason": "The facial nerve (VII) does not supply the tympanic membrane."
    },
    {
     "label": "D",
-    "reason": "العصب الفكي السفلي (V3) يعصب الجلد حول الأذن عبر العصب الأذني الصدغي، لا مخاطية الطبلة."
+    "reason": "The mandibular nerve (V3) supplies the skin around the ear through the auriculotemporal nerve, not the mucosa of the membrane."
    }
   ],
   "keyPoints": [
-   "الطبلة: سطح خارجي = X (Arnold)، سطح داخلي مخاطي = IX (Jacobson)."
+   "Tympanic membrane: outer surface = X (Arnold), inner mucosal surface = IX (Jacobson)."
   ]
  },
  "cns-final-exam-019": {
   "right": [
-   "الإجابة الصحيحة هي (A) Left recurrent laryngeal nerve.",
-   "العصب الحنجري الراجع الأيسر ينشأ في المنصف العلوي (superior mediastinum) ويلتف حول قوس الأبهر (arch of aorta) خلف الرباط الشرياني، ثم يصعد في الشق بين القصبة والمريء إلى الحنجرة."
+   "The correct answer is (A) Left recurrent laryngeal nerve.",
+   "The left recurrent laryngeal nerve arises in the superior mediastinum and loops under the arch of the aorta behind the ligamentum arteriosum, then ascends in the groove between the trachea and the oesophagus to the larynx."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الأيمن يلتف حول الشريان تحت الترقوة الأيمن في قاعدة الرقبة، لا حول قوس الأبهر."
+    "reason": "The right one loops under the right subclavian artery at the root of the neck, not under the aortic arch."
    },
    {
     "label": "C",
-    "reason": "العصب الأذني الصدغي (auriculotemporal) فرع من V3 حسي للجلد، لا علاقة له بالحنجرة."
+    "reason": "The auriculotemporal nerve is a sensory branch of V3 to the skin and has nothing to do with the larynx."
    },
    {
     "label": "D",
-    "reason": "العصب الوجني الصدغي (zygomaticotemporal) فرع من V2 حسي للجلد."
+    "reason": "The zygomaticotemporal nerve is a sensory branch of V2 to the skin."
    }
   ],
   "keyPoints": [
-   "الأيسر: حول aortic arch. الأيمن: حول right subclavian."
+   "Left: around the aortic arch. Right: around the right subclavian."
   ]
  },
  "cns-final-exam-020": {
   "right": [
-   "الإجابة الصحيحة هي (A) Hypoglossal nerve.",
-   "العضلة الذقنية اللسانية (genioglossus) تُعصب من العصب تحت اللسان (hypoglossal nerve, XII)، وهو العصب الحركي لكل عضلات اللسان عدا الحنكية اللسانية."
+   "The correct answer is (A) Hypoglossal nerve.",
+   "The genioglossus is supplied by the hypoglossal nerve (XII), the motor nerve of all the tongue muscles except palatoglossus."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "ألياف C1 تسير مع العصب تحت اللسان لكنها تعصب العضلة الذقنية اللامية (geniohyoid) والدرقية اللامية، لا الذقنية اللسانية."
+    "reason": "Fibres of C1 travel with the hypoglossal nerve but supply geniohyoid and thyrohyoid, not genioglossus."
    },
    {
     "label": "C",
-    "reason": "الضفيرة البلعومية تعصب عضلات البلعوم، لا عضلات اللسان."
+    "reason": "The pharyngeal plexus supplies the pharyngeal muscles, not the tongue muscles."
    },
    {
     "label": "D",
-    "reason": "العصب المبهم يعصب عضلات الحلق والحنجرة، وليس عضلات اللسان."
+    "reason": "The vagus supplies the muscles of the pharynx and larynx, not the tongue."
    }
   ],
   "keyPoints": [
-   "كل عضلات اللسان من XII ما عدا palatoglossus."
+   "All tongue muscles come from XII except palatoglossus."
   ]
  },
  "cns-final-exam-021": {
   "right": [
-   "الإجابة الصحيحة هي (B) Second branchial arch.",
-   "عظيمات الأذن الوسطى تنتج من القوسين الأول والثاني: المطرقة والسندان من الأول، والركاب (stapes) من الثاني عند نهاية الشق الثاني."
+   "The correct answer is (B) Second branchial arch.",
+   "The ossicles of the middle ear come from the first and second arches: the malleus and incus from the first, and the stapes from the second at the end of the second arch."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "القوس الأول يعطي المطرقة (malleus) والسندان (incus) وعضلة المضغ، لا الركاب."
+    "reason": "The first arch gives the malleus, the incus and the muscles of mastication, not the stapes."
    },
    {
     "label": "C",
-    "reason": "القوس الثالث يعطي القرن العلوي والجسم السفلي للعظم اللامي والعضلة الإبرية البلعومية."
+    "reason": "The third arch gives the greater horn and the lower body of the hyoid and stylopharyngeus."
    },
    {
     "label": "D",
-    "reason": "القوس الرابع يعطي غضاريف الحنجرة والعضلات البلعومية السفلية."
+    "reason": "The fourth arch gives the laryngeal cartilages and the lower pharyngeal muscles."
    }
   ],
   "keyPoints": [
@@ -484,21 +484,21 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-022": {
   "right": [
-   "الإجابة الصحيحة هي (C) Third branchial arch.",
-   "القرن العلوي والجسم السفلي للعظم اللامي (greater horn and lower body of hyoid) ينتجان من القوس البلعومي الثالث، وكذلك العضلة الإبرية البلعومية."
+   "The correct answer is (C) Third branchial arch.",
+   "The greater horn and the lower body of the hyoid come from the third pharyngeal arch, and so does stylopharyngeus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "القوس الأول يعطي المطرقة والسندان والجزء العلوي من الجسم (lesser horn) بحسب بعض المراجع، لا القرن العلوي."
+    "reason": "The first arch gives the malleus and incus and, in some references, the upper part of the body and the lesser horn, not the greater horn."
    },
    {
     "label": "B",
-    "reason": "القوس الثاني يعطي الركاب والناتئ الإبري والقرن السفلي (lesser horn) والجسم العلوي للعظم اللامي."
+    "reason": "The second arch gives the stapes, the styloid process, the lesser horn and the upper body of the hyoid."
    },
    {
     "label": "D",
-    "reason": "القوس الرابع يعطي غضاريف الحنجرة، لا العظم اللامي."
+    "reason": "The fourth arch gives the laryngeal cartilages, not the hyoid."
    }
   ],
   "keyPoints": [
@@ -530,21 +530,21 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-024": {
   "right": [
-   "الإجابة الصحيحة هي (A) First branchial arch.",
-   "عضلة شد الطبلة (tensor tympani) تنتج من القوس الأول، مثلها مثل عضلات المضغ، ويعصبها فرع من العصب الفكي السفلي (V3)."
+   "The correct answer is (A) First branchial arch.",
+   "Tensor tympani comes from the first arch, like the muscles of mastication, and is supplied by a branch of the mandibular nerve (V3)."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "القوس الثاني يعطي عضلة الركاب (stapedius) وعضلات الوجه التعبيرية، لا شد الطبلة."
+    "reason": "The second arch gives stapedius and the muscles of facial expression, not tensor tympani."
    },
    {
     "label": "C",
-    "reason": "القوس الثالث يعطي العضلة الإبرية البلعومية والبلعومية العلوية."
+    "reason": "The third arch gives stylopharyngeus and superior pharyngeal constrictor."
    },
    {
     "label": "D",
-    "reason": "القوس الرابع يعطي عضلات الحلق والحنجرة السفلية."
+    "reason": "The fourth arch gives the lower pharyngeal and laryngeal muscles."
    }
   ],
   "keyPoints": [
@@ -553,48 +553,48 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-025": {
   "right": [
-   "الإجابة الصحيحة هي (C) Intermaxillary segment of frontonasal process.",
-   "الحنك الأولي (primary palate) يتكون من الجزء بين الفكين (intermaxillary segment) للناتئ الجبهي الأنفي (frontonasal process)، وهو الذي يحمل القواطع المركزية؛ فشق الحنك الأولي يسبب ارتجاع اللبن من الأنف."
+   "The correct answer is (C) Intermaxillary segment of frontonasal process.",
+   "The primary palate forms from the intermaxillary segment of the frontonasal process, which carries the central incisors; a cleft of the primary palate lets milk regurgitate through the nose."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الناتئ الفكي العلوي (maxillary process) يعطي الحنك الثانوي (secondary palate)، وشقه يسبب شق الحنك الثانوي لا الأولي."
+    "reason": "The maxillary process gives the secondary palate, and its cleft causes a secondary, not a primary, cleft palate."
    },
    {
     "label": "B",
-    "reason": "الناتئ الفكي السفلي يعطي الشفة السفلى والفك السفلي، ولا يشارك في تكوين الحنك."
+    "reason": "The mandibular process gives the lower lip and the mandible and takes no part in forming the palate."
    },
    {
     "label": "D",
-    "reason": "الناتئ الأنفي الوحشي يعطي جناح الأنف، لا الحنك الأولي."
+    "reason": "The lateral nasal process gives the ala of the nose, not the primary palate."
    }
   ],
   "keyPoints": [
-   "primary palate = intermaxillary segment of frontonasal process."
+   "primary palate = intermaxillary segment of the frontonasal process."
   ]
  },
  "cns-final-exam-026": {
   "right": [
-   "الإجابة الصحيحة هي (B) Failure of the tuberculum impar to fuse with the two lateral lingual swellings.",
-   "الثلثان الأماميان للسان يتكونان من الحدبة المتوسطة (tuberculum impar) والناتئين اللسانيين الوحشيين (lateral lingual swellings). اندماج هذه الأجزاء الثلاثة بشكل ناقص يترك أخدوداً في خط الوسط يظهر كانشقاق ثلاثي (trifid tongue)."
+   "The correct answer is (B) Failure of the tuberculum impar to fuse with the two lateral lingual swellings.",
+   "The anterior two thirds of the tongue form from the tuberculum impar and the two lateral lingual swellings. Incomplete fusion of these three parts leaves a midline groove that appears as a trifid tongue."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "فشل اندماج الناتئين الوحشيين وحدهما ينتج لساناً مشقوقاً في الوسط (bifid tongue)، لا ثلاثي الشقوق."
+    "reason": "Failure of the two lateral swellings to fuse alone gives a bifid tongue, not a trifid one."
    },
    {
     "label": "C",
-    "reason": "اللجام (frenulum) شريط مخاطي، ووضعه الشاذ لا يشق اللسان."
+    "reason": "The frenulum is a mucosal band, and an abnormal position of it does not split the tongue."
    },
    {
     "label": "D",
-    "reason": "غياب القوس الثالث يؤثر على العظم اللامي والجزء الخلفي من اللسان، لا على شكل الثلثين الأماميين."
+    "reason": "Absence of the third arch affects the hyoid and the back of the tongue, not the shape of the anterior two thirds."
    }
   ],
   "keyPoints": [
-   "trifid tongue = عدم اندماج tuberculum impar مع lateral lingual swellings."
+   "trifid tongue = failure of the tuberculum impar to fuse with the lateral lingual swellings."
   ]
  },
  "cns-final-exam-027": {
@@ -645,21 +645,21 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-029": {
   "right": [
-   "الإجابة الصحيحة هي (A) Primary olfactory cortex.",
-   "الـ Uncus والجزء الأمامي من التلفيف المجاور للحصين (parahippocampal gyrus) يمثلان القشرة الشمية الأولية (primary olfactory cortex) في الفص الصدغي، وهي المستقبل الأولي لألياف السبيل الشمي."
+   "The correct answer is (A) Primary olfactory cortex.",
+   "The uncus and the anterior part of the parahippocampal gyrus are the primary olfactory cortex in the temporal lobe, the first receiving area for the fibres of the olfactory pathway."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "القشرة السمعية في التلفيف الصدغي العلوي (superior temporal gyrus)."
+    "reason": "The auditory cortex is in the superior temporal gyrus."
    },
    {
     "label": "C",
-    "reason": "القشرة البصرية في الفص القذالي حول الشق المهادي."
+    "reason": "The visual cortex is in the occipital lobe around the calcarine sulcus."
    },
    {
     "label": "D",
-    "reason": "مناطق الترابط الإدراكي في القشرة الجدارية والجبهية، لا في الـ uncus."
+    "reason": "The association areas for perception are in the parietal and frontal cortex, not in the uncus."
    }
   ],
   "keyPoints": [
@@ -668,25 +668,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-030": {
   "right": [
-   "الإجابة الصحيحة هي (C) Occipito-temporal sulcus.",
-   "الشق القذالي الصدغي (occipito-temporal sulcus) يقع على السطح السفلي (tentorial surface) لنصف الكرة المخية، ويفصل بين التلفيف القذالي الصدغي الوحشي والوسطي."
+   "The correct answer is (C) Occipito-temporal sulcus.",
+   "The occipito-temporal sulcus lies on the inferior (tentorial) surface of the hemisphere and separates the lateral from the medial occipito-temporal gyrus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشق الهلالي (lunate sulcus) على السطح الوحشي للفص القذالي."
+    "reason": "The lunate sulcus is on the lateral surface of the occipital lobe."
    },
    {
     "label": "B",
-    "reason": "الشق الحزامي (cingulate sulcus) على السطح الإنسي، فوق الجسم الثفني."
+    "reason": "The cingulate sulcus is on the medial surface, above the corpus callosum."
    },
    {
     "label": "D",
-    "reason": "الشق المركزي (central sulcus) على السطح الوحشي العلوي بين الفصين الجبهي والجدارى."
+    "reason": "The central sulcus is on the upper lateral surface, between the frontal and parietal lobes."
    }
   ],
   "keyPoints": [
-   "occipito-temporal sulcus = السطح السفلي/الخيمي للفص الصدغي."
+   "occipito-temporal sulcus = the inferior/tentorial surface of the temporal lobe."
   ]
  },
  "cns-final-exam-031": {
@@ -760,21 +760,21 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-034": {
   "right": [
-   "الإجابة الصحيحة هي (C) Glossopharyngeal nerve.",
-   "الشق الخلفي الوحشي (posterolateral sulcus) للنخاع المستطيل، خلف الزيتونة، هو مخرج الأعصاب IX وX وXI، وأولها في الترتيب العلوي العصب البلعومي اللساني."
+   "The correct answer is (C) Glossopharyngeal nerve.",
+   "The posterolateral sulcus of the medulla, behind the olive, is where nerves IX, X and XI leave; the first of them from above is the glossopharyngeal nerve."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الوجهي يخرج من الشق الجسري البصلي (pontomedullary junction)، لا من الشق الخلفي الوحشي للنخاع المستطيل."
+    "reason": "The facial nerve leaves at the pontomedullary junction, not from the posterolateral sulcus of the medulla."
    },
    {
     "label": "B",
-    "reason": "العصب الدهليزي القوقعي يخرج عند الزاوية الجسرية المخيخية، أعلى وأبعد."
+    "reason": "The vestibulocochlear nerve leaves at the cerebellopontine angle, higher and further back."
    },
    {
     "label": "D",
-    "reason": "العصب تحت اللسان يخرج من الشق أمام الزيتونة (anterolateral sulcus)، لا من الخلفي الوحشي."
+    "reason": "The hypoglossal nerve leaves through the anterolateral sulcus, not the posterolateral one."
    }
   ],
   "keyPoints": [
@@ -806,25 +806,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-036": {
   "right": [
-   "الإجابة الصحيحة هي (C) Projection fibers.",
-   "الألياف الإسقاطية (projection fibers) تصل القشرة المخية بالمراكز تحت القشرية وجذع الدماغ والنخاع، صاعدة أو هابطة، وتمر في المحفظة الداخلية (internal capsule)."
+   "The correct answer is (C) Projection fibers.",
+   "Projection fibres connect the cortex with the subcortical centres, the brainstem and the cord, ascending or descending, and they pass through the internal capsule."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الألياف الترابطية (association fibers) تصل أجزاء القشرة ببعضها داخل نصف الكرة نفسه."
+    "reason": "Association fibres connect parts of the cortex to one another within the same hemisphere."
    },
    {
     "label": "B",
-    "reason": "الألياف الصوارية (commissural fibers) تعبر خط الوسط بين نصفي الكرة، مثل الجسم الثفني."
+    "reason": "Commissural fibres cross the midline between the two hemispheres, as the corpus callosum does."
    },
    {
     "label": "D",
-    "reason": "العصبونات البينية الصاعدة ليست تصنيفاً للألياف البيضاء في القشرة."
+    "reason": "Ascending interneurons are not a class of white matter fibre in the cortex."
    }
   ],
   "keyPoints": [
-   "projection = cortex ↔ subcortical/brainstem/cord، عبر internal capsule."
+   "projection = cortex to subcortical, brainstem and cord, through the internal capsule."
   ]
  },
  "cns-final-exam-037": {
@@ -990,163 +990,163 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-044": {
   "right": [
-   "الإجابة الصحيحة هي (C) 50 mg/dL.",
-   "المخ يعتمد على الجلوكوز وحده تقريباً، وأعراض نقص السكر العصبية (neuroglycopenic: تشوش، سلوك غريب، تشنجات، غياب الوعي) تظهر عادة عند هبوط السكر إلى نحو 50 mg/dL، بينما أعراض الجهاز العصبي الذاتي (رجفة، تعرق، خفقان) تبدأ أعلى من ذلك عند نحو 70 mg/dL."
+   "The correct answer is (C) 50 mg/dL.",
+   "The brain depends almost entirely on glucose, and the neuroglycopenic symptoms (confusion, odd behaviour, convulsions, loss of consciousness) usually appear when glucose falls to about 50 mg/dL, while the autonomic symptoms (tremor, sweating, palpitations) begin higher, at about 70 mg/dL."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "عند 70 mg/dL تبدأ أعراض الودي (autonomic) لا الأعراض العصبية."
+    "reason": "At 70 mg/dL the autonomic symptoms begin, not the neurological ones."
    },
    {
     "label": "B",
-    "reason": "عند 60 mg/dL قد تظهر أعراض خفيفة، لكن العتبة المعتادة للأعراض العصبية هي 50."
+    "reason": "At 60 mg/dL mild symptoms may appear, but the usual threshold for neurological symptoms is 50."
    },
    {
     "label": "D",
-    "reason": "عند 40 mg/dL يكون الهبوط أعمق وأخطر من العتبة التي تبدأ عندها الأعراض، لا بدايتها."
+    "reason": "At 40 mg/dL the fall is deeper and more dangerous than the threshold at which symptoms begin; it is not their onset."
    }
   ],
   "keyPoints": [
-   "autonomic symptoms ≈70 mg/dL، neuroglycopenia ≈50 mg/dL."
+   "autonomic symptoms about 70 mg/dL, neuroglycopenia about 50 mg/dL."
   ]
  },
  "cns-final-exam-045": {
   "right": [
-   "الإجابة الصحيحة هي (C) It contains non-keratinized stratified columnar epithelium with goblet cells.",
-   "الملتحمة الجفنية (palpebral conjunctiva) التي تبطن السطح الداخلي للجفن مبطنة بظهارة عمودية مطبقة غير متقرنة (non-keratinized stratified columnar epithelium) تحوي خلايا كأسية (goblet cells) تفرز المخاط الذي يرطب سطح العين."
+   "The correct answer is (C) It contains non-keratinized stratified columnar epithelium with goblet cells.",
+   "The palpebral conjunctiva lining the inner surface of the eyelid is covered by non-keratinized stratified columnar epithelium with goblet cells that secrete mucus to moisten the surface of the eye."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الملتحمة غشاء مخاطي مبطن بظهارة، وليست عضلة ملساء."
+    "reason": "The conjunctiva is a mucous membrane lined by epithelium, not smooth muscle."
    },
    {
     "label": "B",
-    "reason": "الغدة العرقية المعدلة (modified sweat gland) وصف يخص غدد الجفن مثل غدد مول، لا الملتحمة نفسها."
+    "reason": "A modified sweat gland describes the glands of the eyelid such as the glands of Moll, not the conjunctiva itself."
    },
    {
     "label": "D",
-    "reason": "الظهارة المتقرنة (keratinized) توجد في الجلد والملتحمة الصلبة عند الحافة، لا في الملتحمة الجفنية."
+    "reason": "Keratinized epithelium is found in the skin and in the bulbar conjunctiva at the limbus, not in the palpebral conjunctiva."
    }
   ],
   "keyPoints": [
-   "palpebral conjunctiva = stratified columnar غير متقرنة + goblet cells."
+   "palpebral conjunctiva = non-keratinized stratified columnar epithelium with goblet cells."
   ]
  },
  "cns-final-exam-046": {
   "right": [
-   "الإجابة الصحيحة هي (A) Presence of tight junctions between non-pigmented epithelial cells forming the blood-aqueous barrier.",
-   "نتوءات الجسم الهدبي (ciliary processes) مغطاة بطبقتين من الظهارة، الخارجية مصبوغة والداخلية غير مصبوغة، وبين خلاياها ارتباطات محكمة (tight junctions) تشكل الحاجز الدموي المائي (blood-aqueous barrier) الذي يمنع تسرب البروتينات إلى الخلط المائي."
+   "The correct answer is (A) Presence of tight junctions between non-pigmented epithelial cells forming the blood-aqueous barrier.",
+   "The ciliary processes are covered by two epithelial layers, an outer pigmented and an inner non-pigmented one, and between the non-pigmented cells there are tight junctions that form the blood-aqueous barrier and keep proteins from leaking into the aqueous humour."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "العضلة الهدبية عضلة ملساء (smooth) وليست ثلاثة عضلات مخططة."
+    "reason": "The ciliary muscle is smooth muscle, not three striated muscles."
    },
    {
     "label": "C",
-    "reason": "النتوءات مغطاة بطبقتين ظهاريتين لا بطبقة واحدة."
+    "reason": "The processes are covered by two epithelial layers, not one."
    },
    {
     "label": "D",
-    "reason": "النتوءات الهدبية هي المصدر الرئيسي للخلط المائي (aqueous humor)، فلا يصح القول بعدم مساهمتها."
+    "reason": "The ciliary processes are the main source of aqueous humour, so it is not true that they do not contribute to it."
    }
   ],
   "keyPoints": [
-   "blood-aqueous barrier = tight junctions بين الخلايا الظهارية غير المصبوغة."
+   "blood-aqueous barrier = tight junctions between the non-pigmented epithelial cells."
   ]
  },
  "cns-final-exam-047": {
   "right": [
-   "الإجابة الصحيحة هي (B) Tip of dorsal horn.",
-   "ألياف الألم والحرارة الرقيقة (A-delta وC) تدخل النخاع عبر الجذر الخلفي وتنزل أو تصعد قليلاً ثم ترتبط في العصبونات الموجودة في قمة القرن الخلفي، أي المادة الجيلاتينية (substantia gelatinosa, lamina II)."
+   "The correct answer is (B) Tip of dorsal horn.",
+   "Thin pain and temperature fibres (A-delta and C) enter the cord through the dorsal root, descend or ascend a little, and then synapse on neurons in the tip of the dorsal horn, the substantia gelatinosa (lamina II)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "القرن الأمامي يحوي العصبونات الحركية، لا محطات الألم."
+    "reason": "The anterior horn holds motor neurons, not pain relay stations."
    },
    {
     "label": "C",
-    "reason": "القرن الجانبي يحوي العصبونات الذاتية الودية في القطع الصدرية والقطنية العليا."
+    "reason": "The lateral horn holds sympathetic autonomic neurons in the thoracic and upper lumbar segments."
    },
    {
     "label": "D",
-    "reason": "قاعدة القرن الخلفي (nucleus proprius, laminae III-V) تستقبل اللمس والضغط والحس العميق، لا الألم والحرارة."
+    "reason": "The base of the dorsal horn (nucleus proprius, laminae III to V) receives touch, pressure and deep sensation, not pain and temperature."
    }
   ],
   "keyPoints": [
-   "pain/temperature → tip of dorsal horn (substantia gelatinosa)."
+   "pain and temperature relay at the tip of the dorsal horn (substantia gelatinosa)."
   ]
  },
  "cns-final-exam-048": {
   "right": [
-   "الإجابة الصحيحة هي (C) Massive gray matter area exceeding white matter with large anterior and posterior horns.",
-   "في القطع القطني (lumbar) من النخاع تكون كمية المادة الرمادية كبيرة لأنها تغذي الأطراف السفلية بعضلاتها الكثيرة، فتفوق مساحتها المادة البيضاء، وتظهر القرون الأمامية والخلفية كبيرة."
+   "The correct answer is (C) Massive gray matter area exceeding white matter with large anterior and posterior horns.",
+   "In the lumbar segments the amount of gray matter is large because they supply the lower limbs with their many muscles, so its area exceeds that of the white matter, and the anterior and posterior horns appear large."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "زيادة المادة البيضاء على الرمادية صفة القطع العنقية (cervical) حيث الأعمدة الصاعدة والهابطة كثيرة."
+    "reason": "More white matter than gray matter is a feature of the cervical segments, where the ascending and descending tracts are many."
    },
    {
     "label": "B",
-    "reason": "القرن الخلفي النحيف المتباعد صفة القطع الصدرية (thoracic)."
+    "reason": "A slender, widely separated posterior horn is a feature of the thoracic segments."
    },
    {
     "label": "D",
-    "reason": "القناة المركزية تقع في وسط النخاع في كل القطع، ولا توجد قناة أمامية."
+    "reason": "The central canal lies in the middle of the cord at every level, and there is no anterior canal."
    }
   ],
   "keyPoints": [
-   "lumbar: gray > white، قرون كبيرة. cervical: white > gray."
+   "lumbar: gray matter exceeds white matter, with large horns. cervical: white matter exceeds gray matter."
   ]
  },
  "cns-final-exam-049": {
   "right": [
-   "الإجابة الصحيحة هي (B) Small multipolar neurons with eccentric nuclei and visceral autonomic fibers.",
-   "العقدة الذاتية (autonomic ganglion) تحوي عصبونات صغيرة متعددة الأقطاب (multipolar) ذات أنوية منزاحة (eccentric)، وتدخلها ألياف ذاتية قبل العقدة وتخرج منها ألياف بعد العقدة، وتُحاط خلاياها بخلايا ساتلة (satellite cells)."
+   "The correct answer is (B) Small multipolar neurons with eccentric nuclei and visceral autonomic fibers.",
+   "The autonomic ganglion contains small multipolar neurons with eccentric nuclei; preganglionic autonomic fibres enter it and postganglionic fibres leave it, and its cells are surrounded by satellite cells."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الألياف الحركية الجسدية تمر مباشرة من القرن الأمامي إلى العضلة دون عقدة."
+    "reason": "Somatic motor fibres run straight from the anterior horn to the muscle without a ganglion."
    },
    {
     "label": "C",
-    "reason": "العقدة الذاتية لا تحوي أليافاً حسية مختلطة؛ الحس يسير في العقد الجذرية الظهرية."
+    "reason": "The autonomic ganglion does not contain mixed sensory fibres; sensation travels in the dorsal root ganglia."
    },
    {
     "label": "D",
-    "reason": "العصبونات أحادية القطب الكاذبة (pseudounipolar) صفة العقدة الجذرية الظهرية الحسية، لا العقدة الذاتية."
+    "reason": "Pseudounipolar neurons are a feature of the sensory dorsal root ganglion, not the autonomic ganglion."
    }
   ],
   "keyPoints": [
-   "autonomic ganglion = multipolar + eccentric nucleus. sensory ganglion = pseudounipolar."
+   "autonomic ganglion = multipolar neurons with eccentric nuclei. sensory ganglion = pseudounipolar neurons."
   ]
  },
  "cns-final-exam-050": {
   "right": [
-   "الإجابة الصحيحة هي (A) Central expanded non-contractile region containing aggregated nuclei.",
-   "ألياف كيس النواة (nuclear bag fibers) في المغزل العضلي تتميز بمنطقة مركزية منتفخة غير قابلة للانقباض تتجمع فيها الأنوية، ويعصبها كل من الألياف الحسية Ia والألياف الحركية الجاما، بينما تنقبض أطرافها فقط."
+   "The correct answer is (A) Central expanded non-contractile region containing aggregated nuclei.",
+   "The nuclear bag fibres of the muscle spindle have a central swollen non-contractile region where the nuclei collect; they are supplied by both Ia sensory fibres and gamma motor fibres, and only their ends contract."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الأنوية في سلسلة خطية واحدة صفة ألياف سلسلة النواة (nuclear chain fibers)."
+    "reason": "Nuclei in a single linear row describe the nuclear chain fibres."
    },
    {
     "label": "C",
-    "reason": "كلا نوعي الألياف داخل المغزل يعصب حسياً بألياف Ia وII."
+    "reason": "Both kinds of intrafusal fibre are supplied by Ia and II sensory fibres."
    },
    {
     "label": "D",
-    "reason": "الألياف داخل المغزل (intrafusal) لا ترتبط بالعضلات خارج المغزل (extrafusal) بهذا الشكل؛ وظيفتها تعديل حساسية المغزل."
+    "reason": "Intrafusal fibres are not attached to extrafusal muscles in that way; their function is to adjust the sensitivity of the spindle."
    }
   ],
   "keyPoints": [
-   "nuclear bag = أنوية متجمعة في انتفاخ مركزي. nuclear chain = سلسلة خطية."
+   "nuclear bag = nuclei gathered in a central swelling. nuclear chain = a linear row of nuclei."
   ]
  },
  "cns-final-exam-051": {
