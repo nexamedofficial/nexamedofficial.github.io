@@ -506,10 +506,10 @@
     box.id = "update-note";
     box.setAttribute("role", "status");
     box.innerHTML = '<span class="update-note-text">'
-      + '<span lang="ar" dir="rtl">نسخة جديدة متاحة</span>'
+      + '<span>New version available</span>'
       + '<span class="update-note-en">A new version is available</span>'
       + '</span>'
-      + '<button class="update-note-go" type="button" lang="ar">تحديث<span class="update-note-sep" aria-hidden="true"> · </span><span class="update-note-en">Update</span></button>'
+      + '<button class="update-note-go" type="button">Update</button>'
       + '<button class="update-note-x" type="button" aria-label="Dismiss this notice">\u2715</button>';
     box.querySelector(".update-note-x").addEventListener("click", function () {
       box.classList.remove("is-shown");

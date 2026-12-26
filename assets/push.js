@@ -28,9 +28,9 @@
   }
   "use strict";
 
-  /* The student's own "off". Pressing إيقاف leaves the browser permission granted,
+  /* The student's own "off". Pressing "Turn off" leaves the browser permission granted,
      so without this the next page load would quietly subscribe again and the
-     control would flip back to شغالة. Set by إيقاف, cleared by فعّلها. */
+     control would flip back to on. Set by "Turn off", cleared by "Turn on". */
   var OFF_KEY = "nexamed.push.off";
   function isOff() {
     try { return window.localStorage.getItem(OFF_KEY) === "1"; } catch (e) { return false; }
@@ -177,7 +177,7 @@
     });
     var close = document.createElement("button");
     close.type = "button";
-    close.textContent = "تمام";
+    close.textContent = "Done";
     close.addEventListener("click", function () {
       if (wrap.parentNode) wrap.parentNode.removeChild(wrap);
     });
@@ -190,30 +190,30 @@
   }
 
   var STEPS_IOS = [
-    "اضغط زر المشاركة في سفاري (المربع اللي فيه سهم لفوق).",
-    "اختار «إضافة إلى الشاشة الرئيسية».",
-    "افتح NEXAMED من الأيقونة اللي على الشاشة، وبعدها الإشعارات هتشتغل."
+    "Tap the Share button in Safari (the square with the arrow).",
+    "Choose Add to Home Screen.",
+    "Open NEXAMED from the icon on your Home Screen, and the notifications will start working."
   ];
   var STEPS_BLOCKED = [
-    "على الآيفون: الإعدادات ← الإشعارات ← NEXAMED ← اسمح بالإشعارات.",
-    "على أندرويد كروم: اضغط القفل جنب العنوان ← الإشعارات ← اسمح.",
-    "بعد كده ارجع للصفحة دي، والحالة هتتغير لوحدها."
+    "On iPhone: Settings, Notifications, NEXAMED, then Allow Notifications.",
+    "On Android Chrome: tap the lock beside the address, then Notifications, then Allow.",
+    "Then come back to this page and the status changes by itself."
   ];
 
   /* An in-app browser (Telegram, Instagram, Facebook, Line) cannot hold a push
      subscription, but hiding the control left those students with nothing at all.
      The control stays and says what to do instead. */
-  var IN_APP_LINE = "افتح الصفحة في المتصفح عشان تفعّل الإشعارات";
+  var IN_APP_LINE = "Open the page in a browser to turn notifications on";
 
   var state = "off";
   var busy = false;
 
   function label() {
     if (state === "inapp") return { text: IN_APP_LINE, btn: null };
-    if (state === "on") return { text: "الإشعارات: شغالة", btn: "إيقاف", on: true };
-    if (state === "blocked") return { text: "الإشعارات: مقفولة من المتصفح", btn: "إزاي تفتحها" };
-    if (state === "ios") return { text: "الإشعارات على الآيفون: ضيفه للشاشة الرئيسية", btn: "إزاي" };
-    return { text: "الإشعارات: مقفولة", btn: "فعّلها" };
+    if (state === "on") return { text: "Notifications: on", btn: "Turn off", on: true };
+    if (state === "blocked") return { text: "Notifications: blocked by the browser", btn: "How to open it" };
+    if (state === "ios") return { text: "Notifications on iPhone: add the site to your Home Screen", btn: "How" };
+    return { text: "Notifications: off", btn: "Turn on" };
   }
 
   function paint() {
@@ -253,8 +253,8 @@
 
   function act() {
     if (busy) return;
-    if (state === "ios") { sheet("الإشعارات على الآيفون", STEPS_IOS); return; }
-    if (state === "blocked") { sheet("إزاي تفتح الإشعارات", STEPS_BLOCKED); return; }
+    if (state === "ios") { sheet("Notifications on iPhone", STEPS_IOS); return; }
+    if (state === "blocked") { sheet("How to open notifications", STEPS_BLOCKED); return; }
     if (state === "on") {
       busy = true;
       setOff(true);
@@ -284,7 +284,7 @@
     var p = permission();
     if (p === "denied") { state = "blocked"; paint(); return; }
     if (p === "granted") {
-      /* the student pressed إيقاف: stay off, and drop a subscription left behind */
+      /* the student pressed "Turn off": stay off, and drop a subscription left behind */
       if (isOff()) {
         currentSub().then(function (sub) {
           if (sub) return unsubscribe();

@@ -68,7 +68,7 @@
     bar = document.createElement("div");
     bar.className = "nx-inst";
     bar.setAttribute("role", "dialog");
-    bar.setAttribute("aria-label", "\u062a\u062b\u0628\u064a\u062a NEXAMED");
+    bar.setAttribute("aria-label", "Install NEXAMED");
 
     var icon = document.createElement("img");
     icon.src = "/icons/icon-192.png";
@@ -89,7 +89,7 @@
       var go = document.createElement("button");
       go.className = "nx-go";
       go.type = "button";
-      go.textContent = "\u062a\u062b\u0628\u064a\u062a";
+      go.textContent = "Install";
       go.addEventListener("click", function () {
         hide(true);
         if (deferred && deferred.prompt) {
@@ -102,7 +102,7 @@
     var x = document.createElement("button");
     x.className = "nx-x";
     x.type = "button";
-    x.setAttribute("aria-label", "\u0625\u063a\u0644\u0627\u0642");
+    x.setAttribute("aria-label", "Close");
     x.textContent = "\u00d7";
     x.addEventListener("click", function () { hide(true); });
     bar.appendChild(x);
@@ -136,8 +136,8 @@
       try { deferred.prompt(); return; } catch (err) { /* the sheet is gone */ }
     }
     if (bar) return;
-    show("NEXAMED \u0639\u0644\u0649 \u0634\u0627\u0634\u062a\u0643",
-         "\u0645\u0646 \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0645\u062a\u0635\u0641\u062d: \u0627\u062e\u062a\u0631 \u0625\u0636\u0627\u0641\u0629 \u0625\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629.",
+    show("NEXAMED on your screen",
+         "From the browser menu: choose Add to Home Screen.",
          false);
   }
 
@@ -177,8 +177,8 @@
     event.preventDefault();
     deferred = event;
     setTimeout(function () {
-      show("NEXAMED \u0639\u0644\u0649 \u0634\u0627\u0634\u062a\u0643",
-           "\u0627\u0641\u062a\u062d \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u0643\u062a\u0628 \u0645\u0646 \u063a\u064a\u0631 \u0645\u062a\u0635\u0641\u062d\u060c \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062a\u0634\u062a\u063a\u0644 \u0628\u062f\u0648\u0646 \u0646\u062a \u0628\u0639\u062f \u0623\u0648\u0644 \u0645\u0631\u0629.",
+      show("NEXAMED on your screen",
+           "Open the questions and the books without a browser, and the questions keep working offline after the first visit.",
            true);
     }, 2200);
   });
@@ -192,8 +192,8 @@
     var safari = /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo/.test(ua);
     if (!iOS || !safari) return;
     setTimeout(function () {
-      show("NEXAMED \u0639\u0644\u0649 \u0634\u0627\u0634\u062a\u0643",
-           "\u0627\u0636\u063a\u0637 \u0632\u0631 \u0627\u0644\u0645\u0634\u0627\u0631\u0643\u0629 \u0641\u064a \u0633\u0641\u0644 \u0627\u0644\u0634\u0627\u0634\u0629 \u2197 \u062b\u0645 \u00ab\u0625\u0636\u0627\u0641\u0629 \u0625\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629\u00bb.",
+      show("NEXAMED on your screen",
+           "Tap the Share button at the bottom of the screen, then Add to Home Screen.",
            false);
     }, 3500);
   })();
