@@ -9013,71 +9013,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-066": {
   "right": [
-   "الإجابة الصحيحة هي (B) Cupula.",
-   "الكأس في النتوء المعيني كتلة جيلاتينية من البروتيوغليكان تغمر الأهداب الساكنة والهدب الواحد وتنحرف مع حركة اللمف الداخلي."
+   "The correct answer is (B) Cupula.",
+   "The cupula in the crista is a gelatinous proteoglycan mass that covers the stereocilia and the kinocilium and bends with the movement of the endolymph."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الغشاء الحصوي في البقعة، ويحوي حصيات كربونات الكالسيوم."
+    "reason": "The otolithic membrane is in the macula and contains calcium carbonate crystals."
    },
    {
     "label": "C",
-    "reason": "الغشاء القاعدي في القوقعة."
+    "reason": "The basilar membrane is in the cochlea."
    },
    {
     "label": "D",
-    "reason": "الغشاء السقفي يغطي الخلايا الشعرية في عضو كورتي."
+    "reason": "The tectorial membrane covers the hair cells of the organ of Corti."
    }
   ],
   "keyPoints": [
-   "cupula = crista. otolithic membrane = macula."
+   "the cupula is in the crista; the otolithic membrane is in the macula."
   ]
  },
  "cns-complete-bank-2-067": {
   "right": [
-   "الإجابة الصحيحة هي (D) Corneal anterior epithelium.",
-   "ظهارة القرنية الأمامية تنقسم بسرعة وتتجدد كاملاً بعد السحجات السطحية، اعتماداً على الخلايا الجذعية عند الحوف."
+   "The correct answer is (D) Corneal anterior epithelium.",
+   "The anterior epithelium of the cornea divides quickly and regenerates completely after superficial abrasions, relying on the stem cells at the limbus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "غشاء بومان لا يتجدد، وندبته دائمة."
+    "reason": "Bowman's membrane does not regenerate, and its scar is permanent."
    },
    {
     "label": "B",
-    "reason": "غشاء ديسيميه يتجدد جزئياً وببطء من البطانة."
+    "reason": "Descemet's membrane regenerates partly and slowly from the endothelium."
    },
    {
     "label": "C",
-    "reason": "السدى يتندب ولا يتجدد بسرعة."
+    "reason": "The stroma scars and does not regenerate quickly."
    }
   ],
   "keyPoints": [
-   "corneal epithelium = rapid regeneration. Bowman = لا يتجدد."
+   "the corneal epithelium regenerates rapidly; Bowman's membrane does not."
   ]
  },
  "cns-complete-bank-2-068": {
   "right": [
-   "الإجابة الصحيحة هي (A) Change in muscle length.",
-   "المنبه الملائم للمغازل العضلية هو تغير طول العضلة (التمدد)، فتتغير سعة تفريغ النهايات الحسية وتنبه منعكس التمدد."
+   "The correct answer is (A) Change in muscle length.",
+   "The adequate stimulus of the muscle spindle is a change in muscle length (stretch), which alters the firing of the sensory endings and sets off the stretch reflex."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "تغير شد العضلة يقيسه عضو وتر جولجي."
+    "reason": "A change in muscle tension is measured by the Golgi tendon organ."
    },
    {
     "label": "C",
-    "reason": "دوران المفصل تنقله مستقبلات المفاصل."
+    "reason": "Joint rotation is carried by the joint receptors."
    },
    {
     "label": "D",
-    "reason": "تغير الحرارة تنقله مستقبلات حرارية."
+    "reason": "A change in temperature is carried by the thermal receptors."
    }
   ],
   "keyPoints": [
-   "muscle spindle = change in length. Golgi tendon organ = tension."
+   "the muscle spindle senses length; the Golgi tendon organ senses tension."
   ]
  },
  "cns-complete-bank-2-069": {
@@ -9105,71 +9105,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-070": {
   "right": [
-   "الإجابة الصحيحة هي (A) Granular cell layers are well developed.",
-   "القشرة الحسية الجسدية الأولية قشرة حبيبية، طبقاتها الثانية والرابعة غنية بالخلايا الحبيبية الصغيرة لاستقبال الألياف الصاعدة من المهاد."
+   "The correct answer is (A) Granular cell layers are well developed.",
+   "The primary somatic sensory cortex is granular cortex, and its second and fourth layers are rich in small granule cells for receiving the ascending fibres from the thalamus."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "خلايا بيتز في القشرة الحركية."
+    "reason": "The Betz cells are in the motor cortex."
    },
    {
     "label": "C",
-    "reason": "الطبقات الهرمية العملاقة صفة القشرة الحركية."
+    "reason": "Giant pyramidal layers are a feature of the motor cortex."
    },
    {
     "label": "D",
-    "reason": "القشرة عديمة الحبيبات هي الحركية."
+    "reason": "Agranular cortex is the motor cortex."
    }
   ],
   "keyPoints": [
-   "sensory = granular."
+   "sensory cortex is granular."
   ]
  },
  "cns-complete-bank-2-071": {
   "right": [
-   "الإجابة الصحيحة هي (B) Granular layer.",
-   "عصبونات جولجي من النوع الثاني هي عصبونات بينية مثبطة صغيرة في الطبقة الحبيبية لقشرة المخيخ، وتثبط خلايا الحبيبات المجاورة."
+   "The correct answer is (B) Granular layer.",
+   "Golgi type II neurons are small inhibitory interneurons in the granular layer of the cerebellar cortex, and they inhibit the neighbouring granule cells."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الطبقة الجزيئية تحوي الخلايا النجمية السليية وخلايا السلة."
+    "reason": "The molecular layer holds the stellate and basket cells."
    },
    {
     "label": "C",
-    "reason": "طبقة بوركنجي تحوي أجسام خلايا بوركنجي وحدها."
+    "reason": "The Purkinje layer holds the Purkinje cell bodies only."
    },
    {
     "label": "D",
-    "reason": "المادة البيضاء تحوي أليافاً ولا تحوي عصبونات جولجي."
+    "reason": "The white matter holds fibres and no Golgi neurons."
    }
   ],
   "keyPoints": [
-   "Golgi type II = granular layer = تثبيط خلايا الحبيبات."
+   "Golgi type II cells lie in the granular layer and inhibit the granule cells."
   ]
  },
  "cns-complete-bank-2-072": {
   "right": [
-   "الإجابة الصحيحة هي (B) Convert mechanical sound vibrations into electrical nerve signals.",
-   "وظيفة القوقعة الأساسية هي التحويل (transduction): اهتزاز الغشاء القاعدي ينحرف بالأهداب فيفتح قنوات البوتاسيوم في الخلايا الشعرية وتتولد إشارة عصبية تُنقل بالعصب السمعي."
+   "The correct answer is (B) Convert mechanical sound vibrations into electrical nerve signals.",
+   "The main function of the cochlea is transduction: the vibration of the basilar membrane deflects the cilia, opening potassium channels in the hair cells so that a nerve signal is generated and carried by the auditory nerve."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "معادلة الضغط وظيفة النفير والأذن الوسطى."
+    "reason": "Impedance matching is the work of the ossicles and the middle ear."
    },
    {
     "label": "C",
-    "reason": "تخفيف الصوت وظيفة عضلتي الركاب وشد الطبلة."
+    "reason": "Damping of sound is the work of the stapedius and tensor tympani."
    },
    {
     "label": "D",
-    "reason": "تخزين السوائل وظيفة الأذن الداخلية لا وظيفتها الحسية."
+    "reason": "Holding fluid is a function of the inner ear, not its sensory one."
    }
   ],
   "keyPoints": [
-   "cochlea = mechanoelectrical transduction."
+   "the cochlea carries out mechanoelectrical transduction."
   ]
  },
  "cns-complete-bank-2-073": {
@@ -9197,25 +9197,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-074": {
   "right": [
-   "الإجابة الصحيحة هي (C) 120 g/day.",
-   "المخ يستهلك نحو 120 غراماً من الجلوكوز يومياً في الراحة، أي ما يقارب 60% من استهلاك الجسم الكلي، ويحتاج إمداداً مستمراً لعدم كفاية مخزونه."
+   "The correct answer is (C) 120 g/day.",
+   "At rest the brain uses about 120 grams of glucose a day, close to 60 percent of the body's total use, and it needs a continuous supply because its store is not enough."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "60 غراماً أقل من الاستهلاك المعتاد."
+    "reason": "60 grams is below the usual use."
    },
    {
     "label": "B",
-    "reason": "40 غراماً أقل بكثير."
+    "reason": "40 grams is far below it."
    },
    {
     "label": "D",
-    "reason": "200 غرام أعلى من الاستهلاك المعتاد في الراحة."
+    "reason": "200 grams is above the usual use at rest."
    }
   ],
   "keyPoints": [
-   "brain glucose ≈ 120 g/day في الراحة."
+   "the brain uses about 120 grams of glucose a day at rest."
   ]
  },
  "cns-complete-bank-2-075": {
@@ -9289,25 +9289,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-079": {
   "right": [
-   "الإجابة الصحيحة هي (C) Change in muscle length.",
-   "المنبه الملائم للمغازل العضلية هو التغير في طول العضلة، وهي بذلك تنبه منعكس التمدد وتحافظ على وضع الجسم."
+   "The correct answer is (C) Change in muscle length.",
+   "The adequate stimulus of the muscle spindle is a change in muscle length, so it sets off the stretch reflex and helps hold the posture of the body."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "تغير الشد يقيسه عضو وتر جولجي."
+    "reason": "A change in tension is measured by the Golgi tendon organ."
    },
    {
     "label": "B",
-    "reason": "الحرارة لها مستقبلاتها الخاصة."
+    "reason": "Heat has its own receptors."
    },
    {
     "label": "D",
-    "reason": "الألم له مستقبلات الألم الحرة."
+    "reason": "Pain has its own free nerve endings."
    }
   ],
   "keyPoints": [
-   "spindle = length. tendon organ = tension."
+   "the spindle senses length; the tendon organ senses tension."
   ]
  },
  "cns-complete-bank-2-080": {
@@ -9335,25 +9335,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-081": {
   "right": [
-   "الإجابة الصحيحة هي (A) Hippocampus.",
-   "الحصين هو البنية الأساسية للتقوية طويلة المدى (LTP) وتثبيت الذاكرة التصريحية؛ وتلفه الثنائي يمنع تكوين ذكريات جديدة."
+   "The correct answer is (A) Hippocampus.",
+   "The hippocampus is the main structure for long-term potentiation and the consolidation of declarative memory, and bilateral damage to it prevents new memories from forming."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "المخيخ يخص الذاكرة الإجرائية وتعلم المهارات."
+    "reason": "The cerebellum serves procedural memory and skill learning."
    },
    {
     "label": "C",
-    "reason": "المهاد محطة نقل حسية، لا موضع تثبيت الذاكرة."
+    "reason": "The thalamus is a sensory relay, not a site of memory consolidation."
    },
    {
     "label": "D",
-    "reason": "اللوزة تخص التعبير العاطفي والذاكرة المرتبطة بالخوف."
+    "reason": "The amygdala serves emotional expression and fear-related memory."
    }
   ],
   "keyPoints": [
-   "LTP + declarative memory = hippocampus."
+   "long-term potentiation and declarative memory belong to the hippocampus."
   ]
  },
  "cns-complete-bank-2-082": {
@@ -9404,209 +9404,209 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-084": {
   "right": [
-   "الإجابة الصحيحة هي (A) Glossopharyngeal nerve.",
-   "الفرع الطبلي (Jacobson's nerve) من العصب البلعومي اللساني يشكل الضفيرة الطبلية في الأذن الوسطى، ويعصب مخاطية الأذن الوسطى والنفير."
+   "The correct answer is (A) Glossopharyngeal nerve.",
+   "The tympanic branch (Jacobson's nerve) of the glossopharyngeal nerve forms the tympanic plexus in the middle ear and supplies the mucosa of the middle ear and the auditory tube."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "العصب الوجهي لا يعطي الضفيرة الطبلية؛ يعصب الركاب وحبل الطبلة."
+    "reason": "The facial nerve does not give the tympanic plexus; it supplies the stapedius and the chorda tympani."
    },
    {
     "label": "C",
-    "reason": "العصب المبهم يعطي الفرع الأذني للجلد، لا الضفيرة الطبلية."
+    "reason": "The vagus gives the auricular branch to the skin, not the tympanic plexus."
    },
    {
     "label": "D",
-    "reason": "ثلاثي التوائم يعطي الفرع الأذني الصدغي للجلد."
+    "reason": "The trigeminal gives the auriculotemporal branch to the skin."
    }
   ],
   "keyPoints": [
-   "tympanic plexus = glossopharyngeal (Jacobson)."
+   "the tympanic plexus comes from the glossopharyngeal nerve through Jacobson's nerve."
   ]
  },
  "cns-complete-bank-2-085": {
   "right": [
-   "الإجابة الصحيحة هي (D) Motor, sensory, and parasympathetic secretomotor.",
-   "العصب الوجهي يحمل أليافاً حركية لعضلات الوجه، وحسية للذوق والجلد، وأليافاً نظيرة ودية إفرازية للغدد الدمعية واللعابية."
+   "The correct answer is (D) Motor, sensory, and parasympathetic secretomotor.",
+   "The facial nerve carries motor fibres to the muscles of the face, sensory fibres for taste and for the skin, and parasympathetic secretomotor fibres to the lacrimal and salivary glands."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "ليس حركياً فقط."
+    "reason": "It is not motor only."
    },
    {
     "label": "B",
-    "reason": "ليس حسياً فقط."
+    "reason": "It is not sensory only."
    },
    {
     "label": "C",
-    "reason": "ينقص الوصف المكوّن الإفرازي."
+    "reason": "This description leaves out the secretomotor part."
    }
   ],
   "keyPoints": [
-   "VII = motor + sensory + parasympathetic."
+   "the facial nerve is motor, sensory and parasympathetic."
   ]
  },
  "cns-complete-bank-2-086": {
   "right": [
-   "الإجابة الصحيحة هي (C) Lateral surface of mastoid process and lateral half of superior nuchal line.",
-   "منغرز العضلة القصية الترقوية الحلمية هو السطح الوحشي للناتئ الحلمي والنصف الوحشي من الخط القفوي العلوي."
+   "The correct answer is (C) Lateral surface of mastoid process and lateral half of superior nuchal line.",
+   "The insertion of the sternocleidomastoid is the lateral surface of the mastoid process and the lateral half of the superior nuchal line."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "السطح الإنسي للناتئ الحلمي لا يعطي هذا المنغرز."
+    "reason": "The medial surface of the mastoid process does not give this insertion."
    },
    {
     "label": "B",
-    "reason": "الزاوية القصية ليست موضع انغراز."
+    "reason": "The sternal angle is not an insertion."
    },
    {
     "label": "D",
-    "reason": "الثلمة الترقوية موضع أصل، لا انغراز."
+    "reason": "The sternal notch is an origin, not an insertion."
    }
   ],
   "keyPoints": [
-   "SCM insertion = lateral mastoid + superior nuchal line."
+   "the sternocleidomastoid inserts on the lateral mastoid and the superior nuchal line."
   ]
  },
  "cns-complete-bank-2-087": {
   "right": [
-   "الإجابة الصحيحة هي (C) Supratrochlear nerve.",
-   "العصب فوق البكرة فرع جلدي من العصب الجبهي (فرع من العصب العيني V1)، ويغذي الجلد في الجبهة والجفن العلوي الإنسي."
+   "The correct answer is (C) Supratrochlear nerve.",
+   "The supratrochlear nerve is a cutaneous branch of the frontal nerve (a branch of the ophthalmic division, V1), and it supplies the skin of the forehead and the medial upper eyelid."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب تحت البكرة فرع من العصب الأنفي، لا من العصب الجبهي."
+    "reason": "The infratrochlear nerve is a branch of the nasociliary nerve, not the frontal."
    },
    {
     "label": "B",
-    "reason": "العصب تحت الحجاج من الفرع الفكي العلوي (V2)."
+    "reason": "The infraorbital nerve comes from the maxillary division (V2)."
    },
    {
     "label": "D",
-    "reason": "العصب الذقني من الفرع الفكي السفلي (V3)."
+    "reason": "The mental nerve comes from the mandibular division (V3)."
    }
   ],
   "keyPoints": [
-   "frontal nerve → supraorbital + supratrochlear."
+   "the frontal nerve gives the supraorbital and supratrochlear nerves."
   ]
  },
  "cns-complete-bank-2-088": {
   "right": [
-   "الإجابة الصحيحة هي (A) Na+ influx.",
-   "جهد المستقبل المحلي يتولد بدخول الصوديوم إلى النهاية الحسية عند تنبيهها، فيحدث إزالة استقطاب متدرجة تزيد بزيادة شدة المنبه."
+   "The correct answer is (A) Na+ influx.",
+   "The local receptor potential is generated by sodium entering the sensory ending when it is stimulated, which produces a graded depolarisation that grows with the strength of the stimulus."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "خروج الصوديوم يسبب فرط استقطاب لا إزالة استقطاب."
+    "reason": "Sodium leaving would cause hyperpolarisation, not depolarisation."
    },
    {
     "label": "C",
-    "reason": "دخول البوتاسيوم يفرط الاستقطاب عادة في الخلايا العصبية."
+    "reason": "Potassium entering usually hyperpolarises nerve cells."
    },
    {
     "label": "D",
-    "reason": "خروج الكلور يقلل الاستثارة ولا يولد جهد المستقبل."
+    "reason": "Chloride leaving reduces excitability and does not generate the receptor potential."
    }
   ],
   "keyPoints": [
-   "receptor potential = Na+ influx → depolarization متدرجة."
+   "the receptor potential is a graded depolarisation from sodium influx."
   ]
  },
  "cns-complete-bank-2-089": {
   "right": [
-   "الإجابة الصحيحة هي (B) Concentration, working memory, and executive planning.",
-   "القشرة الجبهية قبل الجبهية الظهرية الجانبية مسؤولة عن الوظائف التنفيذية: التركيز، والذاكرة العاملة، والتخطيط، وتنظيم السلوك والاتخاذ القرار."
+   "The correct answer is (B) Concentration, working memory, and executive planning.",
+   "The dorsolateral prefrontal cortex is responsible for the executive functions: concentration, working memory, planning, and the organisation of behaviour and decision making."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الرؤية في الفص القذالي."
+    "reason": "Vision is in the occipital lobe."
    },
    {
     "label": "C",
-    "reason": "السمع في الفص الصدغي."
+    "reason": "Hearing is in the temporal lobe."
    },
    {
     "label": "D",
-    "reason": "التنفيذ الحركي في القشرة الحركية."
+    "reason": "Motor execution is in the motor cortex."
    }
   ],
   "keyPoints": [
-   "DLPFC = executive function + working memory."
+   "the dorsolateral prefrontal cortex serves executive function and working memory."
   ]
  },
  "cns-complete-bank-2-090": {
   "right": [
-   "الإجابة الصحيحة هي (B) Error correction during ongoing voluntary movements.",
-   "المخيخ الشوكي (spinocerebellum) يستقبل التغذية الراجعة الحسية من الأطراف ويقارنها بالحركة المطلوبة، فيصحح الخطأ أثناء تنفيذ الحركة ويحفظ تناسقها."
+   "The correct answer is (B) Error correction during ongoing voluntary movements.",
+   "The spinocerebellum receives sensory feedback from the limbs and compares it with the intended movement, so it corrects the error while the movement is being carried out and keeps it coordinated."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "استقبال الحس وظيفة النهايات والمستقبلات والمسارات، لا وظيفة المخيخ الأساسية."
+    "reason": "Receiving sensation is the work of the endings, receptors and pathways, not the main work of the cerebellum."
    },
    {
     "label": "C",
-    "reason": "التتبع البصري وظيفة القشرة البصرية والمسارات البصرية."
+    "reason": "Visual tracking is the work of the visual cortex and the visual pathways."
    },
    {
     "label": "D",
-    "reason": "الكلام وظيفة مناطق القشرة المخية المخصصة له."
+    "reason": "Speech is the work of the cortical areas devoted to it."
    }
   ],
   "keyPoints": [
-   "spinocerebellum = تصحيح الخطأ أثناء الحركة."
+   "the spinocerebellum corrects the error during movement."
   ]
  },
  "cns-complete-bank-2-091": {
   "right": [
-   "الإجابة الصحيحة هي (D) Increases neuronal excitability.",
-   "القلاء (alkalosis) يرفع استثارة العصبونات لأن زيادة pH تزيد نفاذية الغشاء لأيونات الصوديوم وتقرب جهد الغشاء من العتبة، فتزداد قابلية التفريغ وقد تحدث تشنجات (tetany)."
+   "The correct answer is (D) Increases neuronal excitability.",
+   "Alkalosis raises neuronal excitability because a higher pH increases the permeability of the membrane to sodium and brings the membrane potential closer to threshold, so the cell fires more readily and tetany may occur."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "انخفاض الاستثارة يحدث في الحُماض (acidosis)، لا القلاء."
+    "reason": "Reduced excitability happens in acidosis, not alkalosis."
    },
    {
     "label": "B",
-    "reason": "التغير في pH يؤثر مباشرة على استثارة الغشاء، فلا يصح القول بعدم التأثير."
+    "reason": "A change in pH acts directly on membrane excitability, so it is wrong to say it has no effect."
    },
    {
     "label": "C",
-    "reason": "الغيبوبة تنتج عن الحُماض الشديد، أما القلاء فيزيد الاستثارة."
+    "reason": "Coma follows severe acidosis, while alkalosis increases excitability."
    }
   ],
   "keyPoints": [
-   "alkalosis = زيادة الاستثارة → tetany. acidosis = تثبيط → coma."
+   "alkalosis raises excitability and can cause tetany; acidosis depresses it and can cause coma."
   ]
  },
  "cns-complete-bank-2-092": {
   "right": [
-   "الإجابة الصحيحة هي (C) Caudate nucleus, lentiform nucleus, claustrum, and amygdaloid body.",
-   "العقد القاعدية مجموعة كتل رمادية تحت قشرية تشمل النواة المذنبة والعدسية (التي تتكون من البطني والشمعة) والسترية والجسم اللوزي، وتشارك في تنظيم الحركة الإرادية."
+   "The correct answer is (C) Caudate nucleus, lentiform nucleus, claustrum, and amygdaloid body.",
+   "The basal ganglia are a group of subcortical grey masses that include the caudate and lentiform nuclei (the lentiform being the putamen and globus pallidus), the claustrum and the amygdaloid body, and they take part in regulating voluntary movement."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المهاد وتحت المهاد من الدماغ البيني، لا من العقد القاعدية."
+    "reason": "The thalamus and subthalamus belong to the diencephalon, not the basal ganglia."
    },
    {
     "label": "B",
-    "reason": "الجسر والنخاع من جذع الدماغ، لا كتل قاعدية."
+    "reason": "The pons and the medulla belong to the brainstem, not the basal ganglia."
    },
    {
     "label": "D",
-    "reason": "المخيخ تركيب مستقل عن العقد القاعدية."
+    "reason": "The cerebellum is a structure separate from the basal ganglia."
    }
   ],
   "keyPoints": [
-   "basal ganglia = caudate + lentiform + claustrum + amygdala."
+   "the basal ganglia are the caudate, lentiform, claustrum and amygdala."
   ]
  },
  "cns-f2029-011": {
