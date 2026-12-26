@@ -42,13 +42,29 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/foundation-quiz/videos/anatomy/","url":"https://nexamedofficial.github.io/foundation-quiz/videos/anatomy/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
 <script src="/assets/install.js?v=4" defer></script>
 <style>
-.vpl-play { display: flex; align-items: center; gap: 8px; width: 100%; padding: 0; border: 0; background: none; font: inherit; font-size: .82rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--gold); text-align: left; cursor: pointer; }
-.vpl-play:hover, .vpl-play:focus-visible { text-decoration: underline; }
-.vpl-play-go { margin-left: auto; font-size: .68rem; letter-spacing: .07em; color: var(--muted); white-space: nowrap; }
-.vpl-play[aria-expanded="true"] .vpl-play-go { color: var(--gold); }
-.vplayer-list { margin: 8px 0 10px; }
-</style>
-</head>
+  .asm-shell { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 22px); align-items: start; }
+  .asm-player { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface-tile-c); }
+  .asm-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .asm-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; }
+  .asm-placeholder p { margin: 0; max-width: 34ch; font-size: .9rem; color: var(--muted); }
+  .asm-player.is-playing .asm-placeholder { display: none; }
+  .asm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .asm-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--ink); font: inherit; font-size: .88rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .18s ease, background .18s ease; text-decoration: none; }
+  .asm-item:hover, .asm-item:focus-visible { border-color: var(--gold); }
+  .asm-item[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft); }
+  .asm-item:disabled { cursor: default; opacity: .62; }
+  .asm-item:disabled:hover { border-color: var(--line); }
+  .asm-num { font-size: .7rem; font-weight: 700; letter-spacing: .08em; color: var(--dim); min-width: 1.6em; }
+  .asm-name { flex: 1 1 auto; }
+  .asm-doc { display: block; font-size: .7rem; font-weight: 600; color: var(--dim); letter-spacing: .02em; margin-top: 2px; }
+  .asm-state { font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+  .asm-item[aria-pressed="true"] .asm-state { color: var(--gold); }
+  .asm-slides { display: inline-block; margin: 2px 0 4px 30px; font-size: .72rem; font-weight: 600; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .asm-slides:hover { color: var(--gold); border-bottom-color: var(--gold); }
+  @media (max-width: 900px) { .asm-shell { grid-template-columns: 1fr; } }
+  .asm-list .asm-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--ink); font: inherit; font-size: .88rem; font-weight: 600; text-align: left; cursor: pointer; text-decoration: none; }
+  .asm-list .asm-item:hover, .asm-list .asm-item:focus-visible { border-color: var(--gold); }
+</style></head>
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
@@ -60,7 +76,41 @@
   </div>
 </header>
 <main class="nx-gated">
-<div class="quiz-wrap"><div class="quiz-topline"><a href="/foundation-quiz/videos/">&larr; All videos</a><span>Foundation</span></div><section class="quiz-hero"><p class="eyebrow">NEXAMED / ANATOMY</p><h1>Anatomy lectures</h1><p>14 lectures from 2 doctors. Every lecture plays on this page.</p></section><section class="videos"><div class="vdoc"><h2 class="vdoc-name">Dr Adham Saleh</h2><div class="vpl"><h3 class="vpl-name"><button type="button" class="vpl-play" data-list="PLocRZ0aCgqkUVNZU91XCN18y1ghA9iESH" aria-expanded="false"><span class="vpl-play-name">General Anatomy foundation module</span><span class="vpl-play-go">Play all <span aria-hidden="true">&#9654;</span></span></button></h3><div class="vplayer vplayer-list" hidden></div><ol class="videos-list"><li class="vitem"><button class="video" type="button" data-vid="5YlEADKis60" aria-expanded="false" title="Introduction | Anatomy | Foundation module | Lecture 1 | Dr.Adham Saleh | Med Robot |"><span class="video-num">01</span><span class="video-name">Introduction</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="wm15RyYwLrU" aria-expanded="false" title="Layers of the body | Anatomy | Foundation module | Lecture 2 | Dr.Adham Saleh | Med Robot |"><span class="video-num">02</span><span class="video-name">Layers of the body</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="fy3RVxoA6QM" aria-expanded="false" title="Skeletal system | Anatomy | Foundation module | Lecture 3 | Dr.Adham Saleh | Med Robot |"><span class="video-num">03</span><span class="video-name">Skeletal system</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="gDjv8ypZDhg" aria-expanded="false" title="Vertebral column | Anatomy | Foundation module | Lecture 4 | Dr.Adham Saleh | Med Robot |"><span class="video-num">04</span><span class="video-name">Vertebral column</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="XcgLBLFrlO4" aria-expanded="false" title="Joints | Anatomy | Foundation module | Lecture 5 | Dr.Adham Saleh | Med Robot |"><span class="video-num">05</span><span class="video-name">Joints</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="xjbdJNtlNEo" aria-expanded="false" title="Muscles | Anatomy | Foundation module | Lecture 6 | Dr.Adham Saleh | Med Robot |"><span class="video-num">06</span><span class="video-name">Muscles</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="tHBlVBm6D9s" aria-expanded="false" title="Lymphatic system | Anatomy | Foundation module | Lecture 7 | Dr.Adham Saleh | Med Robot |"><span class="video-num">07</span><span class="video-name">Lymphatic system</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li></ol></div></div><div class="vdoc"><h2 class="vdoc-name">Dr Mahmoud Alaa</h2><div class="vpl"><h3 class="vpl-name"><button type="button" class="vpl-play" data-list="PLsrp9eS3Qwvm_R3Ic2VkiTZU6_W7gDbJb" aria-expanded="false"><span class="vpl-play-name">Anatomy Foundation - Dr. Mahmoud Alaa</span><span class="vpl-play-go">Play all <span aria-hidden="true">&#9654;</span></span></button></h3><div class="vplayer vplayer-list" hidden></div><ol class="videos-list"><li class="vitem"><button class="video" type="button" data-vid="UlwRZ8X9tWw" aria-expanded="false" title="Anatomy ( Foundation ) Lec. 1 - Dr. Mahmoud Alaa"><span class="video-num">01</span><span class="video-name">Anatomy ( Foundation ) Lec. 1 - Dr. Mahmoud Alaa</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="P8ttHjoglBU" aria-expanded="false" title="Anatomy ( Foundation ) Lec. 2 - Dr. Mahmoud Alaa"><span class="video-num">02</span><span class="video-name">Anatomy ( Foundation ) Lec. 2 - Dr. Mahmoud Alaa</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="YGoFNl7M67o" aria-expanded="false" title="Anatomy ( Foundation ) Lec. 3 - Dr. Mahmoud Alaa"><span class="video-num">03</span><span class="video-name">Anatomy ( Foundation ) Lec. 3 - Dr. Mahmoud Alaa</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="7tkctnpzO2Y" aria-expanded="false" title="Anatomy ( Foundation ) Lec. 4 - Dr. Mahmoud Alaa"><span class="video-num">04</span><span class="video-name">Anatomy ( Foundation ) Lec. 4 - Dr. Mahmoud Alaa</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="ohCy-_ljwcA" aria-expanded="false" title="Anatomy ( Foundation ) Lec. 6 - Dr. Mahmoud Alaa"><span class="video-num">05</span><span class="video-name">Anatomy ( Foundation ) Lec. 6 - Dr. Mahmoud Alaa</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="R7OWfgIH7oY" aria-expanded="false" title="Anatomy ( Foundation ) Lec. 7 - Dr. Mahmoud Alaa"><span class="video-num">06</span><span class="video-name">Anatomy ( Foundation ) Lec. 7 - Dr. Mahmoud Alaa</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li><li class="vitem"><button class="video" type="button" data-vid="T7eNGzQ08QM" aria-expanded="false" title="Anatomy ( Foundation ) Lec. 8 - Dr. Mahmoud Alaa"><span class="video-num">07</span><span class="video-name">Anatomy ( Foundation ) Lec. 8 - Dr. Mahmoud Alaa</span><span class="video-go">Play <span aria-hidden="true">&#9654;</span></span></button><div class="vplayer" hidden></div></li></ol></div></div></section></div></main>
+<div class="quiz-wrap"><div class="quiz-topline"><a href="/foundation-quiz/videos/">&larr; All videos</a><span>Foundation</span></div><section class="quiz-hero"><p class="eyebrow">NEXAMED / ANATOMY</p><h1>Anatomy lectures</h1></section>  <section class="section" id="asm">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Lectures</p>
+          <h2>Anatomy</h2>
+        </div>
+        <p class="section-note">14 lectures from 2 doctors. Every lecture plays on this page.</p>
+      </div>
+      <div class="asm-shell">
+        <div class="asm-player">
+          <div class="asm-placeholder"><p>Pick a lesson on the right and it plays here.</p></div>
+        </div>
+        <ol class="asm-list">
+          <li><button type="button" class="asm-item" data-list="PLocRZ0aCgqkUVNZU91XCN18y1ghA9iESH" data-title="General Anatomy foundation module" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">General Anatomy foundation module<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play all</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="5YlEADKis60" data-video="5YlEADKis60" data-title="Introduction" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">Introduction<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="wm15RyYwLrU" data-video="wm15RyYwLrU" data-title="Layers of the body" aria-pressed="false"><span class="asm-num">03</span><span class="asm-name">Layers of the body<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="fy3RVxoA6QM" data-video="fy3RVxoA6QM" data-title="Skeletal system" aria-pressed="false"><span class="asm-num">04</span><span class="asm-name">Skeletal system<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="gDjv8ypZDhg" data-video="gDjv8ypZDhg" data-title="Vertebral column" aria-pressed="false"><span class="asm-num">05</span><span class="asm-name">Vertebral column<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="XcgLBLFrlO4" data-video="XcgLBLFrlO4" data-title="Joints" aria-pressed="false"><span class="asm-num">06</span><span class="asm-name">Joints<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="xjbdJNtlNEo" data-video="xjbdJNtlNEo" data-title="Muscles" aria-pressed="false"><span class="asm-num">07</span><span class="asm-name">Muscles<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="tHBlVBm6D9s" data-video="tHBlVBm6D9s" data-title="Lymphatic system" aria-pressed="false"><span class="asm-num">08</span><span class="asm-name">Lymphatic system<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-list="PLsrp9eS3Qwvm_R3Ic2VkiTZU6_W7gDbJb" data-title="Anatomy Foundation - Dr. Mahmoud Alaa" aria-pressed="false"><span class="asm-num">09</span><span class="asm-name">Anatomy Foundation - Dr. Mahmoud Alaa<span class="asm-doc">Dr Mahmoud Alaa</span></span><span class="asm-state">Play all</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="UlwRZ8X9tWw" data-video="UlwRZ8X9tWw" data-title="Anatomy ( Foundation ) Lec. 1 - Dr. Mahmoud Alaa" aria-pressed="false"><span class="asm-num">10</span><span class="asm-name">Anatomy ( Foundation ) Lec. 1 - Dr. Mahmoud Alaa<span class="asm-doc">Dr Mahmoud Alaa</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="P8ttHjoglBU" data-video="P8ttHjoglBU" data-title="Anatomy ( Foundation ) Lec. 2 - Dr. Mahmoud Alaa" aria-pressed="false"><span class="asm-num">11</span><span class="asm-name">Anatomy ( Foundation ) Lec. 2 - Dr. Mahmoud Alaa<span class="asm-doc">Dr Mahmoud Alaa</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="YGoFNl7M67o" data-video="YGoFNl7M67o" data-title="Anatomy ( Foundation ) Lec. 3 - Dr. Mahmoud Alaa" aria-pressed="false"><span class="asm-num">12</span><span class="asm-name">Anatomy ( Foundation ) Lec. 3 - Dr. Mahmoud Alaa<span class="asm-doc">Dr Mahmoud Alaa</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="7tkctnpzO2Y" data-video="7tkctnpzO2Y" data-title="Anatomy ( Foundation ) Lec. 4 - Dr. Mahmoud Alaa" aria-pressed="false"><span class="asm-num">13</span><span class="asm-name">Anatomy ( Foundation ) Lec. 4 - Dr. Mahmoud Alaa<span class="asm-doc">Dr Mahmoud Alaa</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="ohCy-_ljwcA" data-video="ohCy-_ljwcA" data-title="Anatomy ( Foundation ) Lec. 6 - Dr. Mahmoud Alaa" aria-pressed="false"><span class="asm-num">14</span><span class="asm-name">Anatomy ( Foundation ) Lec. 6 - Dr. Mahmoud Alaa<span class="asm-doc">Dr Mahmoud Alaa</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="R7OWfgIH7oY" data-video="R7OWfgIH7oY" data-title="Anatomy ( Foundation ) Lec. 7 - Dr. Mahmoud Alaa" aria-pressed="false"><span class="asm-num">15</span><span class="asm-name">Anatomy ( Foundation ) Lec. 7 - Dr. Mahmoud Alaa<span class="asm-doc">Dr Mahmoud Alaa</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item video" data-vid="T7eNGzQ08QM" data-video="T7eNGzQ08QM" data-title="Anatomy ( Foundation ) Lec. 8 - Dr. Mahmoud Alaa" aria-pressed="false"><span class="asm-num">16</span><span class="asm-name">Anatomy ( Foundation ) Lec. 8 - Dr. Mahmoud Alaa<span class="asm-doc">Dr Mahmoud Alaa</span></span><span class="asm-state">Play</span></button></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</div></main>
 <footer class="site-footer">
   <div class="wrap">
     <a class="footer-brand" href="/"><img src="/assets/logo.png" alt="Nexamed, Home of Peace"></a>
@@ -72,42 +122,53 @@
 <script src="/assets/push.js?v=4" defer></script>
 <script src="/assets/site-extras.js?v=19" defer></script>
 <script>
-/* one player at a time: opening a lecture closes the one already open, and
-   clicking the open row again puts the page back as it was */
-(function () {
-  var open = null;
-  function close(holder) {
-    if (!holder) return;
-    holder.innerHTML = '';
-    holder.hidden = true;
-    var b = holder.parentElement.querySelector('[data-vid],[data-list]');
-    if (b) b.setAttribute('aria-expanded', 'false');
-    if (open === holder) open = null;
-  }
-  document.addEventListener('click', function (e) {
-    var btn = e.target.closest ? e.target.closest('[data-vid],[data-list]') : null;
-    if (!btn) return;
-    e.preventDefault();
-    var holder = btn.parentElement.querySelector('.vplayer');
-    if (!holder && btn.closest('.vpl')) holder = btn.closest('.vpl').querySelector('.vplayer');
-    if (!holder) return;
-    if (open && open !== holder) close(open);
-    if (!holder.hidden) { close(holder); return; }
-    var f = document.createElement('iframe');
-    var listId = btn.getAttribute('data-list');
-    f.src = listId ? 'https://www.youtube.com/embed/videoseries?list=' + listId + '&autoplay=1&rel=0'
-                   : 'https://www.youtube.com/embed/' + btn.getAttribute('data-vid') + '?autoplay=1&rel=0';
-    var label = btn.querySelector('.video-name');
-    f.title = label ? label.textContent : 'Lecture';
-    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-    f.setAttribute('allowfullscreen', '');
-    f.loading = 'lazy';
-    holder.appendChild(f);
-    holder.hidden = false;
-    btn.setAttribute('aria-expanded', 'true');
-    open = holder;
-  });
-})();
+  (function () {
+    var shells = document.querySelectorAll('.asm-shell');
+    for (var i = 0; i < shells.length; i++) {
+      (function (shell) {
+        if (shell.getAttribute('data-bound')) return;
+        shell.setAttribute('data-bound', '1');
+        var box = shell.querySelector('.asm-player');
+        var list = shell.querySelector('.asm-list');
+        if (!box || !list) return;
+        list.addEventListener('click', function (event) {
+          var button = event.target.closest('.asm-item');
+          if (!button || button.disabled || button.tagName === 'A') return;
+          var id = button.getAttribute('data-video');
+          var pl = button.getAttribute('data-list');
+          var own = button.getAttribute('data-own');
+          var name = button.getAttribute('data-title');
+          [].forEach.call(list.querySelectorAll('.asm-item'), function (el) {
+            el.setAttribute('aria-pressed', el === button ? 'true' : 'false');
+          });
+          box.classList.add('is-playing');
+          if (own) {
+            box.innerHTML = '';
+            var vid = document.createElement('video');
+            vid.className = 'asm-frame';
+            vid.controls = true;
+            vid.setAttribute('playsinline', '');
+            vid.src = own;
+            box.appendChild(vid);
+            return;
+          }
+          var frame = box.querySelector('.asm-frame');
+          if (!frame) {
+            frame = document.createElement('iframe');
+            frame.className = 'asm-frame';
+            frame.setAttribute('allow', 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen');
+            frame.setAttribute('allowfullscreen', '');
+            frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            box.appendChild(frame);
+          }
+          frame.src = pl
+            ? 'https://www.youtube-nocookie.com/embed/videoseries?list=' + pl + '&rel=0&modestbranding=1'
+            : 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&modestbranding=1';
+          frame.title = name + ' \u2014 lecture';
+        });
+      })(shells[i]);
+    }
+  })();
 </script>
 <script src="/assets/back.js" defer></script>
 <script src="/assets/bot.js" defer></script>
