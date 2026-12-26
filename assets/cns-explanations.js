@@ -6736,140 +6736,140 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-052": {
   "right": [
-   "الإجابة الصحيحة هي (A) Tectospinal tract.",
-   "السبيل السقيفي النخاعي (tectospinal tract) ينشأ من الأكيمة العلوية (superior colliculus) وينزل إلى النخاع العنقي، فينبه عضلات الرقبة لتوجيه الرأس والعينين نحو المنبهات البصرية أو السمعية."
+   "The correct answer is (A) Tectospinal tract.",
+   "The tectospinal tract starts in the superior colliculus and descends to the cervical cord, where it excites the neck muscles to turn the head and eyes towards a visual or auditory stimulus."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "السبيل الشبكي النخاعي الإنسي يضبط توتر العضلات المحورية والحركات الشبكية، لا التوجيه نحو منبه معين."
+    "reason": "The medial reticulospinal tract adjusts the tone of the axial muscles and rhythmic movement, not turning towards a stimulus."
    },
    {
     "label": "C",
-    "reason": "السبيل الدهليزي النخاعي الجانبي يضبط الباسطات للوقوف."
+    "reason": "The lateral vestibulospinal tract adjusts the extensors for standing."
    },
    {
     "label": "D",
-    "reason": "السبيل الأحمر النخاعي يضبط الحركات الدقيقة للطرف العلوي."
+    "reason": "The rubrospinal tract adjusts the fine movement of the upper limb."
    }
   ],
   "keyPoints": [
-   "tectospinal = توجيه الرأس والعينين نحو المنبه."
+   "the tectospinal tract turns the head and eyes towards a stimulus."
   ]
  },
  "cns-complete-bank-053": {
   "right": [
-   "الإجابة الصحيحة هي (C) Cortical arousal and maintaining consciousness.",
-   "الجهاز الشبكي الصاعد المنشط (ARAS) ينشط القشرة المخية عبر المهاد ويحفظ حالة اليقظة والوعي؛ وقطعه يسبب غيبوبة."
+   "The correct answer is (C) Cortical arousal and maintaining consciousness.",
+   "The ascending reticular activating system activates the cortex through the thalamus and keeps the state of wakefulness and consciousness; cutting it causes coma."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "تحريض النوم وظيفة مناطق أخرى كالنواة فوق التصالبية ونوى النوم البطني الجانبي."
+    "reason": "Inducing sleep is the work of other regions, such as the suprachiasmatic nucleus and the ventrolateral preoptic nuclei."
    },
    {
     "label": "B",
-    "reason": "المنعكسات البصرية تخص الأكيمة العلوية والمسارات البصرية."
+    "reason": "Visual reflexes belong to the superior colliculus and the visual pathways."
    },
    {
     "label": "D",
-    "reason": "سلوك التغذية ينظمه تحت المهاد، لا ARAS."
+    "reason": "Feeding behaviour is regulated by the hypothalamus, not the activating system."
    }
   ],
   "keyPoints": [
-   "ARAS = arousal + consciousness."
+   "the ascending reticular activating system gives arousal and consciousness."
   ]
  },
  "cns-complete-bank-054": {
   "right": [
-   "الإجابة الصحيحة هي (C) Distal hand and finger muscles.",
-   "السبيل القشري النخاعي هو المسؤول عن الحركات الدقيقة المنتقاة، وأكثر ما يتأثر بآفته العضلات البعيدة في اليد والأصابع، لأن تمثيلها في القشرة أكبر واعتمادها على السبيل الهرمي أشد."
+   "The correct answer is (C) Distal hand and finger muscles.",
+   "The corticospinal tract carries precise selective movement, and its lesion affects the distal muscles of the hand and fingers most, because their cortical representation is largest and their dependence on the pyramidal tract greatest."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العضلات المحورية تتلقى تعصيباً من مسارات أخرى (شبكية ودهليزية) فتتأثر أقل."
+    "reason": "The axial muscles receive supply from other pathways (reticulospinal and vestibulospinal) and are affected less."
    },
    {
     "label": "B",
-    "reason": "العضلات القريبة تتأثر أقل من البعيدة في آفات السبيل القشري."
+    "reason": "The proximal muscles are affected less than the distal ones in corticospinal lesions."
    },
    {
     "label": "D",
-    "reason": "عضلات الجذع محورية وتأثرها أقل من اليد."
+    "reason": "The trunk muscles are axial and are affected less than the hand."
    }
   ],
   "keyPoints": [
-   "corticospinal lesion = أشد ضعف في الأصابع واليد."
+   "a corticospinal lesion weakens the fingers and hand most."
   ]
  },
  "cns-complete-bank-055": {
   "right": [
-   "الإجابة الصحيحة هي (A) Occurrence of vivid remembered dreams.",
-   "نوم حركة العين السريعة (REM) هو المرحلة التي تحدث فيها الأحلام الحية التي تُتذكر، مع ارتخاء عضلي كامل وموجات مخ منخفضة الجهد سريعة."
+   "The correct answer is (A) Occurrence of vivid remembered dreams.",
+   "REM sleep is the stage in which vivid dreams that are remembered occur, together with complete muscle atonia and low-voltage fast brain waves."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "فرط التوتر لا يحدث في REM؛ يحدث فيه ارتخاء كامل."
+    "reason": "Hypertonia does not occur in REM; there is complete atonia."
    },
    {
     "label": "C",
-    "reason": "هرمون النمو يبلغ قمته في النوم العميق (slow wave)، لا في REM."
+    "reason": "Growth hormone peaks in deep slow-wave sleep, not in REM."
    },
    {
     "label": "D",
-    "reason": "موجات دلتا عالية الجهد صفة النوم العميق (slow wave sleep)، أما REM فموجاته منخفضة الجهد سريعة تشبه اليقظة."
+    "reason": "High-voltage delta waves belong to deep slow-wave sleep, while REM waves are low-voltage and fast, resembling wakefulness."
    }
   ],
   "keyPoints": [
-   "REM = أحلام حية + atonia + EEG سريع منخفض الجهد."
+   "REM: vivid dreams, atonia and fast low-voltage EEG."
   ]
  },
  "cns-complete-bank-056": {
   "right": [
-   "الإجابة الصحيحة هي (D) Extensor plantar reflex.",
-   "منعكس بابينسكي (انبساط أصابع القدم عند حك أخمصها) علامة إصابة العصبون الحركي العلوي، ويظهر بعد فقد التثبيط القشري للمنعكسات النخاعية."
+   "The correct answer is (D) Extensor plantar reflex.",
+   "Babinski's sign (extension of the toes when the sole is stroked) is a sign of an upper motor neuron lesion, appearing after the loss of cortical inhibition of the spinal reflexes."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "نقص المنعكسات علامة إصابة العصبون الحركي السفلي."
+    "reason": "Reduced reflexes are a sign of a lower motor neuron lesion."
    },
    {
     "label": "B",
-    "reason": "الارتخاء علامة إصابة العصبون الحركي السفلي، وUMN يسبب تشنجاً."
+    "reason": "Flaccidity is a sign of a lower motor neuron lesion, while an upper motor neuron lesion causes spasticity."
    },
    {
     "label": "C",
-    "reason": "الضمور السريع علامة إصابة العصبون الحركي السفلي، وUMN يسبب ضموراً بطيئاً بالاستعمال."
+    "reason": "Rapid atrophy is a sign of a lower motor neuron lesion, while an upper motor neuron lesion causes slow atrophy from disuse."
    }
   ],
   "keyPoints": [
-   "UMN = Babinski + spasticity + hyperreflexia. LMN = flaccid + atrophy + areflexia."
+   "upper motor neuron: Babinski, spasticity and exaggerated reflexes; lower motor neuron: flaccid, atrophic and areflexic."
   ]
  },
  "cns-complete-bank-057": {
   "right": [
-   "الإجابة الصحيحة هي (A) Temporary loss of all spinal reflexes below the level of the lesion.",
-   "الصدمة النخاعية (spinal shock) بعد القطع الحاد للنخاع تسبب فقداً مؤقتاً لكل المنعكسات والتوتر العضلي أسفل مستوى الإصابة، ثم تعود المنعكسات بعد أسابيع بشكل مفرط مع تشنج."
+   "The correct answer is (A) Temporary loss of all spinal reflexes below the level of the lesion.",
+   "Spinal shock after acute transection of the cord causes temporary loss of all reflexes and muscle tone below the level of the lesion, and after some weeks the reflexes return excessively with spasticity."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الفقد يقتصر على ما أسفل مستوى الإصابة، ولا يشمل الجسم كله."
+    "reason": "The loss is confined to below the level of the lesion and does not involve the whole body."
    },
    {
     "label": "C",
-    "reason": "الصدمة النخاعية تشمل المنعكسات والحركة وليس الحس فقط."
+    "reason": "Spinal shock involves the reflexes and movement, not sensation alone."
    },
    {
     "label": "D",
-    "reason": "التشنج الفوري لا يحدث؛ يظهر التشنج بعد زوال الصدمة."
+    "reason": "Immediate spasticity does not happen; it appears after the shock passes."
    }
   ],
   "keyPoints": [
-   "spinal shock = فقد مؤقت للمنعكسات أسفل الآفة، ثم تشنج لاحق."
+   "spinal shock is temporary loss of reflexes below the lesion, followed later by spasticity."
   ]
  },
  "cns-complete-bank-058": {
@@ -6897,94 +6897,94 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-059": {
   "right": [
-   "الإجابة الصحيحة هي (A) Adenosine receptors.",
-   "الكافيين مضاد لمستقبلات الأدينوزين، والأدينوزين ناقل مثبط يسبب النعاس؛ فحجب مستقبلاته يرفع اليقظة."
+   "The correct answer is (A) Adenosine receptors.",
+   "Caffeine blocks adenosine receptors, and adenosine is an inhibitory transmitter that causes drowsiness, so blocking its receptors raises alertness."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "مستقبلات GABA مثبطة، والكافيين لا يحجبها في الجرعات العادية."
+    "reason": "GABA receptors are inhibitory, and caffeine does not block them at ordinary doses."
    },
    {
     "label": "C",
-    "reason": "مستقبلات الغلوتامات مثيرة، وحجبها يقلل التنبيه لا يزيده."
+    "reason": "Glutamate receptors are excitatory, and blocking them would reduce excitation rather than raise it."
    },
    {
     "label": "D",
-    "reason": "مستقبلات الجليسين في النخاع، ولا علاقة للكافيين بها."
+    "reason": "Glycine receptors are in the cord and have nothing to do with caffeine."
    }
   ],
   "keyPoints": [
-   "caffeine = adenosine antagonist."
+   "caffeine is an adenosine antagonist."
   ]
  },
  "cns-complete-bank-060": {
   "right": [
-   "الإجابة الصحيحة هي (A) Supratrochlear artery.",
-   "الشريان فوق البكرة (supratrochlear artery) فرع من الشريان العيني، والشريان العيني فرع من السباتي الباطن؛ فانسداد السباتي الباطن يؤثر على هذا الفرع الجلدي."
+   "The correct answer is (A) Supratrochlear artery.",
+   "The supratrochlear artery is a branch of the ophthalmic artery, which is a branch of the internal carotid, so occlusion of the internal carotid affects this skin branch."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الشريان العنقي المستعرض من الشريان تحت الترقوة، لا من السباتي."
+    "reason": "The transverse cervical artery comes from the subclavian, not the internal carotid."
    },
    {
     "label": "C",
-    "reason": "الشريان الصدغي السطحي فرع من السباتي الظاهر، فلا يتأثر بانسداد الباطن."
+    "reason": "The superficial temporal artery is a branch of the external carotid and is not affected by internal carotid occlusion."
    },
    {
     "label": "D",
-    "reason": "الشريان الوجهي فرع من السباتي الظاهر أيضاً."
+    "reason": "The facial artery is also a branch of the external carotid."
    }
   ],
   "keyPoints": [
-   "internal carotid → ophthalmic → supratrochlear (فرع جلدي)."
+   "internal carotid, ophthalmic, supratrochlear as a skin branch."
   ]
  },
  "cns-complete-bank-061": {
   "right": [
-   "الإجابة الصحيحة هي (B) Spinal accessory nerve.",
-   "العضلة القصية الترقوية الحلمية تعصب بالفرع الخارجي للعصب الإضافي (accessory nerve, XI) بعد خروجه من المثلث الخلفي للرقبة."
+   "The correct answer is (B) Spinal accessory nerve.",
+   "The sternocleidomastoid is supplied by the external branch of the accessory nerve (XI) after it leaves the posterior triangle of the neck."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العروة العنقية تعصب العضلات تحت اللامية، لا القصية الترقوية الحلمية."
+    "reason": "The ansa cervicalis supplies the infrahyoid muscles, not the sternocleidomastoid."
    },
    {
     "label": "C",
-    "reason": "العصب الوجهي يعصب عضلات الوجه التعبيرية."
+    "reason": "The facial nerve supplies the muscles of facial expression."
    },
    {
     "label": "D",
-    "reason": "العصب تحت اللسان يعصب عضلات اللسان."
+    "reason": "The hypoglossal nerve supplies the muscles of the tongue."
    }
   ],
   "keyPoints": [
-   "SCM + trapezius = spinal accessory nerve (XI)."
+   "the sternocleidomastoid and trapezius are supplied by the accessory nerve."
   ]
  },
  "cns-complete-bank-062": {
   "right": [
-   "الإجابة الصحيحة هي (D) Purely motor.",
-   "العصب تحت اللسان (XII) عصب حركي خالص يحمل أليافاً حركية جسدية عامة لعضلات اللسان، ولا يحمل أليافاً حسية أو ذاتية."
+   "The correct answer is (D) Purely motor.",
+   "The hypoglossal nerve (XII) is purely motor; it carries general somatic motor fibres to the muscles of the tongue and no sensory or autonomic fibres."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب ليس حسياً؛ إصابته تسبب ضعفاً حركياً في اللسان."
+    "reason": "The nerve is not sensory; its lesion causes motor weakness of the tongue."
    },
    {
     "label": "B",
-    "reason": "«مختلط حركي» وصف غير دقيق؛ العصب حركي خالص."
+    "reason": "Mixed motor is not an accurate description; the nerve is purely motor."
    },
    {
     "label": "C",
-    "reason": "العصب لا يحمل أليافاً حسية."
+    "reason": "The nerve carries no sensory fibres."
    }
   ],
   "keyPoints": [
-   "XII = purely motor (GSE)."
+   "XII is purely motor (general somatic efferent)."
   ]
  },
  "cns-complete-bank-063": {
@@ -7012,186 +7012,186 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-065": {
   "right": [
-   "الإجابة الصحيحة هي (A) Posterolateral sulcus lateral to the olive.",
-   "جذور العصب البلعومي اللساني (IX) تخرج من الشق الخلفي الوحشي (posterolateral sulcus) للنخاع المستطيل، وحشيّ الزيتونة، فوق جذور العصب المبهم."
+   "The correct answer is (A) Posterolateral sulcus lateral to the olive.",
+   "The roots of the glossopharyngeal nerve emerge from the posterolateral sulcus of the medulla, lateral to the olive and above the roots of the vagus."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "بين الزيتونة والهرم يخرج العصب تحت اللسان (XII)."
+    "reason": "The hypoglossal nerve emerges between the olive and the pyramid."
    },
    {
     "label": "C",
-    "reason": "الجسر ليس منشأً للعصب التاسع."
+    "reason": "The pons is not the origin of the ninth nerve."
    },
    {
     "label": "D",
-    "reason": "الشق الأمامي الوحشي مخرج العصب الثاني عشر، لا التاسع."
+    "reason": "The anterolateral sulcus is the exit of the twelfth nerve, not the ninth."
    }
   ],
   "keyPoints": [
-   "IX, X, XI = posterolateral sulcus. XII = anterolateral sulcus."
+   "IX, X and XI emerge from the posterolateral sulcus; XII from the anterolateral sulcus."
   ]
  },
  "cns-complete-bank-066": {
   "right": [
-   "الإجابة الصحيحة هي (C) Superior orbital fissure.",
-   "العصب المحرك للعين (III) يمر عبر الشق الحجاجي العلوي، وإصابته تسبب حولاً (squint) وشللاً في العضلات المستقيمة ومنها الإنسية، مع إطراق وتوسع الحدقة."
+   "The correct answer is (C) Superior orbital fissure.",
+   "The oculomotor nerve passes through the superior orbital fissure, and its lesion causes squint and paralysis of the rectus muscles including the medial rectus, with ptosis and a dilated pupil."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "القناة البصرية يمر فيها العصب البصري والشريان العيني، وإصابتها تسبب فقد رؤية."
+    "reason": "The optic canal carries the optic nerve and the ophthalmic artery, and its lesion causes loss of vision."
    },
    {
     "label": "B",
-    "reason": "الثقبة البيضية للفرع الفكي السفلي (V3)، ولا علاقة لها بعضلات العين."
+    "reason": "The foramen ovale carries the mandibular division (V3) and has nothing to do with the eye muscles."
    },
    {
     "label": "D",
-    "reason": "الثقبة المدورة للفرع الفكي العلوي (V2)."
+    "reason": "The foramen rotundum carries the maxillary division (V2)."
    }
   ],
   "keyPoints": [
-   "III, IV, VI, V1 تمر عبر superior orbital fissure."
+   "III, IV, VI and V1 all pass through the superior orbital fissure."
   ]
  },
  "cns-complete-bank-067": {
   "right": [
-   "الإجابة الصحيحة هي (B) Loss of taste and sensation from the posterior 1/3 of the tongue.",
-   "العصب البلعومي اللساني (IX) يمر في الثقبة الوداجية ويحمل الذوق والحس العام من الثلث الخلفي للسان، فإصابته بكسر هذه المنطقة تفقد هذه الوظائف."
+   "The correct answer is (B) Loss of taste and sensation from the posterior 1/3 of the tongue.",
+   "The glossopharyngeal nerve passes through the jugular foramen and carries taste and general sensation from the posterior third of the tongue, so a fracture in this region damages these functions."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "فقد تعبيرات الوجه ينتج عن إصابة العصب الوجهي (VII)، ولا يمر في الثقبة الوداجية."
+    "reason": "Loss of facial expression follows a lesion of the facial nerve (VII), which does not pass through the jugular foramen."
    },
    {
     "label": "C",
-    "reason": "شلل العصب المبعد ينتج عن إصابته في الشق الحجاجي العلوي أو في مساره."
+    "reason": "Abducent palsy follows damage to that nerve in the superior orbital fissure or along its course."
    },
    {
     "label": "D",
-    "reason": "إطراق الجفن ينتج عن إصابة العصب المحرك للعين (III)."
+    "reason": "Ptosis follows a lesion of the oculomotor nerve (III)."
    }
   ],
   "keyPoints": [
-   "jugular foramen = IX, X, XI. IX = ذوق الثلث الخلفي للسان."
+   "the jugular foramen carries IX, X and XI; IX carries taste from the posterior third of the tongue."
   ]
  },
  "cns-complete-bank-068": {
   "right": [
-   "الإجابة الصحيحة هي (B) Organ of Corti / Cochlear nerve on one side.",
-   "المسارات السمعية تتصالب في جذع الدماغ تصالباً جزئياً متعدداً، فإصابة القشرة السمعية من جهة واحدة لا تسبب صمماً أحادياً؛ أما آفة العضو الطرفي أو العصب القوقعي فتصيب الأذن نفسها وتسبب صمماً حسياً أحادياً."
+   "The correct answer is (B) Organ of Corti / Cochlear nerve on one side.",
+   "The auditory pathways cross in the brainstem partly and at several levels, so a lesion of the auditory cortex on one side does not cause one-sided deafness; a lesion of the end organ or the cochlear nerve affects that ear itself and causes one-sided sensorineural deafness."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "آفة القشرة السمعية أحادية الجانب لا تسبب صمماً لأن التمثيل قشري ثنائي الجانب."
+    "reason": "A one-sided cortical lesion does not cause deafness because the cortical representation is bilateral."
    },
    {
     "label": "C",
-    "reason": "الأكيمة السفلية محطة تصالبية، وآفة أحادية فيها لا تسبب صمماً كاملاً في أذن واحدة."
+    "reason": "The inferior colliculus is a crossing station, and a one-sided lesion there does not cause complete deafness in one ear."
    },
    {
     "label": "D",
-    "reason": "الجسم الركبي الإنسي محطة مهادية، وآفته لا تسبب صمماً أحادياً كاملاً."
+    "reason": "The medial geniculate body is a thalamic station, and its lesion does not cause complete one-sided deafness."
    }
   ],
   "keyPoints": [
-   "unilateral deafness = آفة طرفية (عضو كورتي أو العصب)، لا قشرية."
+   "one-sided deafness means a peripheral lesion of the organ of Corti or the cochlear nerve, not a cortical one."
   ]
  },
  "cns-complete-bank-069": {
   "right": [
-   "الإجابة الصحيحة هي (A) Contraction of ciliary muscles.",
-   "في منعكس التكيّف للأجسام القريبة تنقبض العضلة الهدبية، فتسترخي ألياف المنطقة وتزيد تحدب العدسة وقوتها الانكسارية، مع تضيق الحدقة وتقارب العينين."
+   "The correct answer is (A) Contraction of ciliary muscles.",
+   "In the accommodation reflex for near objects the ciliary muscle contracts, the fibres of the ciliary zone relax and the lens becomes more convex with greater refractive power, together with pupillary constriction and convergence."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "التحدب يزيد لا يقل في الرؤية القريبة."
+    "reason": "Convexity increases for near vision, not decreases."
    },
    {
     "label": "C",
-    "reason": "شد ألياف المنطقة يقل لأن العضلة الهدبية تنقبض وتقرب جسمها من العدسة."
+    "reason": "Tension on the zonular fibres falls, because the ciliary muscle contracts and moves its body towards the lens."
    },
    {
     "label": "D",
-    "reason": "توسع الحدقة يحدث في الإضاءة الخافتة، والتكيّف يصاحبه تضيق."
+    "reason": "A dilated pupil happens in dim light, while accommodation is accompanied by constriction."
    }
   ],
   "keyPoints": [
-   "accommodation = ciliary contraction + increased lens curvature + miosis + convergence."
+   "accommodation: ciliary contraction, greater lens convexity, miosis and convergence."
   ]
  },
  "cns-complete-bank-070": {
   "right": [
-   "الإجابة الصحيحة هي (D) It is a local, graded, unpropagated response.",
-   "جهد المستقبل استجابة محلية متدرجة لا تنتقل، تزيد سعتها بشدة المنبه وتضعف مع المسافة، بخلاف جهد الفعل الذي يسير دون نقصان."
+   "The correct answer is (D) It is a local, graded, unpropagated response.",
+   "A receptor potential is a local graded response that does not propagate; its size grows with the strength of the stimulus and fades with distance, unlike an action potential, which travels without fading."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "جهود المستقبل تتجمع (summate) في النهاية الحسية لتوليد جهد فعل."
+    "reason": "Receptor potentials do summate at the sensory ending to generate an action potential."
    },
    {
     "label": "B",
-    "reason": "الكل أو لا شيء صفة جهد الفعل."
+    "reason": "All-or-none is a property of the action potential."
    },
    {
     "label": "C",
-    "reason": "المخدر الموضعي يحجب جهود الفعل في الألياف، لا جهود المستقبل."
+    "reason": "A local anaesthetic blocks action potentials in the fibres, not receptor potentials."
    }
   ],
   "keyPoints": [
-   "receptor potential = local, graded, unpropagated."
+   "a receptor potential is local, graded and unpropagated."
   ]
  },
  "cns-complete-bank-071": {
   "right": [
-   "الإجابة الصحيحة هي (C) Surface microvilli / microfolds that hold tears.",
-   "الخلايا السطحية لظهارة القرنية تحمل زغيبات دقيقة (microvilli) تثبت طبقة الدمع المسببة للانكسار وترطب السطح، وتجعل السطح مستوياً شفافاً."
+   "The correct answer is (C) Surface microvilli / microfolds that hold tears.",
+   "The surface cells of the corneal epithelium carry microvilli that anchor the refractive tear film and moisten the surface, keeping it smooth and clear."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الظهارة سطحية ولا تغوص في السدى."
+    "reason": "The epithelium is a surface layer and does not dip into the stroma."
    },
    {
     "label": "B",
-    "reason": "السدى هو الطبقة الأسمك في القرنية، لا الظهارة."
+    "reason": "The stroma is the thickest layer of the cornea, not the epithelium."
    },
    {
     "label": "D",
-    "reason": "ظهارة القرنية غير متقرنة، ولو كانت متقرنة لفقدت الشفافية."
+    "reason": "The corneal epithelium is not keratinised; if it were, it would lose its clarity."
    }
   ],
   "keyPoints": [
-   "corneal epithelium = غير متقرنة + microvilli لتثبيت طبقة الدمع."
+   "the corneal epithelium is non-keratinised and carries microvilli that hold the tear film."
   ]
  },
  "cns-complete-bank-072": {
   "right": [
-   "الإجابة الصحيحة هي (A) Occipital to temporal lobe.",
-   "الحزمة الطولية السفلية (inferior longitudinal fasciculus) تربط الفص القذالي بالفص الصدغي في نفس النصف، وتشارك في الترابط البصري مع الذاكرة والتعرف."
+   "The correct answer is (A) Occipital to temporal lobe.",
+   "The inferior longitudinal fasciculus connects the occipital lobe to the temporal lobe of the same side and takes part in linking vision with memory and recognition."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الربط بين الصدغي والجبهي قبل الجبهي وظيفة الحزمة المقوسة (arcuate fasciculus)."
+    "reason": "Connecting the temporal lobe with the prefrontal cortex is the work of the arcuate fasciculus."
    },
    {
     "label": "C",
-    "reason": "الربط بين الجداري والقذالي يتم عبر ألياف ترابطية أخرى في الفص الجداري."
+    "reason": "Connecting the parietal with the occipital lobe runs through other association fibres in the parietal lobe."
    },
    {
     "label": "D",
-    "reason": "الربط بين الجبهي والجداري عبر ألياف ترابطية علوية."
+    "reason": "Connecting the frontal with the parietal lobe runs through the superior association fibres."
    }
   ],
   "keyPoints": [
-   "inferior longitudinal fasciculus = occipital ↔ temporal."
+   "the inferior longitudinal fasciculus connects the occipital and temporal lobes."
   ]
  },
  "cns-complete-bank-073": {
@@ -7219,48 +7219,48 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-074": {
   "right": [
-   "الإجابة الصحيحة هي (A) Posterolateral sulcus lateral to the olive.",
-   "جذور العصب المبهم (X) تخرج من الشق الخلفي الوحشي للنخاع المستطيل، وحشيّ الزيتونة، بين جذور التاسع فوقها والحادي عشر تحتها."
+   "The correct answer is (A) Posterolateral sulcus lateral to the olive.",
+   "The roots of the vagus (X) emerge from the posterolateral sulcus of the medulla, lateral to the olive, between the roots of the ninth above and the eleventh below."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "بين الزيتونة والهرم يخرج العصب الثاني عشر."
+    "reason": "The twelfth nerve emerges between the olive and the pyramid."
    },
    {
     "label": "C",
-    "reason": "الشق الوحشي للهرم ليس مخرج العصب العاشر."
+    "reason": "The lateral sulcus of the pyramid is not the exit of the tenth nerve."
    },
    {
     "label": "D",
-    "reason": "الجسر ليس منشأً لجذور العصب العاشر."
+    "reason": "The pons is not the origin of the roots of the tenth nerve."
    }
   ],
   "keyPoints": [
-   "X = posterolateral sulcus."
+   "the vagus emerges from the posterolateral sulcus."
   ]
  },
  "cns-complete-bank-075": {
   "right": [
-   "الإجابة الصحيحة هي (A) Lingual gyrus.",
-   "التلفيف اللساني (lingual gyrus) يقع أسفل الشق المهادي على السطح الإنسي للفص القذالي، بينما يقع الإسفين (cuneus) أعلاه."
+   "The correct answer is (A) Lingual gyrus.",
+   "The lingual gyrus lies below the calcarine sulcus on the medial surface of the occipital lobe, while the cuneus lies above it."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "منطقة بروكا في الفص الجبهي، لا في القذالي."
+    "reason": "Broca's area is in the frontal lobe, not the occipital."
    },
    {
     "label": "C",
-    "reason": "التلفيف الحزامي على السطح الإنسي لكنه فوق الجسم الثفني، لا أسفل الشق المهادي."
+    "reason": "The cingulate gyrus is on the medial surface but above the corpus callosum, not below the calcarine sulcus."
    },
    {
     "label": "D",
-    "reason": "الإسفين يقع فوق الشق المهادي لا أسفله."
+    "reason": "The cuneus lies above the calcarine sulcus, not below it."
    }
   ],
   "keyPoints": [
-   "تحت calcarine = lingual gyrus. فوقه = cuneus."
+   "below the calcarine sulcus is the lingual gyrus; above it is the cuneus."
   ]
  },
  "cns-complete-bank-077": {
@@ -9746,25 +9746,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-076": {
   "right": [
-   "الإجابة الصحيحة هي (C) Stimulation of A-beta without A-delta.",
-   "التحفيز الكهربائي للأعصاب عبر الجلد (TENS) ينبه الألياف الكبيرة A-beta، وهذه الألياف تغلق «البوابة» في القرن الخلفي للنخاع فتقل انتقال إشارات الألم القادمة بالألياف الصغيرة A-delta وC، وهذا هو جوهر نظرية بوابة التحكم."
+   "The correct answer is (C) Stimulation of A-beta without A-delta.",
+   "Transcutaneous electrical nerve stimulation excites the large A-beta fibres, and these close the gate in the dorsal horn so that fewer pain signals travel up the small A-delta and C fibres; this is the essence of the gate control theory."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "تنبيه A-delta وحدها ينقل الألم الحاد ولا يغلقه؛ البوابة تُغلق بالألياف الكبيرة."
+    "reason": "Stimulating A-delta alone carries sharp pain and does not close the gate; the gate is closed by the large fibres."
    },
    {
     "label": "B",
-    "reason": "إذا نُبهت A-delta مع A-beta بقيت إشارة الألم حاضرة، والمطلوب تنبيه الألياف الكبيرة دون الصغيرة."
+    "reason": "If A-delta were stimulated along with A-beta the pain signal would remain, whereas the aim is to excite the large fibres without the small ones."
    },
    {
     "label": "D",
-    "reason": "TENS لا يحجب السيروتونين؛ آليته نخاعية عبر بوابة التحكم لا دوائية على ناقل مركزي."
+    "reason": "Transcutaneous stimulation does not block serotonin; its mechanism is spinal through gate control, not a drug action on a central transmitter."
    }
   ],
   "keyPoints": [
-   "TENS = تنبيه A-beta → إغلاق بوابة القرن الخلفي (gate control)."
+   "transcutaneous stimulation excites A-beta and closes the dorsal horn gate."
   ]
  },
  "cns-complete-bank-087": {
