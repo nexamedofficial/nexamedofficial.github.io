@@ -1,39 +1,50 @@
 /* NEXAMED — add to home screen.
-   Shows one quiet bar, once per device, and only while the site is not already
-   installed. Android and desktop Chrome give us beforeinstallprompt and we use
-   the browser's own install sheet; iOS Safari has no such event, so it gets the
-   Share-sheet instruction instead. Dismissing it is permanent. */
+   One quiet bar, shown while the site is not installed and the browser can
+   install it. Chromium uses the browser's own install sheet when the page has
+   earned it; without that event, and on iOS, the bar explains the two taps the
+   browser needs. Closing it hides it for two days, never forever. */
 (function () {
   "use strict";
 
-  var KEY = "nx-install-v1";
-  var SNOOZE_MS = 7 * 24 * 60 * 60 * 1000;   /* the x hides the bar for a week */
+  var KEY = "nx-install-v2";
+  var INSTALLED = "nx-installed";
+  var SNOOZE_MS = 2 * 24 * 60 * 60 * 1000;
   var shown = false;
+
+  function read(key) {
+    try { return window.localStorage.getItem(key); } catch (err) { return null; }
+  }
+  function write(key, value) {
+    try { window.localStorage.setItem(key, value); } catch (err) { /* private mode */ }
+  }
 
   function isStandalone() {
     try {
       if (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) return true;
       if (window.matchMedia && window.matchMedia("(display-mode: fullscreen)").matches) return true;
+      if (window.matchMedia && window.matchMedia("(display-mode: minimal-ui)").matches) return true;
     } catch (err) { /* old browser */ }
     return window.navigator.standalone === true;
   }
-  function askedAt() {
-    try {
-      var raw = window.localStorage.getItem(KEY);
-      if (!raw) return 0;
-      if (raw === "1") return 0;          /* the old permanent flag: let it come back */
-      var t = Number(raw);
-      return isFinite(t) ? t : 0;
-    } catch (err) { return 0; }
+  function dismissedRecently() {
+    var raw = read(KEY);
+    if (!raw) return false;
+    if (raw === "1") return false;            /* the old permanent flag: let it come back */
+    var t = Number(raw);
+    return isFinite(t) && t > 0 && (Date.now() - t) < SNOOZE_MS;
   }
-  function alreadyAsked() {
-    var t = askedAt();
-    return t > 0 && (Date.now() - t) < SNOOZE_MS;
+  function installedBefore() { return read(INSTALLED) === "1"; }
+
+  /* which kind of install the browser offers */
+  function kind() {
+    var ua = navigator.userAgent || "";
+    var iOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (iOS) return "ios";
+    var chromium = /Chrome\/|Chromium|Edg\/|OPR\/|SamsungBrowser/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
+    var android = /Android/.test(ua);
+    if (chromium || android) return "chromium";
+    return "";
   }
-  function remember() {
-    try { window.localStorage.setItem(KEY, String(Date.now())); } catch (err) { /* private mode */ }
-  }
-  if (isStandalone()) return;
 
   var CSS = ""
     + ".nx-inst{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;display:flex;align-items:center;gap:12px;"
@@ -57,14 +68,19 @@
 
   var bar = null;
   var deferred = null;
+  var goButton = null;
 
-  function build(title, body, withButton) {
-    if (bar) return bar;
+  function addStyle() {
+    if (document.getElementById("nx-install-style")) return;
     var style = document.createElement("style");
     style.id = "nx-install-style";
     style.textContent = CSS;
     document.head.appendChild(style);
+  }
 
+  function build() {
+    if (bar) return bar;
+    addStyle();
     bar = document.createElement("div");
     bar.className = "nx-inst";
     bar.setAttribute("role", "dialog");
@@ -78,26 +94,27 @@
     var txt = document.createElement("div");
     txt.className = "nx-txt";
     var b = document.createElement("b");
-    b.textContent = title;
+    b.textContent = "NEXAMED on your screen";
     var s = document.createElement("span");
-    s.textContent = body;
+    s.className = "nx-body";
     txt.appendChild(b);
     txt.appendChild(s);
     bar.appendChild(txt);
 
-    if (withButton) {
-      var go = document.createElement("button");
-      go.className = "nx-go";
-      go.type = "button";
-      go.textContent = "Install";
-      go.addEventListener("click", function () {
+    goButton = document.createElement("button");
+    goButton.className = "nx-go";
+    goButton.type = "button";
+    goButton.textContent = "Install";
+    goButton.hidden = true;
+    goButton.addEventListener("click", function () {
+      if (deferred && deferred.prompt) {
         hide(true);
-        if (deferred && deferred.prompt) {
-          try { deferred.prompt(); } catch (err) { /* the sheet is gone */ }
-        }
-      });
-      bar.appendChild(go);
-    }
+        try { deferred.prompt(); } catch (err) { /* the sheet is gone */ }
+        return;
+      }
+      setBody(instructions());
+    });
+    bar.appendChild(goButton);
 
     var x = document.createElement("button");
     x.className = "nx-x";
@@ -108,25 +125,40 @@
     bar.appendChild(x);
 
     document.body.appendChild(bar);
-    /* the bar sits over the page, so give the page the room it takes */
     document.body.style.paddingBottom = bar.offsetHeight + "px";
     return bar;
   }
 
-  function show(title, body, withButton) {
-    if (shown || isStandalone() || alreadyAsked()) return;
+  function instructions() {
+    if (kind() === "ios") return "Tap the Share button, then Add to Home Screen.";
+    return "Open the browser menu and choose Install app or Add to Home Screen.";
+  }
+  function setBody(text) {
+    var el = bar && bar.querySelector(".nx-body");
+    if (el) el.textContent = text;
+  }
+
+  function show() {
+    if (shown || isStandalone() || installedBefore() || dismissedRecently()) return;
+    var k = kind();
+    if (!k && !deferred) return;
     shown = true;
-    var el = build(title, body, withButton);
-    requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add("nx-in"); }); });
+    var el = build();
+    setBody(deferred ? "Open the questions and the books without a browser, and the questions keep working offline after the first visit." : instructions());
+    goButton.hidden = !deferred;
+    var open = function () { el.classList.add("nx-in"); };
+    requestAnimationFrame(function () { requestAnimationFrame(open); });
+    setTimeout(open, 120);   /* a hidden tab may never paint a frame */
   }
 
   function hide(permanent) {
-    if (permanent) remember();
+    if (permanent) write(KEY, String(Date.now()));
     if (!bar) return;
     bar.classList.remove("nx-in");
     document.body.style.paddingBottom = "";
     var el = bar;
     bar = null;
+    goButton = null;
     setTimeout(function () { if (el && el.parentNode) el.parentNode.removeChild(el); }, 400);
   }
 
@@ -136,22 +168,20 @@
       try { deferred.prompt(); return; } catch (err) { /* the sheet is gone */ }
     }
     if (bar) return;
-    show("NEXAMED on your screen",
-         "From the browser menu: choose Add to Home Screen.",
-         false);
+    shown = true;
+    var el = build();
+    setBody(instructions());
+    goButton.hidden = true;
+    var open = function () { el.classList.add("nx-in"); };
+    requestAnimationFrame(function () { requestAnimationFrame(open); });
+    setTimeout(open, 120);   /* a hidden tab may never paint a frame */
   }
 
   function menuEntry() {
     if (isStandalone()) return;
     var list = document.querySelector(".nav-menu--sections .nav-menu-list");
     if (!list || list.querySelector(".nx-menu-install")) return;
-    var style = document.getElementById("nx-install-style");
-    if (!style) {
-      style = document.createElement("style");
-      style.id = "nx-install-style";
-      style.textContent = CSS;
-      document.head.appendChild(style);
-    }
+    addStyle();
     var b = document.createElement("button");
     b.type = "button";
     b.className = "nx-menu-install";
@@ -165,6 +195,8 @@
     list.appendChild(b);
   }
 
+  if (isStandalone()) return;
+
   /* the menu is built by site-extras, so wait for it */
   var tries = 0;
   var wait = setInterval(function () {
@@ -176,25 +208,26 @@
   window.addEventListener("beforeinstallprompt", function (event) {
     event.preventDefault();
     deferred = event;
-    setTimeout(function () {
-      show("NEXAMED on your screen",
-           "Open the questions and the books without a browser, and the questions keep working offline after the first visit.",
-           true);
-    }, 2200);
+    if (bar) {
+      setBody("Open the questions and the books without a browser, and the questions keep working offline after the first visit.");
+      goButton.hidden = false;
+      return;
+    }
+    setTimeout(show, 1800);
   });
 
-  window.addEventListener("appinstalled", function () { hide(true); });
+  window.addEventListener("appinstalled", function () { write(INSTALLED, "1"); hide(true); });
 
-  /* iOS Safari: no install event, so explain the Share sheet, once */
-  (function () {
-    var ua = navigator.userAgent || "";
-    var iOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    var safari = /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo/.test(ua);
-    if (!iOS || !safari) return;
-    setTimeout(function () {
-      show("NEXAMED on your screen",
-           "Tap the Share button at the bottom of the screen, then Add to Home Screen.",
-           false);
-    }, 3500);
-  })();
+  /* no install event yet: the bar still explains the two taps */
+  setTimeout(show, 2600);
+
+  /* a page shown from the home screen is the installed site */
+  try {
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(display-mode: standalone)");
+      var onChange = function () { if (mq.matches) { write(INSTALLED, "1"); hide(true); } };
+      if (mq.addEventListener) mq.addEventListener("change", onChange);
+      else if (mq.addListener) mq.addListener(onChange);
+    }
+  } catch (err) { /* old browser */ }
 })();
