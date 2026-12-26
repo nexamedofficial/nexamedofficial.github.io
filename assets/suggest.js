@@ -32,7 +32,7 @@
     + ".nx-sg-field textarea{min-height:120px;resize:vertical;line-height:1.5}"
     + ".nx-sg-field input:focus,.nx-sg-field textarea:focus{border-color:#efb64a}"
     + ".nx-sg-where{color:#9db4bb;background:#0a1c27}"
-    + ".nx-sg-count{margin:4px 0 0;font-size:11.5px;color:#9db4bb;text-align:left}"
+    + ".nx-sg-count{margin:4px 0 0;font-size:11.5px;color:#9db4bb;text-align:left;direction:ltr;unicode-bidi:isolate}"
     + ".nx-sg-actions{display:flex;gap:8px;margin-top:14px}"
     + ".nx-sg-actions button{flex:1 1 auto;border-radius:10px;padding:11px 14px;font:600 13.5px inherit;cursor:pointer}"
     + ".nx-sg-send{border:0;background:#efb64a;color:#1a1206}"
