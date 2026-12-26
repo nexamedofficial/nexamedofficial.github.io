@@ -6874,25 +6874,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-058": {
   "right": [
-   "الإجابة الصحيحة هي (A) Non-pigmented ciliary epithelium.",
-   "الخلط المائي (aqueous humor) يفرزه الظهارة الهدبية غير المصبوغة (non-pigmented ciliary epithelium) بالنقل النشط، وفرط إفرازه يرفع ضغط العين."
+   "The correct answer is (A) Non-pigmented ciliary epithelium.",
+   "The aqueous humour is secreted by the non-pigmented ciliary epithelium by active transport, and its oversecretion raises the pressure of the eye."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "السدى الهدبي نسيج ضام وأوعية، لا يفرز الخلط المائي."
+    "reason": "The ciliary stroma is connective tissue and vessels; it does not secrete the aqueous humour."
    },
    {
     "label": "C",
-    "reason": "غشاء بومان في القرنية ولا علاقة له بإفراز الخلط المائي."
+    "reason": "Bowman's membrane is in the cornea and has nothing to do with secreting the aqueous humour."
    },
    {
     "label": "D",
-    "reason": "بطانة القرنية تشارك في تصريف السائل عبر الشبكة التربيقية لا في إفرازه."
+    "reason": "The corneal endothelium takes part in draining fluid through the trabecular meshwork, not in secreting it."
    }
   ],
   "keyPoints": [
-   "aqueous humor = يفرزه non-pigmented ciliary epithelium."
+   "the aqueous humour is secreted by the non-pigmented ciliary epithelium."
   ]
  },
  "cns-complete-bank-059": {
