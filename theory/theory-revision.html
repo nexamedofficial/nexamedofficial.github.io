@@ -73,46 +73,285 @@
     <h1>Revision</h1>
     <p class="lede">12 revision sessions from the Foundation theory lectures, grouped by subject and by the doctor who recorded them.</p>
   </div></div>
-  <section class="doctors"><div class="wrap">
-    <div class="section-head"><h2>Histology</h2><span>9 revisions</span></div>
-    <div class="doc-grid">
-<article class="doc-card">
-<h3 class="doc-name">Dr Eman Nabil</h3>
-<p class="doc-meta">4 revisions &middot; <a class="doc-link" href="/theory/histology/">all histology lectures &nearr;</a></p>
-<ol class="lec-list"><li><button class="lec" type="button" data-vid="QdgVZd2ZFzU" aria-expanded="false"><span class="lec-name">Cell revision — First year</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li><li><button class="lec" type="button" data-vid="fiwVvCW4cGw" aria-expanded="false"><span class="lec-name">Epithelium revision — First year</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li><li><button class="lec" type="button" data-vid="DPiS_LVEHmI" aria-expanded="false"><span class="lec-name">Connective tissue revision — First year</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li><li><button class="lec" type="button" data-vid="CKkFyXwV-CM" aria-expanded="false"><span class="lec-name">Skin revision — First year</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li></ol>
-</article>
-<article class="doc-card">
-<h3 class="doc-name">Dr Zahran</h3>
-<p class="doc-meta">5 revisions &middot; <a class="doc-link" href="/theory/histology/">all histology lectures &nearr;</a></p>
-<ol class="lec-list"><li><button class="lec" type="button" data-vid="D_G_GoirDLw" aria-expanded="false"><span class="lec-name">Cell Crash Revision</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li><li><button class="lec" type="button" data-vid="1picohuWtyw" aria-expanded="false"><span class="lec-name">Epithelium Crash Revision</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li><li><button class="lec" type="button" data-vid="Tnb1XVIKoek" aria-expanded="false"><span class="lec-name">Connective Tissue Crash Revision</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li><li><button class="lec" type="button" data-vid="fvUXC5UktSA" aria-expanded="false"><span class="lec-name">Skin Crash Revision — Part 1</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li><li><button class="lec" type="button" data-vid="BzQk_CMtfY8" aria-expanded="false"><span class="lec-name">Skin Crash Revision — Part 2</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li></ol>
-</article>
+  <section class="section" id="asm">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Theory source</p>
+          <h2>Histology</h2>
+        </div>
+        <p class="section-note">Every revision session for this subject, doctor by doctor, playing on this page so nothing sends you off to another site. All 9 lessons have a lecture.</p>
+      </div>
+<style>
+  .asm-shell { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 22px); align-items: start; }
+  .asm-player { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface-tile-c); }
+  .asm-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .asm-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; }
+  .asm-placeholder p { margin: 0; max-width: 34ch; font-size: .9rem; color: var(--muted); }
+  .asm-player.is-playing .asm-placeholder { display: none; }
+  .asm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .asm-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--ink); font: inherit; font-size: .88rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .18s ease, background .18s ease; text-decoration: none; }
+  .asm-item:hover, .asm-item:focus-visible { border-color: var(--gold); }
+  .asm-item[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft); }
+  .asm-item:disabled { cursor: default; opacity: .62; }
+  .asm-item:disabled:hover { border-color: var(--line); }
+  .asm-num { font-size: .7rem; font-weight: 700; letter-spacing: .08em; color: var(--dim); min-width: 1.6em; }
+  .asm-name { flex: 1 1 auto; }
+  .asm-doc { display: block; font-size: .7rem; font-weight: 600; color: var(--dim); letter-spacing: .02em; margin-top: 2px; }
+  .asm-state { font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+  .asm-item[aria-pressed="true"] .asm-state { color: var(--gold); }
+  .asm-slides { display: inline-block; margin: 2px 0 4px 30px; font-size: .72rem; font-weight: 600; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .asm-slides:hover { color: var(--gold); border-bottom-color: var(--gold); }
+  @media (max-width: 900px) { .asm-shell { grid-template-columns: 1fr; } }
+</style>
+      <div class="asm-shell">
+        <div class="asm-player">
+          <div class="asm-placeholder"><p>Pick a lesson on the right and it plays here.</p></div>
+        </div>
+        <ol class="asm-list">
+          <li><button type="button" class="asm-item" data-video="QdgVZd2ZFzU" data-title="Cell revision — First year" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">Cell revision — First year<span class="asm-doc">Dr Eman Nabil</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="fiwVvCW4cGw" data-title="Epithelium revision — First year" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">Epithelium revision — First year<span class="asm-doc">Dr Eman Nabil</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="DPiS_LVEHmI" data-title="Connective tissue revision — First year" aria-pressed="false"><span class="asm-num">03</span><span class="asm-name">Connective tissue revision — First year<span class="asm-doc">Dr Eman Nabil</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="CKkFyXwV-CM" data-title="Skin revision — First year" aria-pressed="false"><span class="asm-num">04</span><span class="asm-name">Skin revision — First year<span class="asm-doc">Dr Eman Nabil</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="D_G_GoirDLw" data-title="Cell Crash Revision" aria-pressed="false"><span class="asm-num">05</span><span class="asm-name">Cell Crash Revision<span class="asm-doc">Dr Zahran</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="1picohuWtyw" data-title="Epithelium Crash Revision" aria-pressed="false"><span class="asm-num">06</span><span class="asm-name">Epithelium Crash Revision<span class="asm-doc">Dr Zahran</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="Tnb1XVIKoek" data-title="Connective Tissue Crash Revision" aria-pressed="false"><span class="asm-num">07</span><span class="asm-name">Connective Tissue Crash Revision<span class="asm-doc">Dr Zahran</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="fvUXC5UktSA" data-title="Skin Crash Revision — Part 1" aria-pressed="false"><span class="asm-num">08</span><span class="asm-name">Skin Crash Revision — Part 1<span class="asm-doc">Dr Zahran</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="BzQk_CMtfY8" data-title="Skin Crash Revision — Part 2" aria-pressed="false"><span class="asm-num">09</span><span class="asm-name">Skin Crash Revision — Part 2<span class="asm-doc">Dr Zahran</span></span><span class="asm-state">Play</span></button></li>
+        </ol>
+      </div>
     </div>
-  </div></section>
-  <section class="doctors"><div class="wrap">
-    <div class="section-head"><h2>Physiology</h2><span>2 revisions</span></div>
-    <div class="doc-grid">
-<article class="doc-card">
-<h3 class="doc-name">Dr Nagi</h3>
-<p class="doc-meta">1 revision &middot; <a class="doc-link" href="/theory/physiology/">all physiology lectures &nearr;</a></p>
-<ol class="lec-list"><li><a href="https://youtu.be/aiHPiqBlqxE" target="_blank" rel="noopener">Physiology · Introduction · MCQs</a><span class="lec-note">No player &middot; opens on YouTube</span></li></ol>
-</article>
-<article class="doc-card">
-<h3 class="doc-name">Dr Gawad</h3>
-<p class="doc-meta">1 revision &middot; <a class="doc-link" href="/theory/physiology/">all physiology lectures &nearr;</a></p>
-<ol class="lec-list"><li><button class="lec" type="button" data-vid="Ru3dtDAwsIc" aria-expanded="false"><span class="lec-name">Foundation MCQs</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li></ol>
-</article>
+  </section>
+<script>
+  (function () {
+    var shells = document.querySelectorAll('.asm-shell');
+    for (var i = 0; i < shells.length; i++) {
+      (function (shell) {
+        if (shell.getAttribute('data-bound')) return;
+        shell.setAttribute('data-bound', '1');
+        var box = shell.querySelector('.asm-player');
+        var list = shell.querySelector('.asm-list');
+        if (!box || !list) return;
+        list.addEventListener('click', function (event) {
+          var button = event.target.closest('.asm-item');
+          if (!button || button.disabled || button.tagName === 'A') return;
+          var id = button.getAttribute('data-video');
+          var pl = button.getAttribute('data-list');
+          var own = button.getAttribute('data-own');
+          var name = button.getAttribute('data-title');
+          [].forEach.call(list.querySelectorAll('.asm-item'), function (el) {
+            el.setAttribute('aria-pressed', el === button ? 'true' : 'false');
+          });
+          box.classList.add('is-playing');
+          if (own) {
+            box.innerHTML = '';
+            var vid = document.createElement('video');
+            vid.className = 'asm-frame';
+            vid.controls = true;
+            vid.setAttribute('playsinline', '');
+            vid.src = own;
+            box.appendChild(vid);
+            return;
+          }
+          var frame = box.querySelector('.asm-frame');
+          if (!frame) {
+            frame = document.createElement('iframe');
+            frame.className = 'asm-frame';
+            frame.setAttribute('allow', 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen');
+            frame.setAttribute('allowfullscreen', '');
+            frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            box.appendChild(frame);
+          }
+          frame.src = pl
+            ? 'https://www.youtube-nocookie.com/embed/videoseries?list=' + pl + '&rel=0&modestbranding=1'
+            : 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&modestbranding=1';
+          frame.title = name + ' \u2014 lecture';
+        });
+      })(shells[i]);
+    }
+  })();
+</script>
+  <section class="section" id="asm">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Theory source</p>
+          <h2>Physiology</h2>
+        </div>
+        <p class="section-note">Every revision session for this subject, doctor by doctor, playing on this page so nothing sends you off to another site. All 2 lessons have a lecture.</p>
+      </div>
+<style>
+  .asm-shell { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 22px); align-items: start; }
+  .asm-player { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface-tile-c); }
+  .asm-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .asm-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; }
+  .asm-placeholder p { margin: 0; max-width: 34ch; font-size: .9rem; color: var(--muted); }
+  .asm-player.is-playing .asm-placeholder { display: none; }
+  .asm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .asm-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--ink); font: inherit; font-size: .88rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .18s ease, background .18s ease; text-decoration: none; }
+  .asm-item:hover, .asm-item:focus-visible { border-color: var(--gold); }
+  .asm-item[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft); }
+  .asm-item:disabled { cursor: default; opacity: .62; }
+  .asm-item:disabled:hover { border-color: var(--line); }
+  .asm-num { font-size: .7rem; font-weight: 700; letter-spacing: .08em; color: var(--dim); min-width: 1.6em; }
+  .asm-name { flex: 1 1 auto; }
+  .asm-doc { display: block; font-size: .7rem; font-weight: 600; color: var(--dim); letter-spacing: .02em; margin-top: 2px; }
+  .asm-state { font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+  .asm-item[aria-pressed="true"] .asm-state { color: var(--gold); }
+  .asm-slides { display: inline-block; margin: 2px 0 4px 30px; font-size: .72rem; font-weight: 600; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .asm-slides:hover { color: var(--gold); border-bottom-color: var(--gold); }
+  @media (max-width: 900px) { .asm-shell { grid-template-columns: 1fr; } }
+</style>
+      <div class="asm-shell">
+        <div class="asm-player">
+          <div class="asm-placeholder"><p>Pick a lesson on the right and it plays here.</p></div>
+        </div>
+        <ol class="asm-list">
+          <li><button type="button" class="asm-item" data-video="aiHPiqBlqxE" data-title="Physiology · Introduction · MCQs" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">Physiology · Introduction · MCQs<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="Ru3dtDAwsIc" data-title="Foundation MCQs" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">Foundation MCQs<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
+        </ol>
+      </div>
     </div>
-  </div></section>
-  <section class="doctors"><div class="wrap">
-    <div class="section-head"><h2>Biochemistry</h2><span>1 revision</span></div>
-    <div class="doc-grid">
-<article class="doc-card">
-<h3 class="doc-name">Dr Adham Saleh</h3>
-<p class="doc-meta">1 revision &middot; <a class="doc-link" href="/theory/biochemistry/">all biochemistry lectures &nearr;</a></p>
-<ol class="lec-list"><li><button class="lec" type="button" data-vid="M_-MEvAuuy8" aria-expanded="false"><span class="lec-name">Revision · CHO chemistry · Biochemistry · Foundation module</span><span class="lec-play" aria-hidden="true">&#9654;</span></button><div class="lec-player" hidden></div></li></ol>
-</article>
+  </section>
+<script>
+  (function () {
+    var shells = document.querySelectorAll('.asm-shell');
+    for (var i = 0; i < shells.length; i++) {
+      (function (shell) {
+        if (shell.getAttribute('data-bound')) return;
+        shell.setAttribute('data-bound', '1');
+        var box = shell.querySelector('.asm-player');
+        var list = shell.querySelector('.asm-list');
+        if (!box || !list) return;
+        list.addEventListener('click', function (event) {
+          var button = event.target.closest('.asm-item');
+          if (!button || button.disabled || button.tagName === 'A') return;
+          var id = button.getAttribute('data-video');
+          var pl = button.getAttribute('data-list');
+          var own = button.getAttribute('data-own');
+          var name = button.getAttribute('data-title');
+          [].forEach.call(list.querySelectorAll('.asm-item'), function (el) {
+            el.setAttribute('aria-pressed', el === button ? 'true' : 'false');
+          });
+          box.classList.add('is-playing');
+          if (own) {
+            box.innerHTML = '';
+            var vid = document.createElement('video');
+            vid.className = 'asm-frame';
+            vid.controls = true;
+            vid.setAttribute('playsinline', '');
+            vid.src = own;
+            box.appendChild(vid);
+            return;
+          }
+          var frame = box.querySelector('.asm-frame');
+          if (!frame) {
+            frame = document.createElement('iframe');
+            frame.className = 'asm-frame';
+            frame.setAttribute('allow', 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen');
+            frame.setAttribute('allowfullscreen', '');
+            frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            box.appendChild(frame);
+          }
+          frame.src = pl
+            ? 'https://www.youtube-nocookie.com/embed/videoseries?list=' + pl + '&rel=0&modestbranding=1'
+            : 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&modestbranding=1';
+          frame.title = name + ' \u2014 lecture';
+        });
+      })(shells[i]);
+    }
+  })();
+</script>
+  <section class="section" id="asm">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Theory source</p>
+          <h2>Biochemistry</h2>
+        </div>
+        <p class="section-note">Every revision session for this subject, doctor by doctor, playing on this page so nothing sends you off to another site. All 1 lessons have a lecture.</p>
+      </div>
+<style>
+  .asm-shell { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 22px); align-items: start; }
+  .asm-player { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface-tile-c); }
+  .asm-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .asm-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; }
+  .asm-placeholder p { margin: 0; max-width: 34ch; font-size: .9rem; color: var(--muted); }
+  .asm-player.is-playing .asm-placeholder { display: none; }
+  .asm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .asm-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--ink); font: inherit; font-size: .88rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .18s ease, background .18s ease; text-decoration: none; }
+  .asm-item:hover, .asm-item:focus-visible { border-color: var(--gold); }
+  .asm-item[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft); }
+  .asm-item:disabled { cursor: default; opacity: .62; }
+  .asm-item:disabled:hover { border-color: var(--line); }
+  .asm-num { font-size: .7rem; font-weight: 700; letter-spacing: .08em; color: var(--dim); min-width: 1.6em; }
+  .asm-name { flex: 1 1 auto; }
+  .asm-doc { display: block; font-size: .7rem; font-weight: 600; color: var(--dim); letter-spacing: .02em; margin-top: 2px; }
+  .asm-state { font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+  .asm-item[aria-pressed="true"] .asm-state { color: var(--gold); }
+  .asm-slides { display: inline-block; margin: 2px 0 4px 30px; font-size: .72rem; font-weight: 600; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .asm-slides:hover { color: var(--gold); border-bottom-color: var(--gold); }
+  @media (max-width: 900px) { .asm-shell { grid-template-columns: 1fr; } }
+</style>
+      <div class="asm-shell">
+        <div class="asm-player">
+          <div class="asm-placeholder"><p>Pick a lesson on the right and it plays here.</p></div>
+        </div>
+        <ol class="asm-list">
+          <li><button type="button" class="asm-item" data-video="M_-MEvAuuy8" data-title="Revision · CHO chemistry · Biochemistry · Foundation module" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">Revision · CHO chemistry · Biochemistry · Foundation module<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
+        </ol>
+      </div>
     </div>
-  </div></section>
+  </section>
+<script>
+  (function () {
+    var shells = document.querySelectorAll('.asm-shell');
+    for (var i = 0; i < shells.length; i++) {
+      (function (shell) {
+        if (shell.getAttribute('data-bound')) return;
+        shell.setAttribute('data-bound', '1');
+        var box = shell.querySelector('.asm-player');
+        var list = shell.querySelector('.asm-list');
+        if (!box || !list) return;
+        list.addEventListener('click', function (event) {
+          var button = event.target.closest('.asm-item');
+          if (!button || button.disabled || button.tagName === 'A') return;
+          var id = button.getAttribute('data-video');
+          var pl = button.getAttribute('data-list');
+          var own = button.getAttribute('data-own');
+          var name = button.getAttribute('data-title');
+          [].forEach.call(list.querySelectorAll('.asm-item'), function (el) {
+            el.setAttribute('aria-pressed', el === button ? 'true' : 'false');
+          });
+          box.classList.add('is-playing');
+          if (own) {
+            box.innerHTML = '';
+            var vid = document.createElement('video');
+            vid.className = 'asm-frame';
+            vid.controls = true;
+            vid.setAttribute('playsinline', '');
+            vid.src = own;
+            box.appendChild(vid);
+            return;
+          }
+          var frame = box.querySelector('.asm-frame');
+          if (!frame) {
+            frame = document.createElement('iframe');
+            frame.className = 'asm-frame';
+            frame.setAttribute('allow', 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen');
+            frame.setAttribute('allowfullscreen', '');
+            frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            box.appendChild(frame);
+          }
+          frame.src = pl
+            ? 'https://www.youtube-nocookie.com/embed/videoseries?list=' + pl + '&rel=0&modestbranding=1'
+            : 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&modestbranding=1';
+          frame.title = name + ' \u2014 lecture';
+        });
+      })(shells[i]);
+    }
+  })();
+</script>
 </main></main>
 <footer class="site-footer">
   <div class="wrap">

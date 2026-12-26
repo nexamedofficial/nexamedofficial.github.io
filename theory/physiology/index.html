@@ -87,51 +87,145 @@
     </div>
   </section>
 
-  <section class="doctors">
+  <section class="section" id="asm">
     <div class="wrap">
-      <div class="section-head"><h2>Doctors who explain Physiology</h2><span>27 lectures &middot; 14 recordings</span></div>
-      <p class="doc-meta">27 lectures from four doctors. Each row opens on YouTube: none of these recordings is hosted on this site yet. Two more doctors sent 16 files - the usable ones open on YouTube, one is unreadable and one is a duplicate of lecture 7, and both of those are marked on their rows. Rows with no link have no recording at all yet and say so. No summary PDF is attached to these recordings yet. The practicals have their own page. The two MCQ sessions sit in Revision.</p>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Theory source</p>
+          <h2>Physiology</h2>
+        </div>
+        <p class="section-note">Every lecture for this subject, doctor by doctor, playing on this page so nothing sends you off to another site. All 27 lessons have a lecture.</p>
+      </div>
+<style>
+  .asm-shell { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 22px); align-items: start; }
+  .asm-player { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface-tile-c); }
+  .asm-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .asm-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; }
+  .asm-placeholder p { margin: 0; max-width: 34ch; font-size: .9rem; color: var(--muted); }
+  .asm-player.is-playing .asm-placeholder { display: none; }
+  .asm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .asm-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--ink); font: inherit; font-size: .88rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .18s ease, background .18s ease; text-decoration: none; }
+  .asm-item:hover, .asm-item:focus-visible { border-color: var(--gold); }
+  .asm-item[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft); }
+  .asm-item:disabled { cursor: default; opacity: .62; }
+  .asm-item:disabled:hover { border-color: var(--line); }
+  .asm-num { font-size: .7rem; font-weight: 700; letter-spacing: .08em; color: var(--dim); min-width: 1.6em; }
+  .asm-name { flex: 1 1 auto; }
+  .asm-doc { display: block; font-size: .7rem; font-weight: 600; color: var(--dim); letter-spacing: .02em; margin-top: 2px; }
+  .asm-state { font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+  .asm-item[aria-pressed="true"] .asm-state { color: var(--gold); }
+  .asm-slides { display: inline-block; margin: 2px 0 4px 30px; font-size: .72rem; font-weight: 600; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .asm-slides:hover { color: var(--gold); border-bottom-color: var(--gold); }
+  @media (max-width: 900px) { .asm-shell { grid-template-columns: 1fr; } }
+</style>
+      <div class="asm-shell">
+        <div class="asm-player">
+          <div class="asm-placeholder"><p>Pick a lesson on the right and it plays here.</p></div>
+        </div>
+        <ol class="asm-list">
+          <li><button type="button" class="asm-item" data-video="Nxe_sj9PCHs" data-title="Physiology · Introduction · 1st lecture · part 1" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">Physiology · Introduction · 1st lecture · part 1<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="6d9NpNurjtQ" data-title="Physiology · Introduction · 1st lecture · part 2" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">Physiology · Introduction · 1st lecture · part 2<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="dLiOta56sTE" data-title="Physiology · Introduction · 1st lecture · part 3" aria-pressed="false"><span class="asm-num">03</span><span class="asm-name">Physiology · Introduction · 1st lecture · part 3<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="XWbTiRmrayw" data-title="Physiology · Introduction · lecture 2 · part 1" aria-pressed="false"><span class="asm-num">04</span><span class="asm-name">Physiology · Introduction · lecture 2 · part 1<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="Y5LNArhYNCI" data-title="Physiology · Introduction · lecture 2 · part 2" aria-pressed="false"><span class="asm-num">05</span><span class="asm-name">Physiology · Introduction · lecture 2 · part 2<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="VJfcPOfy0Vg" data-title="Physiology · Introduction · last lecture" aria-pressed="false"><span class="asm-num">06</span><span class="asm-name">Physiology · Introduction · last lecture<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="Vh2DDjipaU0" data-title="Lecture 1 — Passive and Active Transport" aria-pressed="false"><span class="asm-num">07</span><span class="asm-name">Lecture 1 — Passive and Active Transport<span class="asm-doc">Dr Gawad · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="QXWewImw6P8" data-title="Lecture 2 — Resting membrane potential and body fluid exchange" aria-pressed="false"><span class="asm-num">08</span><span class="asm-name">Lecture 2 — Resting membrane potential and body fluid exchange<span class="asm-doc">Dr Gawad · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="VlDx1JK30ik" data-title="Lecture 3 — Homeostasis" aria-pressed="false"><span class="asm-num">09</span><span class="asm-name">Lecture 3 — Homeostasis<span class="asm-doc">Dr Gawad · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="QLlnEeiJfK8" data-title="Lecture 4 — Reflex action and Autonomic ganglia" aria-pressed="false"><span class="asm-num">10</span><span class="asm-name">Lecture 4 — Reflex action and Autonomic ganglia<span class="asm-doc">Dr Gawad · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="wfkT8-yCaYc" data-title="Lecture 5 — Sympathetic nervous system" aria-pressed="false"><span class="asm-num">11</span><span class="asm-name">Lecture 5 — Sympathetic nervous system<span class="asm-doc">Dr Gawad · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="BKtIMq0jLZg" data-title="Lecture 6 — Parasympathetic nervous system" aria-pressed="false"><span class="asm-num">12</span><span class="asm-name">Lecture 6 — Parasympathetic nervous system<span class="asm-doc">Dr Gawad · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="W2IYCpeUu5A" data-title="Lecture 7 — Chemical transmission" aria-pressed="false"><span class="asm-num">13</span><span class="asm-name">Lecture 7 — Chemical transmission<span class="asm-doc">Dr Gawad · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="CNaXJUfzCMU" data-title="Passive transport · introduction to Physiology" aria-pressed="false"><span class="asm-num">14</span><span class="asm-name">Passive transport · introduction to Physiology<span class="asm-doc">Dr Adham Saleh · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="X4geL2EaGvg" data-title="Active transport" aria-pressed="false"><span class="asm-num">15</span><span class="asm-name">Active transport<span class="asm-doc">Dr Adham Saleh · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="xZfmho8T_iE" data-title="Osmosis" aria-pressed="false"><span class="asm-num">16</span><span class="asm-name">Osmosis<span class="asm-doc">Dr Adham Saleh · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="FIqcox6540w" data-title="Homeostasis" aria-pressed="false"><span class="asm-num">17</span><span class="asm-name">Homeostasis<span class="asm-doc">Dr Adham Saleh · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="MllAw9bw6ow" data-title="Introduction to ANS" aria-pressed="false"><span class="asm-num">18</span><span class="asm-name">Introduction to ANS<span class="asm-doc">Dr Adham Saleh · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="-BY20ZSp4NU" data-title="Sympathetic nervous system" aria-pressed="false"><span class="asm-num">19</span><span class="asm-name">Sympathetic nervous system<span class="asm-doc">Dr Adham Saleh · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="Ln0OAGq1-Mw" data-title="Parasympathetic nervous system · Foundation" aria-pressed="false"><span class="asm-num">20</span><span class="asm-name">Parasympathetic nervous system · Foundation<span class="asm-doc">Dr Adham Saleh · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="clkpe_UqYhA" data-title="Chemical transmission" aria-pressed="false"><span class="asm-num">21</span><span class="asm-name">Chemical transmission<span class="asm-doc">Dr Adham Saleh · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="3zI6yT66Xhc" data-title="Passive transport" aria-pressed="false"><span class="asm-num">22</span><span class="asm-name">Passive transport<span class="asm-doc">Dr Ahmed Kantoush · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="X6_BrqAEpSk" data-title="Active transport" aria-pressed="false"><span class="asm-num">23</span><span class="asm-name">Active transport<span class="asm-doc">Dr Ahmed Kantoush · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="393RMkC0zOI" data-title="Vesicular transport (Histology)" aria-pressed="false"><span class="asm-num">24</span><span class="asm-name">Vesicular transport (Histology)<span class="asm-doc">Dr Ahmed Kantoush · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="dQS7g3M8wV4" data-title="Introduction to the autonomic nervous system" aria-pressed="false"><span class="asm-num">25</span><span class="asm-name">Introduction to the autonomic nervous system<span class="asm-doc">Dr Ahmed Kantoush · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="bvbMMwxydC0" data-title="Function of sympathetic and parasympathetic" aria-pressed="false"><span class="asm-num">26</span><span class="asm-name">Function of sympathetic and parasympathetic<span class="asm-doc">Dr Ahmed Kantoush · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-video="CfIe6MF8A2U" data-title="Autonomic control, tone and reflexes" aria-pressed="false"><span class="asm-num">27</span><span class="asm-name">Autonomic control, tone and reflexes<span class="asm-doc">Dr Ahmed Kantoush · No recording yet</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-list="PLXpwRy1kGVZLsxnGsADccuNAwv-HGUq4Q" data-title="Dr Nagi" aria-pressed="false"><span class="asm-num">28</span><span class="asm-name">Full playlist<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-list="PLVUF2kMxN7KZMK8IAfwZDQGhRLIcuSEm6" data-title="Dr Gawad" aria-pressed="false"><span class="asm-num">29</span><span class="asm-name">Full playlist<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
+          <li><button type="button" class="asm-item" data-list="PLocRZ0aCgqkX6zhJqjFZRuMFcJAJmTE0A" data-title="Dr Adham Saleh" aria-pressed="false"><span class="asm-num">30</span><span class="asm-name">Full playlist<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+<script>
+  (function () {
+    var shells = document.querySelectorAll('.asm-shell');
+    for (var i = 0; i < shells.length; i++) {
+      (function (shell) {
+        if (shell.getAttribute('data-bound')) return;
+        shell.setAttribute('data-bound', '1');
+        var box = shell.querySelector('.asm-player');
+        var list = shell.querySelector('.asm-list');
+        if (!box || !list) return;
+        list.addEventListener('click', function (event) {
+          var button = event.target.closest('.asm-item');
+          if (!button || button.disabled || button.tagName === 'A') return;
+          var id = button.getAttribute('data-video');
+          var pl = button.getAttribute('data-list');
+          var own = button.getAttribute('data-own');
+          var name = button.getAttribute('data-title');
+          [].forEach.call(list.querySelectorAll('.asm-item'), function (el) {
+            el.setAttribute('aria-pressed', el === button ? 'true' : 'false');
+          });
+          box.classList.add('is-playing');
+          if (own) {
+            box.innerHTML = '';
+            var vid = document.createElement('video');
+            vid.className = 'asm-frame';
+            vid.controls = true;
+            vid.setAttribute('playsinline', '');
+            vid.src = own;
+            box.appendChild(vid);
+            return;
+          }
+          var frame = box.querySelector('.asm-frame');
+          if (!frame) {
+            frame = document.createElement('iframe');
+            frame.className = 'asm-frame';
+            frame.setAttribute('allow', 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen');
+            frame.setAttribute('allowfullscreen', '');
+            frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            box.appendChild(frame);
+          }
+          frame.src = pl
+            ? 'https://www.youtube-nocookie.com/embed/videoseries?list=' + pl + '&rel=0&modestbranding=1'
+            : 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&modestbranding=1';
+          frame.title = name + ' \u2014 lecture';
+        });
+      })(shells[i]);
+    }
+  })();
+</script>  <section class="doctors">
+    <div class="wrap">
+      <div class="section-head"><h2>Also from these doctors</h2><span>recorded audio and the notes</span></div>
       <div class="doc-grid">
-<article class="doc-card">
-<h3 class="doc-name">Dr Nagi <a class="doc-link" href="https://youtube.com/playlist?list=PLXpwRy1kGVZLsxnGsADccuNAwv-HGUq4Q" target="_blank" rel="noopener">playlist &nearr;</a></h3>
-<p class="doc-meta">6 lectures</p>
-<h4 class="block-label">Explanation <span>6</span></h4>
-<ol class="lec-list"><li><a href="https://youtu.be/Nxe_sj9PCHs" target="_blank" rel="noopener">Physiology · Introduction · 1st lecture · part 1</a><span class="lec-note">No player &middot; opens on YouTube</span></li><li><a href="https://youtu.be/6d9NpNurjtQ" target="_blank" rel="noopener">Physiology · Introduction · 1st lecture · part 2</a><span class="lec-note">No player &middot; opens on YouTube</span></li><li><a href="https://youtu.be/dLiOta56sTE" target="_blank" rel="noopener">Physiology · Introduction · 1st lecture · part 3</a><span class="lec-note">No player &middot; opens on YouTube</span></li><li><a href="https://youtu.be/XWbTiRmrayw" target="_blank" rel="noopener">Physiology · Introduction · lecture 2 · part 1</a><span class="lec-note">No player &middot; opens on YouTube</span></li><li><a href="https://youtu.be/Y5LNArhYNCI" target="_blank" rel="noopener">Physiology · Introduction · lecture 2 · part 2</a><span class="lec-note">No player &middot; opens on YouTube</span></li><li><a href="https://youtu.be/VJfcPOfy0Vg" target="_blank" rel="noopener">Physiology · Introduction · last lecture</a><span class="lec-note">No player &middot; opens on YouTube</span></li></ol>
-</article>
-<article class="doc-card">
-<h3 class="doc-name">Dr Gawad <a class="doc-link" href="https://youtube.com/playlist?list=PLVUF2kMxN7KZMK8IAfwZDQGhRLIcuSEm6" target="_blank" rel="noopener">playlist &nearr;</a></h3>
-<p class="doc-meta">7 lectures</p>
-<h4 class="block-label">Explanation <span>7</span></h4>
-<ol class="lec-list"><li><button class="lec" type="button" data-vid="Vh2DDjipaU0" aria-expanded="false"><span class="lec-name">Lecture 1 — Passive and Active Transport</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="QXWewImw6P8" aria-expanded="false"><span class="lec-name">Lecture 2 — Resting membrane potential and body fluid exchange</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="VlDx1JK30ik" aria-expanded="false"><span class="lec-name">Lecture 3 — Homeostasis</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="QLlnEeiJfK8" aria-expanded="false"><span class="lec-name">Lecture 4 — Reflex action and Autonomic ganglia</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="wfkT8-yCaYc" aria-expanded="false"><span class="lec-name">Lecture 5 — Sympathetic nervous system</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="BKtIMq0jLZg" aria-expanded="false"><span class="lec-name">Lecture 6 — Parasympathetic nervous system</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="W2IYCpeUu5A" aria-expanded="false"><span class="lec-name">Lecture 7 — Chemical transmission</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li></ol>
-</article>
-<article class="doc-card">
-<h3 class="doc-name">Dr Adham Saleh <a class="doc-link" href="https://youtube.com/playlist?list=PLocRZ0aCgqkX6zhJqjFZRuMFcJAJmTE0A" target="_blank" rel="noopener">playlist &nearr;</a></h3>
-<p class="doc-meta">8 lectures</p>
-<h4 class="block-label">Explanation <span>8</span></h4>
-<ol class="lec-list"><li><button class="lec" type="button" data-vid="CNaXJUfzCMU" aria-expanded="false"><span class="lec-name">Passive transport · introduction to Physiology</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="X4geL2EaGvg" aria-expanded="false"><span class="lec-name">Active transport</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="xZfmho8T_iE" aria-expanded="false"><span class="lec-name">Osmosis</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="FIqcox6540w" aria-expanded="false"><span class="lec-name">Homeostasis</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="MllAw9bw6ow" aria-expanded="false"><span class="lec-name">Introduction to ANS</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="-BY20ZSp4NU" aria-expanded="false"><span class="lec-name">Sympathetic nervous system</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="Ln0OAGq1-Mw" aria-expanded="false"><span class="lec-name">Parasympathetic nervous system · Foundation</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="clkpe_UqYhA" aria-expanded="false"><span class="lec-name">Chemical transmission</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li></ol>
-</article>
-<article class="doc-card">
-<h3 class="doc-name">Dr Ahmed Kantoush</h3>
-<p class="doc-meta">6 lectures</p>
-<h4 class="block-label">Explanation <span>6</span></h4>
-<ol class="lec-list"><li><button class="lec" type="button" data-vid="3zI6yT66Xhc" aria-expanded="false"><span class="lec-name">Passive transport</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="X6_BrqAEpSk" aria-expanded="false"><span class="lec-name">Active transport</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="393RMkC0zOI" aria-expanded="false"><span class="lec-name">Vesicular transport (Histology)</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="dQS7g3M8wV4" aria-expanded="false"><span class="lec-name">Introduction to the autonomic nervous system</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="bvbMMwxydC0" aria-expanded="false"><span class="lec-name">Function of sympathetic and parasympathetic</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li><li><button class="lec" type="button" data-vid="CfIe6MF8A2U" aria-expanded="false"><span class="lec-name">Autonomic control, tone and reflexes</span><span class="lec-play" aria-hidden="true"></span></button><div class="lec-player" hidden></div><span class="lec-note">No recording yet</span></li></ol>
-</article>
 <article class="doc-card">
 <h3 class="doc-name">Dr Aliaa</h3>
 <p class="doc-meta">11 recorded lectures, 9 of them playable here</p>
 <h4 class="block-label">Recorded lectures <span>9</span></h4>
-<ol class="lec-list lec-list--audio"><li><span class="read-name">Lecture 1 &middot; 1 h 08 m &middot; Transport across the cell membrane</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-1.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 2 &middot; 1 h 32 m</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-2.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 3</span><span class="lec-note">No recording &middot; the file in the transfer is unreadable</span></li><li><span class="read-name">Lecture 4 &middot; 1 h 22 m &middot; Water movement across the membrane</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-4.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 5 &middot; 1 h 38 m &middot; Homeostasis</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-5.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 6 &middot; 1 h 16 m</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-6.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 7 &middot; 1 h 34 m</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-7.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 8</span><span class="lec-note">No recording &middot; this file is byte-identical to lecture 7</span></li><li><span class="read-name">Lecture 9 &middot; 1 h 16 m &middot; Autonomic tone</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-9.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 10 &middot; 1 h 21 m &middot; Parasympathetic outflow</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-10.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 11 &middot; 36 m &middot; Adrenergic receptors</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-11.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li></ol>
-</article>
+
+<ol class="lec-list"><li><span class="read-name">Lecture 1 &middot; 1 h 08 m &middot; Transport across the cell membrane</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-1.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 2 &middot; 1 h 32 m</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-2.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 3</span><span class="lec-note">No recording &middot; the file in the transfer is unreadable</span></li><li><span class="read-name">Lecture 4 &middot; 1 h 22 m &middot; Water movement across the membrane</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-4.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 5 &middot; 1 h 38 m &middot; Homeostasis</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-5.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 6 &middot; 1 h 16 m</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-6.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 7 &middot; 1 h 34 m</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-7.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 8</span><span class="lec-note">No recording &middot; this file is byte-identical to lecture 7</span></li><li><span class="read-name">Lecture 9 &middot; 1 h 16 m &middot; Autonomic tone</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-9.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 10 &middot; 1 h 21 m &middot; Parasympathetic outflow</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-10.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 11 &middot; 36 m &middot; Adrenergic receptors</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/aliaa-lecture-11.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li></ol></article>
 <article class="doc-card">
 <h3 class="doc-name">Dr Mohamed Elshereef</h3>
 <p class="doc-meta">5 recorded lectures</p>
 <h4 class="block-label">Recorded lectures <span>5</span></h4>
-<ol class="lec-list lec-list--audio"><li><span class="read-name">Lecture 3 &middot; 1 h 18 m &middot; Resting membrane potential</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-3.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 4 &middot; 1 h 16 m &middot; Osmolarity and osmolality</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-4.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 5 &middot; 1 h 15 m &middot; From the basics to the nervous system</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-5.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 6 &middot; 1 h 21 m &middot; Nervous and hormonal control</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-6.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 7 &middot; 1 h 16 m &middot; The autonomic nervous system and its two divisions</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-7.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li></ol>
+
 <div data-push-slot></div>
-</article>
+<ol class="lec-list"><li><span class="read-name">Lecture 3 &middot; 1 h 18 m &middot; Resting membrane potential</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-3.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 4 &middot; 1 h 16 m &middot; Osmolarity and osmolality</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-4.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 5 &middot; 1 h 15 m &middot; From the basics to the nervous system</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-5.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 6 &middot; 1 h 21 m &middot; Nervous and hormonal control</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-6.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li><li><span class="read-name">Lecture 7 &middot; 1 h 16 m &middot; The autonomic nervous system and its two divisions</span><audio controls preload="metadata" src="https://nexamedofficial.github.io/assets/materials/physiology/audio/elshereef-lecture-7.m4a"></audio><span data-nosummary="1" hidden></span><span class="lec-note">No recording yet</span></li></ol></article>
       </div>
     </div>
   </section>
+
 </main>
 <footer class="site-footer">
   <div class="wrap">
