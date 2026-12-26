@@ -433,12 +433,12 @@
        numbers are the ones the browser holds right now. */
     var offCSS = ".nav-offline{margin:10px 0 2px;padding:12px 4px 4px;border-top:1px solid rgba(157,180,187,.18)}"
       + ".nav-offline-title{margin:0 0 6px;font:600 11px/1 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;"
-      + "letter-spacing:.16em;text-transform:uppercase;color:#9db4bb}"
-      + ".nav-offline-line{margin:0 0 8px;font:400 12.5px/1.45 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:#c7d7db}"
+      + "letter-spacing:.16em;text-transform:uppercase;color:currentColor;opacity:.55}"
+      + ".nav-offline-line{margin:0 0 8px;font:400 12.5px/1.45 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:currentColor;opacity:.8}"
       + ".nav-offline-clear{width:100%;margin:2px 0 4px;padding:9px 12px;border-radius:9px;"
-      + "border:1px solid rgba(157,180,187,.3);background:none;color:#f0fbf9;"
+      + "border:1px solid currentColor;background:none;color:currentColor;opacity:.9;"
       + "font:500 12.5px system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;cursor:pointer}"
-      + ".nav-offline-clear:hover{border-color:rgba(201,162,39,.6)}";
+      + ".nav-offline-clear:hover{border-color:#c9a227;color:#c9a227;opacity:1}";
     if (!document.getElementById("nx-offline-menu-css")) {
       var offStyle = document.createElement("style");
       offStyle.id = "nx-offline-menu-css"; offStyle.textContent = offCSS;
