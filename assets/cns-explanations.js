@@ -1197,44 +1197,44 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-053": {
   "right": [
-   "الإجابة الصحيحة هي (A) Apical dendrites of underlying pyramidal cells and horizontal fibers.",
-   "الطبقة الجزيئية (molecular layer, layer I) هي الطبقة السطحية للقشرة المخية، وتتكون أساساً من التشعبات القمية (apical dendrites) للخلايا الهرمية في الطبقات الأعمق ومن ألياف أفقية، وتكاد تخلو من أجسام الخلايا."
+   "The correct answer is (A) Apical dendrites of underlying pyramidal cells and horizontal fibers.",
+   "The molecular layer (layer I) is the surface layer of the cerebral cortex; it consists mainly of the apical dendrites of the pyramidal cells of the deeper layers and of horizontal fibres, and it is almost free of cell bodies."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "أجسام الخلايا الحبيبية (granule cells) في الطبقتين الثانية والرابعة."
+    "reason": "The bodies of the granule cells lie in layers II and IV."
    },
    {
     "label": "C",
-    "reason": "الخلايا المغزلية متعددة الأشكال (multiform/fusiform) في الطبقة السادسة."
+    "reason": "The multiform (fusiform) cells lie in layer VI."
    },
    {
     "label": "D",
-    "reason": "خلايا بيتز العملاقة (Betz cells) في الطبقة الخامسة في القشرة الحركية."
+    "reason": "The Betz cells lie in layer V of the motor cortex."
    }
   ],
   "keyPoints": [
-   "layer I = apical dendrites + horizontal fibers، بلا أجسام خلايا."
+   "layer I = apical dendrites and horizontal fibres, with no cell bodies."
   ]
  },
  "cns-final-exam-054": {
   "right": [
-   "الإجابة الصحيحة هي (A) Primary sensory area.",
-   "القشرة الحبيبية (granular cortex) غنية بالخلايا الحبيبية الصغيرة وتكون رقيقة في الطبقات الهرمية، وهي صفة المناطق الحسية الأولية مثل القشرة الحسية الجسدية، لأن وظيفتها استقبال الألياف الصاعدة."
+   "The correct answer is (A) Primary sensory area.",
+   "The granular cortex is rich in small granule cells and thin in the pyramidal layers; this is the feature of the primary sensory areas such as the somatosensory cortex, because their job is to receive ascending fibres."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "المنطقة الحركية الأولية قشرة عديمة الحبيبات (agranular) وغنية بالخلايا الهرمية الكبيرة."
+    "reason": "The primary motor area is agranular cortex and is rich in large pyramidal cells."
    },
    {
     "label": "C",
-    "reason": "القشرة أمام الحركية تشارك في تخطيط الحركة وتغلب عليها صفة الحركية لا الحبيبية."
+    "reason": "The premotor cortex takes part in planning movement and is motor in character, not granular."
    },
    {
     "label": "D",
-    "reason": "مناطق الترابط الحركي ليست المناطق الحسية الأولية."
+    "reason": "The motor association areas are not primary sensory areas."
    }
   ],
   "keyPoints": [
@@ -1266,94 +1266,94 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-005": {
   "right": [
-   "الإجابة الصحيحة هي (B) The specific neural pathway activated.",
-   "كل المستقبلات الحسية تنتج جهد فعل بتغير نفاذية الأيونات، لكن تمييز نوع الحس (لمس، ألم، حرارة) يعتمد على السبيل العصبي المحدد الذي تسلكه الألياف ومحطاته في النخاع وجذع الدماغ والقشرة (labelled line principle)."
+   "The correct answer is (B) The specific neural pathway activated.",
+   "All sensory receptors produce an action potential by changing ion permeability, but telling one kind of sensation from another (touch, pain, heat) depends on the specific neural pathway the fibres take and its stations in the cord, brainstem and cortex (the labelled line principle)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الناقل العصبي في المحطة الأولى متشابه إلى حد كبير بين الألياف الحسية."
+    "reason": "The neurotransmitter at the first station is much the same across sensory fibres."
    },
    {
     "label": "C",
-    "reason": "قنوات الأيونات متشابهة في توليد جهد المستقبل ولا تحدد نوع الحس."
+    "reason": "Ion channels are similar in generating the receptor potential and do not decide the kind of sensation."
    },
    {
     "label": "D",
-    "reason": "حجم جهد المستقبل يعبر عن شدة المنبه، لا عن نوعه."
+    "reason": "The size of the receptor potential expresses the strength of the stimulus, not its kind."
    }
   ],
   "keyPoints": [
-   "modality تُحدد بالمسار العصبي (labelled line)، لا بشكل جهد المستقبل."
+   "modality is set by the neural pathway (labelled line), not by the shape of the receptor potential."
   ]
  },
  "cns-final-exam-2-006": {
   "right": [
-   "الإجابة الصحيحة هي (C) Reciprocal inhibition.",
-   "في منعكس الركبة تنقبض العضلة الرباعية وتسترخي عضلات المأبض في الوقت نفسه، لأن الألياف الحسية Ia تنبه العصبون الحركي للرباعية وتنبه في الوقت ذاته عصبوناً بينياً مثبطاً يعوق العصبون الحركي للعضلة المضادة؛ وهذا هو التثبيط المتبادل."
+   "The correct answer is (C) Reciprocal inhibition.",
+   "In the knee jerk the quadriceps contracts while the hamstrings relax at the same time, because Ia sensory fibres excite the motor neuron of the quadriceps and at the same time excite an inhibitory interneuron that inhibits the motor neuron of the antagonist muscle; this is reciprocal inhibition."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الإشعاع (radiation) انتشار التنبيه لعصبونات مجاورة، وليس تفسير استرخاء العضلة المضادة."
+    "reason": "Radiation is the spread of excitation to neighbouring neurons, not the explanation of the antagonist relaxing."
    },
    {
     "label": "B",
-    "reason": "الاستمرار بعد التنبيه (after-discharge) يطيل الاستجابة بعد زوال المنبه."
+    "reason": "After-discharge lengthens the response after the stimulus has gone."
    },
    {
     "label": "D",
-    "reason": "التداخل (occlusion) ظاهرة تجميع الاستجابات في المسارات المشتركة."
+    "reason": "Occlusion is the pooling of responses in shared pathways."
    }
   ],
   "keyPoints": [
-   "reciprocal inhibition = تنبيه الرباعية مع تثبيط المضادة عبر عصبون بيني مثبط."
+   "reciprocal inhibition = excitation of the quadriceps with inhibition of the antagonist through an inhibitory interneuron."
   ]
  },
  "cns-final-exam-2-007": {
   "right": [
-   "الإجابة الصحيحة هي (B) Golgi tendon organ activation inhibits biceps α-motor neurons.",
-   "عضو وتر جولجي (Golgi tendon organ) حساس للشد العضلي الشديد، وعند رفع ثقل يفوق الاحتمال يرسل إشارات عبر ألياف Ib تنبه عصبوناً بينياً مثبطاً يعوق العصبون الحركي ألفا للعضلة نفسها، فيسترخي العضلة ويُسقط الحمل حمايةً لها (clasp-knife reflex)."
+   "The correct answer is (B) Golgi tendon organ activation inhibits biceps alpha-motor neurons.",
+   "The Golgi tendon organ is sensitive to strong muscle tension; when a weight greater than the muscle can hold is lifted, it signals through Ib fibres that excite an inhibitory interneuron, which inhibits the alpha motor neuron of that same muscle, so the muscle relaxes and the load drops to protect it (the clasp-knife reflex)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المغازل العضلية Ia تنبه العضلة على الانقباض، وهذا عكس ما يحدث عند الحمل الزائد."
+    "reason": "Ia fibres from the muscle spindles excite the muscle to contract, which is the opposite of what happens with an excessive load."
    },
    {
     "label": "C",
-    "reason": "التثبيط هنا منعكس نخاعي، لا تثبيط قشري مباشر."
+    "reason": "The inhibition here is a spinal reflex, not direct cortical inhibition."
    },
    {
     "label": "D",
-    "reason": "زيادة إفراز العصبون الحركي جاما تزيد حساسية المغزل وترفع التوتر، لا تخفضه."
+    "reason": "More gamma motor neuron activity raises spindle sensitivity and increases tone; it does not lower it."
    }
   ],
   "keyPoints": [
-   "Golgi tendon organ → Ib → تثبيط α للعضلة نفسها عند الشد الزائد."
+   "Golgi tendon organ to Ib fibres inhibits the alpha motor neuron of the same muscle under excessive tension."
   ]
  },
  "cns-final-exam-2-008": {
   "right": [
-   "الإجابة الصحيحة هي (B) Skills like typing or riding a bicycle.",
-   "الذاكرة الإجرائية (procedural memory) للحركات والمهارات تُخزن في العقد القاعدية والمخيخ، ولا تحتاج الحصين، فيحتفظ بها المريض ذو التلف الثنائي للحصين، بينما يفقد تكوين الذكريات الجديدة (anterograde amnesia)."
+   "The correct answer is (B) Skills like typing or riding a bicycle.",
+   "Procedural memory for movements and skills is stored in the basal ganglia and cerebellum and does not need the hippocampus, so a patient with bilateral hippocampal damage keeps it while losing the formation of new memories (anterograde amnesia)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "قوائم الكلمات الجديدة ذاكرة تصريحية تحتاج الحصين، فلا تُكتسب."
+    "reason": "Lists of new words are declarative memory and need the hippocampus, so they are not acquired."
    },
    {
     "label": "C",
-    "reason": "ما أكل أمس ذاكرة عرضية (episodic) تحتاج الحصين."
+    "reason": "What he ate yesterday is episodic memory and needs the hippocampus."
    },
    {
     "label": "D",
-    "reason": "تذكر عيد ميلاده الأخير ذاكرة عرضية تحتاج الحصين."
+    "reason": "Remembering his last birthday is episodic memory and needs the hippocampus."
    }
   ],
   "keyPoints": [
-   "procedural memory محفوظة بعد تلف الحصين. episodic/declarative مفقودة."
+   "procedural memory survives hippocampal damage; episodic and declarative memory do not."
   ]
  },
  "cns-final-exam-2-009": {
@@ -1381,71 +1381,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-010": {
   "right": [
-   "الإجابة الصحيحة هي (C) Cingulate gyrus.",
-   "التلفيف الحزامي (cingulate gyrus) هو المكون القشري للجهاز الحوفي الذي يربط بين الإحساس والاستجابة العاطفية، ويشارك في تنظيم الدافعية (motivation) والسلوك العاطفي، ويؤثر في الوظائف الذاتية عبر اتصالاته بتحت المهاد."
+   "The correct answer is (C) Cingulate gyrus.",
+   "The cingulate gyrus is the cortical component of the limbic system that links sensation with emotional response; it takes part in regulating motivation and emotional behaviour and influences autonomic function through its connections with the hypothalamus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الجسم الحلمي (mammillary body) جزء تحت المهادي في دائرة بابيز، لا مكون قشري."
+    "reason": "The mammillary body is a hypothalamic part of the Papez circuit, not a cortical component."
    },
    {
     "label": "B",
-    "reason": "الحصين مسؤول عن الذاكرة والتوجه المكاني، لا عن العاطفة والدافعية."
+    "reason": "The hippocampus is responsible for memory and spatial orientation, not for emotion and motivation."
    },
    {
     "label": "D",
-    "reason": "الأنوية الحاجزية (septal nuclei) تحت قشرية، وتخص السلوك والمكافأة لا القشرة العاطفية."
+    "reason": "The septal nuclei are subcortical and belong to behaviour and reward, not to the emotional cortex."
    }
   ],
   "keyPoints": [
-   "cingulate gyrus = المكون القشري للجهاز الحوفي المسؤول عن العاطفة والدافعية."
+   "cingulate gyrus = the cortical component of the limbic system responsible for emotion and motivation."
   ]
  },
  "cns-final-exam-2-011": {
   "right": [
-   "الإجابة الصحيحة هي (B) Ascending reticular activating system.",
-   "الجهاز الشبكي الصاعد المنشط (ARAS) في جذع الدماغ هو الذي يحفظ الوعي بتنشيطه للقشرة عبر المهاد؛ ونزيف صغير في الجسر يمكن أن يقطعه فيدخل المريض في غيبوبة مع سلامة القشرة."
+   "The correct answer is (B) Ascending reticular activating system.",
+   "The ascending reticular activating system in the brainstem keeps consciousness by activating the cortex through the thalamus; a small bleed in the pons can cut it and put the patient in coma while the cortex itself is intact."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المهاد البطني الوحشي محطة حسية حركية، وإصابته لا تفسر غيبوبة كاملة مع سلامة القشرة."
+    "reason": "The ventrolateral thalamus is a sensory and motor relay, and damage to it does not explain full coma with an intact cortex."
    },
    {
     "label": "C",
-    "reason": "السبيل الشوكي المهادي ناقل للألم والحرارة، ولا علاقة له بمستوى الوعي."
+    "reason": "The spinothalamic tract carries pain and temperature and has nothing to do with the level of consciousness."
    },
    {
     "label": "D",
-    "reason": "دودة المخيخ تخص الاتزان والتنسيق، لا الوعي."
+    "reason": "The cerebellar vermis serves balance and coordination, not consciousness."
    }
   ],
   "keyPoints": [
-   "الوعي = ARAS ينشط القشرة. قطعُه في الجسر يسبب غيبوبة."
+   "consciousness = the ARAS activating the cortex; cutting it in the pons causes coma."
   ]
  },
  "cns-final-exam-2-012": {
   "right": [
-   "الإجابة الصحيحة هي (B) Cholinergic projections from brainstem.",
-   "تنشيط القشرة المخية أثناء اليقظة يعتمد أساساً على الإسقاطات الكولينية الصاعدة من نوى جذع الدماغ (مثل النواة الركبية والجسرية الظهرية)، والتي تزيد استثارة القشرة وتنظم النوم واليقظة."
+   "The correct answer is (B) Cholinergic projections from brainstem.",
+   "Activation of the cortex during wakefulness depends mainly on ascending cholinergic projections from brainstem nuclei (such as the pedunculopontine and laterodorsal tegmental nuclei), which raise cortical excitability and regulate sleep and wakefulness."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "مسار الدوبامين الجسمي المخطط (nigrostriatal) يخص تنظيم الحركة، لا تنشيط القشرة."
+    "reason": "The nigrostriatal dopamine pathway serves the control of movement, not cortical activation."
    },
    {
     "label": "C",
-    "reason": "خلايا بوركنجي في المخيخ مثبطة GABA وتخص التنسيق الحركي."
+    "reason": "Purkinje cells of the cerebellum are GABAergic and inhibitory and serve motor coordination."
    },
    {
     "label": "D",
-    "reason": "العصبونات البينية الغليسينية في النخاع تثبط العصبونات الحركية، ولا تشارك في تنشيط القشرة."
+    "reason": "Glycinergic interneurons in the cord inhibit motor neurons and take no part in cortical activation."
    }
   ],
   "keyPoints": [
-   "اليقظة = إسقاطات كولينية صاعدة من جذع الدماغ."
+   "wakefulness = ascending cholinergic projections from the brainstem."
   ]
  },
  "cns-final-exam-2-013": {
@@ -1542,186 +1542,186 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-017": {
   "right": [
-   "الإجابة الصحيحة هي (B) Eye movements and axial posture.",
-   "النواة السقفية (fastigial nucleus) هي نواة المخيخ المرتبطة بالجهاز الدهليزي، وتتحكم في حركات العين (saccades) وتوتر العضلات المحورية ووضع الجسم، فإصابتها تسبب ترنحاً جذعياً ورأرأة."
+   "The correct answer is (B) Eye movements and axial posture.",
+   "The fastigial nucleus is the cerebellar nucleus linked to the vestibular system; it controls eye movements (saccades) and the tone of the axial muscles and the posture of the body, so damage to it causes truncal ataxia and nystagmus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "حركة الأطراف البعيدة تخص النواة المسننة (dentate nucleus)."
+    "reason": "Movement of the distal limbs belongs to the dentate nucleus."
    },
    {
     "label": "C",
-    "reason": "حركة اليد الدقيقة أيضاً من وظائف النواة المسننة والقشرة الحركية."
+    "reason": "Fine hand movement is also a function of the dentate nucleus and the motor cortex."
    },
    {
     "label": "D",
-    "reason": "تلف النطق يظهر في إصابات النواة المسننة والمخيخ العلوي، لا السقفية بشكل خاص."
+    "reason": "Speech disturbance appears with lesions of the dentate nucleus and the superior cerebellum, not specifically the fastigial."
    }
   ],
   "keyPoints": [
-   "fastigial = eye movements + axial posture. dentate = distal limb."
+   "fastigial = eye movements and axial posture. dentate = distal limb."
   ]
  },
  "cns-final-exam-2-018": {
   "right": [
-   "الإجابة الصحيحة هي (D) Light reflex is lost but both pupils constrict with near response.",
-   "ألياف النواة أمام السقفية (pretectal nucleus) هي التي تنقل الضوء إلى نواتي إيدنجر-ويستفال؛ فإصابتها تقطع منعكس الضوء (light reflex) بينما يبقى مسار الاستجابة القريبة (near response) سليماً لأنه يسلك من القشرة البصرية إلى نواة العصب الثالث مباشرة، فلا يتأثر بالآفة أمام السقفية. وهذه صورة منعكس أرغيل روبرتسون."
+   "The correct answer is (D) Light reflex is lost but both pupils constrict with near response.",
+   "The fibres of the pretectal nucleus are what carry light to the two Edinger-Westphal nuclei, so damage to it cuts the light reflex, while the near response stays intact because it runs from the visual cortex to the third nerve nucleus directly and so is not affected by a pretectal lesion. This is the picture of the Argyll Robertson reflex."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "توسع الحدقتين عند تسليط الضوء هو عكس الاستجابة الطبيعية، ولا ينتج عن انقطاع المسار أمام السقفي وحده."
+    "reason": "Dilating both pupils in the light is the opposite of the normal response and does not follow a cut in the pretectal pathway alone."
    },
    {
     "label": "B",
-    "reason": "الاستجابة القريبة لا تمر بالنواة أمام السقفية، فتبقى سليمة لا مفقودة."
+    "reason": "The near response does not pass through the pretectal nucleus, so it stays intact rather than being lost."
    },
    {
     "label": "C",
-    "reason": "تضيق الحدقتين طبيعياً عند تسليط الضوء هو ما يفقده المريض بآفة المسار أمام السقفي، فلا يصح وصفه كأنه موجود."
+    "reason": "The pupils constricting normally in the light is exactly what the patient loses with a pretectal lesion, so it cannot be described as present."
    }
   ],
   "keyPoints": [
-   "pretectal lesion = منعكس الضوء مفقود + الاستجابة القريبة سليمة."
+   "pretectal lesion = light reflex lost and near response intact."
   ]
  },
  "cns-final-exam-2-019": {
   "right": [
-   "الإجابة الصحيحة هي (C) High levels of intracellular cGMP keeping Na channels open.",
-   "في الظلام يكون تركيز cGMP عالياً داخل الخلية المستقبلة للضوء، فيبقي قنوات الصوديوم المفتوحة ويستمر تدفق الصوديوم الداخل، فتبقى الخلية في حالة إزالة استقطاب (depolarization) وتفرز الناقل العصبي باستمرار."
+   "The correct answer is (C) High levels of intracellular cGMP keeping Na channels open.",
+   "In the dark the cGMP concentration inside the photoreceptor is high, which keeps the sodium channels open and the inward sodium current flowing, so the cell stays depolarised and releases transmitter continuously."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "تنشيط الترانسديوسين (transducin) يحدث في الضوء لا في الظلام، ويؤدي إلى تقليل cGMP لا زيادته."
+    "reason": "Activating transducin happens in the light, not in the dark, and it lowers cGMP rather than raising it."
    },
    {
     "label": "B",
-    "reason": "إغلاق قنوات الصوديوم بفعل الفوسفودايستراز هو استجابة الضوء التي تسبب فرط الاستقطاب."
+    "reason": "Closing the sodium channels through phosphodiesterase is the response to light that causes hyperpolarisation."
    },
    {
     "label": "D",
-    "reason": "فرط الاستقطاب (hyperpolarization) هو استجابة المستقبل للضوء، لا حالة الظلام."
+    "reason": "Hyperpolarisation is the receptor's response to light, not its state in the dark."
    }
   ],
   "keyPoints": [
-   "ظلام = cGMP عالٍ = قنوات Na مفتوحة = depolarization. ضوء = cGMP منخفض = hyperpolarization."
+   "dark = high cGMP = open Na channels = depolarisation. Light = low cGMP = hyperpolarisation."
   ]
  },
  "cns-final-exam-2-020": {
   "right": [
-   "الإجابة الصحيحة هي (B) Rotates the face to the opposite side.",
-   "العضلة القصية الترقوية الحلمية (sternocleidomastoid) عند انقباضها من جهة واحدة تدير الوجه إلى الجهة المقابلة وتثني الرقبة نحو نفس الجهة، لأن أليافها تمر من الناتئ الحلمي إلى القص والترقوة."
+   "The correct answer is (B) Rotates the face to the opposite side.",
+   "When the sternocleidomastoid contracts on one side it rotates the face to the opposite side and flexes the neck towards the same side, because its fibres run from the mastoid process to the sternum and clavicle."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "إدارة الوجه إلى نفس جهة العضلة وظيفة العضلة شبه المنحرفة (trapezius) لا القصية الترقوية."
+    "reason": "Rotating the face to the same side is the action of trapezius, not sternocleidomastoid."
    },
    {
     "label": "C",
-    "reason": "تميل الرأس إلى نفس جهة العضلة المنقبضة، لا إلى الجهة المقابلة."
+    "reason": "It tilts the head towards the same side as the contracting muscle, not the opposite side."
    },
    {
     "label": "D",
-    "reason": "فرد الرقبة (extension) يحدث عند انقباض العضلتين معاً من الخلف، وليس من عملها من جهة واحدة."
+    "reason": "Extension of the neck happens when both muscles contract from behind and is not its action on one side."
    }
   ],
   "keyPoints": [
-   "SCM من جهة = إدارة الوجه للجهة المقابلة + ثني الرقبة لنفس الجهة."
+   "SCM on one side = rotates the face to the opposite side and flexes the neck to the same side."
   ]
  },
  "cns-final-exam-2-021": {
   "right": [
-   "الإجابة الصحيحة هي (C) Greater occipital nerve.",
-   "المثلث تحت القذالي (suboccipital triangle) يحده من الأعلى العضلة المستقيمة الخلفية الكبيرة، ومن الجانبين العضلتان المائلتان العلوية والسفلية، ويشكل سقفه العضلة السفلية الرأسية (semispinalis capitis) واللفافة؛ ويعبر هذا السقف العصب القذالي الأكبر (greater occipital nerve)، وهو الفرع الظهري للعصب الشوكي C2."
+   "The correct answer is (C) Greater occipital nerve.",
+   "The suboccipital triangle is bounded above by rectus capitis posterior major and on the sides by the superior and inferior oblique muscles, and its roof is formed by semispinalis capitis and the fascia; the greater occipital nerve, the dorsal ramus of spinal nerve C2, crosses that roof."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الأذني الكبير (great auricular) من الضفيرة العنقية السطحية ويمر على العضلة القصية الترقوية الحلمية، لا في سقف المثلث تحت القذالي."
+    "reason": "The great auricular nerve comes from the superficial cervical plexus and crosses sternocleidomastoid, not the roof of the suboccipital triangle."
    },
    {
     "label": "B",
-    "reason": "العصب العنقي المستعرض (transverse cervical) من الضفيرة العنقية السطحية ويمر في الرقبة الأمامية."
+    "reason": "The transverse cervical nerve comes from the superficial cervical plexus and runs in the front of the neck."
    },
    {
     "label": "D",
-    "reason": "العصب القذالي الأصغر (lesser occipital) من الضفيرة العنقية السطحية ويمر على الحد الخلفي للعضلة القصية الترقوية."
+    "reason": "The lesser occipital nerve comes from the superficial cervical plexus and runs on the posterior border of sternocleidomastoid."
    }
   ],
   "keyPoints": [
-   "greater occipital nerve (C2 dorsal ramus) يعبر سقف suboccipital triangle."
+   "the greater occipital nerve (dorsal ramus of C2) crosses the roof of the suboccipital triangle."
   ]
  },
  "cns-final-exam-2-022": {
   "right": [
-   "الإجابة الصحيحة هي (A) Vagus.",
-   "العصب المبهم (vagus) ينزل داخل غمد السباتي (carotid sheath) بين الشريان السباتي والوريد الوداجي الباطن، وهو في المثلث السباتي عرضة للإصابة أثناء تشريح الرقبة الجذري، وإصابته تسبب بحة الصوت وعسر البلع."
+   "The correct answer is (A) Vagus.",
+   "The vagus descends inside the carotid sheath between the carotid artery and the internal jugular vein; in the carotid triangle it is exposed during radical neck dissection, and damage to it causes hoarseness and difficulty swallowing."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "العصب البلعومي اللساني أعلى من المثلث السباتي، يخرج من الثقبة الممزقة الخلفية ويعبر بين السباتي الباطن والعضلة الإبرية البلعومية."
+    "reason": "The glossopharyngeal nerve lies above the carotid triangle; it leaves the jugular foramen and passes between the internal carotid and stylopharyngeus."
    },
    {
     "label": "C",
-    "reason": "العصب الوجهي داخل القناة الوجهية في العظم الصدغي، ولا يمر بالمثلث السباتي."
+    "reason": "The facial nerve runs in the facial canal of the temporal bone and does not pass through the carotid triangle."
    },
    {
     "label": "D",
-    "reason": "العصب إلى العضلة الضرسية اللامية فرع صغير من V3 في منطقة تحت الفك، بعيد عن المثلث السباتي."
+    "reason": "The nerve to mylohyoid is a small branch of V3 in the submandibular region, far from the carotid triangle."
    }
   ],
   "keyPoints": [
-   "vagus في carotid sheath داخل المثلث السباتي = العصب الأخطر في تشريح الرقبة."
+   "the vagus in the carotid sheath within the carotid triangle is the most dangerous nerve in neck dissection."
   ]
  },
  "cns-final-exam-2-023": {
   "right": [
-   "الإجابة الصحيحة هي (D) Infraorbital.",
-   "العصب تحت الحجاج (infraorbital nerve) هو استمرار العصب الفكي العلوي (maxillary nerve, V2) بعد خروجه من الثقبة تحت الحجاجية، ويوزع الإحساس على الجلد فوق الفك والأنف الجانبي والشفة العليا."
+   "The correct answer is (D) Infraorbital.",
+   "The infraorbital nerve is the continuation of the maxillary nerve (V2) after it leaves the infraorbital foramen, and it carries sensation from the skin over the maxilla, the side of the nose and the upper lip."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الفرع السحائي (meningeal) فرع صغير من V2 يعود لتغذية الجافية، وليس استمراراً للعصب."
+    "reason": "The meningeal branch is a small branch of V2 that turns back to supply the dura and is not the continuation of the nerve."
    },
    {
     "label": "B",
-    "reason": "الفروع العقدية (ganglionic) فروع صغيرة من العقدة الجناحية الحنكية، لا استمرار للعصب."
+    "reason": "The ganglionic branches are small branches from the pterygopalatine ganglion, not a continuation of the nerve."
    },
    {
     "label": "C",
-    "reason": "العصب الوجني (zygomatic) فرع من V2 في الحفرة الجناحية الحنكية، لا امتداد له."
+    "reason": "The zygomatic nerve is a branch of V2 in the pterygopalatine fossa and is not its continuation."
    }
   ],
   "keyPoints": [
-   "V2 يستمر كـ infraorbital nerve بعد foramen rotundum."
+   "V2 continues as the infraorbital nerve after the foramen rotundum."
   ]
  },
  "cns-final-exam-2-025": {
   "right": [
-   "الإجابة الصحيحة هي (B) Cranial accessory.",
-   "العصب الإضافي القحفي (cranial accessory, XI) ينضم إلى العقدة السفلية للعصب المبهم (inferior ganglion of vagus) ويمر معه لفترة قبل أن ينفصل ليغذي العضلة القصية الترقوية الحلمية وشبه المنحرفة."
+   "The correct answer is (B) Cranial accessory.",
+   "The cranial accessory (XI) joins the inferior ganglion of the vagus and runs with it for a time before separating to supply sternocleidomastoid and trapezius."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الوجهي لا يتصل بالعقدة السفلية للمبهم؛ اتصاله بالعقدة العلوية عبر عصب صغير فقط."
+    "reason": "The facial nerve does not join the inferior ganglion of the vagus; its connection is to the superior ganglion through a small nerve only."
    },
    {
     "label": "C",
-    "reason": "العصب الإضافي الشوكي (spinal accessory) يصعد عبر الثقبة العظمى ويلتحم بالعصب الإضافي القحفي، لكن الذي ينضم للعقدة السفلية هو الجزء القحفي."
+    "reason": "The spinal accessory ascends through the foramen magnum and joins the cranial accessory, but the part that joins the inferior ganglion is the cranial part."
    },
    {
     "label": "D",
-    "reason": "العصب البلعومي اللساني له عقدتاه المستقلتان، ولا ينضم إلى عقدة المبهم."
+    "reason": "The glossopharyngeal nerve has its own two ganglia and does not join the vagal ganglion."
    }
   ],
   "keyPoints": [
-   "cranial accessory (XI) ينضم إلى العقدة السفلية للـ vagus."
+   "the cranial accessory (XI) joins the inferior ganglion of the vagus."
   ]
  },
  "cns-final-exam-2-026": {
