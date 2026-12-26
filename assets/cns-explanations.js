@@ -2462,25 +2462,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-010": {
   "right": [
-   "The abducent nerve runs through the cavernous sinus close to the internal carotid.",
-   "Its lesion leaves the eye unable to abduct, with horizontal double vision."
+   "The correct answer is (C) Abducent.",
+   "The abducent nerve supplies the lateral rectus and is therefore responsible for abduction of the eye, so its loss is what stops the eye moving laterally. In the cavernous sinus the oculomotor, trochlear, ophthalmic and maxillary nerves lie in the lateral wall, while the abducent nerve lies free within the cavity of the sinus, inferolateral to the internal carotid artery. The book's applied anatomy of cavernous sinus thrombosis states that it affects the cranial nerves related to the sinus, causing squint or ophthalmoplegia, and that it produces oedema of the eyeball and lids, which fits the headache, double vision and swelling around the eye here."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "An oculomotor lesion gives ptosis and a dilated pupil."
+    "reason": "The oculomotor nerve lies in the lateral wall of the sinus. Its lesion gives ptosis, a dilated pupil and an eye that is turned down and out, not an isolated failure of lateral movement."
    },
    {
     "label": "B",
-    "reason": "A trochlear lesion gives vertical diplopia, worst on looking down and in."
+    "reason": "The trochlear nerve also lies in the lateral wall and supplies the superior oblique, so its lesion causes vertical double vision rather than loss of abduction."
    },
    {
     "label": "D",
-    "reason": "The ophthalmic nerve is sensory to forehead and cornea, not motor."
+    "reason": "The ophthalmic division of the trigeminal nerve is sensory and lies in the lateral wall; its lesion causes loss of sensation over the forehead and cornea, not ophthalmoplegia."
    }
   ],
   "keyPoints": [
-   "Abducent lies nearest the carotid in the cavernous sinus, so it fails first."
+   "In the cavernous sinus: III, IV, V1 and V2 in the lateral wall; the internal carotid artery and the abducent nerve within the cavity."
   ]
  },
  "cns-f2029-012": {
