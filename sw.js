@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v21";
+var VERSION = "v22";
 /* one shell cache, not one per version: an upgrade overwrites entries in place
    instead of holding two copies of the whole site on his phone, and an install
    that dies half way leaves everything it already had still there. */
