@@ -783,25 +783,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-035": {
   "right": [
-   "The pineal gland sits at the posterior end of the epithalamus.",
-   "It is joined to the habenular nuclei by the stalk and secretes melatonin."
+   "The correct answer is (B) Epithalamus.",
+   "The book lists the parts of the diencephalon as the thalamus, metathalamus, hypothalamus, epithalamus and subthalamus, and describes the epithalamus as consisting of the pineal body (gland), the habenular nuclei, the stria medullaris thalami, the habenular commissure and the posterior commissure. The pineal gland is therefore an epithalamic structure."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The hypothalamus lies below the thalamus, controlling the pituitary and autonomic function."
+    "reason": "The hypothalamus is listed as a separate part of the diencephalon and its nuclei are the paraventricular, supraoptic, infundibular, ventromedial, dorsomedial and posterior nuclei, not the pineal gland."
    },
    {
     "label": "C",
-    "reason": "The thalamus is the large egg-shaped grey mass relaying sensory and motor information."
+    "reason": "The thalamus is the oval grey mass on each side of the third ventricle that processes sensory input; the pineal gland is not one of its nuclei."
    },
    {
     "label": "D",
-    "reason": "The subthalamus lies between the thalamus and substantia nigra."
+    "reason": "The subthalamus contains mainly the subthalamic nucleus, which lies above the substantia nigra and medial to the internal capsule, not the pineal gland."
    }
   ],
   "keyPoints": [
-   "Epithalamus: pineal gland, habenular nuclei and posterior commissure."
+   "Epithalamus = pineal body, habenular nuclei, stria medullaris thalami, habenular and posterior commissures."
   ]
  },
  "cns-final-exam-036": {
@@ -1358,25 +1358,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-final-exam-2-009": {
   "right": [
-   "Orexin neurons in the lateral hypothalamus project widely to the arousal system.",
-   "Their loss, as in narcolepsy type 1, gives daytime sleepiness with sleep attacks."
+   "The correct answer is (B) Excessive daytime sleepiness.",
+   "The book states that neurons of the lateral hypothalamus stimulate the other wakefulness areas by releasing orexin, that orexin promotes wakefulness, and that its deficiency causes narcolepsy, a condition characterised by a tendency to fall asleep. A lesion of the lateral hypothalamus with reduced orexin therefore produces excessive daytime sleepiness."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Insomnia comes from overactivity of the arousal systems, not from orexin loss."
+    "reason": "Insomnia is the opposite of the book's account: orexin promotes wakefulness, so losing it reduces wakefulness rather than producing persistent insomnia."
    },
    {
     "label": "C",
-    "reason": "In orexin loss REM latency shortens, so it does not increase."
+    "reason": "The book does not describe a change in REM latency with orexin deficiency; it describes a tendency to fall asleep (narcolepsy)."
    },
    {
     "label": "D",
-    "reason": "Sleep apnoea is an airway disorder with no relation to orexin."
+    "reason": "Sleep apnoea is not attributed to orexin in the book; the described consequence of orexin deficiency is narcolepsy."
    }
   ],
   "keyPoints": [
-   "Lateral hypothalamic orexin loss gives narcolepsy: daytime sleepiness, short REM latency, cataplexy."
+   "Lateral hypothalamus releases orexin, orexin promotes wakefulness, and its deficiency causes narcolepsy."
   ]
  },
  "cns-final-exam-2-010": {
@@ -3704,25 +3704,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-069": {
   "right": [
-   "Motor skills are implicit memory, stored in the basal ganglia and cerebellum.",
-   "He can describe the steps because declarative knowledge is intact."
+   "The correct answer is (C) Implicit.",
+   "The book divides implicit memory from explicit memory and states that memory acquired through learning motor skills involves the striatum and cerebellum; implicit memory is acquired by repeated trials and practice and is less likely to be forgotten, as in riding a bike or playing tennis. A patient who cannot acquire the skill but can describe the steps therefore has an implicit memory defect, which fits the striatal damage of Parkinson disease."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Episodic memory is memory of events and their context."
+    "reason": "Episodic memory is explicit memory of personal experiences or past events, which the book keeps separate from motor skill learning."
    },
    {
     "label": "B",
-    "reason": "Semantic memory is memory for facts, exactly what lets him describe the steps."
+    "reason": "Semantic memory is explicit memory for facts, words, rules and language; describing the steps uses it, so it is intact here."
    },
    {
     "label": "D",
-    "reason": "Working memory holds information briefly for immediate use."
+    "reason": "Working memory is the short-lived temporary store that relies on persistent firing of reverberating circuits and on dopamine; the question is about acquiring a motor skill, not about holding information briefly."
    }
   ],
   "keyPoints": [
-   "Implicit memory sits in the basal ganglia and cerebellum; declarative memory depends on the hippocampus."
+   "Motor skills are implicit memory, stored through the striatum and cerebellum."
   ]
  },
  "cns-f2029-070": {
@@ -3819,25 +3819,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-074": {
   "right": [
-   "The ventromedial nucleus of the hypothalamus is the satiety centre.",
-   "Stimulating it stops eating; destroying it produces hyperphagia with weight gain."
+   "The correct answer is (B) Ventromedial nucleus.",
+   "The book states plainly that lesions in the ventromedial hypothalamus may result in obesity, while lesions in the lateral hypothalamus may result in anorexia. Weight gain with persistent hunger after damage near the hypothalamus therefore points to the ventromedial nucleus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "A lesion of the lateral hypothalamic area causes loss of appetite and weight loss."
+    "reason": "A lesion of the lateral hypothalamic area produces anorexia, the opposite of this patient's weight gain and hunger."
    },
    {
     "label": "C",
-    "reason": "The supraoptic nucleus makes vasopressin and governs water balance, not feeding."
+    "reason": "The supraoptic nucleus is described as secreting vasopressin, so its damage would disturb water balance rather than produce obesity."
    },
    {
     "label": "D",
-    "reason": "The posterior nucleus is concerned with temperature regulation and sympathetic responses."
+    "reason": "The posterior nucleus belongs to the mammillary (posterior) region of the hypothalamus and the book does not give it a role in appetite or body weight."
    }
   ],
   "keyPoints": [
-   "Ventromedial nucleus: satiety, so its lesion causes hyperphagia. Lateral area: feeding."
+   "Ventromedial lesion gives obesity; lateral lesion gives anorexia."
   ]
  },
  "cns-f2029-075": {
@@ -4417,25 +4417,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-102": {
   "right": [
-   "The pineal body belongs to the epithalamus, above the thalamus.",
-   "The epithalamus also holds the habenular nuclei and the posterior commissure."
+   "The correct answer is (C) Epithalamus.",
+   "The book lists the diencephalon as thalamus, metathalamus, hypothalamus, epithalamus and subthalamus, and names the pineal body (gland) first among the contents of the epithalamus, together with the habenular nuclei, stria medullaris thalami and the habenular and posterior commissures."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The hypothalamus lies below the thalamus, around the floor of the third ventricle."
+    "reason": "The hypothalamus is a separate division of the diencephalon, made up of nuclei such as the paraventricular, supraoptic and infundibular nuclei."
    },
    {
     "label": "B",
-    "reason": "The subthalamus lies between the thalamus and the midbrain, not above it."
+    "reason": "The subthalamus contains mainly the subthalamic nucleus above the substantia nigra."
    },
    {
     "label": "D",
-    "reason": "The metathalamus consists of the medial and lateral geniculate bodies."
+    "reason": "The metathalamus consists of the medial and lateral geniculate bodies, not the pineal body."
    }
   ],
   "keyPoints": [
-   "Epithalamus: pineal body, habenular nuclei and posterior commissure. Metathalamus: the geniculate bodies."
+   "The pineal body is the first structure named in the epithalamus."
   ]
  },
  "cns-f2029-103": {
@@ -4693,25 +4693,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-wafedeen-006": {
   "right": [
-   "The indirect pathway runs from the striatum through the external pallidum and subthalamic nucleus.",
-   "It ends in the internal pallidum and raises the inhibition of the thalamus."
+   "The correct answer is (C) Suppression of unwanted or inappropriate motor programs.",
+   "The book follows the indirect pathway from the striatum to the external globus pallidus, which releases the subthalamic neurons; they then fire glutamate to excite the internal globus pallidus, whose neurons inhibit the thalamus. The net result is inhibition of the motor cortex, and the book states its purpose as suppressing inappropriate motor programs."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Facilitation of ongoing movement is the work of the direct pathway."
+    "reason": "Facilitation of the ongoing intended movement is the work of the direct circuit, which the book contrasts with the indirect one."
    },
    {
     "label": "B",
-    "reason": "Coordination of voluntary movement is a cerebellar function, not the indirect pathway's."
+    "reason": "Coordination of voluntary movement is not the role the book gives the indirect pathway; coordination is handled by the cerebellum."
    },
    {
     "label": "D",
-    "reason": "The indirect pathway inhibits the motor thalamus rather than exciting it."
+    "reason": "The indirect pathway does the opposite: it ends in inhibition of the thalamus and so of the motor cortex, not in its direct excitation."
    }
   ],
   "keyPoints": [
-   "Its job is to brake competing motor programs, suppressing unwanted movement."
+   "Direct pathway facilitates intended movement; indirect pathway suppresses inappropriate motor programs."
   ]
  },
  "cns-wafedeen-007": {
@@ -6161,25 +6161,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-023": {
   "right": [
-   "The basal ganglia form a loop with the cortex and the thalamus.",
-   "That loop initiates voluntary movement, scales its amplitude and selects the program."
+   "The correct answer is (A) Planning, initiation, and control of voluntary movement patterns.",
+   "Under the motor functions of the basal ganglia the book lists that their neurons are involved in the planning of movement because they discharge before movements begin, that they facilitate the ongoing intended voluntary movement through the direct circuit, that they inhibit competing or unwanted motor activity through the indirect circuit, and that the caudate and putamen share in learning and storing automatic subconscious movements."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "Limbic association is the work of the limbic system, not the basal ganglia."
+    "reason": "Limbic association is a separate circuit of the basal ganglia in the book's list (motor, oculomotor, cognitive and limbic), not the primary motor function."
    },
    {
     "label": "C",
-    "reason": "Primary sensory reception happens in the thalamus and the sensory cortex."
+    "reason": "Primary sensory reception is a function of the thalamus, which processes all sensory input except smell."
    },
    {
     "label": "D",
-    "reason": "The auditory relay is the medial geniculate body, not the basal ganglia."
+    "reason": "Auditory relay belongs to the medial geniculate body, a relay in the pathway of hearing."
    }
   ],
   "keyPoints": [
-   "Basal ganglia initiate and scale movement through the cortico-striato-thalamo-cortical loop."
+   "Basal ganglia motor role: plan, facilitate the intended movement, suppress the unwanted one, and store automatic subconscious movement."
   ]
  },
  "cns-complete-bank-024": {
@@ -7196,25 +7196,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-073": {
   "right": [
-   "The metathalamus consists of the medial and lateral geniculate bodies.",
-   "These are the two thalamic relays for hearing and vision."
+   "The correct answer is (B) Medial and lateral geniculate bodies.",
+   "The book states that the metathalamus consists of the medial and lateral geniculate bodies, which lie on the inferior surface of the pulvinar of the thalamus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The pineal gland belongs to the epithalamus, not the metathalamus."
+    "reason": "The pineal gland is part of the epithalamus, not the metathalamus."
    },
    {
     "label": "C",
-    "reason": "The pituitary gland hangs from the hypothalamus, not the thalamus."
+    "reason": "The pituitary gland is not listed as part of the metathalamus; the hypothalamus controls it through vascular and neural connections."
    },
    {
     "label": "D",
-    "reason": "The thalamus proper is the large mass of nuclei, not the metathalamus."
+    "reason": "The thalamus proper is a separate division from the metathalamus, although the book notes that physiologically the two are considered one structure."
    }
   ],
   "keyPoints": [
-   "Metathalamus: medial geniculate for hearing and lateral geniculate for vision."
+   "Metathalamus = medial and lateral geniculate bodies, on the inferior surface of the pulvinar."
   ]
  },
  "cns-complete-bank-074": {
@@ -7495,25 +7495,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-089": {
   "right": [
-   "The subthalamic nucleus is the excitatory relay of the indirect pathway.",
-   "It sends glutamatergic fibers to both segments of the globus pallidus."
+   "The correct answer is (A) The Subthalamic nucleus sends glutamatergic excitatory signals to the Globus Pallidus.",
+   "In the book's account of the indirect pathway, the subthalamic neurons are released from inhibition and fire glutamate to excite the internal globus pallidus, whose neurons then inhibit the thalamus."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "The output of the globus pallidus is GABAergic, not glutamatergic."
+    "reason": "The globus pallidus does not send glutamate: the book states that the internal segment projects to the thalamus using GABA."
    },
    {
     "label": "C",
-    "reason": "It is true that the pallidum releases GABA, but that is not the question."
+    "reason": "The globus pallidus internal segment does use GABA, but that is not what the question asks about the subthalamic connections, and the keyed statement is the subthalamic one."
    },
    {
     "label": "D",
-    "reason": "The subthalamic nucleus is glutamatergic, not GABAergic as this option claims."
+    "reason": "The subthalamic nucleus is described as glutamatergic and excitatory, not GABAergic."
    }
   ],
   "keyPoints": [
-   "Subthalamic nucleus: glutamatergic excitation of the globus pallidus."
+   "Subthalamic nucleus = glutamate, excitatory, to the internal globus pallidus."
   ]
  },
  "cns-complete-bank-090": {
@@ -7656,25 +7656,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-005": {
   "right": [
-   "Working memory in the prefrontal cortex depends on dopamine for its stability.",
-   "The mesocortical projection from the ventral tegmental area sets its gain."
+   "The correct answer is (C) Dopamine.",
+   "The book states that working memory depends on the modulatory transmitter dopamine, and adds that patients with disturbances in the dopamine system have problems with working memory."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "Glutamate is the main fast transmitter of the cortex, but this modulation is dopaminergic."
+    "reason": "Glutamate is the excitatory transmitter of the subthalamic projection in the basal ganglia circuits, not the modulator of working memory in the book's account."
    },
    {
     "label": "B",
-    "reason": "Acetylcholine contributes to attention and cortical activation, not the working memory store."
+    "reason": "Acetylcholine is not the transmitter the book names for working memory."
    },
    {
     "label": "D",
-    "reason": "Noradrenaline modulates arousal and attention rather than the working memory store itself."
+    "reason": "Noradrenaline is not the transmitter the book names for working memory."
    }
   ],
   "keyPoints": [
-   "Prefrontal working memory depends on dopamine from the ventral tegmental area."
+   "Working memory depends on dopamine; dopamine disturbance impairs it."
   ]
  },
  "cns-complete-bank-2-006": {
@@ -7748,25 +7748,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-009": {
   "right": [
-   "The hypothalamus is the final common path for the expression of emotion.",
-   "It drives the sympathetic and parasympathetic outflows and the pituitary."
+   "The correct answer is (D) Hypothalamus.",
+   "The book lists regulation of the autonomic nervous system as the first function of the hypothalamus: it controls it through hypothalamic fibres that pass caudally into the reticular formation of the brainstem and conduct impulses to the parasympathetic and sympathetic cells in the brainstem and spinal cord, with the anterior hypothalamus giving parasympathetic and the posterior giving sympathetic responses."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "The thalamus is a sensory relay, not the effector of emotion."
+    "reason": "The thalamus processes all sensory input except smell; it is not the autonomic integrating centre."
    },
    {
     "label": "B",
-    "reason": "The amygdala assigns emotional significance but does not produce the visceral response."
+    "reason": "The amygdala is described with implicit memory that has an emotional component, not as the regulator of autonomic responses."
    },
    {
     "label": "C",
-    "reason": "The medulla contains the autonomic nuclei that execute the response, under hypothalamic control."
+    "reason": "The medulla relays the impulses, but the book places the regulation itself in the hypothalamus, whose fibres pass down to it."
    }
   ],
   "keyPoints": [
-   "The amygdala evaluates the emotion and the hypothalamus expresses it."
+   "Hypothalamus regulates the autonomic nervous system; anterior gives parasympathetic, posterior gives sympathetic."
   ]
  },
  "cns-complete-bank-2-010": {
@@ -9358,25 +9358,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-2-082": {
   "right": [
-   "The rhombencephalon is the primary vesicle of the hindbrain.",
-   "It gives the metencephalon, which becomes the pons and cerebellum."
+   "The correct answer is (D) Pons, cerebellum, and medulla oblongata.",
+   "The book states that the rhombencephalon (hindbrain vesicle) differentiates into the metencephalon, which gives the future pons and cerebellum, and the myelencephalon, which gives the future medulla oblongata."
   ],
   "optionRationales": [
    {
+    "label": "A",
+    "reason": "The midbrain comes from the mesencephalon (midbrain vesicle), a separate vesicle."
+   },
+   {
     "label": "B",
-    "reason": "The midbrain comes from the mesencephalon, not the rhombencephalon."
+    "reason": "The thalamus and hypothalamus come from the diencephalon, which the prosencephalon gives."
    },
    {
     "label": "C",
-    "reason": "The thalamus and hypothalamus come from the diencephalon, not here."
-   },
-   {
-    "label": "D",
-    "reason": "The cerebral cortex comes from the telencephalon, not the hindbrain."
+    "reason": "The cerebral cortex comes from the telencephalon, the lateral extensions of the prosencephalon."
    }
   ],
   "keyPoints": [
-   "It also gives the myelencephalon, which becomes the medulla oblongata."
+   "Hindbrain gives pons, cerebellum and medulla; midbrain comes from the mesencephalon."
   ]
  },
  "cns-complete-bank-2-083": {
