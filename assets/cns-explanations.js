@@ -3336,209 +3336,209 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-053": {
   "right": [
-   "الإجابة الصحيحة هي (A) Anterior.",
-   "الجدار الأمامي للأذن الوسطى يحوي فتحة النفير (Eustachian tube) ويفصل الأذن الوسطى عن الشريان السباتي الباطن، ولذلك قد يُسمع نبض الشريان عبر الأذن."
+   "The correct answer is (A) Anterior.",
+   "The anterior wall of the middle ear carries the opening of the Eustachian tube and separates the middle ear from the internal carotid artery, which is why the arterial pulse may be heard through the ear."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الجدار الخلفي يحوي بروز القناة الوجهية والمدخل إلى الخلايا الخشائية (aditus ad antrum)."
+    "reason": "The posterior wall carries the bulge of the facial canal and the aditus ad antrum."
    },
    {
     "label": "C",
-    "reason": "أرضية الأذن الوسطى تفصلها عن الوريد الوداجي الباطن، لا عن السباتي."
+    "reason": "The floor of the middle ear separates it from the internal jugular vein, not the carotid."
    },
    {
     "label": "D",
-    "reason": "سقف الأذن الوسطى (tegmen tympani) يفصلها عن الحفرة القحفية المتوسطة والفص الصدغي."
+    "reason": "The roof (tegmen tympani) separates it from the middle cranial fossa and the temporal lobe."
    }
   ],
   "keyPoints": [
-   "الجدار الأمامي للأذن الوسطى = internal carotid artery."
+   "the anterior wall of the middle ear faces the internal carotid artery."
   ]
  },
  "cns-f2029-054": {
   "right": [
-   "الإجابة الصحيحة هي (B) Oculomotor.",
-   "عدم القدرة على رفع العين أو خفضها أو تقريبها مع توسع الحدقة وعدم استجابتها للضوء وإطراق الجفن هو صورة شلل العصب المحرك للعين (oculomotor, III)، لأنه يعصب معظم عضلات العين الخارجية إضافة إلى العضلة الرافعة للجفن والألياف الذاتية للحدقة."
+   "The correct answer is (B) Oculomotor.",
+   "Inability to look up, down or medially, with a dilated pupil that does not react to light and a drooping lid, is the picture of oculomotor nerve palsy, because it supplies most of the extraocular muscles together with levator palpebrae superioris and the autonomic fibres of the pupil."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "إصابة العصب المبعد تسبب فقط فشل الإبعاد (abduction) وحولاً داخلياً، مع حدقة طبيعية."
+    "reason": "Abducent palsy causes only failure of abduction with an inward turn and a normal pupil."
    },
    {
     "label": "C",
-    "reason": "إصابة العصب البكري تسبب فشل الخفض والتقريب مع دوران، والحدقة طبيعية."
+    "reason": "Trochlear palsy causes failure of depression and adduction with intorsion, and the pupil is normal."
    },
    {
     "label": "D",
-    "reason": "إصابة العصب البصري تسبب فقد الرؤية، لا شللاً حركياً للعين."
+    "reason": "Optic nerve damage causes loss of vision, not paralysis of eye movement."
    }
   ],
   "keyPoints": [
-   "III: ptosis + حدقة متسعة ثابتة + فشل الرفع والخفض والتقريب."
+   "III: ptosis, a dilated fixed pupil, and failure of elevation, depression and adduction."
   ]
  },
  "cns-f2029-055": {
   "right": [
-   "الإجابة الصحيحة هي (C) Lesser wing of sphenoid.",
-   "الجناح الصغير للعظم الوتدي (lesser wing of sphenoid) يشكل سقف الحجاج ويثبت فيه الجزء الأمامي من الجافية، وكسره بعد رض مباشر على الوجه قد يصيب العصب البصري في القناة البصرية ويفقد الرؤية."
+   "The correct answer is (C) Lesser wing of sphenoid.",
+   "The lesser wing of the sphenoid forms the roof of the orbit and the anterior part of the dura is attached to it; a fracture after direct facial trauma can damage the optic nerve in the optic canal and lose vision."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العظم الوجني (zygomatic) يشكل الوجنة والجدار الوحشي للحجاج، وكسره يسبب انخفاض الوجنة لا إصابة العصب البصري."
+    "reason": "The zygomatic bone forms the cheek and the lateral wall of the orbit, and its fracture flattens the cheek rather than damaging the optic nerve."
    },
    {
     "label": "B",
-    "reason": "العظم الدمعي (lacrimal) صغير في الجدار الإنسي للحجاج ولا يلامس العصب البصري."
+    "reason": "The lacrimal bone is small, in the medial wall of the orbit, and does not touch the optic nerve."
    },
    {
     "label": "D",
-    "reason": "الجناح الكبير للعظم الوتدي يشكل الجدار الوحشي والجزء الخلفي من أرضية الحجاج، ولا يحمل العصب البصري."
+    "reason": "The greater wing of the sphenoid forms the lateral wall and the posterior part of the orbital floor and does not carry the optic nerve."
    }
   ],
   "keyPoints": [
-   "lesser wing of sphenoid = سقف الحجاج + القناة البصرية."
+   "lesser wing of sphenoid = orbital roof and optic canal."
   ]
  },
  "cns-f2029-056": {
   "right": [
-   "الإجابة الصحيحة هي (C) Rhombencephalon.",
-   "الدماغ الخلفي (rhombencephalon) هو الذي ينقسم إلى الدماغ المتوسط الخلفي (metencephalon) الذي يعطي الجسر والمخيخ، والدماغ النخاعي (myelencephalon) الذي يعطي النخاع المستطيل."
+   "The correct answer is (C) Rhombencephalon.",
+   "The rhombencephalon divides into the metencephalon, which gives the pons and cerebellum, and the myelencephalon, which gives the medulla oblongata."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الدماغ الأمامي (prosencephalon) يعطي المخ البيني والمخ، لا الجسر والنخاع."
+    "reason": "The prosencephalon gives the diencephalon and the cerebrum, not the pons and medulla."
    },
    {
     "label": "B",
-    "reason": "الدماغ المتوسط (mesencephalon) يبقى كالدماغ المتوسط ولا ينقسم إلى هذين الجزأين."
+    "reason": "The mesencephalon stays as the midbrain and does not divide into these two parts."
    },
    {
     "label": "D",
-    "reason": "الدماغ البيني (diencephalon) جزء من الدماغ الأمامي ويعطي المهاد وتحت المهاد."
+    "reason": "The diencephalon is part of the forebrain and gives the thalamus and hypothalamus."
    }
   ],
   "keyPoints": [
-   "rhombencephalon → metencephalon + myelencephalon."
+   "rhombencephalon gives the metencephalon and the myelencephalon."
   ]
  },
  "cns-f2029-057": {
   "right": [
-   "الإجابة الصحيحة هي (A) Müller's law of specific nerve energies.",
-   "قانون مولر للطاقات النوعية للأعصاب (Müller's law of specific nerve energies) يقول إن نوع الإحساس يعتمد على العضو الحسي الذي ينقل الرسالة لا على طبيعة المنبه؛ فالضغط الميكانيكي على العين ينبه شبكية العين فينتج إحساساً بالضوء."
+   "The correct answer is (A) Müller's law of specific nerve energies.",
+   "Müller's law of specific nerve energies holds that the kind of sensation depends on the sense organ carrying the message, not on the nature of the stimulus; mechanical pressure on the eye stimulates the retina and produces the sensation of light."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "المستقبلات الضوئية لم تتعرض لتحفيز كيميائي هنا، بل لضغط ميكانيكي."
+    "reason": "The photoreceptors were not stimulated chemically here; they were stimulated by mechanical pressure."
    },
    {
     "label": "C",
-    "reason": "جهود الفعل في العصب البصري متشابهة أياً كان المنبه، ولا تختلف باختلاف نوع الطاقة."
+    "reason": "Action potentials in the optic nerve are the same whatever the stimulus, and do not differ with the kind of energy."
    },
    {
     "label": "D",
-    "reason": "المهاد ينقل ولا يحول الطاقة الميكانيكية إلى ضوء؛ التحويل الإدراكي يحدث في القشرة."
+    "reason": "The thalamus relays and does not convert mechanical energy into light; the perceptual result arises in the cortex."
    }
   ],
   "keyPoints": [
-   "المهم هو العصب المُنبَّه لا المنبه = law of specific nerve energies."
+   "what matters is the nerve stimulated, not the stimulus: the law of specific nerve energies."
   ]
  },
  "cns-f2029-058": {
   "right": [
-   "الإجابة الصحيحة هي (A) At 0°C all receptors stop discharging.",
-   "تبريد الجلد إلى نحو 0°C يوقف تفريغ المستقبلات الحسية كلها بما فيها مستقبلات الألم، فينقطع نقل الإحساس بالألم من المنطقة، ولهذا يُستخدم التبريد الشديد كتخدير موضعي مؤقت."
+   "The correct answer is (A) At 0°C all receptors stop discharging.",
+   "Cooling the skin to about 0°C stops the discharge of all the sensory receptors, pain receptors included, so pain sensation from the area is cut off, which is why intense cooling is used as a temporary local anaesthesia."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "التبريد المستمر يرفع عتبة التنبيه لا يخفضها، فلا يفسر فقد الإحساس."
+    "reason": "Continued cooling raises the threshold of stimulation rather than lowering it, so it does not explain the loss of sensation."
    },
    {
     "label": "C",
-    "reason": "التبريد يؤثر موضعياً على المستقبلات، ولا يحجب الإحساس في المراكز العصبية."
+    "reason": "Cooling acts locally on the receptors and does not block sensation in the nerve centres."
    },
    {
     "label": "D",
-    "reason": "الاستقطاب المستمر للمستقبلات الدافئة لا ينتج تخديراً موضعياً، وهو أيضاً لا يفسر غياب الألم."
+    "reason": "Sustained depolarisation of warm receptors does not produce local anaesthesia and does not explain the absence of pain."
    }
   ],
   "keyPoints": [
-   "0°C = توقف تفريغ المستقبلات = فقد الإحساس موضعياً."
+   "at 0°C the receptors stop discharging, so sensation is lost locally."
   ]
  },
  "cns-f2029-059": {
   "right": [
-   "الإجابة الصحيحة هي (B) Fine touch and proprioception from the upper limb.",
-   "الحزمة الإسفينية (cuneate tract) تحمل الحس اللمسي الدقيق والحس العميق من الطرف العلوي، بعد دخول الألياف في القطع الصدرية العلوية وما فوقها؛ فآفتها تفقد هذه الأنواع من الطرف العلوي في نفس الجانب."
+   "The correct answer is (B) Fine touch and proprioception from the upper limb.",
+   "The cuneate tract carries fine touch and proprioception from the upper limb, since its fibres enter at the upper thoracic segments and above; a lesion of it therefore loses these sensations from the upper limb on the same side."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الألم والحرارة من الطرف السفلي يسلكان السبيل الشوكي المهادي الجانبي، لا الحزمة الإسفينية."
+    "reason": "Pain and temperature from the lower limb travel in the lateral spinothalamic tract, not the cuneate tract."
    },
    {
     "label": "C",
-    "reason": "اللمس الخشن من الجذع يسلك السبيل الشوكي المهادي الأمامي، لا الحزمة الإسفينية."
+    "reason": "Crude touch from the trunk travels in the anterior spinothalamic tract, not the cuneate tract."
    },
    {
     "label": "D",
-    "reason": "الوظيفة الحركية في السبيل القشري النخاعي، لا في حزمة حسية صاعدة."
+    "reason": "Motor function belongs to the corticospinal tract, not to an ascending sensory tract."
    }
   ],
   "keyPoints": [
-   "cuneate = upper limb fine touch + proprioception. gracile = lower limb."
+   "cuneate = upper limb fine touch and proprioception; gracile = lower limb."
   ]
  },
  "cns-f2029-060": {
   "right": [
-   "الإجابة الصحيحة هي (B) Ventral posteromedial.",
-   "ألياف ثلاثي التوائم الحسية تصعد في السبيل الخمسي المهادي وتنتهي في النواة البطنية الخلفية الإنسية (ventral posteromedial nucleus, VPM) في المهاد، ومنها إلى القشرة الحسية للوجه."
+   "The correct answer is (B) Ventral posteromedial.",
+   "The sensory fibres of the trigeminal nerve ascend in the trigeminothalamic tract and end in the ventral posteromedial nucleus (VPM) of the thalamus, and from there they pass to the sensory cortex of the face."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "النواة البطنية الخلفية الوحشية (VPL) تستقبل الحس من الجسم والأطراف عبر السبيلين الشوكيين، لا من الوجه."
+    "reason": "The ventral posterolateral nucleus (VPL) receives sensation from the body and limbs through the spinothalamic tracts, not from the face."
    },
    {
     "label": "C",
-    "reason": "الجسم الركبي الإنسي محطة سمعية، لا حسية جسدية."
+    "reason": "The medial geniculate body is an auditory relay, not a somatosensory one."
    },
    {
     "label": "D",
-    "reason": "النواة البطنية الجانبية (VL) نواة حركية تخص المخيخ والعقد القاعدية."
+    "reason": "The ventral lateral nucleus (VL) is a motor nucleus serving the cerebellum and basal ganglia."
    }
   ],
   "keyPoints": [
-   "الوجه → VPM. الجسم والأطراف → VPL."
+   "face to VPM; body and limbs to VPL."
   ]
  },
  "cns-f2029-061": {
   "right": [
-   "الإجابة الصحيحة هي (C) Fast pain – A delta fibers - well localized.",
-   "الألم السريع ينقله ألياف A-delta المغمدة بالمايلين، وهو حاد ووخزي ومحدد الموضع جيداً، لأنه يسلك السبيل الشوكي المهادي الجديد (neospinothalamic) إلى VPL ثم القشرة الحسية."
+   "The correct answer is (C) Fast pain – A delta fibers - well localized.",
+   "Fast pain is carried by the myelinated A-delta fibres; it is sharp and pricking and well localised, because it travels in the neospinothalamic pathway to the VPL and then the sensory cortex."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الألم البطيء تنقله ألياف C غير المغمدة، والألم الحاد لا تسلكه ألياف C."
+    "reason": "Slow pain is carried by the unmyelinated C fibres, and sharp pain is not carried by C fibres."
    },
    {
     "label": "B",
-    "reason": "الوخز الحاد صفة ألياف A-delta لا C، والعبارة تعكس النوعين."
+    "reason": "Sharp pricking is a feature of A-delta fibres, not C fibres, so this reverses the two."
    },
    {
     "label": "D",
-    "reason": "الحرقان والوجع المزمن صفة الألم البطيء بألياف C، لا A-delta."
+    "reason": "Burning and chronic aching are features of slow pain in C fibres, not of A-delta fibres."
    }
   ],
   "keyPoints": [
-   "A-delta = fast, sharp, well localized. C = slow, burning, poorly localized."
+   "A-delta = fast, sharp and well localised; C = slow, burning and poorly localised."
   ]
  },
  "cns-f2029-062": {
@@ -3566,140 +3566,140 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-063": {
   "right": [
-   "الإجابة الصحيحة هي (B) Producing grammatically correct speech.",
-   "المنطقة 45 هي الجزء الخلفي من منطقة بروكا (Broca's area) في التلفيف الجبهي السفلي الأيسر، ووظيفتها إخراج الكلام سليماً نحوياً؛ فآفتها تسبب حبسة تعبيرية (Broca's aphasia) بكلام متقطع غير قواعدي مع فهم سليم."
+   "The correct answer is (B) Producing grammatically correct speech.",
+   "Area 45 is the posterior part of Broca's area in the inferior frontal gyrus of the left hemisphere, and its function is to produce speech that is grammatically correct; damage to it causes Broca's aphasia, with broken non-grammatical speech and preserved comprehension."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "فهم الجمل المعقدة وظيفة منطقة فرنيكه والمناطق الصدغية الجدارية الخلفية."
+    "reason": "Understanding complex sentences is a function of Wernicke's area and the posterior temporoparietal regions."
    },
    {
     "label": "C",
-    "reason": "التعرف على الكلمات المكتوبة في التلفيف الزاوي والمناطق البصرية الترابطية."
+    "reason": "Recognising written words belongs to the angular gyrus and the visual association areas."
    },
    {
     "label": "D",
-    "reason": "تفسير الإشارات السمعية وظيفة منطقة فرنيكه في الفص الصدغي."
+    "reason": "Interpreting heard signals is the function of Wernicke's area in the temporal lobe."
    }
   ],
   "keyPoints": [
-   "area 45 (Broca) = إنتاج الكلام النحوي. area 22 (Wernicke) = الفهم."
+   "area 45 (Broca) produces grammatical speech; area 22 (Wernicke) understands it."
   ]
  },
  "cns-f2029-064": {
   "right": [
-   "الإجابة الصحيحة هي (C) It depresses neuronal excitability and can cause coma.",
-   "الحُماض (acidosis) يثبط استثارة العصبونات ويقلل إفراز الناقل العصبي، لأن أيونات الهيدروجين تؤثر على نفاذية الغشاء وتثبط الإنزيمات؛ والحُماض الشديد يسبب تشوشاً ثم غيبوبة."
+   "The correct answer is (C) It depresses neuronal excitability and can cause coma.",
+   "Acidosis depresses neuronal excitability and lowers transmitter release, because hydrogen ions affect membrane permeability and inhibit enzymes; severe acidosis causes confusion and then coma."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الحُماض يقلل إفراز الناقل العصبي ولا يزيده، ولا يرفع معدل التفريغ."
+    "reason": "Acidosis lowers transmitter release rather than raising it, and does not increase the firing rate."
    },
    {
     "label": "B",
-    "reason": "تأثير الحُماض مباشر على الاستثارة ولا يشترط نقص الأكسجين."
+    "reason": "The effect of acidosis on excitability is direct and does not require a lack of oxygen."
    },
    {
     "label": "D",
-    "reason": "الحُماض يثبط الاستثارة ولا يسبب تشنجات؛ التشنجات تحدث في القلاء (alkalosis)."
+    "reason": "Acidosis depresses excitability and does not cause convulsions; convulsions occur in alkalosis."
    }
   ],
   "keyPoints": [
-   "acidosis = تثبيط الاستثارة → coma. alkalosis = زيادة الاستثارة → tetany/seizures."
+   "acidosis depresses excitability and leads to coma; alkalosis raises it and leads to tetany and seizures."
   ]
  },
  "cns-f2029-065": {
   "right": [
-   "الإجابة الصحيحة هي (C) Habituation in central auditory pathways.",
-   "التعوّد (habituation) هو تناقص الاستجابة لمنبه متكرر غير مؤذٍ، ويحدث في المسارات العصبية المركزية؛ فساكن البيت قرب السكة يقل انتباهه لصوت القطار المتكرر فلا يستيقظ."
+   "The correct answer is (C) Habituation in central auditory pathways.",
+   "Habituation is the falling off of the response to a repeated harmless stimulus, and it happens in the central pathways; a man living beside the railway pays less attention to the repeated sound of the train and does not wake."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "زيادة حساسية المستقبلات تزيد الاستجابة لا تنقصها."
+    "reason": "Increased receptor sensitivity raises the response rather than lowering it."
    },
    {
     "label": "B",
-    "reason": "تقوية المستقبلات (potentiation) تزيد الاستجابة، وهي عكس ما يحدث."
+    "reason": "Potentiation of the receptors increases the response, which is the opposite of what happens."
    },
    {
     "label": "D",
-    "reason": "تلف القشرة السمعية يسبب فقد السمع أو اضطراب إدراك الصوت، لا تعوداً انتقائياً."
+    "reason": "Damage to the auditory cortex causes deafness or disordered perception of sound, not a selective habituation."
    }
   ],
   "keyPoints": [
-   "habituation = تناقص استجابة مركزية لمنبه متكرر غير مؤذٍ."
+   "habituation = a falling central response to a repeated harmless stimulus."
   ]
  },
  "cns-f2029-066": {
   "right": [
-   "الإجابة الصحيحة هي (C) Facilitates extensor muscles to maintain upright posture.",
-   "السبيل الدهليزي النخاعي (vestibulospinal tract) ينشأ من النوى الدهليزية وينزل في الحبل الأمامي الجانبي، فينبه العصبونات الحركية للعضلات الباسطة في الأطراف ويخفض التوتر في المثنية، للحفاظ على وضع الجسم ضد الجاذبية."
+   "The correct answer is (C) Facilitates extensor muscles to maintain upright posture.",
+   "The vestibulospinal tract arises from the vestibular nuclei and descends in the anterior part of the lateral column; it excites the motor neurons of the extensor muscles of the limbs and lowers the tone of the flexors, keeping the body upright against gravity."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "السبيل ينبه الباسطات لا يثبطها؛ التثبيط يحدث في المثنيات."
+    "reason": "The tract excites the extensors rather than inhibiting them; the inhibition falls on the flexors."
    },
    {
     "label": "B",
-    "reason": "تنبيه المثنيات وظيفة السبيل الشبكي النخاعي البصلي، لا الدهليزي."
+    "reason": "Exciting the flexors is the work of the bulboreticulospinal tract, not the vestibulospinal one."
    },
    {
     "label": "D",
-    "reason": "الحركات الدقيقة للأصابع وظيفة السبيل القشري النخاعي."
+    "reason": "Fine finger movement is the work of the corticospinal tract."
    }
   ],
   "keyPoints": [
-   "vestibulospinal = تنبيه الباسطات + تثبيط المثنيات = الوقوف."
+   "vestibulospinal = excite extensors and inhibit flexors, for standing."
   ]
  },
  "cns-f2029-067": {
   "right": [
-   "الإجابة الصحيحة هي (B) Depolarization of postsynaptic membrane.",
-   "في الراحة يسد أيون المغنيسيوم (Mg++) قناة مستقبل NMDA؛ ولا يخرج هذا السد إلا عند إزالة استقطاب الغشاء بعد المشبكي عبر مستقبلات AMPA، فيسمح بدخول الكالسيوم وتحدث التقوية طويلة المدى (LTP)."
+   "The correct answer is (B) Depolarization of postsynaptic membrane.",
+   "At rest a magnesium ion blocks the NMDA receptor channel; the block is only relieved when the postsynaptic membrane is depolarised through AMPA receptors, which then lets calcium in and produces long-term potentiation (LTP)."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "فرط الاستقطاب يزيد انسداد المغنيسيوم ولا يزيله."
+    "reason": "Hyperpolarisation tightens the magnesium block rather than relieving it."
    },
    {
     "label": "C",
-    "reason": "نقص إفراز الغلوتامات يقلل تنشيط المستقبلات، فلا يحدث LTP."
+    "reason": "Less glutamate release means less receptor activation, so LTP does not occur."
    },
    {
     "label": "D",
-    "reason": "زيادة المدخلات المثبطة تعارض إزالة الاستقطاب المطلوبة."
+    "reason": "More inhibitory input works against the depolarisation that is required."
    }
   ],
   "keyPoints": [
-   "LTP: depolarization → Mg++ block removed → Ca++ influx."
+   "LTP: depolarisation removes the magnesium block, then calcium enters."
   ]
  },
  "cns-f2029-068": {
   "right": [
-   "الإجابة الصحيحة هي (B) Enhanced and prolonged postsynaptic response.",
-   "حجب إعادة امتصاص الناقل العصبي (reuptake) يبقي تركيزه مرتفعاً في الشق المشبكي مدة أطول، فيزداد تنشيط المستقبلات بعد المشبكية وتطول الاستجابة، وهذا أساس عمل مضادات الاكتئاب مثل SSRIs."
+   "The correct answer is (B) Enhanced and prolonged postsynaptic response.",
+   "Blocking reuptake keeps the transmitter concentration high in the synaptic cleft for longer, so the postsynaptic receptors are activated more and the response is stronger and longer, which is the basis of antidepressants such as the SSRIs."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "زيادة الناقل في الشق تزيد تنشيط المستقبلات لا تقلله."
+    "reason": "More transmitter in the cleft increases receptor activation rather than reducing it."
    },
    {
     "label": "C",
-    "reason": "حجب الإعادة يرفع تركيز الناقل في الشق لا يخفضه."
+    "reason": "Blocking reuptake raises the transmitter concentration in the cleft rather than lowering it."
    },
    {
     "label": "D",
-    "reason": "التأثير على المستقبلات بعد المشبكية يزيد الاستجابة، ولا يقلل تكرار جهود الفعل في العصبون قبل المشبكي."
+    "reason": "The effect on the postsynaptic receptors strengthens the response; it does not reduce the firing rate of the presynaptic neuron."
    }
   ],
   "keyPoints": [
-   "reuptake block = زيادة الناقل في الشق = استجابة أقوى وأطول."
+   "reuptake block = more transmitter in the cleft = a stronger and longer response."
   ]
  },
  "cns-f2029-069": {
@@ -3727,94 +3727,94 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-070": {
   "right": [
-   "الإجابة الصحيحة هي (C) Detect the velocity of change in muscle length during stretch.",
-   "الألياف الحلزونية (annulospiral fibers) هي النهايات الأولية للمغزل العضلي، وتلتف حول ألياف كيس النواة وسلسلة النواة، وتستجيب لسرعة تغير طول العضلة أثناء التمدد وتنقلها بألياف Ia."
+   "The correct answer is (C) Detect the velocity of change in muscle length during stretch.",
+   "The annulospiral fibres are the primary endings of the muscle spindle; they coil around both the nuclear bag and nuclear chain fibres, respond to the speed at which muscle length changes during stretch, and carry that information in Ia fibres."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "التغذية الراجعة المثبطة تأتي من عضو وتر جولجي بألياف Ib، لا من المغزل."
+    "reason": "Inhibitory feedback comes from the Golgi tendon organ through Ib fibres, not from the spindle."
    },
    {
     "label": "B",
-    "reason": "شد العضلة (tension) يقيسه عضو وتر جولجي، لا المغزل."
+    "reason": "Muscle tension is measured by the Golgi tendon organ, not the spindle."
    },
    {
     "label": "D",
-    "reason": "الانقباض الإرادي يبدأ من القشرة الحركية، والمغزل يعطي معلومات حسية فقط."
+    "reason": "Voluntary contraction starts in the motor cortex, and the spindle gives sensory information only."
    }
   ],
   "keyPoints": [
-   "annulospiral (Ia) = سرعة تغير الطول. spray (II) = الطول الساكن."
+   "annulospiral (Ia) = the speed of change in length; spray (II) = static length."
   ]
  },
  "cns-f2029-071": {
   "right": [
-   "الإجابة الصحيحة هي (A) Denervation of muscle fibers.",
-   "في إصابة العصبون الحركي السفلي ينقطع التعصيب التrophic عن الألياف العضلية، فتضمر (atrophy) بسرعة وتظهر عليها انقباضات ليفية (fasciculations) مع ارتخاء وضعف المنعكسات."
+   "The correct answer is (A) Denervation of muscle fibers.",
+   "In a lower motor neuron lesion the muscle fibres lose their trophic innervation, so they waste quickly (atrophy) and show fasciculations, with flaccid weakness and loss of reflexes."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "زيادة الأستيل كولين لا تسبب ضموراً، والإصابة تقطع إفرازه أصلاً."
+    "reason": "More acetylcholine does not cause wasting, and the lesion cuts off its release in any case."
    },
    {
     "label": "C",
-    "reason": "زيادة التأخر المشبكي لا تسبب ضموراً عضلياً."
+    "reason": "A longer synaptic delay does not cause muscle wasting."
    },
    {
     "label": "D",
-    "reason": "التثبيط القشري يؤثر على العصبون الحركي العلوي لا السفلي."
+    "reason": "Cortical inhibition acts on the upper motor neuron, not the lower one."
    }
   ],
   "keyPoints": [
-   "LMN lesion = atrophy + fasciculations + flaccid weakness + loss of reflexes."
+   "lower motor neuron lesion = atrophy, fasciculations, flaccid weakness and loss of reflexes."
   ]
  },
  "cns-f2029-072": {
   "right": [
-   "الإجابة الصحيحة هي (C) Right spastic paralysis and left loss of pain.",
-   "في نصف آفة النخاع الصدرية اليمنى (Brown-Séquard) ينقطع السبيل القشري النخاعي الأيمن فيحدث شلل تشنجي في نفس الجانب أسفل الآفة، وينقطع السبيل الشوكي المهادي الأيمن الذي يحمل الألم من الجانب الأيسر، فيفقد المريض الألم والحرارة في الجانب المقابل."
+   "The correct answer is (C) Right spastic paralysis and left loss of pain.",
+   "In a right-sided thoracic hemisection (Brown-Séquard) the right corticospinal tract is cut, giving spastic paralysis on the same side below the lesion, and the right spinothalamic tract, which carries pain from the left side, is cut, so pain and temperature are lost on the opposite side."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "فقد الألم يحدث في الجانب المقابل للآفة لا في نفس جانبها."
+    "reason": "Loss of pain occurs on the side opposite the lesion, not the same side."
    },
    {
     "label": "B",
-    "reason": "فقد الاهتزاز (الحس العميق) يحدث في نفس جانب الآفة، وفقد الألم في المقابل، وهذه العبارة تعكس الجانبين."
+    "reason": "Loss of vibration (deep sensation) is on the same side as the lesion and loss of pain is on the opposite side, so this reverses the two."
    },
    {
     "label": "D",
-    "reason": "الشلل التشنجي في نفس الجانب مع فقد الألم في المقابل هو الصورة الكاملة، لا العكس."
+    "reason": "Spastic paralysis on the same side with loss of pain on the opposite side is the full picture, not the reverse."
    }
   ],
   "keyPoints": [
-   "Brown-Séquard: نفس الجانب = شلل تشنجي + فقد حس عميق. المقابل = فقد ألم وحرارة."
+   "Brown-Séquard: same side spastic paralysis and loss of deep sensation; opposite side loss of pain and temperature."
   ]
  },
  "cns-f2029-073": {
   "right": [
-   "الإجابة الصحيحة هي (C) Intralaminar nuclei.",
-   "الأنوية بين الصفائحية (intralaminar nuclei) في المهاد، وأهمها النواة المهادية الوسطى (centromedian)، تنشط القشرة المخية عبر اتصالاتها بالجهاز الشبكي وتشارك في اليقظة والانتباه."
+   "The correct answer is (C) Intralaminar nuclei.",
+   "The intralaminar nuclei of the thalamus, above all the centromedian nucleus, activate the cerebral cortex through their connections with the reticular system and take part in wakefulness and attention."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الجسم الركبي الإنسي محطة سمعية."
+    "reason": "The medial geniculate body is an auditory relay."
    },
    {
     "label": "B",
-    "reason": "الجسم الركبي الوحشي محطة بصرية."
+    "reason": "The lateral geniculate body is a visual relay."
    },
    {
     "label": "D",
-    "reason": "النواة البطنية الخلفية الإنسية محطة حسية للوجه."
+    "reason": "The ventral posteromedial nucleus is a sensory relay for the face."
    }
   ],
   "keyPoints": [
-   "intralaminar nuclei = arousal وalertness."
+   "intralaminar nuclei serve arousal and alertness."
   ]
  },
  "cns-f2029-074": {
@@ -3842,71 +3842,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-075": {
   "right": [
-   "الإجابة الصحيحة هي (C) Low voltage rapid waves.",
-   "مرحلة النوم الحالم (REM) تتميز في رسم المخ بموجات منخفضة الجهد سريعة تشبه اليقظة (desynchronized)، مع حركات عين سريعة وارتخاء عضلي."
+   "The correct answer is (C) Low voltage rapid waves.",
+   "REM sleep is characterised on the EEG by low voltage, fast, desynchronised waves resembling wakefulness, together with rapid eye movements and muscle atonia."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "موجات دلتا عالية الجهد صفة النوم العميق (slow wave sleep)، وفيه لا يكون الحلم واضحاً."
+    "reason": "High voltage delta waves are a feature of deep slow wave sleep, in which dreaming is not clear."
    },
    {
     "label": "B",
-    "reason": "موجات ثيتا تظهر في النوم الخفيف (stage 1-2) لا في REM بشكل أساسي."
+    "reason": "Theta waves appear in light sleep (stages 1 and 2), not mainly in REM."
    },
    {
     "label": "D",
-    "reason": "موجات ألفا تظهر في اليقظة المريحة بالعينين مغمضتين."
+    "reason": "Alpha waves appear in relaxed wakefulness with the eyes closed."
    }
   ],
   "keyPoints": [
-   "REM = low voltage fast waves + rapid eye movements + atonia."
+   "REM = low voltage fast waves, rapid eye movements and atonia."
   ]
  },
  "cns-f2029-076": {
   "right": [
-   "الإجابة الصحيحة هي (C) Norepinephrine - Reduced wakefulness.",
-   "الموضع الأزرق (locus coeruleus) في الجسر هو المصدر الرئيسي للنورأدرينالين في المخ، وإصابته تقلل اليقظة والانتباه وتسبب نعاساً، لأن هذا الناقل ينشط القشرة ويحافظ على اليقظة."
+   "The correct answer is (C) Norepinephrine - Reduced wakefulness.",
+   "The locus coeruleus in the pons is the main source of noradrenaline in the brain, and damage to it reduces wakefulness and attention and causes drowsiness, because this transmitter activates the cortex and maintains wakefulness."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "السيروتونين يأتي من نوى الرافة (raphe nuclei) لا من الموضع الأزرق."
+    "reason": "Serotonin comes from the raphe nuclei, not the locus coeruleus."
    },
    {
     "label": "B",
-    "reason": "الدوبامين يأتي من المادة السوداء والمنطقة السقفية الجانبية، لا من الموضع الأزرق."
+    "reason": "Dopamine comes from the substantia nigra and the ventral tegmental area, not the locus coeruleus."
    },
    {
     "label": "D",
-    "reason": "الأستيل كولين يأتي من نوى جذع الدماغ والقاعدة الأمامية، لا من الموضع الأزرق."
+    "reason": "Acetylcholine comes from the brainstem nuclei and the basal forebrain, not the locus coeruleus."
    }
   ],
   "keyPoints": [
-   "locus coeruleus = norepinephrine = اليقظة والانتباه."
+   "locus coeruleus = noradrenaline = wakefulness and attention."
   ]
  },
  "cns-f2029-077": {
   "right": [
-   "الإجابة الصحيحة هي (B) Predominance of the high voltage Delta waves in EEG.",
-   "النوم البطيء (slow wave sleep) هو المرحلتان الثالثة والرابعة، وتتميز بموجات دلتا عالية الجهد منخفضة التردد على رسم المخ، مع انتظام النبض والتنفس وانخفاض التوتر العضلي."
+   "The correct answer is (B) Predominance of the high voltage Delta waves in EEG.",
+   "Slow wave sleep is stages three and four, characterised by high voltage, low frequency delta waves on the EEG, with regular pulse and respiration and lowered muscle tone."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الأحلام التي تُتذكر تحدث في REM، لا في النوم البطيء."
+    "reason": "Dreams that are remembered occur in REM, not in slow wave sleep."
    },
    {
     "label": "C",
-    "reason": "عدم انتظام النبض والتنفس صفة REM، أما النوم البطيء فمنتظم."
+    "reason": "Irregular pulse and respiration are a feature of REM, while slow wave sleep is regular."
    },
    {
     "label": "D",
-    "reason": "الارتخاء العضلي الشديد (atonia) صفة REM، لا النوم البطيء."
+    "reason": "Marked muscle atonia is a feature of REM, not slow wave sleep."
    }
   ],
   "keyPoints": [
-   "slow wave sleep = delta waves + انتظام ذاتي. REM = atonia + عدم انتظام."
+   "slow wave sleep = delta waves and regular autonomic activity; REM = atonia and irregular activity."
   ]
  },
  "cns-f2029-078": {
