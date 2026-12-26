@@ -4486,117 +4486,117 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-f2029-105": {
   "right": [
-   "الإجابة الصحيحة هي (C) Presence of interneurons within the spinal cord.",
-   "الزمن المركزي للمنعكس (central delay) هو الوقت المستغرق داخل الجهاز العصبي المركزي، وكل عصبون بيني (interneuron) يضيف مشبكاً وزمن تأخير، فكلما زاد عدد العصبونات البينية طال الزمن المركزي."
+   "The correct answer is (C) Presence of interneurons within the spinal cord.",
+   "The central delay of a reflex is the time spent inside the central nervous system, and every interneuron adds a synapse and a delay, so the more interneurons there are the longer the central delay."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "زيادة سرعة التوصيل في الألياف الواردة تقلل الزمن الكلي ولا تزيده."
+    "reason": "Faster conduction in the afferent fibres shortens the total time rather than lengthening it."
    },
    {
     "label": "B",
-    "reason": "زيادة قطر العصبونات الحركية تزيد سرعة التوصيل وتقلل الزمن."
+    "reason": "A larger motor neuron diameter raises conduction velocity and shortens the time."
    },
    {
     "label": "D",
-    "reason": "زيادة حساسية المغزل تزيد شدة الاستجابة لا زمن التأخير."
+    "reason": "A more sensitive spindle increases the size of the response, not the delay."
    }
   ],
   "keyPoints": [
-   "central delay يزيد بعدد المشابك والعصبونات البينية."
+   "the central delay grows with the number of synapses and interneurons."
   ]
  },
  "cns-f2029-106": {
   "right": [
-   "الإجابة الصحيحة هي (B) Difficulty in maintaining posture.",
-   "فقد التوتر العضلي (hypotonia) يضعف قدرة العضلات على مقاومة الجاذبية، فيصعب على المريض الحفاظ على وضع الجسم والوقوف، وهو من علامات إصابة العصبون الحركي السفلي أو المخيخ."
+   "The correct answer is (B) Difficulty in maintaining posture.",
+   "Loss of muscle tone (hypotonia) weakens the ability of the muscles to resist gravity, so the patient finds it hard to hold the body upright and to stand; it is one of the signs of a lower motor neuron or cerebellar lesion."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "زيادة المقاومة للحركة السلبية صفة التشنج (spasticity) وفرط التوتر، لا فقد التوتر."
+    "reason": "Increased resistance to passive movement is a feature of spasticity and hypertonia, not of lost tone."
    },
    {
     "label": "C",
-    "reason": "فرط المنعكسات علامة إصابة العصبون الحركي العلوي، وفقد التوتر يقلل المنعكسات."
+    "reason": "Exaggerated reflexes are a sign of an upper motor neuron lesion, while lost tone reduces the reflexes."
    },
    {
     "label": "D",
-    "reason": "زيادة إنتاج الحرارة نتيجة الانقباض المستمر في فرط التوتر، لا في فقد التوتر."
+    "reason": "Increased heat production from continuous contraction belongs to hypertonia, not to hypotonia."
    }
   ],
   "keyPoints": [
-   "hypotonia = صعوبة الوقوف + نقص المنعكسات + مقاومة قليلة."
+   "hypotonia = difficulty standing, reduced reflexes and little resistance."
   ]
  },
  "cns-f2029-107": {
   "right": [
-   "الإجابة الصحيحة هي (B) Activation of γ-motor neuron leading to increased Ia afferent input.",
-   "التقوية (reinforcement) في فحص منعكس الركبة تعتمد على انقباض العضلات الأخرى إرادياً، وهذا يزيد إفراز العصبونات الحركية جاما فتشد أطراف المغزل، فيزداد تنبيه الألياف Ia ويظهر المنعكس الغائب."
+   "The correct answer is (B) Activation of γ-motor neuron leading to increased Ia afferent input.",
+   "Reinforcement in the knee-jerk test relies on voluntarily contracting other muscles, which raises the firing of the gamma motor neurons; they tighten the ends of the spindle, the Ia fibres are stimulated more, and the absent reflex appears."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "سرعة التوصيل في الألياف الواردة صفة ثابتة لا تتغير بالتقوية."
+    "reason": "Conduction velocity in the afferent fibres is fixed and does not change with reinforcement."
    },
    {
     "label": "C",
-    "reason": "التقوية لا تنشط عضو وتر جولجي؛ تنبيهه يثبط العضلة لا يقوي منعكسها."
+    "reason": "Reinforcement does not activate the Golgi tendon organ; stimulating it inhibits the muscle rather than strengthening its reflex."
    },
    {
     "label": "D",
-    "reason": "التقوية تزيد استثارة العصبونات الحركية لا تقللها."
+    "reason": "Reinforcement raises the excitability of the motor neurons, not lowers it."
    }
   ],
   "keyPoints": [
-   "reinforcement = γ activation → spindle stretch → زيادة Ia → ظهور المنعكس."
+   "reinforcement = gamma activation, which stretches the spindle, increases Ia input and brings out the reflex."
   ]
  },
  "cns-f2029-108": {
   "right": [
-   "الإجابة الصحيحة هي (A) Stretch in the muscle spindles of the leg and back muscles.",
-   "الميل إلى أحد الجانبين يمدد عضلات الساق والظهر في ذلك الجانب، فتتنبه المغازل العضلية وتطلق منعكس التمدد الذي يقبض عضلات الوضع ويعيد الجسم إلى وضعه القائم."
+   "The correct answer is (A) Stretch in the muscle spindles of the leg and back muscles.",
+   "Swaying to one side stretches the leg and back muscles on that side, the muscle spindles are stimulated and set off the stretch reflex, which contracts the postural muscles and brings the body back to standing."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "عضو وتر جولجي يستجيب للشد العضلي الشديد ويثبط العضلة، فلا يصلح لتعديل الوضع اللحظي."
+    "reason": "The Golgi tendon organ responds to strong muscle tension and inhibits the muscle, so it cannot make the moment-to-moment correction of posture."
    },
    {
     "label": "C",
-    "reason": "الاستمرار بعد التنبيه (after-discharge) يطيل الاستجابة ولا يفسر بدء التصحيح."
+    "reason": "After-discharge lengthens a response; it does not explain how the correction starts."
    },
    {
     "label": "D",
-    "reason": "تثبيط العصبونات جاما في عضلات الظهر يقلل حساسية المغزل ويضعف التصحيح، لا يحققه."
+    "reason": "Inhibiting the gamma motor neurons of the back muscles lowers spindle sensitivity and weakens the correction rather than producing it."
    }
   ],
   "keyPoints": [
-   "الوقوف يُصحح بمنعكس التمدد من مغازل عضلات الساق والظهر."
+   "standing posture is corrected by the stretch reflex from the spindles of the leg and back muscles."
   ]
  },
  "cns-wafedeen-001": {
   "right": [
-   "الإجابة الصحيحة هي (C) Sigmoid sinus.",
-   "الجيب السيني (sigmoid sinus) هو الذي يستمر مباشرة كالوريد الوداجي الباطن (internal jugular vein) عند الثقبة الوداجية."
+   "The correct answer is (C) Sigmoid sinus.",
+   "The sigmoid sinus is the one that continues directly as the internal jugular vein at the jugular foramen."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الجيب المستعرض يتحول إلى الجيب السيني عند الزاوية، ولا يصب مباشرة في الوريد الوداجي."
+    "reason": "The transverse sinus turns into the sigmoid sinus at the angle and does not drain straight into the jugular vein."
    },
    {
     "label": "B",
-    "reason": "الجيب الصخري العلوي يصب في الجيب المستعرض أو السيني، لا في الوريد الوداجي."
+    "reason": "The superior petrosal sinus drains into the transverse or the sigmoid sinus, not into the jugular vein."
    },
    {
     "label": "D",
-    "reason": "الجيب القذالي يصب في الملتقى (confluens)، ولا يستمر في الوريد الوداجي."
+    "reason": "The occipital sinus drains into the confluence and does not continue as the jugular vein."
    }
   ],
   "keyPoints": [
-   "sigmoid sinus → internal jugular vein."
+   "the sigmoid sinus continues as the internal jugular vein."
   ]
  },
  "cns-wafedeen-002": {
@@ -4624,71 +4624,71 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-wafedeen-003": {
   "right": [
-   "الإجابة الصحيحة هي (B) Subclavian vein.",
-   "الوريد الوداجي الظاهر (external jugular vein) ينزل على العضلة القصية الترقوية الحلمية ويصب في الوريد تحت الترقوة (subclavian vein) عند النقطة التي يصبح فيها الوريد العضدي الرأسي."
+   "The correct answer is (B) Subclavian vein.",
+   "The external jugular vein descends over the sternocleidomastoid and drains into the subclavian vein at the point where that vein becomes the brachiocephalic vein."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الوريد الوداجي الباطن يتكون من الجيب السيني، ولا يستقبل الوداجي الظاهر."
+    "reason": "The internal jugular vein is formed from the sigmoid sinus and does not receive the external jugular."
    },
    {
     "label": "C",
-    "reason": "الوريد العضدي الرأسي يتكون من اتحاد الوداجي الباطن وتحت الترقوة، لا يصب فيه الظاهر مباشرة."
+    "reason": "The brachiocephalic vein is formed by the union of the internal jugular and the subclavian, so the external jugular does not drain into it directly."
    },
    {
     "label": "D",
-    "reason": "الوريد الوجهي المشترك يصب في الوداجي الباطن، ولا علاقة له بمصب الظاهر."
+    "reason": "The common facial vein drains into the internal jugular and has nothing to do with where the external jugular ends."
    }
   ],
   "keyPoints": [
-   "external jugular → subclavian vein."
+   "the external jugular drains into the subclavian vein."
   ]
  },
  "cns-wafedeen-004": {
   "right": [
-   "الإجابة الصحيحة هي (A) Small stellate cells of the lateral horn.",
-   "العصبونات الودية قبل العقدة (preganglionic sympathetic neurons) توجد أجسامها في القرن الجانبي (lateral horn) للمادة الرمادية في القطع الصدرية والقطنية العليا (T1-L2)، وهي خلايا صغيرة نجمية الشكل."
+   "The correct answer is (A) Small stellate cells of the lateral horn.",
+   "The cell bodies of the preganglionic sympathetic neurons lie in the lateral horn of the grey matter of the thoracic and upper lumbar segments (T1-L2), and they are small stellate cells."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "القرن الخلفي يحوي عصبونات حسية، لا حركية ذاتية قبل العقدة."
+    "reason": "The posterior horn holds sensory neurons, not autonomic preganglionic motor neurons."
    },
    {
     "label": "C",
-    "reason": "الخلايا الهرمية الصغيرة ليست صفة عصبونات النخاع الذاتية."
+    "reason": "Small pyramidal cells are not a feature of the autonomic neurons of the cord."
    },
    {
     "label": "D",
-    "reason": "الخلايا الكبيرة النجمية في القرن الأمامي عصبونات حركية جسدية، لا ذاتية."
+    "reason": "The large stellate cells of the anterior horn are somatic motor neurons, not autonomic ones."
    }
   ],
   "keyPoints": [
-   "sympathetic preganglionic = lateral horn، T1-L2."
+   "sympathetic preganglionic neurons sit in the lateral horn, T1-L2."
   ]
  },
  "cns-wafedeen-005": {
   "right": [
-   "الإجابة الصحيحة هي (B) Bowman's membrane.",
-   "غشاء بومان (Bowman's membrane) لا يتجدد؛ فتلفه بعد رض العين يترك عتامة دائمة في القرنية، بخلاف الظهارة التي تتجدد."
+   "The correct answer is (B) Bowman's membrane.",
+   "Bowman's membrane does not regenerate, so its damage after an eye injury leaves a permanent corneal opacity, unlike the epithelium, which renews itself."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "ظهارة القرنية تتجدد بسرعة من الخلايا الجذعية الطرفية، ولا تترك عتامة دائمة."
+    "reason": "The corneal epithelium renews quickly from limbal stem cells and leaves no permanent opacity."
    },
    {
     "label": "C",
-    "reason": "غشاء ديسيميه (Descemet's) يتجدد جزئياً وتلفه يسبب استسقاء لا عتامة سطحية."
+    "reason": "Descemet's membrane regenerates in part, and its damage causes oedema rather than a surface opacity."
    },
    {
     "label": "D",
-    "reason": "السدى (substantia propria) يتندب لكن الندبة نفسها تنتج عن فقد غشاء بومان غير المتجدد."
+    "reason": "The stroma does scar, but the scar itself results from the loss of the non-regenerating Bowman's membrane."
    }
   ],
   "keyPoints": [
-   "Bowman's membrane = لا يتجدد → عتامة القرنية بعد الرض."
+   "Bowman's membrane does not regenerate, so injury leaves a corneal opacity."
   ]
  },
  "cns-wafedeen-006": {
@@ -4716,186 +4716,186 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-wafedeen-007": {
   "right": [
-   "الإجابة الصحيحة هي (A) A closed neuronal circuit interconnecting limbic system structures.",
-   "دائرة بابيز (Papez circuit) دائرة عصبية مغلقة تربط تراكيب الجهاز الحوفي: الحصين → القبو → الجسم الحلمي → النواة الأمامية للمهاد → التلفيف الحزامي → التلفيف المجاور للحصين → الحصين، وهي أساس تكوين الذاكرة العاطفية."
+   "The correct answer is (A) A closed neuronal circuit interconnecting limbic system structures.",
+   "The Papez circuit is a closed neuronal circuit linking the structures of the limbic system: hippocampus, fornix, mammillary body, anterior thalamic nucleus, cingulate gyrus, parahippocampal gyrus and back to the hippocampus; it is the basis of emotional memory formation."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الدوائر الحركية تخص العقد القاعدية والمخيخ، لا دائرة بابيز."
+    "reason": "Motor circuits belong to the basal ganglia and the cerebellum, not to the Papez circuit."
    },
    {
     "label": "C",
-    "reason": "الدائرة التي تربط نصفي الكرة هي الألياف الصوارية كالجسم الثفني، لا بابيز."
+    "reason": "The circuit joining the two hemispheres is made of commissural fibres such as the corpus callosum, not of Papez."
    },
    {
     "label": "D",
-    "reason": "دائرة بابيز تربط تراكيب حوفية متعددة، ولا تقتصر على أنوية المهاد."
+    "reason": "The Papez circuit links several limbic structures and is not confined to the thalamic nuclei."
    }
   ],
   "keyPoints": [
-   "Papez: hippocampus → fornix → mammillary body → thalamus → cingulate → hippocampus."
+   "Papez: hippocampus, fornix, mammillary body, thalamus, cingulate, hippocampus."
   ]
  },
  "cns-wafedeen-008": {
   "right": [
-   "الإجابة الصحيحة هي (A) Olfactory nerve.",
-   "خيوط العصب الشمي (olfactory nerve rootlets) تمر عبر ثقوب الصفيحة المصفوية (cribriform plate) للعظم الغربالي من حفرة الأنف إلى الحفرة القحفية الأمامية."
+   "The correct answer is (A) Olfactory nerve.",
+   "The rootlets of the olfactory nerve pass through the foramina of the cribriform plate of the ethmoid bone from the nasal cavity into the anterior cranial fossa."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "العصب المحرك للعين يخرج من الشق الحجاجي العلوي في الحفرة المتوسطة."
+    "reason": "The oculomotor nerve leaves through the superior orbital fissure into the middle cranial fossa."
    },
    {
     "label": "C",
-    "reason": "العصب البصري يمر في القناة البصرية، لا في الصفيحة المصفوية."
+    "reason": "The optic nerve runs in the optic canal, not through the cribriform plate."
    },
    {
     "label": "D",
-    "reason": "العصب البكري يخرج من ظهر الدماغ المتوسط ويمر في الشق الحجاجي العلوي."
+    "reason": "The trochlear nerve leaves from the dorsal midbrain and passes through the superior orbital fissure."
    }
   ],
   "keyPoints": [
-   "cribriform plate = olfactory nerve rootlets."
+   "the cribriform plate carries the olfactory nerve rootlets."
   ]
  },
  "cns-wafedeen-009": {
   "right": [
-   "الإجابة الصحيحة هي (B) Foramen rotundum.",
-   "الفرع الفكي العلوي للعصب ثلاثي التوائم (V2) يخرج من الحفرة القحفية عبر الثقبة المدورة (foramen rotundum) إلى الحفرة الجناحية الحنكية."
+   "The correct answer is (B) Foramen rotundum.",
+   "The maxillary division of the trigeminal nerve (V2) leaves the cranial cavity through the foramen rotundum into the pterygopalatine fossa."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الثقبة البيضية يخرج منها الفرع الفكي السفلي (V3)."
+    "reason": "The foramen ovale transmits the mandibular division (V3)."
    },
    {
     "label": "C",
-    "reason": "الثقبة الشوكية يمر فيها الشريان السحائي المتوسط، لا عصب V2."
+    "reason": "The foramen spinosum carries the middle meningeal artery, not V2."
    },
    {
     "label": "D",
-    "reason": "الثقبة الممزقة لا يعبرها عصب V2."
+    "reason": "V2 does not pass through the foramen lacerum."
    }
   ],
   "keyPoints": [
-   "V2 = foramen rotundum."
+   "V2 leaves through the foramen rotundum."
   ]
  },
  "cns-wafedeen-010": {
   "right": [
-   "الإجابة الصحيحة هي (C) Posterior border of sternocleidomastoid.",
-   "المثلث الخلفي في الرقبة يحده من الأمام الحد الخلفي للعضلة القصية الترقوية الحلمية، ومن الخلف الحد الأمامي للعضلة شبه المنحرفة، وأرضيته العضلات المخمسة."
+   "The correct answer is (C) Posterior border of sternocleidomastoid.",
+   "The posterior triangle of the neck is bounded in front by the posterior border of the sternocleidomastoid, behind by the anterior border of trapezius, and its floor is formed by the scalene muscles."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الحد الخلفي لشبه المنحرفة يشكل الحد الخلفي للمثلث، لا الأمامي."
+    "reason": "The posterior border of trapezius forms the posterior boundary of the triangle, not the anterior one."
    },
    {
     "label": "B",
-    "reason": "الحد الأمامي لشبه المنحرفة هو نفسه الحد الخلفي للمثلث، لا الأمامي."
+    "reason": "The anterior border of trapezius is the same as the posterior boundary of the triangle, not the anterior one."
    },
    {
     "label": "D",
-    "reason": "الحد الأمامي للعضلة القصية الترقوية الحلمية يشكل حد المثلث السباتي، لا الخلفي."
+    "reason": "The anterior border of the sternocleidomastoid bounds the carotid triangle, not the posterior one."
    }
   ],
   "keyPoints": [
-   "posterior triangle: أماماً SCM، خلفاً trapezius."
+   "posterior triangle: sternocleidomastoid in front, trapezius behind."
   ]
  },
  "cns-wafedeen-011": {
   "right": [
-   "الإجابة الصحيحة هي (D) Mylohyoid.",
-   "أرضية المثلث تحت الذقني (submental triangle) تتكون من العضلتين الضرسيتين اللاميتين (mylohyoid) على الجانبين، وتتحدان في خط الوسط لتشكلان أرضية الفم."
+   "The correct answer is (D) Mylohyoid.",
+   "The floor of the submental triangle is formed by the two mylohyoid muscles, which meet in the midline and make the floor of the mouth."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الدرقية اللامية عضلة تحت لامية في المثلث العضلي، لا في تحت الذقن."
+    "reason": "The thyrohyoid is an infrahyoid muscle of the muscular triangle, not of the submental triangle."
    },
    {
     "label": "B",
-    "reason": "الكتفية اللامية تشكل الحد الوحشي للمثلث تحت الذقن، لا أرضيته."
+    "reason": "The omohyoid forms the lateral boundary of the submental triangle, not its floor."
    },
    {
     "label": "C",
-    "reason": "الإبرية اللامية عضلة صغيرة من الناتئ الإبري إلى العظم اللامي، ولا تشكل الأرضية."
+    "reason": "The stylohyoid is a small muscle running from the styloid process to the hyoid bone and does not form the floor."
    }
   ],
   "keyPoints": [
-   "submental triangle floor = mylohyoid."
+   "the floor of the submental triangle is the mylohyoid."
   ]
  },
  "cns-wafedeen-012": {
   "right": [
-   "الإجابة الصحيحة هي (A) C1 fibers.",
-   "العضلة الدرقية اللامية (thyrohyoid) تعصب بألياف C1 التي تسير مع العصب تحت اللسان ثم تنفصل عنه لتدخل العضلة مباشرة."
+   "The correct answer is (A) C1 fibers.",
+   "The thyrohyoid is supplied by C1 fibres that run with the hypoglossal nerve and then leave it to enter the muscle directly."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "العروة العنقية (ansa cervicalis) تعصب العضلات تحت اللامية الأخرى كالقصية اللامية والقصية الدرقية."
+    "reason": "The ansa cervicalis supplies the other infrahyoid muscles, such as the sternohyoid and the sternothyroid."
    },
    {
     "label": "C",
-    "reason": "العصب تحت اللسان يعصب عضلات اللسان، وألياف C1 تسير معه فقط ولا تعصب اللسان."
+    "reason": "The hypoglossal nerve supplies the muscles of the tongue; the C1 fibres only travel with it and do not supply the tongue."
    },
    {
     "label": "D",
-    "reason": "العصب الوجهي لا يعصب عضلات الرقبة الأمامية."
+    "reason": "The facial nerve does not supply the muscles of the front of the neck."
    }
   ],
   "keyPoints": [
-   "thyrohyoid = C1 (تسير مع XII)."
+   "the thyrohyoid is supplied by C1 fibres running with the hypoglossal nerve."
   ]
  },
  "cns-wafedeen-013": {
   "right": [
-   "الإجابة الصحيحة هي (C) Loss of equilibrium and balance.",
-   "الفصيص المرفرفي العقدي (flocculonodular lobe) هو الجزء الدهليزي من المخيخ، ويرتبط بالنوى الدهليزية وينظم التوازن وحركات العين؛ فإصابته تسبب فقد التوازن وترنحاً جذعياً ورأرزة."
+   "The correct answer is (C) Loss of equilibrium and balance.",
+   "The flocculonodular lobe is the vestibular part of the cerebellum; it connects with the vestibular nuclei and controls balance and eye movements, so its damage causes loss of balance, truncal ataxia and nystagmus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "فرط المنعكسات علامة إصابة العصبون الحركي العلوي، لا المخيخ."
+    "reason": "Exaggerated reflexes are a sign of an upper motor neuron lesion, not of the cerebellum."
    },
    {
     "label": "B",
-    "reason": "عسر التلفظ (dysarthria) يظهر في إصابات النصفين المخيخيين (المسننة)، لا الفصيص المرفرفي العقدي."
+    "reason": "Dysarthria appears with lesions of the cerebellar hemispheres (the dentate nucleus), not of the flocculonodular lobe."
    },
    {
     "label": "D",
-    "reason": "الرعاش الساكن علامة مرض باركنسون (العقد القاعدية)، لا المخيخ."
+    "reason": "Resting tremor is a sign of Parkinson's disease (the basal ganglia), not of the cerebellum."
    }
   ],
   "keyPoints": [
-   "flocculonodular lobe = التوازن وحركات العين."
+   "the flocculonodular lobe serves balance and eye movements."
   ]
  },
  "cns-wafedeen-014": {
   "right": [
-   "الإجابة الصحيحة هي (D) Hypoglossal nerve.",
-   "العصب تحت اللسان (XII) تخرج جذوره من الشق الأمامي الجانبي (anterolateral sulcus) بين الهرم والزيتونة في النخاع المستطيل، وهو الشق الذي يعرف أيضاً بالشق قبل الزيتوني."
+   "The correct answer is (D) Hypoglossal nerve.",
+   "The roots of the hypoglossal nerve (XII) emerge from the anterolateral sulcus between the pyramid and the olive in the medulla, the sulcus also known as the pre-olivary sulcus."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب البلعومي اللساني يخرج من الشق الخلفي الجانبي، خلف الزيتونة."
+    "reason": "The glossopharyngeal nerve emerges from the posterolateral sulcus, behind the olive."
    },
    {
     "label": "B",
-    "reason": "العصب المبهم يخرج من الشق الخلفي الجانبي أيضاً، لا بين الهرم والزيتونة."
+    "reason": "The vagus nerve also emerges from the posterolateral sulcus, not between the pyramid and the olive."
    },
    {
     "label": "C",
-    "reason": "العصب الإضافي يخرج من الشق الخلفي الجانبي بجذور علوية، ومن النخاع العنقي بجذور سفلية."
+    "reason": "The accessory nerve emerges from the posterolateral sulcus with upper roots and from the cervical cord with lower roots."
    }
   ],
   "keyPoints": [
-   "XII = anterolateral sulcus (بين pyramid وolive)."
+   "XII emerges from the anterolateral sulcus, between the pyramid and the olive."
   ]
  },
  "cns-wafedeen-015": {
@@ -4946,117 +4946,117 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-wafedeen-017": {
   "right": [
-   "الإجابة الصحيحة هي (D) Thick myelinated nerve fibers passing through thick CT septa.",
-   "العقدة الشوكية (spinal ganglion) محاطة بمحفظة نسيج ضام سميكة، وتخترقها حواجز سميكة تحمل أليافاً عصبية مُميَّلة سميكة تمر بين الخلايا العقدية، وتُحاط كل خلية بخلايا ساتلة."
+   "The correct answer is (D) Thick myelinated nerve fibers passing through thick CT septa.",
+   "The spinal ganglion is surrounded by a thick connective tissue capsule, and thick septa carrying thick myelinated nerve fibres pass through it between the ganglion cells, each of which is surrounded by satellite cells."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "المحفظة والحواجز في العقدة الشوكية سميكة، لا رقيقة كما في العقدة الذاتية."
+    "reason": "The capsule and septa of the spinal ganglion are thick, not thin as in an autonomic ganglion."
    },
    {
     "label": "B",
-    "reason": "الخلايا الكبيرة النجمية صفة العصبونات الحركية، وخلايا العقدة الشوكية مستديرة أحادية القطب كاذبة."
+    "reason": "Large stellate cells are a feature of motor neurons, while the cells of the spinal ganglion are round, unipolar and pseudounipolar."
    },
    {
     "label": "C",
-    "reason": "العقدة الشوكية لا تحتوي مشابك؛ المشابك توجد في العقدة الذاتية."
+    "reason": "The spinal ganglion contains no synapses; synapses are found in autonomic ganglia."
    }
   ],
   "keyPoints": [
-   "spinal ganglion = محفظة سميكة + ألياف مُميَّلة + لا مشابك."
+   "spinal ganglion: thick capsule, myelinated fibres and no synapses."
   ]
  },
  "cns-wafedeen-018": {
   "right": [
-   "الإجابة الصحيحة هي (B) The subliminal fringes of two afferent inputs overlap.",
-   "التسهيل (facilitation) يحدث عندما تتداخل الأهداب تحت العتبية (subliminal fringes) لمدخلين واصلين، فتتجمع جهودها بعد المشبكية وتصل إلى العتبة مع أن أياً منها وحده لا يكفي."
+   "The correct answer is (B) The subliminal fringes of two afferent inputs overlap.",
+   "Facilitation happens when the subliminal fringes of two afferent inputs overlap, so their postsynaptic potentials sum and reach threshold even though neither input alone would."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "تداخل مناطق الإفراز (discharge zones) هو التداخل (occlusion) الذي يقلل الاستجابة، لا التسهيل."
+    "reason": "Overlap of the discharge zones is occlusion, which reduces the response rather than facilitating it."
    },
    {
     "label": "C",
-    "reason": "التردد العالي في عصبون واحد هو التجميع الزمني، لا التسهيل بين مدخلين."
+    "reason": "High-frequency firing in a single neuron is temporal summation, not facilitation between two inputs."
    },
    {
     "label": "D",
-    "reason": "نفاد الناقل العصبي يقلل الاستجابة (fatigue)، ولا يسهلها."
+    "reason": "Transmitter depletion reduces the response (fatigue) and does not facilitate it."
    }
   ],
   "keyPoints": [
-   "facilitation = تداخل subliminal fringes. occlusion = تداخل discharge zones."
+   "facilitation is overlap of subliminal fringes; occlusion is overlap of discharge zones."
   ]
  },
  "cns-wafedeen-019": {
   "right": [
-   "الإجابة الصحيحة هي (C) Stretch reflex action of extensor postural muscles.",
-   "الميل للأمام يمدد عضلات الساق الباسطة، فتنبه المغازل العضلية وتطلق منعكس التمدد الذي يقبض الباسطات ويحفظ وضع الجسم قبل أن يحدث السقوط."
+   "The correct answer is (C) Stretch reflex action of extensor postural muscles.",
+   "Leaning forward stretches the extensor muscles of the leg, which stimulates the muscle spindles and sets off the stretch reflex; the extensors contract and hold the body's posture before a fall can happen."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "السبيل القشري البصلي يخص العضلات القحفية، لا تصحيح وضع الجسم."
+    "reason": "The corticobulbar tract serves the cranial muscles, not the correction of body posture."
    },
    {
     "label": "B",
-    "reason": "منعكس جولجي يثبط العضلة عند الشد الزائد ولا يقبض الباسطات لتصحيح الميل."
+    "reason": "The Golgi tendon reflex inhibits the muscle when tension is excessive and does not contract the extensors to correct a lean."
    },
    {
     "label": "D",
-    "reason": "السبيل القشري النخاعي يخص الحركة الإرادية، وتصحيح الوضع هنا منعكس سريع."
+    "reason": "The corticospinal tract serves voluntary movement, while the postural correction here is a fast reflex."
    }
   ],
   "keyPoints": [
-   "تصحيح الوضع = stretch reflex في عضلات الباسطة."
+   "postural correction is the stretch reflex of the extensor muscles."
   ]
  },
  "cns-wafedeen-020": {
   "right": [
-   "الإجابة الصحيحة هي (A) A decrease in extrapyramidal inhibitory discharge on gamma motor neurons.",
-   "في إصابة العصبون الحركي العلوي يقل التثبيط الهرمي الخارجي الواصل إلى العصبونات الحركية جاما، فيزداد نشاطها وتزداد حساسية المغازل وتوتر العضلات، وهذا أساس التشنج (spasticity)."
+   "The correct answer is (A) A decrease in extrapyramidal inhibitory discharge on gamma motor neurons.",
+   "In an upper motor neuron lesion the extrapyramidal inhibition reaching the gamma motor neurons falls, so their activity rises, the spindles become more sensitive and muscle tone increases; this is the basis of spasticity."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "انقطاع قوس منعكس التمدد يسبب ارتخاءً لا تشنجاً."
+    "reason": "Breaking the stretch reflex arc causes flaccidity, not spasticity."
    },
    {
     "label": "C",
-    "reason": "فقد نشاط السبيل الدهليزي النخاعي لا يفسر التشنج الهرمي."
+    "reason": "Loss of vestibulospinal activity does not explain pyramidal spasticity."
    },
    {
     "label": "D",
-    "reason": "التفريغ الشبكي المثبط غير المنتظم يقلل التوتر لا يزيده."
+    "reason": "Irregular inhibitory reticular firing lowers tone rather than raising it."
    }
   ],
   "keyPoints": [
-   "spasticity = نقص تثبيط جاما → زيادة حساسية المغزل → فرط توتر."
+   "spasticity = less gamma inhibition, more sensitive spindles and hypertonia."
   ]
  },
  "cns-wafedeen-021": {
   "right": [
-   "الإجابة الصحيحة هي (A) Tyrosine.",
-   "التيروزين (tyrosine) هو الحمض الأميني الأولي لتصنيع الكاتيكولامينات: تيروزين → دوبا → دوبامين → نورأدرينالين → أدرينالين."
+   "The correct answer is (A) Tyrosine.",
+   "Tyrosine is the starting amino acid for making the catecholamines: tyrosine, DOPA, dopamine, noradrenaline and adrenaline."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "التريبتوفان مادة أولية للسيروتونين، لا للكاتيكولامينات."
+    "reason": "Tryptophan is the precursor of serotonin, not of the catecholamines."
    },
    {
     "label": "C",
-    "reason": "الجليسين ناقل مثبط في النخاع، ولا يدخل في تصنيع الكاتيكولامينات."
+    "reason": "Glycine is an inhibitory transmitter in the cord and takes no part in catecholamine synthesis."
    },
    {
     "label": "D",
-    "reason": "الغلوتامات ناقل مثير، وليس مادة أولية للكاتيكولامينات."
+    "reason": "Glutamate is an excitatory transmitter, not a catecholamine precursor."
    }
   ],
   "keyPoints": [
-   "tyrosine → DOPA → dopamine → NE → epinephrine."
+   "tyrosine, DOPA, dopamine, noradrenaline, adrenaline."
   ]
  },
  "cns-wafedeen-022": {
