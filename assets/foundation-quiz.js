@@ -656,6 +656,42 @@
     document.body.classList.add('figure-zoom-open');
   };
 
+  /* the key part of the stem: the words that lead to the answer. Data only;
+     a question without keyParts renders exactly as it did before. */
+  function nxKeyParts(q) {
+    var raw = String((q && q.stem) || '');
+    var parts = (q && Array.isArray(q.keyParts)) ? q.keyParts : [];
+    var ok = parts.filter(function (p) {
+      return p && typeof p.start === 'number' && typeof p.end === 'number' && p.end > p.start && p.end <= raw.length;
+    }).sort(function (a, b) { return a.start - b.start; });
+    if (!ok.length) return null;
+    var out = '', at = 0;
+    ok.forEach(function (p) {
+      if (p.start < at) return;
+      out += escapeHtml(raw.slice(at, p.start)) + '<mark class="kp">' + escapeHtml(raw.slice(p.start, p.end)) + '</mark>';
+      at = p.end;
+    });
+    out += escapeHtml(raw.slice(at));
+    return out.replace(/\s+([?.,:;!])/g, '$1');
+  }
+
+  function nxKeyPartsCss() {
+    if (document.getElementById('nx-kp-css')) return;
+    var st = document.createElement('style');
+    st.id = 'nx-kp-css';
+    st.textContent = 'mark.kp{background:#ffe36e;color:#171717;padding:0 .14em;border-radius:4px;font-weight:600;box-decoration-break:clone;-webkit-box-decoration-break:clone}'
+      + 'html[data-theme="dark"] mark.kp{background:#ffd93b;color:#101418}';
+    document.head.appendChild(st);
+  }
+
+  function paintStem(q, revealed) {
+    var el = byId('questionText');
+    if (!el) return;
+    var html = revealed ? nxKeyParts(q) : null;
+    if (html) { el.innerHTML = html; return; }
+    el.textContent = String(q.stem || '').replace(/\s+([?.,:;!])/g, '$1');
+  }
+
   const paintQuestionFigure = (q) => {
     const slot = questionFigure();
     const src = figureSrc(q);
@@ -882,7 +918,8 @@
     }
     /* the bank text sometimes carries a space before its punctuation, which
        prints as "most easily ?" on the card: tidy it here, never in the data */
-    byId('questionText').textContent = String(q.stem || '').replace(/\s+([?.,:;!])/g, '$1');
+    nxKeyPartsCss();
+    paintStem(q, state.mode === 'practice' && state.selected !== null);
     paintQuestionFigure(q);
     const flagged = isFlagged(q);
     const flagEl = byId('questionFlag');
@@ -1173,7 +1210,7 @@
       const reviewFigure = reviewSrc
         ? `<img class="review-figure" src="${escapeHtml(reviewSrc)}" alt="${escapeHtml(figureAlt(q))}" loading="lazy">`
         : '';
-      return `<article class="review-item"><div class="badges"><span class="badge">${i + 1}</span><span class="badge gold">${escapeHtml(q.source)}</span><span class="badge">${escapeHtml(q.subject)}</span>${isFlagged(q) ? '<span class="badge badge--flag">Needs review</span>' : ''}</div><h3>${escapeHtml(q.stem)}</h3>${reviewFigure}<p class="review-answer"><strong>Your answer:</strong> ${escapeHtml(answerText(q, mine))}</p><p class="review-answer"><strong>Correct answer:</strong> ${escapeHtml(correctText(q))}</p><div class="review-options" data-i="${i}" data-labels="${escapeHtml(q.options.map((o) => o.label).join(','))}">${optionRows}</div>${ex ? `<p class="review-answer"><strong>Explanation:</strong> ${escapeHtml(whyRight(ex).join(' '))}</p><p class="review-answer"><strong>Key point:</strong> ${escapeHtml(keyPointsOf(ex).join(' · '))}</p>` : '<p class="not-validated">A source-validated explanation is not available for this question yet.</p>'}</article>`;
+      return `<article class="review-item"><div class="badges"><span class="badge">${i + 1}</span><span class="badge gold">${escapeHtml(q.source)}</span><span class="badge">${escapeHtml(q.subject)}</span>${isFlagged(q) ? '<span class="badge badge--flag">Needs review</span>' : ''}</div><h3>${nxKeyParts(q) || escapeHtml(q.stem)}</h3>${reviewFigure}<p class="review-answer"><strong>Your answer:</strong> ${escapeHtml(answerText(q, mine))}</p><p class="review-answer"><strong>Correct answer:</strong> ${escapeHtml(correctText(q))}</p><div class="review-options" data-i="${i}" data-labels="${escapeHtml(q.options.map((o) => o.label).join(','))}">${optionRows}</div>${ex ? `<p class="review-answer"><strong>Explanation:</strong> ${escapeHtml(whyRight(ex).join(' '))}</p><p class="review-answer"><strong>Key point:</strong> ${escapeHtml(keyPointsOf(ex).join(' · '))}</p>` : '<p class="not-validated">A source-validated explanation is not available for this question yet.</p>'}</article>`;
     };
     review.innerHTML = `<h3>${escapeHtml(heading)}</h3>${items.map(reviewItem).join('')}`;
     if (onlyMissed && items.length < state.list.length) {
