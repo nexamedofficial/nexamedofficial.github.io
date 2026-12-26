@@ -1019,6 +1019,11 @@
       mode: state.mode,
       ids: state.list.map((q) => q.id),
       index: state.index,
+      /* an exam keeps its clock: coming back to it must give the same questions
+         and the time that is left, not a fresh sitting */
+      endsAt: state.mode === 'exam' ? state.endsAt : null,
+      attempt: state.mode === 'exam' ? state.attempt : null,
+      startedAt: state.mode === 'exam' ? state.startedAt : null,
       at: new Date().toISOString()
     };
     save();
@@ -1037,7 +1042,10 @@
     const answered = last.ids.filter((id) => store.answered[id]).length;
     if (answered >= last.ids.length) { resumeRow.hidden = true; return; }
     const count = byId('resumeCount');
-    if (count) count.textContent = `${answered} of ${last.ids.length} answered in this set`;
+    if (count) {
+      const left = last.mode === 'exam' && last.endsAt ? Math.max(0, Math.round((Number(last.endsAt) - Date.now()) / 60000)) : null;
+      count.textContent = `${answered} of ${last.ids.length} answered in this set` + (left === null ? '' : ` \u00b7 ${left} min left`);
+    }
     resumeRow.hidden = false;
   };
   const resumeSet = () => {
@@ -1056,6 +1064,16 @@
     buildIndex();
     openQuestionView();
     renderQuestion();
+    if (state.mode === 'exam') {
+      state.attempt = last.attempt || state.attempt;
+      state.startedAt = last.startedAt || new Date().toISOString();
+      state.endsAt = Number(last.endsAt) || (Date.now() + 20 * 60 * 1000);
+      document.body.classList.add('exam-focus');
+      clearInterval(state.timerId);
+      updateTimer();
+      if (state.endsAt <= Date.now()) { finishExam(true); return; }
+      state.timerId = setInterval(updateTimer, 1000);
+    }
   };
   /* once a set is open, practice or exam, the page belongs to it: the header,
      the site nav, the block selector and the footer step out of the way. The
@@ -1132,8 +1150,11 @@
   };
   byId('startExam').addEventListener('click', startExam);
 
-  const renderReview = (heading) => {
+  const renderReview = (heading, onlyMissed = false) => {
     const review = byId('reviewList');
+    const items = onlyMissed
+      ? state.list.filter((q) => state.answers[q.id] === undefined || !answerIsRight(q, state.answers[q.id]))
+      : state.list;
     // every question comes back after submitting, not just the missed ones: the
     // correct answer and the split per option are what the exam was withholding
     const reviewItem = (q, i) => {
@@ -1154,11 +1175,20 @@
         : '';
       return `<article class="review-item"><div class="badges"><span class="badge">${i + 1}</span><span class="badge gold">${escapeHtml(q.source)}</span><span class="badge">${escapeHtml(q.subject)}</span>${isFlagged(q) ? '<span class="badge badge--flag">Needs review</span>' : ''}</div><h3>${escapeHtml(q.stem)}</h3>${reviewFigure}<p class="review-answer"><strong>Your answer:</strong> ${escapeHtml(answerText(q, mine))}</p><p class="review-answer"><strong>Correct answer:</strong> ${escapeHtml(correctText(q))}</p><div class="review-options" data-i="${i}" data-labels="${escapeHtml(q.options.map((o) => o.label).join(','))}">${optionRows}</div>${ex ? `<p class="review-answer"><strong>Explanation:</strong> ${escapeHtml(whyRight(ex).join(' '))}</p><p class="review-answer"><strong>Key point:</strong> ${escapeHtml(keyPointsOf(ex).join(' · '))}</p>` : '<p class="not-validated">A source-validated explanation is not available for this question yet.</p>'}</article>`;
     };
-    review.innerHTML = `<h3>${escapeHtml(heading)}</h3>${state.list.map(reviewItem).join('')}`;
+    review.innerHTML = `<h3>${escapeHtml(heading)}</h3>${items.map(reviewItem).join('')}`;
+    if (onlyMissed && items.length < state.list.length) {
+      const all = document.createElement('button');
+      all.type = 'button';
+      all.className = 'button button--ghost';
+      all.style.marginTop = '14px';
+      all.textContent = `Show all ${state.list.length} questions`;
+      all.addEventListener('click', () => renderReview('Every question in this exam', false));
+      review.appendChild(all);
+    }
     if (cohort()) {
       review.querySelectorAll('.review-options').forEach((box) => {
         const labels = (box.dataset.labels || '').split(',').filter(Boolean);
-        const item = state.list[Number(box.dataset.i)];
+        const item = items[Number(box.dataset.i)];
         cohort().paint(box, item ? item.id : '', labels, true);
       });
     }
@@ -1255,7 +1285,7 @@
     byId('resultTitle').textContent = `${score}% · ${correct} of ${state.list.length} correct`;
     byId('resultMessage').textContent = `${timedOut ? 'Time is up. ' : ''}${answered} answered, ${state.list.length - answered} unanswered. Review your missed questions below. Answers and score were saved on this device.`;
     byId('examSummary').innerHTML = `<div class="quiz-stat"><strong>${correct}/${state.list.length}</strong><span>Correct</span></div><div class="quiz-stat"><strong>${wrong.length}</strong><span>Wrong answered</span></div><div class="quiz-stat"><strong>${answered}</strong><span>Answered</span></div>`;
-    renderReview('Every question in this exam');
+    renderReview(wrong.length + (state.list.length - answered) ? 'Questions you missed' : 'Nothing missed', true);
     store.exams.unshift({ at: new Date().toISOString(), total: state.list.length, answered, correct, score, wrong: wrong.map((q) => q.id) });
     const finishedAt = new Date().toISOString();
     saveExamResult({
