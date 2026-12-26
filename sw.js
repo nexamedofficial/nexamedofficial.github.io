@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v19";
+var VERSION = "v20";
 /* one shell cache, not one per version: an upgrade overwrites entries in place
    instead of holding two copies of the whole site on his phone, and an install
    that dies half way leaves everything it already had still there. */
@@ -232,6 +232,29 @@ function trimPdfs(cache) {
   });
 }
 
+
+/* With the network gone, a page that was never opened still has to show the site and
+   not a page that says the address does not exist. The request is tried as it came,
+   then with and without its trailing slash, then its directory index, then the
+   section it belongs to, and finally the home page, all from the device. */
+function pageFromCache(request, url) {
+  var path = url.pathname;
+  var bare = path.replace(/\/+$/, "");
+  var keys = [request, path, bare, bare + "/", (bare || "") + "/index.html"];
+  var first = path.split("/").filter(Boolean)[0];
+  if (first) keys.push("/" + first + "/");
+  keys.push("/");
+  var i = 0;
+  function next() {
+    if (i >= keys.length) return caches.match("/offline.html");
+    var key = keys[i++];
+    return caches.match(key, { ignoreSearch: true }).then(function (hit) {
+      return hit || next();
+    });
+  }
+  return next();
+}
+
 self.addEventListener("fetch", function (event) {
   var request = event.request;
   if (request.method !== "GET") return;
@@ -327,17 +350,23 @@ self.addEventListener("fetch", function (event) {
   }
 
   if (request.mode === "navigate" || /\.html$/.test(url.pathname)) {
+    /* A page is served from the device the moment it is there, and the network copy
+       replaces it quietly for the next open: the site has to open at once on a phone,
+       and it has to open at all with the network gone. */
     event.respondWith(
-      fetch(request).then(function (response) {
-        if (response && response.ok) {
-          var copy = response.clone();
-          event.waitUntil(caches.open(SHELL).then(function (cache) { return cache.put(request, copy); }));
-        }
-        return response;
-      }).catch(function () {
-        return caches.match(request).then(function (hit) {
-          return hit || caches.match("/offline.html") || caches.match("/");
+      caches.match(request, { ignoreSearch: true }).then(function (hit) {
+        var network = fetch(request).then(function (response) {
+          if (response && response.ok) {
+            var copy = response.clone();
+            event.waitUntil(caches.open(SHELL).then(function (cache) { return cache.put(request, copy); }));
+          }
+          return response;
         });
+        if (hit) {
+          event.waitUntil(network.catch(function () { return null; }));
+          return hit;
+        }
+        return network.catch(function () { return pageFromCache(request, url); });
       })
     );
   }
