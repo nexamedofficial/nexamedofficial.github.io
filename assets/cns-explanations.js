@@ -6276,209 +6276,209 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-029": {
   "right": [
-   "الإجابة الصحيحة هي (D) Consolidation of recent declarative memory.",
-   "التلف الثنائي للحصينين والفصين الصدغيين يمنع تثبيت الذكريات التصريحية الجديدة (anterograde amnesia)، بينما تبقى الذاكرة الإجرائية والذكريات القديمة سليمة."
+   "The correct answer is (D) Consolidation of recent declarative memory.",
+   "Bilateral damage to the hippocampi and temporal lobes prevents new declarative memories from being consolidated (anterograde amnesia), while procedural memory and old memories stay intact."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "التنسيق الحركي وظيفة المخيخ والعقد القاعدية."
+    "reason": "Motor coordination is the work of the cerebellum and the basal ganglia."
    },
    {
     "label": "B",
-    "reason": "المجالات البصرية تخص الفص القذالي والمسارات البصرية."
+    "reason": "Visual fields belong to the occipital lobe and the visual pathways."
    },
    {
     "label": "C",
-    "reason": "الحس الجسدي يخص القشرة الحسية الجسدية."
+    "reason": "Bodily sensation belongs to the somatic sensory cortex."
    }
   ],
   "keyPoints": [
-   "bilateral hippocampi = فقد تثبيت الذاكرة التصريحية الجديدة."
+   "bilateral hippocampal damage loses the consolidation of new declarative memory."
   ]
  },
  "cns-complete-bank-030": {
   "right": [
-   "الإجابة الصحيحة هي (A) Periaqueductal gray and Nucleus Raphe Magnus.",
-   "تنشيط المسارات الهابطة المثبطة للألم يتم عبر المادة الرمادية حول القناة (PAG) والنواة الرافة الكبيرة (raphe magnus) التي ترسل أليافاً سيروتونينية إلى القرن الخلفي للنخاع."
+   "The correct answer is (A) Periaqueductal gray and Nucleus Raphe Magnus.",
+   "Activation of the descending pain-inhibiting pathways runs through the periaqueductal gray and the nucleus raphe magnus, which sends serotonergic fibres to the dorsal horn of the cord."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "ألياف A-beta لا تُستهدف دوائياً في هذا المسار؛ هي ألياف لمسية."
+    "reason": "A-beta fibres are not the drug target of this pathway; they are touch fibres."
    },
    {
     "label": "C",
-    "reason": "تثبيط النواة الرافة الكبيرة يزيد الألم، لا ينتج تسكيناً."
+    "reason": "Inhibiting the raphe magnus increases pain rather than producing analgesia."
    },
    {
     "label": "D",
-    "reason": "نقص السيروتونين يقلل التثبيط الهابط ويزيد الألم."
+    "reason": "A shortage of serotonin reduces descending inhibition and increases pain."
    }
   ],
   "keyPoints": [
-   "analgesia = تنشيط PAG + raphe magnus → تثبيط القرن الخلفي."
+   "analgesia: activation of the periaqueductal gray and raphe magnus inhibits the dorsal horn."
   ]
  },
  "cns-complete-bank-031": {
   "right": [
-   "الإجابة الصحيحة هي (B) Angular artery.",
-   "الشريان الزاوي (angular artery) هو النهاية العلوية للشريان الوجهي عند الزاوية الإنسية للعين، ويمر بين العضلة الأنفية والعضلة الدويرية للعين؛ فقطعه في جرح هذه المنطقة يسبب نزفاً واضحاً."
+   "The correct answer is (B) Angular artery.",
+   "The angular artery is the upper end of the facial artery at the medial canthus of the eye, running between the nasalis and the orbicularis oculi; cutting it in a wound of this region causes obvious bleeding."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الشريان الشفوي العلوي فرع من الشريان الوجهي عند الشفة العليا، لا عند زاوية العين."
+    "reason": "The superior labial artery is a branch of the facial artery at the upper lip, not at the canthus."
    },
    {
     "label": "C",
-    "reason": "الشريان الشفوي السفلي يغذي الشفة السفلى."
+    "reason": "The inferior labial artery supplies the lower lip."
    },
    {
     "label": "D",
-    "reason": "الشريان الذقني فرع من الشريان السنخي السفلي ويغذي الذقن."
+    "reason": "The mental artery is a branch of the inferior alveolar artery and supplies the chin."
    }
   ],
   "keyPoints": [
-   "angular artery = نهاية الشريان الوجهي عند الزاوية الإنسية للعين."
+   "the angular artery is the end of the facial artery at the medial canthus."
   ]
  },
  "cns-complete-bank-032": {
   "right": [
-   "الإجابة الصحيحة هي (A) Gate Control Theory of pain.",
-   "نظرية بوابة التحكم (gate control theory) تفسر التسكين بالفرك: تنبيه ألياف اللمس الكبيرة A-beta يغلق «البوابة» في القرن الخلفي للنخاع فيقل انتقال إشارات الألم القادمة بألياف A-delta وC."
+   "The correct answer is (A) Gate Control Theory of pain.",
+   "The gate control theory explains why rubbing eases pain: stimulating the large A-beta touch fibres closes the gate in the dorsal horn, so fewer pain signals travel up the A-delta and C fibres."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "التسكين الأفيوني ينتج عن تفعيل مستقبلات أفيونية مركزية، لا عن الفرك الميكانيكي."
+    "reason": "Opioid analgesia comes from activating central opioid receptors, not from mechanical rubbing."
    },
    {
     "label": "C",
-    "reason": "التسهيل المركزي يزيد الألم لا يقلله."
+    "reason": "Central facilitation increases pain rather than reducing it."
    },
    {
     "label": "D",
-    "reason": "نظرية التقارب تفسر الألم المنقول، لا تأثير الفرك."
+    "reason": "The convergence theory explains referred pain, not the effect of rubbing."
    }
   ],
   "keyPoints": [
-   "الفرك يخفف الألم = gate control (A-beta يغلق البوابة)."
+   "rubbing eases pain through gate control, with A-beta closing the gate."
   ]
  },
  "cns-complete-bank-033": {
   "right": [
-   "الإجابة الصحيحة هي (A) Contraction of flexors with simultaneous reflex relaxation of antagonists.",
-   "في منعكس السحب (flexor withdrawal reflex) تنقبض المثنيات وتسترخي الباسطات في الوقت نفسه، لأن الألياف الواردة تنبه عصبونات المثنيات وتنبه في الوقت ذاته عصبونات بينية مثبطة تعوق الباسطات."
+   "The correct answer is (A) Contraction of flexors with simultaneous reflex relaxation of antagonists.",
+   "In the flexor withdrawal reflex the flexors contract and the extensors relax at the same time, because the afferent fibres excite the flexor neurons and at the same time excite inhibitory interneurons that block the extensors."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "انقباض المثنيات والباسطات معاً يعيق السحب، وهو عكس التثبيط المتبادل."
+    "reason": "Contracting flexors and extensors together would obstruct withdrawal, the opposite of reciprocal inhibition."
    },
    {
     "label": "C",
-    "reason": "الانقباض في الجهة المقابلة يحدث في منعكسات الوضع المتبادلة لا في السحب البسيط."
+    "reason": "Contraction on the opposite side belongs to crossed postural reflexes, not to a simple withdrawal."
    },
    {
     "label": "D",
-    "reason": "تثبيط كل العصبونات الحركية يمنع أي حركة، وهو غير ما يحدث."
+    "reason": "Inhibiting every motor neuron would prevent any movement, which is not what happens."
    }
   ],
   "keyPoints": [
-   "withdrawal reflex = انقباض المثنيات + تثبيط الباسطات (reciprocal inhibition)."
+   "the withdrawal reflex contracts the flexors and inhibits the extensors."
   ]
  },
  "cns-complete-bank-034": {
   "right": [
-   "الإجابة الصحيحة هي (C) Stimulation of gamma motor neurons.",
-   "العصبونات الحركية جاما تعصب الألياف داخل المغزل عند طرفيها القابلين للانقباض، فتنقبض الأطراف وتشد المنطقة المركزية، فيزداد تفريغ النهايات الحسية Ia."
+   "The correct answer is (C) Stimulation of gamma motor neurons.",
+   "The gamma motor neurons supply the contractile fibres at the two ends of the spindle, so stimulation contracts those ends and stretches the central region, and the Ia sensory endings fire more."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "تنبيه العصبونات ألفا يقبض الألياف خارج المغزل ويخفف الشد على المغزل، فيقل تفريغه."
+    "reason": "Stimulating the alpha neurons contracts the extrafusal fibres and slackens the spindle, so its firing falls."
    },
    {
     "label": "B",
-    "reason": "ارتخاء الألياف داخل المغزل يقلل الشد على النهاية الحسية."
+    "reason": "Relaxing the intrafusal fibres reduces the stretch on the sensory ending."
    },
    {
     "label": "D",
-    "reason": "قطع الوتر يزيل الشد الميكانيكي فلا يزيد التفريغ."
+    "reason": "Cutting the tendon removes the mechanical stretch, so firing does not rise."
    }
   ],
   "keyPoints": [
-   "γ stimulation → شد أطراف المغزل → زيادة تفريغ Ia."
+   "gamma stimulation stretches the spindle and increases Ia firing."
   ]
  },
  "cns-complete-bank-035": {
   "right": [
-   "الإجابة الصحيحة هي (C) Trifid tongue.",
-   "الحدبة المتوسطة (tuberculum impar) تكون وسط اللسان الأمامي مع الناتئين اللسانيين الوحشيين؛ واستطالتها غير الطبيعية تمنع اندماجاً منتظماً وتترك شقوقاً في خط الوسط تظهر كانشقاق ثلاثي."
+   "The correct answer is (C) Trifid tongue.",
+   "The tuberculum impar forms the middle of the front of the tongue together with the lateral lingual swellings; abnormal elongation of it prevents orderly fusion and leaves midline clefts that show as a trifid tongue."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "التصاق اللسان (ankyloglossia) ينتج من قصر اللجام، لا من خلل في الحدبة."
+    "reason": "Ankyloglossia comes from a short frenulum, not from a fault of the tuberculum."
    },
    {
     "label": "B",
-    "reason": "اللسان المشقوق (bifid) ينتج من فشل اندماج الناتئين الوحشيين، لا من استطالة الحدبة."
+    "reason": "A bifid tongue comes from failure of the lateral swellings to fuse, not from elongation of the tuberculum."
    },
    {
     "label": "D",
-    "reason": "غياب اللسان (aglossia) خلل أعمق في تكوين الناتئات، وليس نتيجة استطالة الحدبة."
+    "reason": "Aglossia is a deeper fault in the formation of the swellings, not a result of elongation of the tuberculum."
    }
   ],
   "keyPoints": [
-   "trifid tongue = خلل tuberculum impar. bifid = خلل اندماج الناتئين الوحشيين."
+   "a trifid tongue is a fault of the tuberculum impar; a bifid tongue is a fusion fault of the lateral swellings."
   ]
  },
  "cns-complete-bank-036": {
   "right": [
-   "الإجابة الصحيحة هي (C) Hyperphagia and severe obesity.",
-   "النواة البطنية الإنسية في تحت المهاد هي مركز الشبع؛ وتدميرها الثنائي يزيل كابح الأكل فيحدث فرط أكل وسمنة شديدة."
+   "The correct answer is (C) Hyperphagia and severe obesity.",
+   "The ventromedial nucleus of the hypothalamus is the satiety centre; destroying it on both sides removes the brake on eating, so overeating and severe obesity follow."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "فقد الشهية ونقص الوزن يحدثان بتدمير النواة الجانبية (مركز الجوع)."
+    "reason": "Loss of appetite and weight loss follow destruction of the lateral nucleus, the hunger centre."
    },
    {
     "label": "B",
-    "reason": "فقد الرغبة الجنسية ينتج عن آفات مناطق أخرى في تحت المهاد، لا هذه النواة."
+    "reason": "Loss of libido follows lesions of other hypothalamic regions, not this nucleus."
    },
    {
     "label": "D",
-    "reason": "الأرق ينتج عن اضطراب تنظيم النوم في تحت المهاد الأمامي، لا تدمير نواة الشبع."
+    "reason": "Insomnia follows disturbed sleep regulation in the anterior hypothalamus, not destruction of the satiety nucleus."
    }
   ],
   "keyPoints": [
-   "VMN = الشبع. تدميره = فرط أكل وسمنة."
+   "the ventromedial nucleus is the satiety centre; destroying it causes overeating and obesity."
   ]
  },
  "cns-complete-bank-037": {
   "right": [
-   "الإجابة الصحيحة هي (A) Impairment of force, range, and direction of movement due to cerebellar dysfunction.",
-   "الرنح (ataxia) هو اضطراب في تناسق الحركة من حيث القوة والمدى والاتجاه، وينتج أساساً عن خلل المخيخ أو المسارات الحسية العميقة، مع سلامة القوة العضلية."
+   "The correct answer is (A) Impairment of force, range, and direction of movement due to cerebellar dysfunction.",
+   "Ataxia is a disorder of the coordination of movement in force, range and direction, arising mainly from a fault in the cerebellum or the deep sensory pathways, with muscle power intact."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الضعف الناتج عن سوء الامتصاص ليس تعريفاً للرنح، والرنح ليس ضعفاً في القوة."
+    "reason": "Weakness from malabsorption is not the definition of ataxia, and ataxia is not a loss of power."
    },
    {
     "label": "C",
-    "reason": "دوار الأذن الداخلية عرض دهليزي، وليس تعريف الرنح الحركي."
+    "reason": "Dizziness from the inner ear is a vestibular symptom, not the definition of motor ataxia."
    },
    {
     "label": "D",
-    "reason": "صلابة العقد القاعدية عرض باركنسوني، لا رنح."
+    "reason": "Basal ganglia rigidity is a parkinsonian sign, not ataxia."
    }
   ],
   "keyPoints": [
-   "ataxia = خلل تناسق الحركة (force/range/direction) مع قوة سليمة."
+   "ataxia is disordered coordination of force, range and direction with power intact."
   ]
  },
  "cns-complete-bank-039": {
@@ -6506,25 +6506,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-040": {
   "right": [
-   "الإجابة الصحيحة هي (B) Macula of utricle.",
-   "بقعة الكييس (utricle macula) تستجيب للتسارع الخطي الأفقي، كتسارع حافلة تتحرك أو تفرمل، لأن أهدابها مغروسة في غشاء حصوي أفقي."
+   "The correct answer is (B) Macula of utricle.",
+   "The macula of the utricle responds to horizontal linear acceleration, such as a bus starting or braking, because its cilia are set in a horizontal otolithic membrane."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "بقعة الركاب (saccule) تستجيب للتسارع الخطي الرأسي، كالمصعد."
+    "reason": "The macula of the saccule responds to vertical linear acceleration, such as a lift."
    },
    {
     "label": "C",
-    "reason": "النتوء المعيني في القنوات الهلالية يستجيب للتسارع الزاوي (الدوران)."
+    "reason": "The crista ampullaris in the semicircular canals responds to angular (rotational) acceleration."
    },
    {
     "label": "D",
-    "reason": "عضو كورتي عضو سمع، لا توازن."
+    "reason": "The organ of Corti is the organ of hearing, not of balance."
    }
   ],
   "keyPoints": [
-   "utricle = تسارع خطي أفقي. saccule = رأسي. canals = زاوي."
+   "utricle: horizontal linear acceleration; saccule: vertical; canals: angular."
   ]
  },
  "cns-complete-bank-041": {
@@ -6552,48 +6552,48 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-042": {
   "right": [
-   "الإجابة الصحيحة هي (B) Mandibular nerve.",
-   "عضلة شد الطبلة (tensor tympani) تنتج من القوس البلعومي الأول، ويعصبها فرع من العصب الفكي السفلي (V3) عبر العصب الجناحي الإنسي."
+   "The correct answer is (B) Mandibular nerve.",
+   "The tensor tympani comes from the first pharyngeal arch and is supplied by a branch of the mandibular nerve (V3) through the medial pterygoid nerve."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "العصب الوجهي يعصب عضلة الركاب (stapedius)، لا شد الطبلة."
+    "reason": "The facial nerve supplies the stapedius, not the tensor tympani."
    },
    {
     "label": "C",
-    "reason": "العصب البلعومي اللساني يعصب العضلة الإبرية البلعومية."
+    "reason": "The glossopharyngeal nerve supplies the stylopharyngeus."
    },
    {
     "label": "D",
-    "reason": "العصب المبهم يعصب عضلات الحلق والحنجرة."
+    "reason": "The vagus nerve supplies the muscles of the pharynx and larynx."
    }
   ],
   "keyPoints": [
-   "tensor tympani = V3. stapedius = VII."
+   "tensor tympani is V3; stapedius is VII."
   ]
  },
  "cns-complete-bank-043": {
   "right": [
-   "الإجابة الصحيحة هي (A) Lead-pipe or cogwheel rigidity.",
-   "الصلابة في مرض باركنسون من نوع الأنبوب الرصاصي (lead-pipe) أو الترس المسنن (cogwheel)، وهي زيادة مستمرة في مقاومة الحركة السلبية نتيجة فرط النشاط الهرمي الخارجي."
+   "The correct answer is (A) Lead-pipe or cogwheel rigidity.",
+   "The rigidity of Parkinson's disease is of the lead-pipe or cogwheel kind, a sustained increase in resistance to passive movement from extrapyramidal overactivity."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الارتخاء (flaccidity) علامة إصابة العصبون الحركي السفلي، لا باركنسون."
+    "reason": "Flaccidity is a sign of a lower motor neuron lesion, not of Parkinson's disease."
    },
    {
     "label": "C",
-    "reason": "الضعف العضلي الحقيقي ليس سمة باركنسون الأساسية؛ الحركة بطيئة لكن القوة محفوظة نسبياً."
+    "reason": "True muscle weakness is not a core feature of Parkinson's disease; movement is slow but power is relatively preserved."
    },
    {
     "label": "D",
-    "reason": "التشنج (spastic catch) علامة إصابة السبيل القشري النخاعي، لا العقد القاعدية."
+    "reason": "The spastic catch is a sign of a corticospinal lesion, not of the basal ganglia."
    }
   ],
   "keyPoints": [
-   "parkinsonism = lead-pipe / cogwheel rigidity."
+   "parkinsonism gives lead-pipe or cogwheel rigidity."
   ]
  },
  "cns-complete-bank-044": {
@@ -6621,117 +6621,117 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-045": {
   "right": [
-   "الإجابة الصحيحة هي (B) Dull, aching, poorly localized, and referred to dermatomal sites.",
-   "الألم الحشوي الناتج عن تمدد أو نقص تروية الأعضاء البطنية ألم مملّ غير محدد الموضع، وينتقل إلى مناطق جلدية (referred pain) لأن الألياف الحشوية تتقارب مع الألياف الجلدية على نفس عصبونات النخاع."
+   "The correct answer is (B) Dull, aching, poorly localized, and referred to dermatomal sites.",
+   "Visceral pain from distension or ischaemia of the abdominal organs is dull and poorly localised, and it is referred to skin areas (referred pain) because the visceral fibres converge with the skin fibres on the same neurons of the cord."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الألم الحاد المحدد صفة الألم الجسدي الجلدي، لا الحشوي."
+    "reason": "Sharp, well-localised pain is a feature of somatic skin pain, not visceral pain."
    },
    {
     "label": "C",
-    "reason": "ارتخاء العضلات ليس صفة الألم الحشوي."
+    "reason": "Muscle relaxation is not a feature of visceral pain."
    },
    {
     "label": "D",
-    "reason": "الألم الحشوي تسلكه ألياف C وA-delta الرقيقة، لا A-alpha الكبيرة."
+    "reason": "Visceral pain travels in the small C and A-delta fibres, not the large A-alpha ones."
    }
   ],
   "keyPoints": [
-   "visceral pain = dull + poorly localized + referred."
+   "visceral pain is dull, poorly localised and referred."
   ]
  },
  "cns-complete-bank-046": {
   "right": [
-   "الإجابة الصحيحة هي (D) A post-rotatory sensation of self or environmental rotation in the opposite direction.",
-   "الدوار (vertigo) هو إحساس كاذب بالدوران، ويكون بعد الدوران في الاتجاه المعاكس للدوران الأصلي بسبب استمرار حركة اللمف الداخلي بالقصور الذاتي."
+   "The correct answer is (D) A post-rotatory sensation of self or environmental rotation in the opposite direction.",
+   "Vertigo is a false sense of rotation, and after spinning it is in the direction opposite to the original rotation because the endolymph keeps moving by inertia."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الدوار قبل الدوران (pre-rotatory) ليس هو المعرّف؛ الإحساس الكاذب يظهر بعد توقف الدوران."
+    "reason": "Pre-rotatory dizziness is not the definition; the false sensation appears after the rotation stops."
    },
    {
     "label": "B",
-    "reason": "الاتجاه لا يكون في نفس جهة الدوران، بل عكسها."
+    "reason": "The direction is not the same as the rotation but opposite to it."
    },
    {
     "label": "C",
-    "reason": "الوهم بالحركة صحيح، لكن التعريف الكامل يحدد الاتجاه المعاكس للدوران."
+    "reason": "The illusion of movement is right, but the full definition specifies the direction opposite to the rotation."
    }
   ],
   "keyPoints": [
-   "vertigo = إحساس كاذب بالدوران، عكس اتجاه الدوران بعد توقفه."
+   "vertigo is a false sense of rotation, opposite to the rotation once it stops."
   ]
  },
  "cns-complete-bank-048": {
   "right": [
-   "الإجابة الصحيحة هي (A) 3rd part of the subclavian artery.",
-   "الجزء الثالث من الشريان تحت الترقوة يقع في المثلث الخلفي للرقبة، بين العضلة المخمسة الأمامية والحد الخارجي للعضلة المخمسة الوسطى، مع الضفيرة العضدية."
+   "The correct answer is (A) 3rd part of the subclavian artery.",
+   "The third part of the subclavian artery lies in the posterior triangle of the neck, between the anterior scalene and the lateral border of the middle scalene, together with the brachial plexus."
   ],
   "optionRationales": [
    {
     "label": "B",
-    "reason": "الجزء الأول خلف العضلة المخمسة الأمامية، خارج المثلث الخلفي."
+    "reason": "The first part lies behind the anterior scalene, outside the posterior triangle."
    },
    {
     "label": "C",
-    "reason": "الشريان المخيخي السفلي الأمامي (AICA) في الحفرة القحفية الخلفية، لا في الرقبة."
+    "reason": "The anterior inferior cerebellar artery is in the posterior cranial fossa, not the neck."
    },
    {
     "label": "D",
-    "reason": "الشريان المخيخي السفلي الخلفي (PICA) داخل الجمجمة أيضاً."
+    "reason": "The posterior inferior cerebellar artery is also inside the skull."
    }
   ],
   "keyPoints": [
-   "posterior triangle = 3rd part of subclavian + brachial plexus."
+   "the posterior triangle holds the third part of the subclavian artery and the brachial plexus."
   ]
  },
  "cns-complete-bank-050": {
   "right": [
-   "الإجابة الصحيحة هي (C) Posterior belly of digastric.",
-   "البطن الخلفي للعضلة ذات البطنين ينتج من القوس البلعومي الثاني، ويعصبه العصب الوجهي عبر الفرع الإبري اللامي."
+   "The correct answer is (C) Posterior belly of digastric.",
+   "The posterior belly of the digastric comes from the second pharyngeal arch and is supplied by the facial nerve through its stylohyoid branch."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "البطن الأمامي للعضلة ذات البطنين من القوس الأول ويعصبه العصب الفكي السفلي (V3)."
+    "reason": "The anterior belly of the digastric comes from the first arch and is supplied by the mandibular nerve (V3)."
    },
    {
     "label": "B",
-    "reason": "العضلة الضرسية اللامية من القوس الأول وتعصبها V3."
+    "reason": "The mylohyoid comes from the first arch and is supplied by V3."
    },
    {
     "label": "D",
-    "reason": "العضلة القصية الترقوية الحلمية يعصبها العصب الإضافي (XI)."
+    "reason": "The sternocleidomastoid is supplied by the accessory nerve (XI)."
    }
   ],
   "keyPoints": [
-   "posterior digastric = arch 2 = facial nerve."
+   "the posterior digastric is second arch and facial nerve."
   ]
  },
  "cns-complete-bank-051": {
   "right": [
-   "الإجابة الصحيحة هي (B) Posterior lobe / Vermis.",
-   "الدودة (vermis) تقع في خط الوسط بين نصفي المخيخ على مقربة من الـ falx cerebelli، وتخص تناسق حركة الجذع والمشي؛ فإصابتها تسبب ترنحاً جذعياً."
+   "The correct answer is (B) Posterior lobe / Vermis.",
+   "The vermis lies in the midline between the two cerebellar hemispheres, close to the falx cerebelli, and serves the coordination of trunk movement and walking, so its damage causes truncal ataxia."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "الفص الأمامي يخص تناسق حركة الأطراف، وموضعه أمامي لا في خط الوسط الخلفي."
+    "reason": "The anterior lobe serves the coordination of limb movement and lies in front, not in the posterior midline."
    },
    {
     "label": "C",
-    "reason": "الفصيص المرفرفي العقدي يخص التوازن والدهليز، ويقع أسفل وأماماً."
+    "reason": "The flocculonodular lobe serves balance and the vestibular system and lies below and in front."
    },
    {
     "label": "D",
-    "reason": "نصف الكرة الوحشي يخص حركة الأطراف الدقيقة، لا خط الوسط."
+    "reason": "The lateral hemisphere serves fine limb movement, not the midline."
    }
   ],
   "keyPoints": [
-   "vermis = خط الوسط = تناسق الجذع والمشي."
+   "the vermis is the midline and coordinates the trunk and walking."
   ]
  },
  "cns-complete-bank-052": {
@@ -8852,25 +8852,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-038": {
   "right": [
-   "الإجابة الصحيحة هي (C) Flaccid muscle weakness and hyporeflexia.",
-   "قطع العصب المحيطي يقطع العصبون الحركي السفلي عن العضلة، فيحدث شلل رخو وضعف المنعكسات وضمور سريع، لأن قوس المنعكس نفسه ينقطع."
+   "The correct answer is (C) Flaccid muscle weakness and hyporeflexia.",
+   "Cutting a peripheral nerve separates the lower motor neuron from the muscle, so flaccid paralysis, reduced reflexes and rapid atrophy follow, because the reflex arc itself is broken."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "علامة بابينسكي تنتج عن إصابة السبيل القشري النخاعي (UMN)، لا العصب المحيطي."
+    "reason": "Babinski's sign comes from a corticospinal (upper motor neuron) lesion, not a peripheral nerve."
    },
    {
     "label": "B",
-    "reason": "التشنج علامة إصابة العصبون الحركي العلوي."
+    "reason": "Spasticity is a sign of an upper motor neuron lesion."
    },
    {
     "label": "D",
-    "reason": "فرط التوتر علامة UMN، وقطع العصب يسبب ارتخاءً."
+    "reason": "Hypertonia is an upper motor neuron sign, while cutting the nerve causes flaccidity."
    }
   ],
   "keyPoints": [
-   "peripheral nerve cut = LMN pattern: flaccid + areflexia + atrophy."
+   "a cut peripheral nerve gives the lower motor neuron picture: flaccid, areflexic and atrophic."
   ]
  },
  "cns-complete-bank-2-059": {
@@ -9723,25 +9723,25 @@ window.QUIZ_EXPLANATIONS = {
  },
  "cns-complete-bank-028": {
   "right": [
-   "الإجابة الصحيحة هي (B) Meningomyelocele.",
-   "كيس الفتق القطني في الوليد هنا يحتوي على السحايا والسائل المخي الشوكي ونسيج الحبل الشوكي، ووجود النسيج العصبي داخل الكيس هو الذي يجعله قيلة سحائية شوكية (meningomyelocele)؛ وهي أشهر أنواع القيلة النخاعية وأشدها لأن الحبل الشوكي نفسه يشارك في الكيس ويتعرض للتمزق والعدوى."
+   "The correct answer is (B) Meningomyelocele.",
+   "The lumbar sac in this newborn contains the meninges, cerebrospinal fluid and spinal cord tissue, and the presence of nerve tissue inside the sac is what makes it a meningomyelocele; it is the commonest and most severe form of spina bifida because the cord itself is in the sac and is exposed to rupture and infection."
   ],
   "optionRationales": [
    {
     "label": "A",
-    "reason": "القيلة النخاعية الجوفية (syringomyelocele) تكون السحايا والحبل مع تجويف مركزي متمدد داخل الحبل، وليست مجرد نسيج حبل شوكي داخل الكيس."
+    "reason": "A syringomyelocele has the meninges and cord with an expanded central cavity inside the cord, not simply cord tissue in the sac."
    },
    {
     "label": "C",
-    "reason": "القيلة السحائية (meningocele) تكون هي الصحيحة فقط لو كان الكيس يحتوي على السحايا والسائل المخي الشوكي وحدهما دون أي نسيج عصبي، وهذا ليس ما يقوله هذا السؤال."
+    "reason": "A meningocele would be correct only if the sac held the meninges and cerebrospinal fluid alone with no nerve tissue, which is not what this question describes."
    },
    {
     "label": "D",
-    "reason": "القيلة المائية (hydrocele) تجمع سائل مصلي حول الخصية، ولا علاقة لها بعيوب الأنبوب العصبي في أسفل الظهر."
+    "reason": "A hydrocele is a collection of serous fluid around the testis and has nothing to do with neural tube defects of the lower back."
    }
   ],
   "keyPoints": [
-   "نسيج عصبي داخل كيس الفتق القطني = meningomyelocele؛ سحايا وسائل مخي شوكي فقط = meningocele."
+   "nerve tissue in the sac means meningomyelocele; meninges and fluid only means meningocele."
   ]
  },
  "cns-complete-bank-076": {
