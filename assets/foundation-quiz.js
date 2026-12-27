@@ -415,34 +415,11 @@
   ['practiceSubject','practiceSource','examSubject','examSource','examLength'].forEach((id) => byId(id).addEventListener('change', updateAvailability));
   updateAvailability(); updateStats();
 
-  /* the explanation arrives with a short reveal instead of appearing in one frame.
-     The card the student tapped does not move: the block already occupies its
-     space when it appears, so only the text itself fades and rises into place. */
-  const nxReduceMotion = () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
-  let nxRevealStyle = false;
-  const nxEnsureRevealStyle = () => {
-    if (nxRevealStyle) return;
-    nxRevealStyle = true;
-    const style = document.createElement('style');
-    style.id = 'nx-reveal-style';
-    style.textContent = '@keyframes nxRevealIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}'
-      + '.feedback.is-revealing{animation:nxRevealIn 170ms cubic-bezier(.2,.7,.3,1) both}'
-      + '@media (prefers-reduced-motion: reduce){.feedback.is-revealing{animation:none}}';
-    document.head.appendChild(style);
-  };
-  const nxReveal = (box) => {
-    if (!box || nxReduceMotion()) return;
-    nxEnsureRevealStyle();
-    box.classList.remove('is-revealing');
-    void box.offsetWidth;
-    box.classList.add('is-revealing');
-  };
   const showFeedback = (q, isCorrect) => {
     const box = byId('feedback'); box.hidden = false; box.className = `feedback ${isCorrect ? 'correct-box' : 'wrong-box'}`;
     if (!q.explanation) {
       box.className = 'feedback';
       box.innerHTML = `<p class="not-validated">A source-validated explanation is not available for this question yet.</p>`;
-      nxReveal(box);
       return;
     }
     const exp = q.explanation;
@@ -460,7 +437,6 @@
       + wrongBlock
       + listBlock('Key point', keyPoints, 'exp-list--green')
       + note;
-    nxReveal(box);
   };
   const cohort = () => window.COHORT || null;
   const recordAnswer = (q, label) => {
