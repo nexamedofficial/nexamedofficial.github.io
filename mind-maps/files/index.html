@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-mindmap="books">
 <head>
 <script src="/assets/gate.js?v=4"></script>
 <script>try{if(!sessionStorage.getItem('nx-splash')&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){var r=document.documentElement;r.className=(r.className+' nx-splash').trim();sessionStorage.setItem('nx-splash','1');}}catch(e){}</script>
@@ -85,6 +85,13 @@
       <p class="mat-note">A file opens in a new tab; save it from your browser if you want it offline. Each one is the book&rsquo;s own content for that lecture or chapter, nothing added from outside it.</p>
     </div>
   </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Archive</p><h2>Books</h2></div><span>Whole books</span></div>
+      <div class="grid grid--modules" data-mm-books></div>
+      <p class="mat-note">Each book opens as a PDF in a new tab; save it from your browser if you want it offline.</p>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -107,5 +114,6 @@
 <script src="/assets/pdf-open.js" defer></script>
 <script src="/assets/page-fade.js" defer></script>
 <script src="/assets/suggest.js?v=2" defer></script>
+<script src="/assets/mind-map-index.js" defer></script>
 </body>
 </html>
