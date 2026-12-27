@@ -70,29 +70,49 @@ const questions = Object.entries(parts)
   .filter(([k]) => k !== 'blocks')
   .reduce((n, [, v]) => n + v, 0);
 
-/* The number the home page prints is the one the source cards on the question-bank
-   pages show, counted from the same files those cards read, so the two can never
-   drift apart. Foundation reads its five subject pages; the rest are counted here. */
-const foundationCards = ['histology', 'anatomy', 'biochemistry', 'embryology', 'physiology']
-  .map((subject) => {
-    const page = read('foundation-quiz/' + subject + '/index.html');
-    const hit = page.match(/<strong[^>]*>([\d,]+)<\/strong>\s*<span>Questions in this subject<\/span>/);
-    return hit ? Number(hit[1].replace(/,/g, '')) : 0;
-  })
-  .reduce((a, b) => a + b, 0);
-const id1Past = arrayFrom('assets/id1-past-questions.js').length;
-const cardTotal = foundationCards + parts.id1 + id1Past + tropicalTotal + parts.cns + parts.concept2;
+/* The number the home page prints is the number of questions a student can
+   actually open, counted from the bank files the pages load, with the same
+   question counted once even when it sits in two banks. Every file below is a
+   page's own data file; nothing here reads a number typed into an HTML page. */
+const normStem = (q) => String((q && q.stem) || '')
+  .toLowerCase().replace(/[^a-z0-9\u0600-\u06FF]+/g, ' ').trim();
+const banksOf = (file) => {
+  const rows = arrayFrom(file);
+  return rows.flatMap((r) => (r && Array.isArray(r.questions) ? r.questions : [r]));
+};
+const bankFiles = {
+  foundation: ['assets/foundation-questions.js', 'assets/general-questions.js'],
+  id1: ['assets/id1-questions.js', 'assets/id1-past-questions.js'],
+  tropical: ['assets/tropical-questions.js', 'assets/tropical-end-wagdy-questions.js', 'assets/tropical-end-bank-questions.js'],
+  cns: ['assets/cns-questions.js'],
+  concept2: ['assets/concept-2-questions.js'],
+};
+const seenStems = new Set();
+const cardTotals = {};
+const rowTotals = {};
+let questionRows = 0;
+for (const [group, files] of Object.entries(bankFiles)) {
+  let fresh = 0;
+  for (const file of files) {
+    const rows = banksOf(file);
+    questionRows += rows.length;
+    for (const q of rows) {
+      const key = normStem(q);
+      if (!key) continue;
+      if (!seenStems.has(key)) { seenStems.add(key); fresh += 1; }
+    }
+  }
+  cardTotals[group] = fresh;
+}
+const cardTotal = seenStems.size;
 
-const out = { questions: cardTotal, questionsAllBanks: questions, cardTotals: {
-  foundation: foundationCards, id1: parts.id1 + id1Past, tropical: tropicalTotal,
-  cns: parts.cns, concept2: parts.concept2
-}, five, pastPapers, banks, modules, years, tropicalTotal, subjects, ...parts };
+const out = { questions: cardTotal, questionsAllBanks: questions, questionsRows: questionRows, cardTotals, five, pastPapers, banks, modules, years, tropicalTotal, subjects, ...parts };
 const target = new URL('assets/data/site-stats.json', ROOT);
 let previous = null;
 try { previous = JSON.parse(readFileSync(target, 'utf8')); } catch (e) { /* first run */ }
 if (!previous || JSON.stringify(previous) !== JSON.stringify(out)) {
   writeFileSync(target, JSON.stringify(out, null, 1) + '\n');
-  console.log('site-stats.json written:', questions);
+  console.log('site-stats.json written:', cardTotal);
 } else {
-  console.log('site-stats.json unchanged:', questions);
+  console.log('site-stats.json unchanged:', cardTotal);
 }
