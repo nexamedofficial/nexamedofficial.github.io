@@ -83,14 +83,127 @@
   </section>
   <section class="theory-index">
     <div class="wrap">
-      <div class="section-head">
-        <div class="section-head-main"><h2>Subjects</h2>
-        <p class="section-note">Practice or exam on any subject. Every question carries its full explanation, and a few carry a red mark where the paper&rsquo;s own key differs.</p></div>
-        <span class="section-count">5 subjects &middot; <span data-stat="five">3,073</span> questions</span>
+<!-- nx-source-cards:start -->
+<style>
+  .bank-block { margin: 0 0 20px; padding: clamp(16px, 2.4vw, 24px); border: 1px solid var(--line); border-radius: 20px; background: var(--surface-tile-c); }
+  .bank-block:last-child { margin-bottom: 8px; }
+  .bank-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  .bank-head .eyebrow { margin: 0 0 6px; }
+  .bank-head h2 { margin: 0; font-size: clamp(1.15rem, 2vw, 1.4rem); color: var(--ink); }
+  .bank-meta { margin: 6px 0 0; font-size: .84rem; font-weight: 600; color: var(--gold); }
+  .bank-note { margin: 6px 0 0; font-size: .86rem; color: var(--muted); max-width: 46ch; }
+  .bank-head .btn { white-space: nowrap; flex: 0 0 auto; }
+  .lesson-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 8px; }
+  .lesson-list a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); font-size: .88rem; font-weight: 600; text-decoration: none; transition: border-color .18s ease, background .18s ease; }
+  .lesson-list a:hover, .lesson-list a:focus-visible { border-color: var(--gold); }
+  .lesson-count { font-size: .78rem; font-weight: 600; color: var(--muted); }
+  @media (max-width: 560px) { .lesson-list { grid-template-columns: 1fr; } }
+</style>      <div class="section-head">
+        <div class="section-head-main">
+          <h2>Sources by subject</h2>
+          <p class="section-note">Pick a subject to open all of it, or one source inside it. Histology first.</p>
+        </div>
+        <span class="section-count">5 subjects</span>
       </div>
-      <div class="qsub-grid">
-        <a class="qsub-card" href="/foundation-quiz/anatomy/"><span class="qsub-media"><img src="/assets/figures/final-2029-22.png" alt="A vertebra seen from above, the figure from an anatomy question" width="510" height="492" loading="lazy" decoding="async"></span><span class="qsub-body"><span class="qsub-num">127<em>questions</em></span><span class="qsub-name">Anatomy</span><span class="qsub-flag"><i aria-hidden="true"></i>1 flagged for review</span></span></a><a class="qsub-card" href="/foundation-quiz/biochemistry/"><span class="qsub-media"><img src="/assets/figures/membrane-figure.png" alt="The fluid mosaic membrane, the figure from a biochemistry question" width="971" height="275" loading="lazy" decoding="async"></span><span class="qsub-body"><span class="qsub-num">1138<em>questions</em></span><span class="qsub-name">Biochemistry</span><span class="qsub-flag"><i aria-hidden="true"></i>3 flagged for review</span></span></a><a class="qsub-card" href="/foundation-quiz/embryology/"><span class="qsub-media"><img src="/assets/figures/final-2029-35.png" alt="The uterus, uterine tubes and ovaries, the figure from an embryology question" width="840" height="669" loading="lazy" decoding="async"></span><span class="qsub-body"><span class="qsub-num">324<em>questions</em></span><span class="qsub-name">Embryology</span><span class="qsub-flag"><i aria-hidden="true"></i>2 flagged for review</span></span></a><a class="qsub-card" href="/foundation-quiz/histology/"><span class="qsub-media"><img src="/assets/figures/final-2028-52.png" alt="A block of epithelium several layers thick, the figure from a histology question" width="620" height="360" loading="lazy" decoding="async"></span><span class="qsub-body"><span class="qsub-num">820<em>questions</em></span><span class="qsub-name">Histology</span><span class="qsub-flag"><i aria-hidden="true"></i>1 flagged for review</span></span></a><a class="qsub-card" href="/foundation-quiz/physiology/"><span class="qsub-media"><img src="/assets/figures/subject-physiology.png" alt="Two neighbouring cells passing signals, the figure from a physiology question" width="660" height="291" loading="lazy" decoding="async"></span><span class="qsub-body"><span class="qsub-num">753<em>questions</em></span><span class="qsub-name">Physiology</span><span class="qsub-flag"><i aria-hidden="true"></i>1 flagged for review</span></span></a>
+    <section class="bank-block">
+      <div class="bank-head">
+        <div>
+          <p class="eyebrow">Subject 01</p>
+          <h2>Histology</h2>
+          <p class="bank-meta">820 questions &middot; 9 sources</p>
+          <p class="bank-note">127 past-paper questions and 693 general questions.</p>
+        </div>
+        <a class="btn btn--sm" href="/foundation-quiz/histology/">Open all 820 <span aria-hidden="true">&rarr;</span></a>
       </div>
+      <ul class="lesson-list">
+          <li><a href="/foundation-quiz/histology/?source=Past exam papers"><span>Past exam papers</span><span class="lesson-count">127</span></a></li>
+          <li><a href="/foundation-quiz/histology/?source=Alpha · Histology"><span>Alpha · Histology</span><span class="lesson-count">274</span></a></li>
+          <li><a href="/foundation-quiz/histology/?source=Cytology MCQ"><span>Cytology MCQ</span><span class="lesson-count">93</span></a></li>
+          <li><a href="/foundation-quiz/histology/?source=College Histology Papers"><span>College Histology Papers</span><span class="lesson-count">86</span></a></li>
+          <li><a href="/foundation-quiz/histology/?source=Dr Eman Nabil"><span>Dr Eman Nabil</span><span class="lesson-count">64</span></a></li>
+          <li><a href="/foundation-quiz/histology/?source=Final Histology Revision"><span>Final Histology Revision</span><span class="lesson-count">62</span></a></li>
+          <li><a href="/foundation-quiz/histology/?source=College Cell"><span>College Cell</span><span class="lesson-count">46</span></a></li>
+          <li><a href="/foundation-quiz/histology/?source=Dr Waheed, paper 1"><span>Dr Waheed, paper 1</span><span class="lesson-count">45</span></a></li>
+          <li><a href="/foundation-quiz/histology/?source=Epithelium MCQ"><span>Epithelium MCQ</span><span class="lesson-count">23</span></a></li>
+      </ul>
+    </section>
+    <section class="bank-block">
+      <div class="bank-head">
+        <div>
+          <p class="eyebrow">Subject 02</p>
+          <h2>Anatomy</h2>
+          <p class="bank-meta">127 questions &middot; 3 sources</p>
+          <p class="bank-note">45 past-paper questions and 82 general questions.</p>
+        </div>
+        <a class="btn btn--sm" href="/foundation-quiz/anatomy/">Open all 127 <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <ul class="lesson-list">
+          <li><a href="/foundation-quiz/anatomy/?source=Past exam papers"><span>Past exam papers</span><span class="lesson-count">45</span></a></li>
+          <li><a href="/foundation-quiz/anatomy/?source=General Anatomy"><span>General Anatomy</span><span class="lesson-count">54</span></a></li>
+          <li><a href="/foundation-quiz/anatomy/?source=Dr. Wagih · Anatomy"><span>Dr. Wagih · Anatomy</span><span class="lesson-count">28</span></a></li>
+      </ul>
+    </section>
+    <section class="bank-block">
+      <div class="bank-head">
+        <div>
+          <p class="eyebrow">Subject 03</p>
+          <h2>Biochemistry</h2>
+          <p class="bank-meta">1,233 questions &middot; 6 sources</p>
+          <p class="bank-note">165 past-paper questions and 1,068 general questions.</p>
+        </div>
+        <a class="btn btn--sm" href="/foundation-quiz/biochemistry/">Open all 1,233 <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <ul class="lesson-list">
+          <li><a href="/foundation-quiz/biochemistry/?source=Past exam papers"><span>Past exam papers</span><span class="lesson-count">165</span></a></li>
+          <li><a href="/foundation-quiz/biochemistry/?source=Nebras · Biochemistry"><span>Nebras · Biochemistry</span><span class="lesson-count">464</span></a></li>
+          <li><a href="/foundation-quiz/biochemistry/?source=Agha"><span>Agha</span><span class="lesson-count">267</span></a></li>
+          <li><a href="/foundation-quiz/biochemistry/?source=Alpha · Biochemistry"><span>Alpha · Biochemistry</span><span class="lesson-count">225</span></a></li>
+          <li><a href="/foundation-quiz/biochemistry/?source=Medrobot CHO Chemistry"><span>Medrobot CHO Chemistry</span><span class="lesson-count">87</span></a></li>
+          <li><a href="/foundation-quiz/biochemistry/?source=Foundation Biochemistry"><span>Foundation Biochemistry</span><span class="lesson-count">25</span></a></li>
+      </ul>
+    </section>
+    <section class="bank-block">
+      <div class="bank-head">
+        <div>
+          <p class="eyebrow">Subject 04</p>
+          <h2>Embryology</h2>
+          <p class="bank-meta">324 questions &middot; 5 sources</p>
+          <p class="bank-note">52 past-paper questions and 272 general questions.</p>
+        </div>
+        <a class="btn btn--sm" href="/foundation-quiz/embryology/">Open all 324 <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <ul class="lesson-list">
+          <li><a href="/foundation-quiz/embryology/?source=Past exam papers"><span>Past exam papers</span><span class="lesson-count">52</span></a></li>
+          <li><a href="/foundation-quiz/embryology/?source=Embryology MCQ"><span>Embryology MCQ</span><span class="lesson-count">145</span></a></li>
+          <li><a href="/foundation-quiz/embryology/?source=Alpha · Embryology"><span>Alpha · Embryology</span><span class="lesson-count">64</span></a></li>
+          <li><a href="/foundation-quiz/embryology/?source=Dr. Wagih · Embryology"><span>Dr. Wagih · Embryology</span><span class="lesson-count">32</span></a></li>
+          <li><a href="/foundation-quiz/embryology/?source=General Embryology"><span>General Embryology</span><span class="lesson-count">31</span></a></li>
+      </ul>
+    </section>
+    <section class="bank-block">
+      <div class="bank-head">
+        <div>
+          <p class="eyebrow">Subject 05</p>
+          <h2>Physiology</h2>
+          <p class="bank-meta">753 questions &middot; 10 sources</p>
+          <p class="bank-note">66 past-paper questions and 687 general questions.</p>
+        </div>
+        <a class="btn btn--sm" href="/foundation-quiz/physiology/">Open all 753 <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <ul class="lesson-list">
+          <li><a href="/foundation-quiz/physiology/?source=Past exam papers"><span>Past exam papers</span><span class="lesson-count">66</span></a></li>
+          <li><a href="/foundation-quiz/physiology/?source=Nebras"><span>Nebras</span><span class="lesson-count">194</span></a></li>
+          <li><a href="/foundation-quiz/physiology/?source=ANS"><span>ANS</span><span class="lesson-count">138</span></a></li>
+          <li><a href="/foundation-quiz/physiology/?source=Gawad"><span>Gawad</span><span class="lesson-count">73</span></a></li>
+          <li><a href="/foundation-quiz/physiology/?source=General Physiology"><span>General Physiology</span><span class="lesson-count">62</span></a></li>
+          <li><a href="/foundation-quiz/physiology/?source=College"><span>College</span><span class="lesson-count">61</span></a></li>
+          <li><a href="/foundation-quiz/physiology/?source=Aliaa"><span>Aliaa</span><span class="lesson-count">52</span></a></li>
+          <li><a href="/foundation-quiz/physiology/?source=Ahmed Samy"><span>Ahmed Samy</span><span class="lesson-count">50</span></a></li>
+          <li><a href="/foundation-quiz/physiology/?source=Gawad · Lectures 4-7"><span>Gawad · Lectures 4-7</span><span class="lesson-count">32</span></a></li>
+          <li><a href="/foundation-quiz/physiology/?source=Alpha · Week 6"><span>Alpha · Week 6</span><span class="lesson-count">25</span></a></li>
+      </ul>
+    </section>
+  <!-- nx-source-cards:end -->
       <a class="qsub-all" href="/foundation-quiz/all/"><span class="qsub-all-num" data-stat="general">2,770</span><span class="qsub-all-text"><strong>All questions</strong><span>Every subject and every past paper in one set, practice or exam.</span></span><span class="qsub-all-go">Open <span aria-hidden="true">&rarr;</span></span></a>
     </div>
   </section>
