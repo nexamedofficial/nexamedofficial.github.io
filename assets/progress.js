@@ -425,9 +425,12 @@
 
     /* the buttons that work the wrong answers: one per bank, straight into
        that bank's own page */
+    /* the id decides the bank; the storage key it came from is only a fallback,
+       because a device can hold another bank's ids under a stale key */
+    var bankFor = function (item) { return bankOf(item.id) || (item.bank ? bankByKey(item.bank) : null); };
     var perBank = {};
     wrong.forEach(function (item) {
-      var bank = item.bank ? bankByKey(item.bank) : bankOf(item.id);
+      var bank = bankFor(item);
       var key = bank ? bank.key : 'other';
       if (!perBank[key]) perBank[key] = { bank: bank, ids: [] };
       perBank[key].ids.push(item.id);
@@ -447,7 +450,7 @@
     var shown = wrong.slice(0, MAX_CARDS);
     var banks = [];
     shown.forEach(function (item) {
-      var bank = item.bank ? bankByKey(item.bank) : bankOf(item.id);
+      var bank = bankFor(item);
       if (bank && banks.indexOf(bank) === -1) banks.push(bank);
     });
     missedListEl.innerHTML = '';
@@ -456,9 +459,10 @@
       missedListEl.innerHTML = '';
       var drawn = 0;
       shown.forEach(function (item) {
-        var bank = item.bank ? bankByKey(item.bank) : bankOf(item.id);
+        var bank = bankFor(item);
         var q = bank && bank.questions ? bank.questions[item.id] : null;
         if (!q) return;
+        item.index = drawn;
         missedListEl.appendChild(missedCard(bank, q, item));
         drawn += 1;
       });
@@ -470,74 +474,113 @@
   function missedCard(bank, q, item) {
     var li = document.createElement('li');
     li.className = 'missed-card';
-    var badges = document.createElement('div');
-    badges.className = 'missed-badges';
-    var blockName = q.block || '';
-    var subjectName = q.subject || q.source || '';
-    /* the subject line already carries the block on this bank ("Block 3 · Herpesviruses"),
-       so the block is not repeated beside it */
-    var parts = [bank.label];
-    if (blockName && subjectName.indexOf(blockName) === 0) parts.push(subjectName);
-    else { if (blockName) parts.push(blockName); if (subjectName) parts.push(subjectName); }
-    parts.forEach(function (text) {
-      if (!text) return;
-      var span = document.createElement('span');
-      span.className = 'missed-badge' + (text === bank.label ? ' is-wrong' : '');
-      span.textContent = text;
-      badges.appendChild(span);
-    });
-    li.appendChild(badges);
 
-    var stem = document.createElement('p');
+    var row = document.createElement('button');
+    row.type = 'button';
+    row.className = 'missed-row';
+    row.setAttribute('aria-expanded', 'false');
+
+    var num = document.createElement('span');
+    num.className = 'missed-num';
+    num.textContent = String(item.index + 1);
+    row.appendChild(num);
+
+    var body = document.createElement('span');
+    body.className = 'missed-body';
+
+    /* one line of the stem, never two: the list is for scanning, the whole
+       question opens when the row is tapped */
+    var stem = document.createElement('span');
     stem.className = 'missed-stem';
     stem.textContent = q.stem || q.question || '';
-    li.appendChild(stem);
+    stem.title = q.stem || '';
+    body.appendChild(stem);
 
-    var mine = document.createElement('p');
-    mine.className = 'missed-ans';
-    var mineLabel = document.createElement('b');
-    mineLabel.textContent = 'Your answer: ';
-    var mineValue = document.createElement('span');
-    mineValue.className = 'missed-mine';
+    var meta = document.createElement('span');
+    meta.className = 'missed-meta';
+    [bank.label, q.block || ''].forEach(function (text, at) {
+      if (!text) return;
+      var badge = document.createElement('span');
+      badge.className = 'missed-badge' + (at ? ' is-block' : '');
+      badge.textContent = text;
+      meta.appendChild(badge);
+    });
     var picked = Array.isArray(item.selected) ? item.selected : [item.selected];
-    mineValue.textContent = picked.map(function (label) { return optionText(q, label); }).join(' · ') || 'left unanswered';
-    mine.appendChild(mineLabel);
-    mine.appendChild(mineValue);
-    li.appendChild(mine);
+    var mine = document.createElement('span');
+    mine.className = 'missed-ans missed-mine';
+    mine.textContent = 'You: ' + (picked.map(function (label) { return optionText(q, label); }).join(' · ') || 'unanswered');
+    var right = document.createElement('span');
+    right.className = 'missed-ans missed-right';
+    right.textContent = 'Right: ' + rightLabels(q).map(function (label) { return optionText(q, label); }).join(' · ');
+    meta.appendChild(mine);
+    meta.appendChild(right);
+    body.appendChild(meta);
+    row.appendChild(body);
 
-    var right = document.createElement('p');
-    right.className = 'missed-ans';
-    var rightLabel = document.createElement('b');
-    rightLabel.textContent = 'Correct answer: ';
-    var rightValue = document.createElement('span');
-    rightValue.className = 'missed-right';
-    rightValue.textContent = rightLabels(q).map(function (label) { return optionText(q, label); }).join(' · ');
-    right.appendChild(rightLabel);
-    right.appendChild(rightValue);
-    li.appendChild(right);
+    var chev = document.createElement('span');
+    chev.className = 'missed-chev';
+    chev.setAttribute('aria-hidden', 'true');
+    chev.textContent = '\u203a';
+    row.appendChild(chev);
 
-    var ex = q.explanation || {};
-    var why = points(ex.right).concat(points(ex.correctRationale));
-    if (why.length) {
-      var exp = document.createElement('p');
-      exp.className = 'missed-exp';
-      exp.textContent = 'Explanation: ' + why.join(' ');
-      li.appendChild(exp);
-    }
-    var keys = points(ex.keyPoints).concat(points(ex.keyPoint));
-    if (keys.length) {
-      var key = document.createElement('p');
-      key.className = 'missed-key';
-      key.textContent = 'Key point: ' + keys.join(' · ');
-      li.appendChild(key);
-    }
-    var open = document.createElement('p');
-    open.className = 'missed-open';
-    var a = document.createElement('a');
-    a.href = bank.page + '?q=' + encodeURIComponent(q.id);
-    a.textContent = 'Open this question →';
-    open.appendChild(a);
-    li.appendChild(open);
+    var more = document.createElement('div');
+    more.className = 'missed-more';
+    more.hidden = true;
+
+    var built = false;
+    var buildMore = function () {
+      if (built) return;
+      built = true;
+      var full = document.createElement('p');
+      full.className = 'missed-full';
+      full.textContent = q.stem || q.question || '';
+      more.appendChild(full);
+
+      var opts = document.createElement('div');
+      opts.className = 'missed-options';
+      var correct = rightLabels(q);
+      (q.options || []).forEach(function (option) {
+        var line = document.createElement('div');
+        line.className = 'missed-opt' + (correct.indexOf(option.label) !== -1 ? ' is-right' : '') + (picked.indexOf(option.label) !== -1 && correct.indexOf(option.label) === -1 ? ' is-mine' : '');
+        line.textContent = optionText(q, option.label);
+        opts.appendChild(line);
+      });
+      more.appendChild(opts);
+
+      var ex = q.explanation || {};
+      var why = points(ex.right).concat(points(ex.correctRationale));
+      if (why.length) {
+        var exp = document.createElement('p');
+        exp.className = 'missed-exp';
+        exp.textContent = 'Explanation: ' + why.join(' ');
+        more.appendChild(exp);
+      }
+      var keys = points(ex.keyPoints).concat(points(ex.keyPoint));
+      if (keys.length) {
+        var key = document.createElement('p');
+        key.className = 'missed-key';
+        key.textContent = 'Key point: ' + keys.join(' · ');
+        more.appendChild(key);
+      }
+      var open = document.createElement('p');
+      open.className = 'missed-open';
+      var a = document.createElement('a');
+      a.href = bank.page + '?q=' + encodeURIComponent(q.id);
+      a.textContent = 'Open this question \u2192';
+      open.appendChild(a);
+      more.appendChild(open);
+    };
+
+    row.addEventListener('click', function () {
+      var open = more.hidden;
+      if (open) buildMore();
+      more.hidden = !open;
+      row.setAttribute('aria-expanded', String(open));
+      li.classList.toggle('is-open', open);
+    });
+
+    li.appendChild(row);
+    li.appendChild(more);
     return li;
   }
 

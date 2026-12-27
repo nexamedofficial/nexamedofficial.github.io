@@ -64,23 +64,43 @@
   .missed-actions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
   .missed-actions a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold);border-radius:999px;background:rgba(196,148,52,.12);color:var(--gold);font-weight:700;font-size:.82rem;line-height:1.6;padding:8px 14px;text-decoration:none}
   .missed-actions a:hover{background:rgba(196,148,52,.2)}
-  .missed-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-  .missed-card{border:1px solid var(--line);border-inline-start:3px solid #e2564a;border-radius:16px;background:var(--surface-tile);padding:14px 16px}
-  .missed-badges{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}
-  .missed-badge{font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;opacity:.8;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
-  .missed-badge.is-wrong{color:#d24b3f;border-color:#e2564a;opacity:1}
-  .missed-stem{margin:0 0 10px;font-size:.95rem;font-weight:600;line-height:1.5}
-  .missed-ans{margin:0 0 5px;font-size:.86rem;line-height:1.55}
-  .missed-ans b{font-weight:700;opacity:.8}
+  .missed-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .missed-card{border:1px solid var(--line);border-inline-start:3px solid #e2564a;border-radius:12px;background:var(--surface-tile);overflow:hidden}
+  .missed-card.is-open{border-color:#e2564a}
+  .missed-row{display:flex;align-items:center;gap:10px;width:100%;padding:8px 12px;background:none;border:0;text-align:start;cursor:pointer;color:inherit;font:inherit}
+  .missed-row:hover{background:rgba(196,148,52,.06)}
+  .missed-num{flex:0 0 auto;min-width:26px;height:26px;border-radius:8px;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;opacity:.75}
+  .missed-body{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:3px}
+  .missed-stem{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.9rem;font-weight:600;line-height:1.45}
+  .missed-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.73rem;line-height:1.6;min-width:0}
+  .missed-badge{font-size:.64rem;letter-spacing:.05em;text-transform:uppercase;opacity:.75;border:1px solid var(--line);border-radius:999px;padding:1px 7px;white-space:nowrap}
+  .missed-ans{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:36ch;line-height:1.6}
   .missed-mine{color:#d24b3f;font-weight:600}
   .missed-right{color:#2f8f5b;font-weight:600}
-  .missed-exp{margin:10px 0 0;font-size:.85rem;line-height:1.65;opacity:.9}
-  .missed-key{margin:8px 0 0;font-size:.85rem;line-height:1.65;border-inline-start:2px solid var(--gold);padding-inline-start:10px}
+  .missed-chev{flex:0 0 auto;font-size:1.15rem;line-height:1;opacity:.45;transition:transform .15s}
+  .missed-card.is-open .missed-chev{transform:rotate(90deg)}
+  .missed-more{padding:10px 12px 12px 48px;border-top:1px solid var(--line)}
+  .missed-full{margin:0 0 8px;font-size:.9rem;font-weight:600;line-height:1.55}
+  .missed-options{display:grid;gap:4px;margin:0 0 8px}
+  .missed-opt{font-size:.83rem;line-height:1.5;padding:5px 9px;border-radius:8px;border:1px solid var(--line);opacity:.9}
+  .missed-opt.is-right{border-color:#2f8f5b;background:rgba(47,143,91,.1)}
+  .missed-opt.is-mine{border-color:#e2564a;background:rgba(226,86,74,.1)}
+  .missed-exp{margin:8px 0 0;font-size:.84rem;line-height:1.65;opacity:.9}
+  .missed-key{margin:8px 0 0;font-size:.84rem;line-height:1.65;border-inline-start:2px solid var(--gold);padding-inline-start:10px}
   .missed-open{margin:10px 0 0;font-size:.8rem}
   .missed-open a{color:var(--gold)}
   #progHistory li{grid-template-columns:minmax(0,1fr) auto auto auto auto auto}
   #progHistory .h-wrong{color:#d24b3f;font-weight:700;white-space:nowrap;font-size:.8rem}
   #progHistory .h-fix{white-space:nowrap;font-size:.78rem;font-weight:700;line-height:1.7;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:999px;padding:3px 10px}
+  @media (max-width:600px){
+    .missed-row{padding:7px 10px;gap:8px}
+    .missed-stem{font-size:.86rem}
+    .missed-meta{flex-wrap:nowrap;gap:5px;overflow:hidden}
+    .missed-badge{padding:0 6px;font-size:.6rem}
+    .missed-badge.is-block{display:none}
+    .missed-ans{max-width:15ch;font-size:.7rem}
+    .missed-more{padding:9px 10px 11px 44px}
+  }
   @media (max-width:600px){
     #progHistory li{grid-template-columns:minmax(0,1fr) auto}
     #progHistory .h-wrong{grid-column:1}
@@ -116,7 +136,7 @@
 
   <section class="prog-missed" id="progMissed" hidden>
     <h2>الأسئلة اللي غلطت فيها <span class="missed-count" id="missedCount"></span></h2>
-    <p class="missed-sub">Newest first, one card per question: your answer, the right one, the explanation and the key point. A question leaves this list the moment you answer it right.</p>
+    <p class="missed-sub">Newest first, one line each: the question, what you answered and the right answer. Tap a line for the options, the explanation and the key point. A question leaves this list the moment you answer it right.</p>
     <div class="missed-actions" id="missedActions"></div>
     <ul class="missed-list" id="missedList"></ul>
     <p class="prog-note" id="missedNote"></p>
@@ -134,7 +154,7 @@
 </main>
 <script src="/assets/supabase-config.js"></script>
 <script src="/assets/session.js?v=1"></script>
-<script src="/assets/progress.js?v=4"></script>
+<script src="/assets/progress.js?v=5"></script>
 <script src="/assets/nexamed.js" defer></script>
 <script src="/assets/site-extras.js?v=21" defer></script>
 <script src="/assets/page-fade.js" defer></script>
