@@ -42,13 +42,22 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/foundation-quiz/videos/embryology/","url":"https://nexamedofficial.github.io/foundation-quiz/videos/embryology/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
 <script src="/assets/install.js?v=4" defer></script>
 <style>
+  .asm-block { margin: 0; }
+  .asm-docs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 clamp(12px, 1.8vw, 18px); }
+  .asm-doc-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--ink); font: inherit; font-size: .84rem; font-weight: 700; letter-spacing: .01em; cursor: pointer; transition: border-color .18s ease, background .18s ease, color .18s ease; }
+  .asm-doc-btn:hover, .asm-doc-btn:focus-visible { border-color: var(--gold); }
+  .asm-doc-btn[aria-selected="true"] { border-color: var(--gold); background: var(--gold-soft); }
+  .asm-doc-n { font-size: .68rem; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
+  .asm-doc-btn[aria-selected="true"] .asm-doc-n { color: var(--gold); }
   .asm-shell { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 22px); align-items: start; }
+  .asm-lists { min-width: 0; }
   .asm-player { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface-tile-c); }
   .asm-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .asm-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; }
   .asm-placeholder p { margin: 0; max-width: 34ch; font-size: .9rem; color: var(--muted); }
   .asm-player.is-playing .asm-placeholder { display: none; }
   .asm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .asm-list[hidden] { display: none; }
   .asm-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--ink); font: inherit; font-size: .88rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .18s ease, background .18s ease; text-decoration: none; }
   .asm-item:hover, .asm-item:focus-visible { border-color: var(--gold); }
   .asm-item[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft); }
@@ -85,23 +94,28 @@
         </div>
         <p class="section-note">10 lectures from 1 doctor. Every lecture plays on this page.</p>
       </div>
-      <div class="asm-shell">
-        <div class="asm-player">
-          <div class="asm-placeholder"><p>Pick a lesson on the right and it plays here.</p></div>
+      <div class="asm-block">
+        <div class="asm-docs" role="tablist" aria-label="Doctors"><button type="button" class="asm-doc-btn" role="tab" data-doc="0" aria-selected="true">Dr Adham Saleh<span class="asm-doc-n">11</span></button></div>
+        <div class="asm-shell">
+          <div class="asm-player">
+            <div class="asm-placeholder"><p>Pick a lecture on the right and it plays here.</p></div>
+          </div>
+          <div class="asm-lists">
+          <ol class="asm-list" data-doc="0">
+            <li><button type="button" class="asm-item" data-list="PLocRZ0aCgqkV2Je_GDN8NtPd7yjP2p7dt" data-title="General embryology foundation module" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">General embryology foundation module</span><span class="asm-state">Play all</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="-ZqOoCBLgJQ" data-video="-ZqOoCBLgJQ" data-title="Fertilization" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">Fertilization</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="Wl5lQoFvUhQ" data-video="Wl5lQoFvUhQ" data-title="Cleavage" aria-pressed="false"><span class="asm-num">03</span><span class="asm-name">Cleavage</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="cOAA5hEUiIc" data-video="cOAA5hEUiIc" data-title="Implantation" aria-pressed="false"><span class="asm-num">04</span><span class="asm-name">Implantation</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="wpgBEP9ZzQY" data-video="wpgBEP9ZzQY" data-title="Second week development" aria-pressed="false"><span class="asm-num">05</span><span class="asm-name">Second week development</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="18oYsCJRcDQ" data-video="18oYsCJRcDQ" data-title="Third week development" aria-pressed="false"><span class="asm-num">06</span><span class="asm-name">Third week development</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="o4pz3G5nVbk" data-video="o4pz3G5nVbk" data-title="Derivatives of 3rd:8th week · DrAdham Saleh" aria-pressed="false"><span class="asm-num">07</span><span class="asm-name">Derivatives of 3rd:8th week · DrAdham Saleh</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="Dhgu4sH-umI" data-video="Dhgu4sH-umI" data-title="Folding" aria-pressed="false"><span class="asm-num">08</span><span class="asm-name">Folding</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="Ejk_hd57M0A" data-video="Ejk_hd57M0A" data-title="Amnion" aria-pressed="false"><span class="asm-num">09</span><span class="asm-name">Amnion</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="FqVQ7mTXby4" data-video="FqVQ7mTXby4" data-title="Yolk Sac &amp; allantois" aria-pressed="false"><span class="asm-num">10</span><span class="asm-name">Yolk Sac &amp; allantois</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="Sa-uOf-n6JY" data-video="Sa-uOf-n6JY" data-title="Placenta" aria-pressed="false"><span class="asm-num">11</span><span class="asm-name">Placenta</span><span class="asm-state">Play</span></button></li>
+          </ol>
+          </div>
         </div>
-        <ol class="asm-list">
-          <li><button type="button" class="asm-item" data-list="PLocRZ0aCgqkV2Je_GDN8NtPd7yjP2p7dt" data-title="General embryology foundation module" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">General embryology foundation module<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play all</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="-ZqOoCBLgJQ" data-video="-ZqOoCBLgJQ" data-title="Fertilization" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">Fertilization<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="Wl5lQoFvUhQ" data-video="Wl5lQoFvUhQ" data-title="Cleavage" aria-pressed="false"><span class="asm-num">03</span><span class="asm-name">Cleavage<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="cOAA5hEUiIc" data-video="cOAA5hEUiIc" data-title="Implantation" aria-pressed="false"><span class="asm-num">04</span><span class="asm-name">Implantation<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="wpgBEP9ZzQY" data-video="wpgBEP9ZzQY" data-title="Second week development" aria-pressed="false"><span class="asm-num">05</span><span class="asm-name">Second week development<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="18oYsCJRcDQ" data-video="18oYsCJRcDQ" data-title="Third week development" aria-pressed="false"><span class="asm-num">06</span><span class="asm-name">Third week development<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="o4pz3G5nVbk" data-video="o4pz3G5nVbk" data-title="Derivatives of 3rd:8th week · DrAdham Saleh" aria-pressed="false"><span class="asm-num">07</span><span class="asm-name">Derivatives of 3rd:8th week · DrAdham Saleh<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="Dhgu4sH-umI" data-video="Dhgu4sH-umI" data-title="Folding" aria-pressed="false"><span class="asm-num">08</span><span class="asm-name">Folding<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="Ejk_hd57M0A" data-video="Ejk_hd57M0A" data-title="Amnion" aria-pressed="false"><span class="asm-num">09</span><span class="asm-name">Amnion<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="FqVQ7mTXby4" data-video="FqVQ7mTXby4" data-title="Yolk Sac &amp; allantois" aria-pressed="false"><span class="asm-num">10</span><span class="asm-name">Yolk Sac &amp; allantois<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="Sa-uOf-n6JY" data-video="Sa-uOf-n6JY" data-title="Placenta" aria-pressed="false"><span class="asm-num">11</span><span class="asm-name">Placenta<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-        </ol>
       </div>
     </div>
   </section>
@@ -118,24 +132,42 @@
 <script src="/assets/site-extras.js?v=19" defer></script>
 <script>
   (function () {
-    var shells = document.querySelectorAll('.asm-shell');
-    for (var i = 0; i < shells.length; i++) {
-      (function (shell) {
-        if (shell.getAttribute('data-bound')) return;
-        shell.setAttribute('data-bound', '1');
-        var box = shell.querySelector('.asm-player');
-        var list = shell.querySelector('.asm-list');
-        if (!box || !list) return;
-        list.addEventListener('click', function (event) {
-          var button = event.target.closest('.asm-item');
+    var blocks = document.querySelectorAll('.asm-block');
+    for (var i = 0; i < blocks.length; i++) {
+      (function (block) {
+        if (block.getAttribute('data-bound')) return;
+        block.setAttribute('data-bound', '1');
+        var box = block.querySelector('.asm-player');
+        var lists = block.querySelectorAll('.asm-list');
+        var docs = block.querySelectorAll('.asm-doc-btn');
+        if (!box || !lists.length) return;
+        function showDoc(id) {
+          for (var k = 0; k < lists.length; k++) {
+            lists[k].hidden = lists[k].getAttribute('data-doc') !== id;
+          }
+          for (var d = 0; d < docs.length; d++) {
+            docs[d].setAttribute('aria-selected', docs[d].getAttribute('data-doc') === id ? 'true' : 'false');
+          }
+        }
+        for (var d = 0; d < docs.length; d++) {
+          (function (btn) {
+            btn.addEventListener('click', function () { showDoc(btn.getAttribute('data-doc')); });
+          })(docs[d]);
+        }
+        var initial = block.querySelector('.asm-doc-btn[aria-selected="true"]') || docs[0];
+        if (initial) showDoc(initial.getAttribute('data-doc'));
+        block.addEventListener('click', function (event) {
+          var button = event.target.closest ? event.target.closest('.asm-item') : null;
           if (!button || button.disabled || button.tagName === 'A') return;
           var id = button.getAttribute('data-video');
           var pl = button.getAttribute('data-list');
           var own = button.getAttribute('data-own');
           var name = button.getAttribute('data-title');
-          [].forEach.call(list.querySelectorAll('.asm-item'), function (el) {
-            el.setAttribute('aria-pressed', el === button ? 'true' : 'false');
-          });
+          var list = button.closest ? button.closest('.asm-list') : null;
+          var rows = list ? list.querySelectorAll('.asm-item') : [];
+          for (var r = 0; r < rows.length; r++) {
+            rows[r].setAttribute('aria-pressed', rows[r] === button ? 'true' : 'false');
+          }
           box.classList.add('is-playing');
           if (own) {
             box.innerHTML = '';
@@ -161,7 +193,7 @@
             : 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&modestbranding=1';
           frame.title = name + ' \u2014 lecture';
         });
-      })(shells[i]);
+      })(blocks[i]);
     }
   })();
 </script>

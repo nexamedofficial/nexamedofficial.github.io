@@ -42,13 +42,22 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/foundation-quiz/videos/physiology/","url":"https://nexamedofficial.github.io/foundation-quiz/videos/physiology/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
 <script src="/assets/install.js?v=4" defer></script>
 <style>
+  .asm-block { margin: 0; }
+  .asm-docs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 clamp(12px, 1.8vw, 18px); }
+  .asm-doc-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--ink); font: inherit; font-size: .84rem; font-weight: 700; letter-spacing: .01em; cursor: pointer; transition: border-color .18s ease, background .18s ease, color .18s ease; }
+  .asm-doc-btn:hover, .asm-doc-btn:focus-visible { border-color: var(--gold); }
+  .asm-doc-btn[aria-selected="true"] { border-color: var(--gold); background: var(--gold-soft); }
+  .asm-doc-n { font-size: .68rem; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
+  .asm-doc-btn[aria-selected="true"] .asm-doc-n { color: var(--gold); }
   .asm-shell { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 22px); align-items: start; }
+  .asm-lists { min-width: 0; }
   .asm-player { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface-tile-c); }
   .asm-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .asm-placeholder { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; }
   .asm-placeholder p { margin: 0; max-width: 34ch; font-size: .9rem; color: var(--muted); }
   .asm-player.is-playing .asm-placeholder { display: none; }
   .asm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .asm-list[hidden] { display: none; }
   .asm-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--ink); font: inherit; font-size: .88rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color .18s ease, background .18s ease; text-decoration: none; }
   .asm-item:hover, .asm-item:focus-visible { border-color: var(--gold); }
   .asm-item[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft); }
@@ -85,46 +94,57 @@
         </div>
         <p class="section-note">31 lectures from 4 doctors. 24 of the 31 lectures play on this page; the 7 Dr Nagi lectures open on YouTube because that channel blocks embedding.</p>
       </div>
-      <div class="asm-shell">
-        <div class="asm-player">
-          <div class="asm-placeholder"><p>Pick a lesson on the right and it plays here.</p></div>
+      <div class="asm-block">
+        <div class="asm-docs" role="tablist" aria-label="Doctors"><button type="button" class="asm-doc-btn" role="tab" data-doc="0" aria-selected="true">Dr Gawad<span class="asm-doc-n">10</span></button><button type="button" class="asm-doc-btn" role="tab" data-doc="1" aria-selected="false">Dr Adham Saleh<span class="asm-doc-n">9</span></button><button type="button" class="asm-doc-btn" role="tab" data-doc="2" aria-selected="false">Dr Nagi<span class="asm-doc-n">8</span></button><button type="button" class="asm-doc-btn" role="tab" data-doc="3" aria-selected="false">Dr Ahmed Kantoush<span class="asm-doc-n">7</span></button></div>
+        <div class="asm-shell">
+          <div class="asm-player">
+            <div class="asm-placeholder"><p>Pick a lecture on the right and it plays here.</p></div>
+          </div>
+          <div class="asm-lists">
+          <ol class="asm-list" data-doc="0">
+            <li><button type="button" class="asm-item" data-list="PLVUF2kMxN7KZMK8IAfwZDQGhRLIcuSEm6" data-title="Foundation Module (Cell membrane / Homeostasis / Autonomic Nervous System)" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">Foundation Module (Cell membrane / Homeostasis / Autonomic Nervous System)</span><span class="asm-state">Play all</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="Vh2DDjipaU0" data-video="Vh2DDjipaU0" data-title="Lecture 1 - Passive and Active Transport" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">Lecture 1 - Passive and Active Transport</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="QXWewImw6P8" data-video="QXWewImw6P8" data-title="Lecture 2 - Resting membrane potential and body fluid exchange" aria-pressed="false"><span class="asm-num">03</span><span class="asm-name">Lecture 2 - Resting membrane potential and body fluid exchange</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="VlDx1JK30ik" data-video="VlDx1JK30ik" data-title="Lecture 3 - Homeostasis" aria-pressed="false"><span class="asm-num">04</span><span class="asm-name">Lecture 3 - Homeostasis</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="QLlnEeiJfK8" data-video="QLlnEeiJfK8" data-title="Lecture 4 - Reflex action and Autonomic ganglia" aria-pressed="false"><span class="asm-num">05</span><span class="asm-name">Lecture 4 - Reflex action and Autonomic ganglia</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="wfkT8-yCaYc" data-video="wfkT8-yCaYc" data-title="Lecture 5 - Sympathetic nervous system" aria-pressed="false"><span class="asm-num">06</span><span class="asm-name">Lecture 5 - Sympathetic nervous system</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="BKtIMq0jLZg" data-video="BKtIMq0jLZg" data-title="Lecture 6 - Parasympathetic nervous system" aria-pressed="false"><span class="asm-num">07</span><span class="asm-name">Lecture 6 - Parasympathetic nervous system</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="W2IYCpeUu5A" data-video="W2IYCpeUu5A" data-title="Lecture 7 - Chemical transmission" aria-pressed="false"><span class="asm-num">08</span><span class="asm-name">Lecture 7 - Chemical transmission</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="ulM8HWV7Lkw" data-video="ulM8HWV7Lkw" data-title="Dr Gawad - Foundation Practical" aria-pressed="false"><span class="asm-num">09</span><span class="asm-name">Dr Gawad - Foundation Practical</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="Ru3dtDAwsIc" data-video="Ru3dtDAwsIc" data-title="Dr. Gawad - Foundation MCQs" aria-pressed="false"><span class="asm-num">10</span><span class="asm-name">Dr. Gawad - Foundation MCQs</span><span class="asm-state">Play</span></button></li>
+          </ol>
+<ol class="asm-list" data-doc="1" hidden>
+            <li><button type="button" class="asm-item" data-list="PLocRZ0aCgqkX6zhJqjFZRuMFcJAJmTE0A" data-title="Physiology foundation module" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">Physiology foundation module</span><span class="asm-state">Play all</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="CNaXJUfzCMU" data-video="CNaXJUfzCMU" data-title="Passive transport · introduction to Physiology" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">Passive transport · introduction to Physiology</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="X4geL2EaGvg" data-video="X4geL2EaGvg" data-title="Active transport" aria-pressed="false"><span class="asm-num">03</span><span class="asm-name">Active transport</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="xZfmho8T_iE" data-video="xZfmho8T_iE" data-title="Osmosis" aria-pressed="false"><span class="asm-num">04</span><span class="asm-name">Osmosis</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="FIqcox6540w" data-video="FIqcox6540w" data-title="Homeostasis" aria-pressed="false"><span class="asm-num">05</span><span class="asm-name">Homeostasis</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="MllAw9bw6ow" data-video="MllAw9bw6ow" data-title="Introduction to ANS" aria-pressed="false"><span class="asm-num">06</span><span class="asm-name">Introduction to ANS</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="-BY20ZSp4NU" data-video="-BY20ZSp4NU" data-title="Sympathetic nervous system" aria-pressed="false"><span class="asm-num">07</span><span class="asm-name">Sympathetic nervous system</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="Ln0OAGq1-Mw" data-video="Ln0OAGq1-Mw" data-title="Parasympathetic nervous system · Foundation" aria-pressed="false"><span class="asm-num">08</span><span class="asm-name">Parasympathetic nervous system · Foundation</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="clkpe_UqYhA" data-video="clkpe_UqYhA" data-title="Chemical transmission" aria-pressed="false"><span class="asm-num">09</span><span class="asm-name">Chemical transmission</span><span class="asm-state">Play</span></button></li>
+          </ol>
+<ol class="asm-list" data-doc="2" hidden>
+            <li><button type="button" class="asm-item" data-list="PLXpwRy1kGVZLsxnGsADccuNAwv-HGUq4Q" data-title="Physiology | Introduction | Dr.Nagi |" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">Physiology | Introduction | Dr.Nagi |</span><span class="asm-state">Play all</span></button></li>
+            <li><a class="asm-item" href="https://www.youtube.com/watch?v=Nxe_sj9PCHs" target="_blank" rel="noopener noreferrer"><span class="asm-num">02</span><span class="asm-name">Introduction · 1st lecture · part 1</span><span class="asm-state">Opens on YouTube</span></a></li>
+            <li><a class="asm-item" href="https://www.youtube.com/watch?v=6d9NpNurjtQ" target="_blank" rel="noopener noreferrer"><span class="asm-num">03</span><span class="asm-name">Introduction · 1st lecture · part 2</span><span class="asm-state">Opens on YouTube</span></a></li>
+            <li><a class="asm-item" href="https://www.youtube.com/watch?v=dLiOta56sTE" target="_blank" rel="noopener noreferrer"><span class="asm-num">04</span><span class="asm-name">Introduction · 1st lecture · part 3</span><span class="asm-state">Opens on YouTube</span></a></li>
+            <li><a class="asm-item" href="https://www.youtube.com/watch?v=XWbTiRmrayw" target="_blank" rel="noopener noreferrer"><span class="asm-num">05</span><span class="asm-name">Introduction · part 1</span><span class="asm-state">Opens on YouTube</span></a></li>
+            <li><a class="asm-item" href="https://www.youtube.com/watch?v=Y5LNArhYNCI" target="_blank" rel="noopener noreferrer"><span class="asm-num">06</span><span class="asm-name">Introduction · part 2</span><span class="asm-state">Opens on YouTube</span></a></li>
+            <li><a class="asm-item" href="https://www.youtube.com/watch?v=VJfcPOfy0Vg" target="_blank" rel="noopener noreferrer"><span class="asm-num">07</span><span class="asm-name">Introduction · last lecture</span><span class="asm-state">Opens on YouTube</span></a></li>
+            <li><a class="asm-item" href="https://www.youtube.com/watch?v=aiHPiqBlqxE" target="_blank" rel="noopener noreferrer"><span class="asm-num">08</span><span class="asm-name">Introduction · MCQs</span><span class="asm-state">Opens on YouTube</span></a></li>
+          </ol>
+<ol class="asm-list" data-doc="3" hidden>
+            <li><button type="button" class="asm-item video" data-vid="3zI6yT66Xhc" data-video="3zI6yT66Xhc" data-title="1. Passive transport -- Dr. Ahmed Kantoush" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">1. Passive transport -- Dr. Ahmed Kantoush</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="X6_BrqAEpSk" data-video="X6_BrqAEpSk" data-title="2. Active transport -- Dr. Ahmed Kantoush" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">2. Active transport -- Dr. Ahmed Kantoush</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="393RMkC0zOI" data-video="393RMkC0zOI" data-title="Vesicular transport (Histology)" aria-pressed="false"><span class="asm-num">03</span><span class="asm-name">Vesicular transport (Histology)</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="dQS7g3M8wV4" data-video="dQS7g3M8wV4" data-title="4. Introduction to the autonomic nervous system -- Dr Ahmed Kantoush" aria-pressed="false"><span class="asm-num">04</span><span class="asm-name">4. Introduction to the autonomic nervous system -- Dr Ahmed Kantoush</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="bvbMMwxydC0" data-video="bvbMMwxydC0" data-title="5. Function of sympathetic and parasympathetic -- Dr Ahmed Kantoush" aria-pressed="false"><span class="asm-num">05</span><span class="asm-name">5. Function of sympathetic and parasympathetic -- Dr Ahmed Kantoush</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="CfIe6MF8A2U" data-video="CfIe6MF8A2U" data-title="6. Autonomic control, tone and reflexes -- Dr Ahmed Kantoush" aria-pressed="false"><span class="asm-num">06</span><span class="asm-name">6. Autonomic control, tone and reflexes -- Dr Ahmed Kantoush</span><span class="asm-state">Play</span></button></li>
+            <li><button type="button" class="asm-item video" data-vid="JR-5mIxg9l8" data-video="JR-5mIxg9l8" data-title="Practical session (Electrodermal activity) -- Dr Ahmed. kantoush" aria-pressed="false"><span class="asm-num">07</span><span class="asm-name">Practical session (Electrodermal activity) -- Dr Ahmed. kantoush</span><span class="asm-state">Play</span></button></li>
+          </ol>
+          </div>
         </div>
-        <ol class="asm-list">
-          <li><button type="button" class="asm-item" data-list="PLVUF2kMxN7KZMK8IAfwZDQGhRLIcuSEm6" data-title="Foundation Module (Cell membrane / Homeostasis / Autonomic Nervous System)" aria-pressed="false"><span class="asm-num">01</span><span class="asm-name">Foundation Module (Cell membrane / Homeostasis / Autonomic Nervous System)<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play all</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="Vh2DDjipaU0" data-video="Vh2DDjipaU0" data-title="Lecture 1 - Passive and Active Transport" aria-pressed="false"><span class="asm-num">02</span><span class="asm-name">Lecture 1 - Passive and Active Transport<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="QXWewImw6P8" data-video="QXWewImw6P8" data-title="Lecture 2 - Resting membrane potential and body fluid exchange" aria-pressed="false"><span class="asm-num">03</span><span class="asm-name">Lecture 2 - Resting membrane potential and body fluid exchange<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="VlDx1JK30ik" data-video="VlDx1JK30ik" data-title="Lecture 3 - Homeostasis" aria-pressed="false"><span class="asm-num">04</span><span class="asm-name">Lecture 3 - Homeostasis<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="QLlnEeiJfK8" data-video="QLlnEeiJfK8" data-title="Lecture 4 - Reflex action and Autonomic ganglia" aria-pressed="false"><span class="asm-num">05</span><span class="asm-name">Lecture 4 - Reflex action and Autonomic ganglia<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="wfkT8-yCaYc" data-video="wfkT8-yCaYc" data-title="Lecture 5 - Sympathetic nervous system" aria-pressed="false"><span class="asm-num">06</span><span class="asm-name">Lecture 5 - Sympathetic nervous system<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="BKtIMq0jLZg" data-video="BKtIMq0jLZg" data-title="Lecture 6 - Parasympathetic nervous system" aria-pressed="false"><span class="asm-num">07</span><span class="asm-name">Lecture 6 - Parasympathetic nervous system<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="W2IYCpeUu5A" data-video="W2IYCpeUu5A" data-title="Lecture 7 - Chemical transmission" aria-pressed="false"><span class="asm-num">08</span><span class="asm-name">Lecture 7 - Chemical transmission<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="ulM8HWV7Lkw" data-video="ulM8HWV7Lkw" data-title="Dr Gawad - Foundation Practical" aria-pressed="false"><span class="asm-num">09</span><span class="asm-name">Dr Gawad - Foundation Practical<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="Ru3dtDAwsIc" data-video="Ru3dtDAwsIc" data-title="Dr. Gawad - Foundation MCQs" aria-pressed="false"><span class="asm-num">10</span><span class="asm-name">Dr. Gawad - Foundation MCQs<span class="asm-doc">Dr Gawad</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item" data-list="PLocRZ0aCgqkX6zhJqjFZRuMFcJAJmTE0A" data-title="Physiology foundation module" aria-pressed="false"><span class="asm-num">11</span><span class="asm-name">Physiology foundation module<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play all</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="CNaXJUfzCMU" data-video="CNaXJUfzCMU" data-title="Passive transport · introduction to Physiology" aria-pressed="false"><span class="asm-num">12</span><span class="asm-name">Passive transport · introduction to Physiology<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="X4geL2EaGvg" data-video="X4geL2EaGvg" data-title="Active transport" aria-pressed="false"><span class="asm-num">13</span><span class="asm-name">Active transport<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="xZfmho8T_iE" data-video="xZfmho8T_iE" data-title="Osmosis" aria-pressed="false"><span class="asm-num">14</span><span class="asm-name">Osmosis<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="FIqcox6540w" data-video="FIqcox6540w" data-title="Homeostasis" aria-pressed="false"><span class="asm-num">15</span><span class="asm-name">Homeostasis<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="MllAw9bw6ow" data-video="MllAw9bw6ow" data-title="Introduction to ANS" aria-pressed="false"><span class="asm-num">16</span><span class="asm-name">Introduction to ANS<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="-BY20ZSp4NU" data-video="-BY20ZSp4NU" data-title="Sympathetic nervous system" aria-pressed="false"><span class="asm-num">17</span><span class="asm-name">Sympathetic nervous system<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="Ln0OAGq1-Mw" data-video="Ln0OAGq1-Mw" data-title="Parasympathetic nervous system · Foundation" aria-pressed="false"><span class="asm-num">18</span><span class="asm-name">Parasympathetic nervous system · Foundation<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="clkpe_UqYhA" data-video="clkpe_UqYhA" data-title="Chemical transmission" aria-pressed="false"><span class="asm-num">19</span><span class="asm-name">Chemical transmission<span class="asm-doc">Dr Adham Saleh</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item" data-list="PLXpwRy1kGVZLsxnGsADccuNAwv-HGUq4Q" data-title="Physiology | Introduction | Dr.Nagi |" aria-pressed="false"><span class="asm-num">20</span><span class="asm-name">Physiology | Introduction | Dr.Nagi |<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Play all</span></button></li>
-          <li><a class="asm-item" href="https://www.youtube.com/watch?v=Nxe_sj9PCHs" target="_blank" rel="noopener noreferrer"><span class="asm-num">21</span><span class="asm-name">Introduction · 1st lecture · part 1<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Opens on YouTube</span></a></li>
-          <li><a class="asm-item" href="https://www.youtube.com/watch?v=6d9NpNurjtQ" target="_blank" rel="noopener noreferrer"><span class="asm-num">22</span><span class="asm-name">Introduction · 1st lecture · part 2<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Opens on YouTube</span></a></li>
-          <li><a class="asm-item" href="https://www.youtube.com/watch?v=dLiOta56sTE" target="_blank" rel="noopener noreferrer"><span class="asm-num">23</span><span class="asm-name">Introduction · 1st lecture · part 3<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Opens on YouTube</span></a></li>
-          <li><a class="asm-item" href="https://www.youtube.com/watch?v=XWbTiRmrayw" target="_blank" rel="noopener noreferrer"><span class="asm-num">24</span><span class="asm-name">Introduction · part 1<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Opens on YouTube</span></a></li>
-          <li><a class="asm-item" href="https://www.youtube.com/watch?v=Y5LNArhYNCI" target="_blank" rel="noopener noreferrer"><span class="asm-num">25</span><span class="asm-name">Introduction · part 2<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Opens on YouTube</span></a></li>
-          <li><a class="asm-item" href="https://www.youtube.com/watch?v=VJfcPOfy0Vg" target="_blank" rel="noopener noreferrer"><span class="asm-num">26</span><span class="asm-name">Introduction · last lecture<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Opens on YouTube</span></a></li>
-          <li><a class="asm-item" href="https://www.youtube.com/watch?v=aiHPiqBlqxE" target="_blank" rel="noopener noreferrer"><span class="asm-num">27</span><span class="asm-name">Introduction · MCQs<span class="asm-doc">Dr Nagi</span></span><span class="asm-state">Opens on YouTube</span></a></li>
-          <li><button type="button" class="asm-item video" data-vid="3zI6yT66Xhc" data-video="3zI6yT66Xhc" data-title="1. Passive transport -- Dr. Ahmed Kantoush" aria-pressed="false"><span class="asm-num">28</span><span class="asm-name">1. Passive transport -- Dr. Ahmed Kantoush<span class="asm-doc">Dr Ahmed Kantoush</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="X6_BrqAEpSk" data-video="X6_BrqAEpSk" data-title="2. Active transport -- Dr. Ahmed Kantoush" aria-pressed="false"><span class="asm-num">29</span><span class="asm-name">2. Active transport -- Dr. Ahmed Kantoush<span class="asm-doc">Dr Ahmed Kantoush</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="393RMkC0zOI" data-video="393RMkC0zOI" data-title="Vesicular transport (Histology)" aria-pressed="false"><span class="asm-num">30</span><span class="asm-name">Vesicular transport (Histology)<span class="asm-doc">Dr Ahmed Kantoush</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="dQS7g3M8wV4" data-video="dQS7g3M8wV4" data-title="4. Introduction to the autonomic nervous system -- Dr Ahmed Kantoush" aria-pressed="false"><span class="asm-num">31</span><span class="asm-name">4. Introduction to the autonomic nervous system -- Dr Ahmed Kantoush<span class="asm-doc">Dr Ahmed Kantoush</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="bvbMMwxydC0" data-video="bvbMMwxydC0" data-title="5. Function of sympathetic and parasympathetic -- Dr Ahmed Kantoush" aria-pressed="false"><span class="asm-num">32</span><span class="asm-name">5. Function of sympathetic and parasympathetic -- Dr Ahmed Kantoush<span class="asm-doc">Dr Ahmed Kantoush</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="CfIe6MF8A2U" data-video="CfIe6MF8A2U" data-title="6. Autonomic control, tone and reflexes -- Dr Ahmed Kantoush" aria-pressed="false"><span class="asm-num">33</span><span class="asm-name">6. Autonomic control, tone and reflexes -- Dr Ahmed Kantoush<span class="asm-doc">Dr Ahmed Kantoush</span></span><span class="asm-state">Play</span></button></li>
-          <li><button type="button" class="asm-item video" data-vid="JR-5mIxg9l8" data-video="JR-5mIxg9l8" data-title="Practical session (Electrodermal activity) -- Dr Ahmed. kantoush" aria-pressed="false"><span class="asm-num">34</span><span class="asm-name">Practical session (Electrodermal activity) -- Dr Ahmed. kantoush<span class="asm-doc">Dr Ahmed Kantoush</span></span><span class="asm-state">Play</span></button></li>
-        </ol>
       </div>
     </div>
   </section>
@@ -141,24 +161,42 @@
 <script src="/assets/site-extras.js?v=19" defer></script>
 <script>
   (function () {
-    var shells = document.querySelectorAll('.asm-shell');
-    for (var i = 0; i < shells.length; i++) {
-      (function (shell) {
-        if (shell.getAttribute('data-bound')) return;
-        shell.setAttribute('data-bound', '1');
-        var box = shell.querySelector('.asm-player');
-        var list = shell.querySelector('.asm-list');
-        if (!box || !list) return;
-        list.addEventListener('click', function (event) {
-          var button = event.target.closest('.asm-item');
+    var blocks = document.querySelectorAll('.asm-block');
+    for (var i = 0; i < blocks.length; i++) {
+      (function (block) {
+        if (block.getAttribute('data-bound')) return;
+        block.setAttribute('data-bound', '1');
+        var box = block.querySelector('.asm-player');
+        var lists = block.querySelectorAll('.asm-list');
+        var docs = block.querySelectorAll('.asm-doc-btn');
+        if (!box || !lists.length) return;
+        function showDoc(id) {
+          for (var k = 0; k < lists.length; k++) {
+            lists[k].hidden = lists[k].getAttribute('data-doc') !== id;
+          }
+          for (var d = 0; d < docs.length; d++) {
+            docs[d].setAttribute('aria-selected', docs[d].getAttribute('data-doc') === id ? 'true' : 'false');
+          }
+        }
+        for (var d = 0; d < docs.length; d++) {
+          (function (btn) {
+            btn.addEventListener('click', function () { showDoc(btn.getAttribute('data-doc')); });
+          })(docs[d]);
+        }
+        var initial = block.querySelector('.asm-doc-btn[aria-selected="true"]') || docs[0];
+        if (initial) showDoc(initial.getAttribute('data-doc'));
+        block.addEventListener('click', function (event) {
+          var button = event.target.closest ? event.target.closest('.asm-item') : null;
           if (!button || button.disabled || button.tagName === 'A') return;
           var id = button.getAttribute('data-video');
           var pl = button.getAttribute('data-list');
           var own = button.getAttribute('data-own');
           var name = button.getAttribute('data-title');
-          [].forEach.call(list.querySelectorAll('.asm-item'), function (el) {
-            el.setAttribute('aria-pressed', el === button ? 'true' : 'false');
-          });
+          var list = button.closest ? button.closest('.asm-list') : null;
+          var rows = list ? list.querySelectorAll('.asm-item') : [];
+          for (var r = 0; r < rows.length; r++) {
+            rows[r].setAttribute('aria-pressed', rows[r] === button ? 'true' : 'false');
+          }
           box.classList.add('is-playing');
           if (own) {
             box.innerHTML = '';
@@ -184,7 +222,7 @@
             : 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&modestbranding=1';
           frame.title = name + ' \u2014 lecture';
         });
-      })(shells[i]);
+      })(blocks[i]);
     }
   })();
 </script>
