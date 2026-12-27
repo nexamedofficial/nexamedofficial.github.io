@@ -47,6 +47,11 @@
     });
   }
 
+  /* the card names the book, not its file: the extension stays in the link */
+  function bookTitle(name) {
+    return String(name).replace(/\.pdf\s*$/i, '');
+  }
+
   function mb(bytes) {
     if (!bytes) return '';
     return (bytes / (1024 * 1024)).toFixed(bytes < 10 * 1024 * 1024 ? 1 : 0) + ' MB';
@@ -67,11 +72,11 @@
       : (row.size > LIMIT ? 'Too large to open here (' + mb(row.size) + ')' : '');
     var meta = ['PDF', mb(row.size)].filter(Boolean).join(' &middot; ');
     if (why) {
-      return '<div class="card chap-card is-closed"><h3 class="card-title">' + esc(row.title)
+      return '<div class="card chap-card is-closed"><h3 class="card-title">' + esc(bookTitle(row.title))
         + '</h3><p class="sum">' + esc(why) + '</p></div>';
     }
     return '<a class="card chap-card" href="' + esc(row.href) + '" target="_blank" rel="noopener">'
-      + '<h3 class="card-title">' + esc(row.title) + '</h3><p class="sum">' + meta + '</p></a>';
+      + '<h3 class="card-title">' + esc(bookTitle(row.title)) + '</h3><p class="sum">' + meta + '</p></a>';
   }
 
   var NOTE_ID = 'nx-mm-note';
