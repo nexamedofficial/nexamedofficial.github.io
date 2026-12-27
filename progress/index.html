@@ -56,6 +56,36 @@
   @media (max-width:600px){
     .prog-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
+  /* the questions he got wrong, one card each */
+  .prog-missed{margin:0 0 18px}
+  .prog-missed h2{margin:0 0 4px;font-size:1.05rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .missed-count{font-size:.78rem;font-weight:700;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:1px 9px}
+  .missed-sub{margin:0 0 12px;font-size:.82rem;opacity:.7;line-height:1.6}
+  .missed-actions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .missed-actions a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold);border-radius:999px;background:rgba(196,148,52,.12);color:var(--gold);font-weight:700;font-size:.82rem;padding:8px 14px;text-decoration:none}
+  .missed-actions a:hover{background:rgba(196,148,52,.2)}
+  .missed-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .missed-card{border:1px solid var(--line);border-inline-start:3px solid #e2564a;border-radius:16px;background:var(--surface-tile);padding:14px 16px}
+  .missed-badges{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+  .missed-badge{font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;opacity:.8;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+  .missed-badge.is-wrong{color:#d24b3f;border-color:#e2564a;opacity:1}
+  .missed-stem{margin:0 0 10px;font-size:.95rem;font-weight:600;line-height:1.5}
+  .missed-ans{margin:0 0 5px;font-size:.86rem;line-height:1.55}
+  .missed-ans b{font-weight:700;opacity:.8}
+  .missed-mine{color:#d24b3f;font-weight:600}
+  .missed-right{color:#2f8f5b;font-weight:600}
+  .missed-exp{margin:10px 0 0;font-size:.85rem;line-height:1.65;opacity:.9}
+  .missed-key{margin:8px 0 0;font-size:.85rem;line-height:1.65;border-inline-start:2px solid var(--gold);padding-inline-start:10px}
+  .missed-open{margin:10px 0 0;font-size:.8rem}
+  .missed-open a{color:var(--gold)}
+  #progHistory li{grid-template-columns:minmax(0,1fr) auto auto auto auto auto}
+  #progHistory .h-wrong{color:#d24b3f;font-weight:700;white-space:nowrap;font-size:.8rem}
+  #progHistory .h-fix{white-space:nowrap;font-size:.78rem;font-weight:700;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:999px;padding:3px 10px}
+  @media (max-width:600px){
+    #progHistory li{grid-template-columns:minmax(0,1fr) auto}
+    #progHistory .h-wrong{grid-column:1}
+    #progHistory .h-fix{grid-column:2;grid-row:2;text-align:center}
+  }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/progress/","url":"https://nexamedofficial.github.io/progress/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
 </head>
@@ -84,6 +114,14 @@
     <ul id="progHistory"></ul>
   </div>
 
+  <section class="prog-missed" id="progMissed" hidden>
+    <h2>الأسئلة اللي غلطت فيها <span class="missed-count" id="missedCount"></span></h2>
+    <p class="missed-sub">Newest first, one card per question: your answer, the right one, the explanation and the key point. A question leaves this list the moment you answer it right.</p>
+    <div class="missed-actions" id="missedActions"></div>
+    <ul class="missed-list" id="missedList"></ul>
+    <p class="prog-note" id="missedNote"></p>
+  </section>
+
   <div class="prog-empty" id="progEmpty" hidden>
     <h2>You have not answered a question yet.</h2>
     <p>Open a bank and answer the first one. This page fills itself in as you go: the count, your accuracy, your streak and where you stand.</p>
@@ -96,7 +134,7 @@
 </main>
 <script src="/assets/supabase-config.js"></script>
 <script src="/assets/session.js?v=1"></script>
-<script src="/assets/progress.js?v=3"></script>
+<script src="/assets/progress.js?v=4"></script>
 <script src="/assets/nexamed.js" defer></script>
 <script src="/assets/site-extras.js?v=21" defer></script>
 <script src="/assets/page-fade.js" defer></script>

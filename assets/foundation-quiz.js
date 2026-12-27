@@ -100,6 +100,20 @@
   const STORAGE_KEY = window.QUIZ_STORAGE_KEY || 'nexamed.foundation.quiz.progress.v1';
   const SIDE_KEY = 'nexamed.quiz.indexside';
   const byId = (id) => document.getElementById(id);
+  /* The "غلطت فيها" mark: a question this student already got wrong, on the
+     question card and in the question list. The rules live here, in the engine,
+     so the shared stylesheet keeps its version and every page gets them. */
+  (function missedStyles() {
+    if (document.getElementById('nx-missed-style')) return;
+    const style = document.createElement('style');
+    style.id = 'nx-missed-style';
+    style.textContent = '.q-missed{display:inline-flex;align-items:center;margin-inline-start:8px;padding:2px 9px;border-radius:999px;border:1px solid #e2564a;background:rgba(226,86,74,.14);color:#d24b3f;font-size:.7rem;font-weight:800;letter-spacing:.01em;vertical-align:middle}'
+      + '.q-missed[hidden]{display:none}'
+      + '.qindex-item.is-missed{position:relative;border-color:#e2564a;color:#d24b3f}'
+      + '.qindex-item.is-missed::after{content:"";position:absolute;top:3px;inset-inline-end:3px;width:6px;height:6px;border-radius:50%;background:#e2564a}'
+      + '.review-item.is-missed{border-color:#e2564a}';
+    (document.head || document.documentElement).appendChild(style);
+  })();
   const state = { mode: 'practice', list: [], index: 0, selected: null, answers: {}, pending: {}, endsAt: null, timerId: null, reviewed: false };
   const store = { answered: {}, exams: [] };
   try { Object.assign(store, JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')); } catch (_) { /* use fresh local state if storage is unavailable */ }
@@ -575,12 +589,18 @@
       const answered = Object.prototype.hasOwnProperty.call(state.answers, q.id);
       const right = answered && state.mode === 'practice' && answerIsRight(q, state.answers[q.id]);
       const wrong = answered && state.mode === 'practice' && !answerIsRight(q, state.answers[q.id]);
+      /* the saved answer travels with the question: a question this student got
+         wrong keeps its mark in the list, in a new exam as much as in practice */
+      const saved = store.answered[q.id];
+      const missed = !!(saved && saved.correct === false);
       b.classList.toggle('is-current', i === state.index);
       b.classList.toggle('is-answered', answered);
       b.classList.toggle('is-right', right);
       b.classList.toggle('is-wrong', wrong);
+      b.classList.toggle('is-missed', missed);
+      if (missed) b.title = 'غلطت فيها'; else b.removeAttribute('title');
       if (i === state.index) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
-      b.setAttribute('aria-label', 'Question ' + displayNum(q, i) + (answered ? ', answered' : ''));
+      b.setAttribute('aria-label', 'Question ' + displayNum(q, i) + (answered ? ', answered' : '') + (missed ? ', you got this wrong before' : ''));
     }
     if (indexToggle) {
       const span = indexToggle.querySelector('span');
@@ -827,6 +847,20 @@
     // The card header carries the question's place in the current selection, then the paper.
     // The bank's own id is for the engine, never for the page.
     byId('questionNum').textContent = String(displayNum(q, state.index));
+    /* a question this student already got wrong says so on its own card, in
+       practice, in an exam and on the review screen */
+    let missedEl = document.getElementById('questionMissed');
+    if (!missedEl) {
+      missedEl = document.createElement('span');
+      missedEl.id = 'questionMissed';
+      missedEl.className = 'q-missed';
+      missedEl.textContent = 'غلطت فيها';
+      missedEl.title = 'You answered this question wrong before';
+      const num = byId('questionNum');
+      if (num && num.parentNode) num.parentNode.insertBefore(missedEl, num.nextSibling);
+    }
+    const priorAnswer = store.answered[q.id];
+    missedEl.hidden = !(priorAnswer && priorAnswer.correct === false);
     /* the block name no longer repeats here: the source line above the stem says it once */
     byId('questionMeta').textContent = '';
     byId('questionMeta').hidden = true;
@@ -1375,9 +1409,16 @@
     else { finishPractice(); }
   });
   byId('exitQuiz').addEventListener('click', () => {
-    if (state.mode === 'exam' && Object.keys(state.answers).length) {
-      const leave = window.confirm('Leave the exam? Your answers are submitted and you see the result.');
-      if (!leave) return;
+    /* Leaving an exam by the X is the same ending as submitting it: the student
+       gets the score and the review of what he missed, never a silent reset to
+       the setup pane with his mistakes unread. */
+    if (state.mode === 'exam' && !state.reviewed) {
+      if (Object.keys(state.answers).length) {
+        const leave = window.confirm('Leave the exam? Your answers are submitted, and you see your score and the questions you missed.');
+        if (!leave) return;
+      }
+      finishExam(false);
+      return;
     }
     document.body.classList.remove('exam-focus');
     clearInterval(state.timerId); state.timerId = null;
@@ -1398,10 +1439,44 @@
     const m = /[?&]q=([^&]+)/.exec(location.search);
     if (!m) return;
     const id = decodeURIComponent(m[1]);
-    const q = (window.FOUNDATION_QUESTIONS || []).find((x) => x.id === id);
+    /* the bank on this page, whichever page it is: the ID1 pages used to fall
+       through here because only the Foundation bank was searched */
+    const q = questions.find((x) => x.id === id);
     if (!q) return;
     state.mode = 'practice'; state.list = [q]; state.index = 0; state.answers = {}; state.reviewed = false;
     buildIndex(); openQuestionView(); renderQuestion();
+  })();
+
+  /* The two ways the progress page sends a student back to his mistakes:
+     ?wrong=1 works the bank's wrong answers, ?ids=a,b,c works exactly the
+     questions named (one exam's wrong answers). Both open straight into the
+     questions, so a tap on "احل غلطاتي" lands on the first one. */
+  (function missedLink() {
+    const m = /[?&](wrong=1|ids=([^&]+))/.exec(location.search);
+    if (!m) return;
+    let list;
+    if (m[2]) {
+      const wanted = decodeURIComponent(m[2]).split(',').map((x) => x.trim()).filter(Boolean);
+      const seen = {};
+      list = [];
+      wanted.forEach((id) => {
+        const q = questions.find((x) => x.id === id);
+        if (q && !seen[q.id]) { seen[q.id] = 1; list.push(q); }
+      });
+    } else {
+      list = questions.filter((q) => { const e = store.answered[q.id]; return !!(e && e.correct === false); });
+    }
+    if (!list.length) {
+      const note = byId('modeNote');
+      if (note) { note.hidden = false; note.textContent = 'Nothing to work through here: no wrong answers are saved for this bank yet.'; }
+      return;
+    }
+    state.mode = 'practice'; state.list = list; state.index = 0; state.answers = {}; state.reviewed = false;
+    state.topicLabel = 'غلطاتك';
+    buildIndex(); openQuestionView(); renderQuestion();
+    /* the card, not the catalogue above it: a tap lands on the first question */
+    const view = byId('questionView');
+    if (view) view.scrollIntoView({ block: 'start' });
   })();
 
   const optOut = byId('cohortOptOut');

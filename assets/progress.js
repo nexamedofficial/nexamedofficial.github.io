@@ -167,10 +167,21 @@
         var how = document.createElement('span');
         how.className = 'h-took';
         how.textContent = took(e.duration_seconds);
+        var wrong = document.createElement('span');
+        wrong.className = 'h-wrong';
+        var missedCount = wrongIn(e);
+        wrong.textContent = missedCount + ' wrong';
+        var fix = document.createElement('a');
+        fix.className = 'h-fix';
+        fix.textContent = 'احل غلطاتي';
+        fix.href = examFixHref(e, missedCount);
+        fix.title = missedCount ? 'Work the questions you got wrong in this exam' : 'No wrong answers saved for this exam';
         li.appendChild(bank);
         li.appendChild(pct);
+        li.appendChild(wrong);
         li.appendChild(when);
         li.appendChild(how);
+        li.appendChild(fix);
         historyEl.appendChild(li);
       });
       historyWrap.hidden = false;
@@ -188,7 +199,7 @@
   }
 
   function loadExams(t) {
-    return fetch(cfg.url + '/rest/v1/exams?select=bank,correct,out_of,percent,duration_seconds,finished_at&order=finished_at.desc&limit=6', {
+    return fetch(cfg.url + '/rest/v1/exams?select=*&order=finished_at.desc&limit=6', {
       headers: { apikey: cfg.anonKey, Authorization: 'Bearer ' + t }
     }).then(function (r) { return r.ok ? r.json() : []; }).then(drawExams).catch(function () { drawExams([]); });
   }
@@ -196,10 +207,17 @@
   async function load() {
     if (!cfg.url || !cfg.anonKey) { say('Progress is being switched on.', 'error'); return; }
     var t = window.NXSession ? await window.NXSession.token() : token();
+    loadMissed(t);
     if (!t) { say('Sign in to see your progress.', 'error'); return; }
     say('Loading your progress…');
     var summary, rows;
-    loadExams(t);
+    /* the exam rows carry a wrong count and a button into those questions, and
+       that button reads the saved answers, so the answers land first */
+    fetch(cfg.url + '/rest/v1/answers?select=question_id,selected,correct,at&correct=eq.false&order=at.desc&limit=400', {
+      headers: { apikey: cfg.anonKey, Authorization: 'Bearer ' + t }
+    }).then(function (r) { return r.ok ? r.json() : []; })
+      .catch(function () { return []; })
+      .then(function (list) { lastAnswers = Array.isArray(list) ? list : []; return loadExams(t); });
     try {
       var out = await Promise.all([rpc('nx_summary', t), rpc('nx_progress', t)]);
       summary = out[0] && out[0][0];
@@ -267,5 +285,309 @@
     }
   }
 
+  /* ==========================================================================
+     The questions he got wrong.
+
+     Two sources, merged: this device (every bank keeps its own answers under
+     its own progress key) and the account (the answers table, the same rows
+     the board counts). A question appears once, with its newest answer, and it
+     leaves the list as soon as that newest answer is a right one.
+     ========================================================================== */
+  var missedWrap = document.getElementById('progMissed');
+  var missedListEl = document.getElementById('missedList');
+  var missedCountEl = document.getElementById('missedCount');
+  var missedActionsEl = document.getElementById('missedActions');
+  var missedNoteEl = document.getElementById('missedNote');
+  var MAX_CARDS = 40;
+
+  /* one entry per bank: where its answers are kept, the file that holds its
+     questions, the variable that file sets, and the page that runs it */
+  var BANKS = [
+    { key: 'id1', label: 'ID1', storage: 'nexamed.id1.quiz.progress.v1', file: '/assets/id1-questions.js', global: 'QUIZ_QUESTIONS', page: '/id1-quiz/', match: /^id1-b/ },
+    { key: 'id1past', label: 'ID1 past papers', storage: 'nexamed.id1.past.progress.v1', file: '/assets/id1-past-questions.js', global: 'QUIZ_QUESTIONS', page: '/id1-quiz/past/', match: /^id1past-/ },
+    { key: 'foundation', label: 'Foundation', storage: 'nexamed.foundation.quiz.progress.v1', file: '/assets/foundation-questions.js', global: 'FOUNDATION_QUESTIONS', page: '/foundation-quiz/', match: /^end-20/ },
+    { key: 'cns', label: 'CNS', storage: 'nexamed.cns.quiz.progress.v1', file: '/assets/cns-questions.js', global: 'QUIZ_QUESTIONS', page: '/cns-quiz/', match: /^cns-/ },
+    { key: 'concept2', label: 'Concept 2', storage: 'nexamed.concept2.quiz.progress.v1', file: '/assets/concept-2-questions.js', global: 'CONCEPT2_QUESTIONS', page: '/concept-2-quiz/', match: /^c2:/ },
+    { key: 'tropical', label: 'Tropical', storage: 'nexamed.tropical.quiz.progress.v1', file: '/assets/tropical-questions.js', global: 'QUIZ_QUESTIONS', page: '/tropical-quiz/', match: /^trp-/ },
+    { key: 'tropicalEnd', label: 'Tropical · end bank', storage: 'nexamed.tropical.end.quiz.progress.v1', file: '/assets/tropical-end-bank-questions.js', global: 'QUIZ_QUESTIONS', page: '/tropical-quiz/end/', match: /^tmend-/ },
+    { key: 'tropicalWagdy', label: 'Tropical · Wagdy', storage: 'nexamed.tropical.wagdy.quiz.progress.v1', file: '/assets/tropical-end-wagdy-questions.js', global: 'QUIZ_QUESTIONS', page: '/tropical-quiz/wagdy/', match: /^wagdy-/ },
+    { key: 'general', label: 'General', storage: 'nexamed.general.quiz.progress.v1', file: '/assets/general-questions.js', global: 'GENERAL_BLOCKS', blocks: true, page: '/foundation-quiz/general/', match: /^alpha-/ }
+  ];
+  /* the bank names the exam rows carry, from the quiz engine's own naming */
+  var EXAM_BANK = { 'ID1': 'id1', 'CNS': 'cns', 'Concept 2': 'concept2', 'Foundation': 'foundation', 'Tropical': 'tropical', 'General': 'general' };
+  var lastAnswers = [];
+
+  function bankOf(id) {
+    for (var i = 0; i < BANKS.length; i += 1) if (BANKS[i].match.test(String(id))) return BANKS[i];
+    return null;
+  }
+  function bankByKey(key) {
+    for (var i = 0; i < BANKS.length; i += 1) if (BANKS[i].key === key) return BANKS[i];
+    return null;
+  }
+  function points(value) {
+    if (Array.isArray(value)) return value.filter(function (x) { return x; });
+    if (typeof value === 'string' && value.trim()) {
+      return value.split(/\u2022|\n/).map(function (x) { return x.trim(); }).filter(Boolean);
+    }
+    return [];
+  }
+  function optionText(q, label) {
+    var list = q && q.options ? q.options : [];
+    for (var i = 0; i < list.length; i += 1) if (list[i].label === label) return label + ') ' + list[i].text;
+    return String(label);
+  }
+  function rightLabels(q) {
+    if (q && Array.isArray(q.correctLabels) && q.correctLabels.length) return q.correctLabels;
+    return q && q.correctLabel ? [q.correctLabel] : [];
+  }
+
+  /* everything this device remembers, bank by bank */
+  function deviceWrong() {
+    var out = [];
+    try {
+      for (var i = 0; i < localStorage.length; i += 1) {
+        var key = localStorage.key(i);
+        if (!key || !/^nexamed\..*progress\.v1$/.test(key)) continue;
+        var bank = null;
+        for (var b = 0; b < BANKS.length; b += 1) if (BANKS[b].storage === key) bank = BANKS[b];
+        var store = JSON.parse(localStorage.getItem(key) || '{}') || {};
+        var answered = store.answered || {};
+        Object.keys(answered).forEach(function (id) {
+          var e = answered[id];
+          if (!e || e.correct !== false) return;
+          out.push({ id: id, selected: e.selected, at: e.at || '', bank: bank ? bank.key : '' });
+        });
+      }
+    } catch (err) { /* storage off: the account list still shows */ }
+    return out;
+  }
+
+  /* everything the account remembers */
+  function serverWrong(rows) {
+    return (Array.isArray(rows) ? rows : []).filter(function (r) {
+      return r && r.question_id && r.correct === false;
+    }).map(function (r) {
+      return { id: String(r.question_id), selected: r.selected, at: r.at || '', bank: '' };
+    });
+  }
+
+  /* one entry per question: the newest answer wins, so a question answered
+     right after a wrong one drops off the list */
+  function mergeWrong(a, b) {
+    var map = {};
+    a.concat(b).forEach(function (item) {
+      var when = Date.parse(item.at) || 0;
+      var had = map[item.id];
+      if (!had) { map[item.id] = { id: item.id, selected: item.selected, at: item.at, when: when, bank: item.bank }; return; }
+      if (when >= had.when) { had.selected = item.selected; had.at = item.at; had.when = when; }
+      if (!had.bank && item.bank) had.bank = item.bank;
+    });
+    return Object.keys(map).map(function (id) { return map[id]; }).sort(function (x, y) { return y.when - x.when; });
+  }
+
+  /* one bank's questions, loaded once and only when it has something to show */
+  function loadBank(bank) {
+    if (bank.questions) return Promise.resolve(bank.questions);
+    if (bank.loading) return bank.loading;
+    bank.loading = new Promise(function (resolve) {
+      var done = function () {
+        var raw = window[bank.global];
+        var list = bank.blocks && Array.isArray(raw)
+          ? raw.reduce(function (all, b) { return all.concat(Array.isArray(b && b.questions) ? b.questions : []); }, [])
+          : (Array.isArray(raw) ? raw : []);
+        bank.questions = {};
+        list.forEach(function (q) { if (q && q.id) bank.questions[q.id] = q; });
+        resolve(bank.questions);
+      };
+      try { delete window[bank.global]; } catch (err) { window[bank.global] = undefined; }
+      var tag = document.createElement('script');
+      tag.src = bank.file;
+      tag.onload = done;
+      tag.onerror = function () { bank.questions = {}; resolve({}); };
+      document.head.appendChild(tag);
+    });
+    return bank.loading;
+  }
+
+  function say2(text) { if (missedNoteEl) missedNoteEl.textContent = text || ''; }
+
+  function drawMissed(serverRows) {
+    if (!missedWrap || !missedListEl) return;
+    lastAnswers = Array.isArray(serverRows) ? serverRows : lastAnswers;
+    var wrong = mergeWrong(deviceWrong(), serverWrong(serverRows));
+    if (!wrong.length) {
+      missedWrap.hidden = true;
+      return;
+    }
+    missedWrap.hidden = false;
+    if (missedCountEl) missedCountEl.textContent = String(wrong.length);
+
+    /* the buttons that work the wrong answers: one per bank, straight into
+       that bank's own page */
+    var perBank = {};
+    wrong.forEach(function (item) {
+      var bank = item.bank ? bankByKey(item.bank) : bankOf(item.id);
+      var key = bank ? bank.key : 'other';
+      if (!perBank[key]) perBank[key] = { bank: bank, ids: [] };
+      perBank[key].ids.push(item.id);
+    });
+    if (missedActionsEl) {
+      missedActionsEl.innerHTML = '';
+      Object.keys(perBank).forEach(function (key) {
+        var group = perBank[key];
+        if (!group.bank) return;
+        var a = document.createElement('a');
+        a.href = group.bank.page + '?wrong=1';
+        a.textContent = 'راجع اللي غلطت فيه · ' + group.bank.label + ' (' + group.ids.length + ')';
+        missedActionsEl.appendChild(a);
+      });
+    }
+
+    var shown = wrong.slice(0, MAX_CARDS);
+    var banks = [];
+    shown.forEach(function (item) {
+      var bank = item.bank ? bankByKey(item.bank) : bankOf(item.id);
+      if (bank && banks.indexOf(bank) === -1) banks.push(bank);
+    });
+    missedListEl.innerHTML = '';
+    say2(banks.length ? 'Loading the questions…' : '');
+    Promise.all(banks.map(loadBank)).then(function () {
+      missedListEl.innerHTML = '';
+      var drawn = 0;
+      shown.forEach(function (item) {
+        var bank = item.bank ? bankByKey(item.bank) : bankOf(item.id);
+        var q = bank && bank.questions ? bank.questions[item.id] : null;
+        if (!q) return;
+        missedListEl.appendChild(missedCard(bank, q, item));
+        drawn += 1;
+      });
+      var rest = wrong.length - drawn;
+      say2(rest > 0 ? 'Showing the newest ' + drawn + ' of ' + wrong.length + ' wrong answers.' : '');
+    });
+  }
+
+  function missedCard(bank, q, item) {
+    var li = document.createElement('li');
+    li.className = 'missed-card';
+    var badges = document.createElement('div');
+    badges.className = 'missed-badges';
+    var blockName = q.block || '';
+    var subjectName = q.subject || q.source || '';
+    /* the subject line already carries the block on this bank ("Block 3 · Herpesviruses"),
+       so the block is not repeated beside it */
+    var parts = [bank.label];
+    if (blockName && subjectName.indexOf(blockName) === 0) parts.push(subjectName);
+    else { if (blockName) parts.push(blockName); if (subjectName) parts.push(subjectName); }
+    parts.forEach(function (text) {
+      if (!text) return;
+      var span = document.createElement('span');
+      span.className = 'missed-badge' + (text === bank.label ? ' is-wrong' : '');
+      span.textContent = text;
+      badges.appendChild(span);
+    });
+    li.appendChild(badges);
+
+    var stem = document.createElement('p');
+    stem.className = 'missed-stem';
+    stem.textContent = q.stem || q.question || '';
+    li.appendChild(stem);
+
+    var mine = document.createElement('p');
+    mine.className = 'missed-ans';
+    var mineLabel = document.createElement('b');
+    mineLabel.textContent = 'Your answer: ';
+    var mineValue = document.createElement('span');
+    mineValue.className = 'missed-mine';
+    var picked = Array.isArray(item.selected) ? item.selected : [item.selected];
+    mineValue.textContent = picked.map(function (label) { return optionText(q, label); }).join(' · ') || 'left unanswered';
+    mine.appendChild(mineLabel);
+    mine.appendChild(mineValue);
+    li.appendChild(mine);
+
+    var right = document.createElement('p');
+    right.className = 'missed-ans';
+    var rightLabel = document.createElement('b');
+    rightLabel.textContent = 'Correct answer: ';
+    var rightValue = document.createElement('span');
+    rightValue.className = 'missed-right';
+    rightValue.textContent = rightLabels(q).map(function (label) { return optionText(q, label); }).join(' · ');
+    right.appendChild(rightLabel);
+    right.appendChild(rightValue);
+    li.appendChild(right);
+
+    var ex = q.explanation || {};
+    var why = points(ex.right).concat(points(ex.correctRationale));
+    if (why.length) {
+      var exp = document.createElement('p');
+      exp.className = 'missed-exp';
+      exp.textContent = 'Explanation: ' + why.join(' ');
+      li.appendChild(exp);
+    }
+    var keys = points(ex.keyPoints).concat(points(ex.keyPoint));
+    if (keys.length) {
+      var key = document.createElement('p');
+      key.className = 'missed-key';
+      key.textContent = 'Key point: ' + keys.join(' · ');
+      li.appendChild(key);
+    }
+    var open = document.createElement('p');
+    open.className = 'missed-open';
+    var a = document.createElement('a');
+    a.href = bank.page + '?q=' + encodeURIComponent(q.id);
+    a.textContent = 'Open this question →';
+    open.appendChild(a);
+    li.appendChild(open);
+    return li;
+  }
+
+  /* how many answers in one exam were wrong: the screen's own "wrong answered",
+     answered minus correct; older rows without an answered count fall back to
+     everything that was not correct */
+  function wrongIn(exam) {
+    if (!exam) return 0;
+    var answered = exam.answered;
+    if (answered === null || answered === undefined) answered = exam.out_of;
+    var wrong = Number(answered || 0) - Number(exam.correct || 0);
+    return wrong > 0 ? wrong : 0;
+  }
+
+  /* the questions an exam got wrong: the answers saved between its start and
+     its finish. Without those times the button falls back to the bank's whole
+     wrong set, which is still every question he missed there. */
+  function examIds(exam) {
+    var bank = bankByKey(EXAM_BANK[exam && exam.bank] || '');
+    var start = Date.parse(exam && exam.started_at);
+    var end = Date.parse(exam && exam.finished_at);
+    if (!isFinite(start) || !isFinite(end) || end < start) return [];
+    var slack = 120000;
+    return (lastAnswers || []).filter(function (r) {
+      var at = Date.parse(r && r.at);
+      if (!isFinite(at)) return false;
+      return at >= start - slack && at <= end + slack && r.correct === false;
+    }).map(function (r) { return String(r.question_id); }).filter(function (id) {
+      return !bank || bank.match.test(id);
+    });
+  }
+
+  function examFixHref(exam, count) {
+    var bank = bankByKey(EXAM_BANK[exam && exam.bank] || '');
+    var ids = examIds(exam);
+    if (bank && ids.length) return bank.page + '?ids=' + encodeURIComponent(ids.join(','));
+    if (bank) return bank.page + '?wrong=1';
+    return count ? '/id1-quiz/?wrong=1' : '#progMissed';
+  }
+
+  function loadMissed(t) {
+    drawMissed([]);
+    if (!t || !cfg.url || !cfg.anonKey) return;
+    fetch(cfg.url + '/rest/v1/answers?select=question_id,selected,correct,at&correct=eq.false&order=at.desc&limit=400', {
+      headers: { apikey: cfg.anonKey, Authorization: 'Bearer ' + t }
+    }).then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (rows) { drawMissed(rows); })
+      .catch(function () { /* the device list is already on screen */ });
+  }
+
   load();
+
 })();
