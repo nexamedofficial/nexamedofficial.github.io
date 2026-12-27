@@ -3395,3 +3395,12 @@ body.figure-zoom-open { overflow: hidden; }
 .crumbs a { color: var(--muted); text-decoration: none; }
 .crumbs a:hover { color: var(--gold-hi); }
 .crumbs span.sep { opacity: 0.5; }
+
+/* the primary nav has to hold every link at laptop widths: tighten the row
+   rather than let the last pill run off the edge */
+@media (max-width: 1400px) {
+  /* nx-nav-tight */
+  .header-nav { gap: 2px; }
+  .header-nav .nav-link { padding: 8px 9px; }
+  .site-header .header-inner { gap: 10px; }
+}
