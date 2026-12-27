@@ -1,5 +1,13 @@
 {
- "questions": 4511,
+ "questions": 4996,
+ "questionsAllBanks": 4511,
+ "cardTotals": {
+  "foundation": 3257,
+  "id1": 658,
+  "tropical": 523,
+  "cns": 426,
+  "concept2": 132
+ },
  "five": 3105,
  "pastPapers": 1406,
  "banks": 8,

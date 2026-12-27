@@ -1,0 +1,123 @@
+<!doctype html>
+<html data-mindmap="tropical" lang="en">
+<head>
+<script src="/assets/gate.js?v=4"></script>
+<script>try{if(!sessionStorage.getItem('nx-splash')&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){var r=document.documentElement;r.className=(r.className+' nx-splash').trim();sessionStorage.setItem('nx-splash','1');}}catch(e){}</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMED | Tropical Medicine mind maps</title>
+<meta name="description" content="Tropical Medicine as mind maps, one summary per subject, drawn from the same list the bot keeps.">
+<!-- nx-seo -->
+<link rel="canonical" href="https://nexamedofficial.github.io/mind-maps/tropical/">
+<meta property="og:site_name" content="NEXAMED">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NEXAMED | Histology mind maps — Mind map Histology">
+<meta property="og:description" content="Histology as mind maps, lecture by lecture, for the Foundation module.">
+<meta property="og:url" content="https://nexamedofficial.github.io/mind-maps/tropical/">
+<meta property="og:image" content="https://nexamedofficial.github.io/assets/share/nexamed-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NEXAMED, a medical study platform">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NEXAMED | Histology mind maps — Mind map Histology">
+<meta name="twitter:description" content="Histology as mind maps, lecture by lecture, for the Foundation module.">
+<meta name="twitter:image" content="https://nexamedofficial.github.io/assets/share/nexamed-share.png">
+<!-- /nx-seo -->
+<meta name="theme-color" content="#04161e">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NEXAMED">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=31">
+<link rel="stylesheet" href="/assets/theory.css?v=2">
+<script src="/assets/theme.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/mind-maps/tropical/","url":"https://nexamedofficial.github.io/mind-maps/tropical/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
+<script src="/assets/install.js?v=4" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="/"><img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40"><span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span></a><nav class="header-nav" aria-label="Primary"><a class="nav-link" href="/#years">Years</a><a class="nav-link" href="/modules/foundation">Foundation</a><a class="nav-link" href="/theory/foundation/">Theory</a><a class="nav-link" href="/mind-maps/files/">Mind maps</a><a class="nav-link" href="/materials/">Materials</a><a class="header-cta" href="/foundation-quiz"><span class="cta-full">Foundation questions</span><span class="cta-mini">Questions</span> <span aria-hidden="true">&rarr;</span></span></a></nav></div></header>
+<main class="nx-gated">
+  <div class="page-head">
+    <div class="wrap">
+      <nav class="crumbs"><a href="/">Home</a><span class="sep">/</span><a href="/year-3/">Third Year</a><span class="sep">/</span><a href="/modules/tropical/">Tropical Medicine</a><span class="sep">/</span><a href="/theory/tropical/">Theory</a></nav>
+      <p class="eyebrow">Tropical Medicine &middot; Mind maps</p>
+      <h1>Tropical Medicine <span class="ar-inline" lang="ar" dir="rtl">الطب الاستوائي</span></h1>
+      <p class="lede">Every Tropical subject as one summary, in the order the archive holds them.</p>
+    </div>
+  </div>
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>Chapters</h2><span><span data-mm-count>Loading the list</span></span></div>
+      <div class="grid grid--modules" data-mm-list></div>
+    </div>
+  </section>
+  <section id="nx-mm-books-block" hidden>
+    <div class="wrap">
+      <div class="section-head"><h2>Books</h2><span>From the archive</span></div>
+      <div class="grid grid--modules" data-mm-books></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="footer-brand" href="/">
+      <img src="/assets/logo.png" alt="Nexamed, Home of Peace">
+    </a>
+    <span class="footer-note">Foundation theory, subject by subject.</span>
+  </div>
+</footer>
+<script src="/assets/site-extras.js?v=20" defer></script>
+
+<script src="/assets/push.js?v=4" defer></script>
+<script>
+/* one player at a time, under the row that was tapped: opening a lecture closes
+   the one already open, and tapping the open row again puts the page back */
+(function () {
+  var open = null;
+  function close(holder) {
+    if (!holder) return;
+    holder.innerHTML = '';
+    holder.hidden = true;
+    var b = holder.parentElement.querySelector('.lec');
+    if (b) b.setAttribute('aria-expanded', 'false');
+    if (open === holder) open = null;
+  }
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.lec') : null;
+    if (!btn) return;
+    e.preventDefault();
+    var holder = btn.parentElement.querySelector('.lec-player');
+    if (!holder) return;
+    if (open && open !== holder) close(open);
+    if (!holder.hidden) { close(holder); return; }
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube.com/embed/' + btn.getAttribute('data-vid') + '?autoplay=1&rel=0';
+    var name = btn.querySelector('.lec-name');
+    f.title = name ? name.textContent : 'Lecture';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.setAttribute('allowfullscreen', '');
+    f.loading = 'lazy';
+    holder.appendChild(f);
+    holder.hidden = false;
+    btn.setAttribute('aria-expanded', 'true');
+    open = holder;
+  });
+})();
+</script>
+<script src="/assets/back.js" defer></script>
+<script src="/assets/bot.js" defer></script>
+<script src="/assets/pdf-open.js" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+<script src="/assets/suggest.js?v=2" defer></script>
+<script src="/assets/mind-map-index.js" defer></script>
+</body>
+</html>

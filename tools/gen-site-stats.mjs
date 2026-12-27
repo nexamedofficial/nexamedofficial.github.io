@@ -70,7 +70,23 @@ const questions = Object.entries(parts)
   .filter(([k]) => k !== 'blocks')
   .reduce((n, [, v]) => n + v, 0);
 
-const out = { questions, five, pastPapers, banks, modules, years, tropicalTotal, subjects, ...parts };
+/* The number the home page prints is the one the source cards on the question-bank
+   pages show, counted from the same files those cards read, so the two can never
+   drift apart. Foundation reads its five subject pages; the rest are counted here. */
+const foundationCards = ['histology', 'anatomy', 'biochemistry', 'embryology', 'physiology']
+  .map((subject) => {
+    const page = read('foundation-quiz/' + subject + '/index.html');
+    const hit = page.match(/<strong[^>]*>([\d,]+)<\/strong>\s*<span>Questions in this subject<\/span>/);
+    return hit ? Number(hit[1].replace(/,/g, '')) : 0;
+  })
+  .reduce((a, b) => a + b, 0);
+const id1Past = arrayFrom('assets/id1-past-questions.js').length;
+const cardTotal = foundationCards + parts.id1 + id1Past + tropicalTotal + parts.cns + parts.concept2;
+
+const out = { questions: cardTotal, questionsAllBanks: questions, cardTotals: {
+  foundation: foundationCards, id1: parts.id1 + id1Past, tropical: tropicalTotal,
+  cns: parts.cns, concept2: parts.concept2
+}, five, pastPapers, banks, modules, years, tropicalTotal, subjects, ...parts };
 const target = new URL('assets/data/site-stats.json', ROOT);
 let previous = null;
 try { previous = JSON.parse(readFileSync(target, 'utf8')); } catch (e) { /* first run */ }

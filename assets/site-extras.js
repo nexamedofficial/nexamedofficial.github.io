@@ -344,6 +344,9 @@
       five: stats.five, tropical: stats.tropical, wagdy: stats.wagdy, end: stats.end,
       cns: stats.cns, concept2: stats.concept2, blocks: stats.blocks,
       id1: stats.id1, pastPapers: stats.pastPapers, banks: stats.banks,
+      cardFoundation: (stats.cardTotals || {}).foundation, cardId1: (stats.cardTotals || {}).id1,
+      cardTropical: (stats.cardTotals || {}).tropical, cardCns: (stats.cardTotals || {}).cns,
+      cardConcept2: (stats.cardTotals || {}).concept2,
       modules: stats.modules, years: stats.years, tropicalTotal: stats.tropicalTotal
     };
     var nodes = document.querySelectorAll("[data-stat]");
