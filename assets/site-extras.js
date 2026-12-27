@@ -366,7 +366,7 @@
       var current = parseInt(String(el.textContent).replace(/[^0-9]/g, ""), 10);
       var extra = Number(window.QUIZ_EXTRA_TOTAL) || 0;
       if (!isNaN(current)) {
-        el.textContent = String(current - extra + stats.subjects[subject]);
+        el.textContent = fmt(current - extra + stats.subjects[subject]);
         /* this runs twice (at once and again after the engine settles); without
            this guard the difference was added twice and the hero drifted */
         el.setAttribute("data-subject-fixed", "1");

@@ -205,7 +205,7 @@
   /* the hero counts the whole subject: the past-paper pool on this page plus the
      general bank for the same subject, when the page declares it */
   const extraTotal = Number(window.QUIZ_EXTRA_TOTAL) || 0;
-  byId('totalCount').textContent = String(pool.length + extraTotal);
+  byId('totalCount').textContent = (pool.length + extraTotal).toLocaleString('en-US');
   // keep the bank's own size with the progress, so a page that is not this one
   // can show "done of total" without loading the questions
   if (store.total !== pool.length) { store.total = pool.length; save(); }
