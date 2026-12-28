@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>NEXAMED ·</title>
+<title>NEXAMED · إشعار للطلبة</title>
 <meta name="theme-color" content="#06131d">
 <link rel="icon" href="/assets/favicon.png">
 <link rel="stylesheet" href="/assets/style.css?v=32">
@@ -22,7 +22,7 @@
   .row{display:flex;gap:10px;align-items:center;margin-top:18px;flex-wrap:wrap}
   button{font:inherit;font-size:.95rem;font-weight:700;padding:13px 22px;border-radius:999px;border:0;cursor:pointer;
     background:#d4af37;color:#20180a}
-  button[disabled]{opacity:.55;cursor:default}
+  button[disabled]{opacity:.45;cursor:default;filter:grayscale(.3)}
   .ghost{background:transparent;color:#cfd8e3;border:1px solid rgba(255,255,255,.2);font-weight:500}
   .status{margin-top:18px;font-size:.9rem;line-height:1.7;color:#cfd8e3;min-height:22px}
   .status b{color:#d4af37}
@@ -31,18 +31,30 @@
   .preview{margin-top:22px;background:#0a2129;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px}
   .preview h4{margin:0 0 4px;font-size:.92rem;font-weight:800}
   .preview p{margin:0;font-size:.85rem;color:#cfd8e3;line-height:1.6}
+  .step{margin:26px 0 0;font-size:.78rem;letter-spacing:.06em;color:#8fa3b8}
+  .phone{margin-top:10px;background:#0e1720;border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start}
+  .phone .ic{width:26px;height:26px;border-radius:7px;background:#d4af37;color:#20180a;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.72rem;flex:0 0 auto}
+  .phone .tx{min-width:0;display:block}
+  .phone .app{display:block;font-size:.72rem;color:#9fb0c0;letter-spacing:.04em}
+  .phone .ttl{display:block;font-size:.86rem;font-weight:800;color:#fff;margin:1px 0 2px}
+  .phone .bdy{display:block;font-size:.86rem;color:#dfe8ef;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+  .phone.is-empty{opacity:.5}
+  .chans{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .chan{font-size:.78rem;padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.16);color:#cfd8e3}
+  .chan.is-on{border-color:rgba(31,138,99,.7);color:#8fe0bd}
+  .chan.is-off{border-color:rgba(255,255,255,.12);color:#8fa3b8}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Send a notification</h1>
-  <p class="sub">It reaches the phones that turned notifications on, even when the site is closed.</p>
+  <h1>إشعار للطلبة</h1>
+  <p class="sub">يوصل للموبايلات اللي فعّلت الإشعارات، حتى لو الموقع مقفول.</p>
 
-  <label>Title</label>
+  <label>العنوان</label>
   <div class="fixed-title" id="title">NEXAMED</div>
 
-  <label for="body">Message</label>
-  <textarea id="body" maxlength="200" placeholder="For example: the week three summaries are on the site."></textarea>
+  <label for="body">الرسالة</label>
+  <textarea id="body" maxlength="200" placeholder="مثال: ملخصات الأسبوع التالت بقت على الموقع."></textarea>
 
   <style>
     .opt{color:#8fa3b8;font-weight:400}
@@ -52,27 +64,40 @@
     .fixed-title{font:inherit;font-size:1rem;letter-spacing:.14em;color:#d4af37;padding:.7rem .9rem;border:1px solid rgba(212,175,55,.35);border-radius:.7rem;background:rgba(212,175,55,.06)}
   </style>
 
-  <label for="pass">Password <span class="opt">(if you set one)</span></label>
-  <input id="pass" type="password" autocomplete="off" placeholder="Leave it empty if there is no password">
+  <label for="pass">كلمة السر <span class="opt">(لو حاطط واحدة)</span></label>
+  <input id="pass" type="password" autocomplete="off" placeholder="سيبها فاضية لو مفيش كلمة سر">
 
+  <p class="step">١ · معاينة</p>
   <div class="preview">
-    <h4 id="pv-title">NEXAMED</h4>
-    <p id="pv-body">The message appears here exactly as it arrives.</p>
+    <h4>الإشعار كما يوصل للطالب</h4>
+    <div class="phone is-empty" id="phone">
+      <span class="ic">N</span>
+      <span class="tx"><span class="app">NEXAMED · الآن</span>
+        <span class="ttl" id="pv-title">NEXAMED</span>
+        <span class="bdy" id="pv-body">اكتب الرسالة، وبعدين اضغط معاينة.</span></span>
+    </div>
+    <div class="chans">
+      <span class="chan is-on" id="ch-web">الموقع · إشعارات المتصفح</span>
+      <span class="chan is-off" id="ch-tg">تلجرام · لسه موصول</span>
+      <span class="chan is-off" id="ch-ch">القناة · لسه موصول</span>
+    </div>
   </div>
 
   <div class="row">
-    <button id="send" type="button">Send to everyone</button>
+    <button id="preview-btn" type="button" class="ghost">اعرض المعاينة</button>
+    <button id="send" type="button" disabled>أرسل للكل</button>
   </div>
+  <p class="hint" id="gate">مفيش إرسال قبل المعاينة. لو غيّرت حرف في الرسالة، المعاينة بتبقى قديمة والإرسال بيتقفل تاني.</p>
 
   <p class="count" id="count"></p>
   <p class="status" id="status"></p>
-  <p class="hint">Sending runs in batches from this page. Keep this page open until it says it is done.</p>
+  <p class="hint">الإرسال بيمشي على دفعات من الصفحة دي. سيبها مفتوحة لحد ما تقول خلص.</p>
   <div class="own-pass">
-    <h3>Password yours</h3>
-    <p class="hint">The secret link is the real protection. If you want a second lock, set a password here; you can change it at any time. If you leave it empty, The link alone is enough to send.</p>
-    <label for="newpass">New password</label>
-    <input id="newpass" type="password" autocomplete="new-password" placeholder="Type the new password">
-    <button id="savepass" type="button" class="ghost">Save password</button>
+    <h3>كلمة السر بتاعتك</h3>
+    <p class="hint">اللينك السرّي هو الحماية الحقيقية. لو عايز قفل تاني، حط كلمة سر هنا، وتقدر تغيّرها في أي وقت. لو سيبتها فاضية، اللينك لوحده كفاية للإرسال.</p>
+    <label for="newpass">كلمة سر جديدة</label>
+    <input id="newpass" type="password" autocomplete="new-password" placeholder="اكتب كلمة السر الجديدة">
+    <button id="savepass" type="button" class="ghost">احفظ كلمة السر</button>
     <p id="passstate" class="count"></p>
   </div>
 </div>
@@ -87,7 +112,7 @@
   var passstate = document.getElementById("passstate");
 
   function showPassState(set) {
-    passstate.textContent = set ? "Password is set, and it is asked for on every send." : "No password is set, and the link alone is enough.";
+    passstate.textContent = set ? "فيه كلمة سر، وبتتسأل في كل إرسال." : "مفيش كلمة سر، واللينك لوحده كفاية.";
   }
   fetch(API + "/push/state").then(function (r) { return r.json(); }).then(function (d) {
     if (d && d.ok) showPassState(!!d.pass);
@@ -102,11 +127,11 @@
       body: JSON.stringify({ secret: SECRET, pass: v })
     }).then(function (r) { return r.json(); }).then(function (d) {
       savepass.disabled = false;
-      if (!d || !d.ok) { say("Nothing was saved. Try again."); return; }
+      if (!d || !d.ok) { say("متحفظش حاجة. جرّب تاني."); return; }
       newpass.value = "";
       showPassState(!!d.set);
-      say(d.set ? "Password saved. You will need it on every send." : "Password removed. The link alone is enough now.");
-    }).catch(function () { savepass.disabled = false; say("The connection dropped. Try again."); });
+      say(d.set ? "كلمة السر اتحفظت. هتتسأل في كل إرسال." : "كلمة السر اتشالت. اللينك لوحده كفاية دلوقتي.");
+    }).catch(function () { savepass.disabled = false; say("الاتصال قطع. جرّب تاني."); });
   });
   var title = document.getElementById("title");
   var body = document.getElementById("body");
@@ -119,24 +144,64 @@
 
 
   function say(html) { status.innerHTML = html; }
-  function preview() {
-    pvTitle.textContent = TITLE;
-    pvBody.textContent = body.value || "The message appears here exactly as it arrives.";
+
+  /* The preview is the gate. Nothing is sent until the exact text has been shown
+     back, and any edit after that closes the gate again. */
+  var pvTitleEl = document.getElementById("pv-title");
+  var pvBodyEl = document.getElementById("pv-body");
+  var phone = document.getElementById("phone");
+  var previewBtn = document.getElementById("preview-btn");
+  var gate = document.getElementById("gate");
+  var previewed = null;
+
+  function current() { return String(body.value || "").trim(); }
+
+  function closeGate(why) {
+    previewed = null;
+    send.disabled = true;
+    phone.className = "phone is-empty";
+    gate.textContent = why || "مفيش إرسال قبل المعاينة.";
   }
-  body.addEventListener("input", preview);
-  preview();
+
+  function openGate(text) {
+    previewed = text;
+    pvTitleEl.textContent = TITLE;
+    pvBodyEl.textContent = text;
+    phone.className = "phone";
+    send.disabled = false;
+    gate.textContent = "المعاينة دي هي اللي هتوصل. اضغط أرسل للكل لما تكون راضي عنها.";
+  }
+
+  previewBtn.addEventListener("click", function () {
+    var text = current();
+    if (!text) { say("اكتب الرسالة الأول."); body.focus(); return; }
+    if (text.length > 200) { say("الرسالة أطول من ٢٠٠ حرف."); return; }
+    openGate(text);
+    say("");
+    phone.scrollIntoView({ block: "center", behavior: "smooth" });
+  });
+
+  body.addEventListener("input", function () {
+    if (previewed !== null && current() !== previewed) closeGate("الرسالة اتغيّرت بعد المعاينة. اعرض المعاينة تاني قبل الإرسال.");
+    pvBodyEl.textContent = current() || "اكتب الرسالة، وبعدين اضغط معاينة.";
+    if (previewed === null) phone.className = "phone is-empty";
+  });
+  pvBodyEl.textContent = "اكتب الرسالة، وبعدين اضغط معاينة.";
 
   function loadCount() {
     fetch(API + "/push/count").then(function (r) { return r.json(); }).then(function (d) {
-      if (d && d.ok) count.textContent = "Subscribers right now: " + d.count;
+      if (d && d.ok) count.textContent = "الأجهزة المشتركة دلوقتي: " + d.count;
     }).catch(function () { count.textContent = ""; });
   }
   loadCount();
 
-
   send.addEventListener("click", function () {
     var p = String(pass.value || "").trim();
-    if (!body.value.trim()) { say("Write a message first."); body.focus(); return; }
+    if (previewed === null || current() !== previewed) {
+      say("اعرض المعاينة الأول، وبعدين ابعت.");
+      return;
+    }
+    if (!window.confirm("هيتبعت للكل على إشعارات الموقع:\n\n" + previewed)) return;
 
     send.disabled = true;
     var total = 0, gone = 0, cursor = "", rounds = 0;
@@ -151,28 +216,28 @@
       }).then(function (r) { return r.json(); }).then(function (d) {
         if (!d || !d.ok) {
           send.disabled = false;
-          if (d && d.reason === "auth") { say("Password That is not right."); if (pass) pass.focus(); return; }
-          say("The send did not go through. Try again.");
+          if (d && d.reason === "auth") { say("كلمة السر غلط."); if (pass) pass.focus(); return; }
+          say("الإرسال متمّش. جرّب تاني.");
           return;
         }
         total += d.sent || 0;
         gone += d.gone || 0;
-        say("Sent to <b>" + total + "</b> so far…");
+        say("اتبعت لـ <b>" + total + "</b> لحد دلوقتي…");
         if (d.next) { cursor = d.next; step(); return; }
         finish();
       }).catch(function () {
         send.disabled = false;
-        say("The connection dropped. What was sent is already sent; try again if you need to.");
+        say("الاتصال قطع. اللي اتبعت خلص اتبعت؛ جرّب تاني لو محتاج.");
       });
     }
 
     function finish() {
       send.disabled = false;
-      say("Done: sent to <b>" + total + "</b> device" + (gone ? " · " + gone + " an old subscription was cleared" : "") + ".");
+      say("خلص: اتبعت لـ <b>" + total + "</b> جهاز" + (gone ? " · " + gone + " اشتراك قديم اتشال" : "") + ".");
       loadCount();
     }
 
-    say("Sending…");
+    say("بيبعت…");
     step();
   });
 })();
