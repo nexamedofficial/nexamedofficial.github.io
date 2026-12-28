@@ -1,0 +1,46 @@
+{
+  "_note": "The label each question source is shown under, in the order the subject pages list it. The counts beside these labels come from the bank files, never from this list.",
+  "histology": {
+    "Past exam papers": null,
+    "#MCQS_Foundation_General_Histology": "Alpha · Histology",
+    "#MCQS_Foundation_Cytology_MCQ": "Cytology MCQ",
+    "#MCQS_Foundation_College_Histology_Papers": "College Histology Papers",
+    "#MCQS_Foundation_Iman_Histology": "Dr Eman Nabil",
+    "#MCQS_Foundation_Final_Revision": "Final Histology Revision",
+    "#MCQS_Foundation_collage_Histology": "College Cell",
+    "#MCQS_Foundation_Waheed_Histology": "Dr Waheed, paper 1",
+    "#MCQS_Foundation_Epithelium_MCQ": "Epithelium MCQ"
+  },
+  "anatomy": {
+    "Past exam papers": null,
+    "#MCQS_Foundation_General_Anatomy": "General Anatomy",
+    "#MCQS_Foundation_Dr_Wagih_Anatomy": "Dr. Wagih · Anatomy"
+  },
+  "biochemistry": {
+    "Past exam papers": null,
+    "#MCQS_Foundation_Nebras_Biochemistry": "Nebras · Biochemistry",
+    "#MCQS_Foundation_Agha_Biochemistry": "Agha",
+    "#MCQS_Foundation_General_Biochemistry": "Alpha · Biochemistry",
+    "#MCQS_Foundation_Medrobot_Biochemistry": "Medrobot CHO Chemistry",
+    "#MCQS_Foundation_Foundation_Biochem_Bank": "Foundation Biochemistry"
+  },
+  "embryology": {
+    "Past exam papers": null,
+    "#MCQS_Foundation_Embryology_MCQ": "Embryology MCQ",
+    "#MCQS_Foundation_General_Embryology": "Alpha · Embryology",
+    "#MCQS_Foundation_Wagih_Embryology": "Dr. Wagih · Embryology",
+    "#MCQS_Foundation_Embryology_General": "General Embryology"
+  },
+  "physiology": {
+    "Past exam papers": null,
+    "#MCQS_Foundation_Nebras_Physiology": "Nebras",
+    "#MCQS_Foundation_ANS_Physiology": "ANS",
+    "#MCQS_Foundation_Gawad_Physiology": "Gawad",
+    "#MCQS_Foundation_General_Physiology": "General Physiology",
+    "#MCQS_Foundation_College_Physiology": "College",
+    "#MCQS_Foundation_Aliaa_Physiology": "Aliaa",
+    "#MCQS_Foundation_AhmedSamy_Physiology": "Ahmed Samy",
+    "#MCQS_Foundation_Gawad_Physiology_L4_7": "Gawad · Lectures 4-7",
+    "#MCQS_Foundation_AlphaWeek6_Physiology": "Alpha · Week 6"
+  }
+}
