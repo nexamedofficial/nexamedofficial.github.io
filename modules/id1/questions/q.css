@@ -34,3 +34,9 @@
 .qs-banks h2 { font-size: clamp(1.2rem, 2.4vw, 1.6rem); margin: 6px 0 0; }
 .qs-banks .section-note { max-width: 46ch; color: var(--muted); font-size: .9rem; margin: 0; }
 .qs.deep .qs-banks { display: none; }
+
+/* the subject a chapter belongs to, read from the chapter's own name */
+.topic .subj { display: inline-block; margin-inline-start: 8px; padding: 2px 8px; border-radius: 999px;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--gold); border: 1px solid var(--gold-line-soft); background: rgba(124, 83, 16, 0.06);
+  vertical-align: 2px; }

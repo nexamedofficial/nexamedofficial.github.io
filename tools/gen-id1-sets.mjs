@@ -39,7 +39,7 @@ function group(questions, key) {
     const name = q[key] || 'Unsorted';
     map.set(name, (map.get(name) || 0) + 1);
   }
-  return [...map.entries()].map(([t, c]) => ({ t, c }));
+  return [...map.entries()].map(([t, c]) => ({ t, c, s: subjectOf(t) }));
 }
 
 /* A list of chapters reads 1, 2, 3, 10, whatever order the bank stores them in.
@@ -58,6 +58,38 @@ function chapterKey(name) {
     if (n) return [1, n];
   }
   return null;
+}
+
+/* The subject a chapter belongs to, read from the chapter's own name. The order
+   below is the one that settles a name carrying more than one: a chapter about a
+   drug is Pharmacology even when the drug is antibacterial, and a bacteriophage
+   is a virus. Two chapters are genuinely mixed and carry both subjects; the set
+   that mixes everything carries none. */
+const SUBJECT_RULES = [
+  { re: /\b(antifungal|antiviral|antiparasitic|antibacterial|antimicrobial|chemotherapeut|drugs?|agents|inhibitors?|antagonists?|antiseptics?|rational use)\b/i, s: ['Pharmacology'] },
+  { re: /(bacteriophag|viral|virus|virolog|herpesvir)/i, s: ['Virology'] },
+  { re: /mycolog|fungal/i, s: ['Mycology'] },
+  { re: /epidemiolog|surveillance|public health/i, s: ['Community medicine'] },
+  { re: /vaccin|immun|complement|antigen|antibod|cytokine/i, s: ['Immunology'] },
+  { re: /helminth/i, s: ['Helminthology'] },
+  { re: /protozo/i, s: ['Protozoology'] },
+  { re: /entomolog/i, s: ['Entomology'] },
+  { re: /parasit/i, s: ['Parasitology'] },
+  { re: /microbial/i, s: ['Microbiology'] },
+  { re: /staphyloc|streptoc|gram-negative|bacterial|bacteri/i, s: ['Bacteriology'] },
+];
+const MIXED = /respiratory transmitted|food-borne/i;
+
+/* a mastery mix names no subject of its own: it is a mix inside its block, so it
+   carries the subject the block's own name gives */
+const BLOCK_SUBJECT = { 'Block 2': ['Bacteriology'], 'Block 3': ['Virology'], 'Block 4': ['Bacteriology'] };
+
+function subjectOf(name) {
+  const text = String(name == null ? '' : name);
+  if (MIXED.test(text)) return ['Bacteriology', 'Virology'];
+  for (const rule of SUBJECT_RULES) if (rule.re.test(text)) return rule.s;
+  const block = text.split(' · ')[0];
+  return BLOCK_SUBJECT[block] || [];
 }
 
 function inChapterOrder(topics) {

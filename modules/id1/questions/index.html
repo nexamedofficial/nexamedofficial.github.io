@@ -153,7 +153,8 @@ function renderSection(s) {
     if (!rows.length) { list.appendChild(el('<p class="empty">No topic matches that.</p>')); return; }
     rows.forEach(function (t) {
       var deep = '#/' + slug(s.name) + '/' + slug(t.t);
-      var row = el('<div class="topic"><span class="t">' + t.t + '</span><span class="c">' + t.c + '</span><a href="' + deep + '">link</a></div>');
+      var subs = (t.s || []).map(function (x) { return '<span class="subj">' + x + '</span>'; }).join('');
+      var row = el('<div class="topic"><span class="t">' + t.t + subs + '</span><span class="c">' + t.c + '</span><a href="' + deep + '">link</a></div>');
       row.querySelector('.t').addEventListener('click', function () { location.hash = deep.slice(1); });
       list.appendChild(row);
     });
