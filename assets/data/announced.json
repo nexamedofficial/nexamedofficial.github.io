@@ -2,15 +2,18 @@
   "entries": {
     "upd-theory-id1-theory-revision-2026-12-28": {
       "telegramAt": "2026-12-28T15:06:40.808Z",
-      "pushAt": "2026-12-28T15:06:42.285Z"
+      "pushAt": "2026-12-28T15:06:42.285Z",
+      "messageId": 3
     },
     "upd-theory-id1-theory-2026-12-28": {
       "telegramAt": "2026-12-28T15:06:42.680Z",
-      "pushAt": "2026-12-28T15:06:43.749Z"
+      "pushAt": "2026-12-28T15:06:43.749Z",
+      "messageId": 4
     },
     "upd-set-id1-question-sets-2026-12-28": {
       "telegramAt": "2026-12-28T15:06:44.154Z",
-      "pushAt": "2026-12-28T15:06:44.910Z"
+      "pushAt": "2026-12-28T15:06:44.910Z",
+      "messageId": 5
     }
   }
 }
