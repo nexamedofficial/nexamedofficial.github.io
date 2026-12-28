@@ -111,6 +111,10 @@ for (const key of moduleKeys) {
     if (!inSub.length) continue;
     const items = [];
     for (const p of inSub.sort()) {
+      /* a part is one half of a split book, not a book of its own: the book
+         itself carries both parts, so the halves are not listed again */
+      const half = p.match(/^(.*) part \d+\.pdf$/i);
+      if (half && inSub.includes(`${half[1]}.pdf`)) continue;
       const name = human(basename(p, '.pdf').replace(/-[0-9a-f]{8}$/i, ''));
       const size = sizeOf(p);
       if (size > 20 * 1024 * 1024) {

@@ -66,7 +66,12 @@ const feed = Array.isArray(live) ? live : readJson(FEED, []);
 const state = readJson(STATE, { entries: {} });
 if (!state.entries) state.entries = {};
 
-const url = (href) => (/^https?:/i.test(href || '') ? href : ORIGIN + (href || '/'));
+/* a file name can carry a space; Telegram stops a link at the space and the
+   post then points at nothing, so the space is written as %20 */
+const url = (href) => {
+  const full = /^https?:/i.test(href || '') ? href : ORIGIN + (href || '/');
+  return full.replace(/ /g, '%20');
+};
 const message = (entry) => `${entry.title}\n${url(entry.href)}`;
 
 /* the feed is newest first; send in the order things landed */
