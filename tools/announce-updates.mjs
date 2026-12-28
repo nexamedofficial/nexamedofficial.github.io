@@ -130,8 +130,9 @@ for (const entry of todo) {
   const s = state.entries[entry.id] || (state.entries[entry.id] = {});
   if (DO_TG && !s.telegramAt) {
     const r = await telegram(entry);
-    row.telegram = r.error ? `failed: ${r.error}` : (r.skipped || 'sent');
-    if (r.error) failed += 1; else if (!r.skipped) s.telegramAt = new Date().toISOString();
+    row.telegram = r.error ? `failed: ${r.error}` : (r.skipped || `sent, message ${r.messageId}`);
+    if (r.error) failed += 1;
+    else if (!r.skipped) { s.telegramAt = new Date().toISOString(); s.messageId = r.messageId; }
   }
   if (DO_PUSH && !s.pushAt) {
     const r = await push(entry);
@@ -141,7 +142,9 @@ for (const entry of todo) {
   report.push(row);
 }
 
-if (!DRY) writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');
+/* the state file only exists once something has actually gone out: a run with no
+   credentials must not leave a file behind that says the work is done */
+if (!DRY && Object.keys(state.entries).length) writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');
 console.log(JSON.stringify({ dry: DRY, count: report.length, failed, sent: report }, null, 2));
 
 /* A run with no credentials would look like a quiet success while nothing left
