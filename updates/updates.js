@@ -24,11 +24,22 @@
     return month ? (Number(m[3]) + ' ' + month + ' ' + m[1]) : String(iso);
   }
 
+  /* a generated entry carries the page it points at; the link is its own line,
+     the way the same entry reads when it goes out to the channel */
+  var ORIGIN = 'https://nexamedofficial.github.io';
+
+  function link(href) {
+    if (!href) return '';
+    var url = /^https?:/i.test(href) ? href : ORIGIN + href;
+    return '<a class="feed-link" href="' + esc(url) + '" dir="ltr">' + esc(url) + '</a>';
+  }
+
   function item(entry) {
     return '<li class="feed-item">'
       + '<span class="feed-date">' + esc(stamp(entry.date)) + '</span>'
       + '<h2 class="feed-title">' + esc(entry.title) + '</h2>'
       + (entry.body ? '<p class="feed-body">' + esc(entry.body) + '</p>' : '')
+      + link(entry.href)
       + '</li>';
   }
 

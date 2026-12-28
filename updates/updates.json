@@ -1,5 +1,26 @@
 [
   {
+    "id": "upd-set-id1-question-sets-2026-12-28",
+    "date": "2026-12-28",
+    "title": "New on NEXAMED: ID1 question sets",
+    "href": "/modules/id1/questions/",
+    "kind": "set"
+  },
+  {
+    "id": "upd-theory-id1-theory-2026-12-28",
+    "date": "2026-12-28",
+    "title": "New on NEXAMED: ID1 theory",
+    "href": "/theory/id1/",
+    "kind": "theory"
+  },
+  {
+    "id": "upd-theory-id1-theory-revision-2026-12-28",
+    "date": "2026-12-28",
+    "title": "New on NEXAMED: ID1 theory · Revision",
+    "href": "/theory/id1/revision.html",
+    "kind": "theory"
+  },
+  {
     "date": "2026-12-27",
     "title": "المايند ماب والكتب على الموقع",
     "body": "٩٣ مايند ماب و٧ كتب، بأسمائهم الكاملة."

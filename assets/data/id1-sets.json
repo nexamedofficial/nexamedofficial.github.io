@@ -1,0 +1,213 @@
+{
+  "id": "ID1",
+  "sections": [
+    {
+      "name": "Block 2",
+      "topics": [
+        {
+          "t": "Block 2 · The Microbial World & Bacterial Cell Structure",
+          "c": 40
+        },
+        {
+          "t": "Block 2 · Pathogenesis of Bacterial Infection",
+          "c": 34
+        },
+        {
+          "t": "Block 2 · Bacterial Growth, Requirements & Spores",
+          "c": 29
+        }
+      ]
+    },
+    {
+      "name": "Block 3",
+      "topics": [
+        {
+          "t": "Block 3 · Herpesviruses",
+          "c": 32
+        },
+        {
+          "t": "Block 3 · Viral Replication and Bacteriophages",
+          "c": 27
+        },
+        {
+          "t": "Block 3 · General Features and Classification of Viruses",
+          "c": 25
+        },
+        {
+          "t": "Block 3 · Mastery Mix",
+          "c": 24
+        }
+      ]
+    },
+    {
+      "name": "Block 4",
+      "topics": [
+        {
+          "t": "Block 4 · Bacterial Genetics",
+          "c": 35
+        },
+        {
+          "t": "Block 4 · Mechanisms of Action of Antibacterial Agents",
+          "c": 30
+        },
+        {
+          "t": "Block 4 · Bacterial Resistance to Chemotherapeutic Agents",
+          "c": 20
+        }
+      ]
+    },
+    {
+      "name": "Block 4 · Mastery Mix",
+      "topics": [
+        {
+          "t": "Block 4 · Mastery Mix",
+          "c": 20
+        }
+      ]
+    },
+    {
+      "name": "Previous years",
+      "topics": [
+        {
+          "t": "Ch. 4: Medical Entomology",
+          "c": 36
+        },
+        {
+          "t": "Ch. 2: Medical Helminthology",
+          "c": 34
+        },
+        {
+          "t": "I: Cell Wall Synthesis Inhibitors",
+          "c": 21
+        },
+        {
+          "t": "II: Protein Synthesis Inhibitors",
+          "c": 18
+        },
+        {
+          "t": "Ch. 5: Diagnosis of Parasitic Infections",
+          "c": 17
+        },
+        {
+          "t": "Ch. 3: Medical Protozoology",
+          "c": 13
+        },
+        {
+          "t": "Ch. 14: Innate Immunity, Cytokines & IFNs",
+          "c": 13
+        },
+        {
+          "t": "Ch. 1: Microbial World & Cell Structure",
+          "c": 12
+        },
+        {
+          "t": "Ch. 3: Pathogenesis of Bacterial Infection",
+          "c": 11
+        },
+        {
+          "t": "Ch. 17: Herpesviruses",
+          "c": 10
+        },
+        {
+          "t": "Ch. 4: General Features of Viruses",
+          "c": 9
+        },
+        {
+          "t": "Ch. 9: Staphylococci",
+          "c": 9
+        },
+        {
+          "t": "Ch. 16: Vaccines",
+          "c": 9
+        },
+        {
+          "t": "Ch. 13: Complement System & MHC",
+          "c": 9
+        },
+        {
+          "t": "Ch. 2: Bacterial Growth & Spores",
+          "c": 8
+        },
+        {
+          "t": "Ch. 10: Streptococci",
+          "c": 8
+        },
+        {
+          "t": "Ch. 11: Gram-Negative Bacilli",
+          "c": 8
+        },
+        {
+          "t": "Ch. 12: Immunogens, Antigens & Antibodies",
+          "c": 8
+        },
+        {
+          "t": "Ch. 1: General Introduction to Parasitology",
+          "c": 7
+        },
+        {
+          "t": "Ch. 5: Viral Replication & Bacteriophages",
+          "c": 7
+        },
+        {
+          "t": "Ch. 6: Bacterial Genetics",
+          "c": 7
+        },
+        {
+          "t": "VII: Rational Use & Bacterial Resistance (Pharm pp. 59-73, Micro Ch. 8)",
+          "c": 7
+        },
+        {
+          "t": "Ch. 18: Introduction to Medical Mycology",
+          "c": 7
+        },
+        {
+          "t": "Antifungal Drugs",
+          "c": 7
+        },
+        {
+          "t": "General Epidemiology, Surveillance & Immunization",
+          "c": 7
+        },
+        {
+          "t": "Ch. 15: Adaptive (Acquired) Immunity",
+          "c": 6
+        },
+        {
+          "t": "IV/VI: Folate Antagonists & Urinary Antiseptics",
+          "c": 6
+        },
+        {
+          "t": "Ch. 7: Mechanisms of Antibacterial Agents",
+          "c": 5
+        },
+        {
+          "t": "Antiviral Drugs",
+          "c": 5
+        },
+        {
+          "t": "I: Respiratory Transmitted Infections",
+          "c": 3
+        },
+        {
+          "t": "Antiparasitic Drugs",
+          "c": 3
+        },
+        {
+          "t": "III: Nucleic Acid Synthesis Inhibitors",
+          "c": 2
+        },
+        {
+          "t": "III: Selected Food-Borne Diseases",
+          "c": 1
+        }
+      ]
+    },
+    {
+      "name": "ANKI",
+      "kind": "anki",
+      "topics": [],
+      "empty": "No decks here yet. Anki cards for this module will appear in this section once decks are added."
+    }
+  ],
+  "ankiCount": 0
+}

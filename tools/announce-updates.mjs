@@ -1,0 +1,155 @@
+#!/usr/bin/env node
+/* NEXAMED — the updates channel, the sending half.
+
+   Takes the entries that tools/gen-updates.mjs wrote into /updates/updates.json
+   and sends each one to the two places the channel reaches:
+
+     · the Telegram channel (the bot is an administrator there)
+     · every phone that turned notifications on, through the push worker
+
+   The words are the feed's own: the line, then the link on the next line.
+
+   No secret is written in this file. It reads them from the environment, so the
+   same script runs on the publishing machine and in the publish workflow:
+     TELEGRAM_BOT_TOKEN   the bot's token
+     TELEGRAM_CHANNEL     the channel, default @NEXAMEDOffical
+     PUSH_SECRET          the push worker's secret path
+     PUSH_PASS            the panel password, when one is set
+
+   Progress is kept in assets/data/announced.json per entry and per place, so a
+   run that dies halfway never sends the same thing twice: the next run sends
+   only what is still missing.
+
+   usage:
+     node tools/announce-updates.mjs --dry-run     say what would go, send nothing
+     node tools/announce-updates.mjs               send everything not yet sent
+     node tools/announce-updates.mjs --id <id>     send one entry
+     node tools/announce-updates.mjs --feed-url https://nexamedofficial.github.io/updates/updates.json
+     flags: --no-telegram  --no-push  --state <file>
+*/
+
+import { readFileSync, writeFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const FEED = join(ROOT, 'updates', 'updates.json');
+const ORIGIN = 'https://nexamedofficial.github.io';
+
+const args = process.argv.slice(2);
+const DRY = args.includes('--dry-run');
+const ONLY = (() => { const i = args.indexOf('--id'); return i >= 0 ? args[i + 1] : ''; })();
+const DO_TG = !args.includes('--no-telegram');
+const DO_PUSH = !args.includes('--no-push');
+
+/* the state file is the record of what has already gone out. It lives in the
+   repo for the publish workflow; a run from a machine can point it elsewhere
+   with --state, so a background check never edits the tree under someone. */
+const STATE = (() => { const i = args.indexOf('--state'); return i >= 0 ? args[i + 1] : join(ROOT, 'assets', 'data', 'announced.json'); })();
+
+const env = process.env;
+const TG_TOKEN = env.TELEGRAM_BOT_TOKEN || '';
+const TG_CHANNEL = env.TELEGRAM_CHANNEL || '@NEXAMEDOffical';
+const PUSH_SECRET = env.PUSH_SECRET || '';
+const PUSH_PASS = env.PUSH_PASS || '';
+const PUSH_API = env.PUSH_API || 'https://nexamed-ai.nexamed.workers.dev';
+
+const readJson = (file, fallback) => {
+  try { return JSON.parse(readFileSync(file, 'utf8')); } catch { return fallback; }
+};
+
+/* the feed is read from the live site when asked, so a run here can pick up an
+   entry that the publish workflow wrote, not only one this checkout can see */
+const FEED_URL = (() => { const i = args.indexOf('--feed-url'); return i >= 0 ? args[i + 1] : ''; })();
+const live = FEED_URL ? await fetch(FEED_URL, { cache: 'no-store' }).then((r) => r.json()).catch(() => null) : null;
+const feed = Array.isArray(live) ? live : readJson(FEED, []);
+const state = readJson(STATE, { entries: {} });
+if (!state.entries) state.entries = {};
+
+const url = (href) => (/^https?:/i.test(href || '') ? href : ORIGIN + (href || '/'));
+const message = (entry) => `${entry.title}\n${url(entry.href)}`;
+
+/* the feed is newest first; send in the order things landed */
+const todo = feed.slice().reverse().filter((e) => e && e.id)
+  .filter((e) => !ONLY || e.id === ONLY)
+  .filter((e) => {
+    const s = state.entries[e.id] || {};
+    return (DO_TG && !s.telegramAt) || (DO_PUSH && !s.pushAt);
+  });
+
+if (!todo.length) {
+  console.log(JSON.stringify({ sent: 0, reason: 'nothing new' }, null, 2));
+  process.exit(0);
+}
+
+async function telegram(entry) {
+  if (!TG_TOKEN) return { skipped: 'no TELEGRAM_BOT_TOKEN' };
+  const res = await fetch(`https://api.telegram.org/bot${TG_TOKEN}/sendMessage`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ chat_id: TG_CHANNEL, text: message(entry), disable_web_page_preview: false }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!data.ok) return { error: (data && data.description) || `HTTP ${res.status}` };
+  return { ok: true, messageId: data.result && data.result.message_id };
+}
+
+/* the push worker sends in batches and answers with a cursor; follow it until
+   it stops, the way the panel does, and count only what it reports back */
+async function push(entry) {
+  if (!PUSH_SECRET || !PUSH_PASS) return { skipped: 'no PUSH_SECRET / PUSH_PASS' };
+  let cursor = '', sent = 0, gone = 0, rounds = 0;
+  while (rounds < 25) {
+    rounds += 1;
+    const res = await fetch(`${PUSH_API}/push/send`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ secret: PUSH_SECRET, pass: PUSH_PASS, title: 'NEXAMED', body: message(entry), url: url(entry.href), cursor }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!data || !data.ok) return { error: (data && (data.reason || data.error)) || `HTTP ${res.status}`, sent };
+    sent += data.sent || 0;
+    gone += data.gone || 0;
+    if (!data.next) break;
+    cursor = data.next;
+  }
+  return { ok: true, sent, gone };
+}
+
+const report = [];
+let failed = 0;
+
+for (const entry of todo) {
+  const row = { id: entry.id, message: message(entry) };
+  if (DRY) {
+    row.telegram = TG_TOKEN ? 'would send' : 'would skip: no token';
+    row.push = (PUSH_SECRET && PUSH_PASS) ? 'would send' : 'would skip: no push secrets';
+    report.push(row);
+    continue;
+  }
+  const s = state.entries[entry.id] || (state.entries[entry.id] = {});
+  if (DO_TG && !s.telegramAt) {
+    const r = await telegram(entry);
+    row.telegram = r.error ? `failed: ${r.error}` : (r.skipped || 'sent');
+    if (r.error) failed += 1; else if (!r.skipped) s.telegramAt = new Date().toISOString();
+  }
+  if (DO_PUSH && !s.pushAt) {
+    const r = await push(entry);
+    row.push = r.error ? `failed: ${r.error}` : (r.skipped || `sent ${r.sent}`);
+    if (r.error) failed += 1; else if (!r.skipped) s.pushAt = new Date().toISOString();
+  }
+  report.push(row);
+}
+
+if (!DRY) writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');
+console.log(JSON.stringify({ dry: DRY, count: report.length, failed, sent: report }, null, 2));
+
+/* A run with no credentials would look like a quiet success while nothing left
+   the building. Say so instead, so a publish cannot silently miss the channel. */
+const skippedAll = report.length > 0 && report.every((r) =>
+  String(r.telegram || '').startsWith('skipped') && String(r.push || '').startsWith('skipped'));
+if (skippedAll) {
+  console.error('announce: no credentials in the environment, nothing was sent');
+  process.exit(2);
+}
+process.exit(failed ? 1 : 0);

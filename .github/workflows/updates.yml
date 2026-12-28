@@ -1,0 +1,62 @@
+name: updates channel
+
+# Every publish writes one entry into /updates/updates.json, and that same entry
+# goes to the Telegram channel and to every phone that turned notifications on.
+# Nothing here is typed by a person: tools/gen-updates.mjs names each entry from
+# the page or file that landed, and tools/announce-updates.mjs sends it once.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: updates-channel
+  cancel-in-progress: false
+
+jobs:
+  channel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Write the entry for what just landed
+        run: node tools/gen-updates.mjs
+
+      - name: Send it to the channel and to the phones
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: '@NEXAMEDOffical'
+          PUSH_SECRET: ${{ secrets.PUSH_SECRET }}
+          PUSH_PASS: ${{ secrets.PUSH_PASS }}
+        run: node tools/announce-updates.mjs
+
+      # The sends have already happened and announced.json records them, so this
+      # loop only rebuilds the entry on top of whatever main is now and pushes.
+      # It never sends again: a reset puts the feed back, and the state file is
+      # restored from the copy below before each attempt.
+      - name: Commit the feed and what was announced
+        run: |
+          git config user.name "NEXAMED"
+          git config user.email "nexamed2030@gmail.com"
+          mkdir -p /tmp/nx && cp assets/data/announced.json /tmp/nx/announced.json 2>/dev/null || true
+          for attempt in 1 2 3; do
+            git fetch origin "${GITHUB_REF_NAME}"
+            git reset --hard "origin/${GITHUB_REF_NAME}"
+            if [ -s /tmp/nx/announced.json ]; then cp /tmp/nx/announced.json assets/data/announced.json; fi
+            node tools/gen-updates.mjs
+            git add updates/updates.json assets/data/published.json assets/data/announced.json
+            if git diff --cached --quiet; then echo "feed unchanged"; exit 0; fi
+            git commit -m "updates: the feed follows the publish"
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then echo "feed pushed"; exit 0; fi
+            sleep 5
+          done
+          echo "the feed could not be pushed after three tries"
+          exit 1
