@@ -78,9 +78,10 @@
     </div>
     <div class="chans">
       <span class="chan is-on" id="ch-web">الموقع · إشعارات المتصفح</span>
-      <span class="chan is-off" id="ch-tg">تلجرام · لسه موصول</span>
-      <span class="chan is-off" id="ch-ch">القناة · لسه موصول</span>
+      <span class="chan is-off" id="ch-tg">تلجرام · لسه</span>
+      <span class="chan is-off" id="ch-ch">القناة · لسه</span>
     </div>
+    <p class="hint" id="audience">الحقيقة اللي لازم تتعرف: تلجرام بيوصل دلوقتي لعدد صغير جداً، لأن البوت ما سجّلش الطلبة. القناة اللي بتوصل الطلبة فعلاً هي إشعارات الموقع.</p>
   </div>
 
   <div class="row">
@@ -90,6 +91,14 @@
   <p class="hint" id="gate">مفيش إرسال قبل المعاينة. لو غيّرت حرف في الرسالة، المعاينة بتبقى قديمة والإرسال بيتقفل تاني.</p>
 
   <p class="count" id="count"></p>
+  <div class="own-pass" id="tgbox">
+    <h3>كود تلجرام</h3>
+    <p class="hint">بيتحفظ في المتصفح ده بس، ومش موجود في صفحة ولا في الريبو. لو مسحت بيانات المتصفح هتحتاجه تاني.</p>
+    <label for="tgkey">الكود</label>
+    <input id="tgkey" type="password" autocomplete="off" placeholder="الصق الكود مرة واحدة">
+    <button id="savetg" type="button" class="ghost">احفظ الكود</button>
+    <p id="tgstate" class="count"></p>
+  </div>
   <p class="status" id="status"></p>
   <p class="hint">الإرسال بيمشي على دفعات من الصفحة دي. سيبها مفتوحة لحد ما تقول خلص.</p>
   <div class="own-pass">
@@ -139,6 +148,55 @@
   var status = document.getElementById("status");
   var count = document.getElementById("count");
   var TITLE = "NEXAMED";
+  var NOTIFY = "https://nexamed-bot.nexamed.workers.dev/notify";
+  var TG_KEY = "nx.notify.key";
+
+  function tgSecret() {
+    try { return window.localStorage.getItem(TG_KEY) || ""; } catch (e) { return ""; }
+  }
+  var tgkey = document.getElementById("tgkey");
+  var tgstate = document.getElementById("tgstate");
+  var savetg = document.getElementById("savetg");
+  var audience = document.getElementById("audience");
+  function showTg() {
+    var has = !!tgSecret();
+    if (tgstate) tgstate.textContent = has ? "الكود محفوظ على المتصفح ده." : "مفيش كود محفوظ، وتلجرام مش هيشتغل من غير ما تحطه.";
+  }
+  if (savetg) {
+    savetg.addEventListener("click", function () {
+      var v = String(tgkey.value || "").trim();
+      if (!v) { tgstate.textContent = "الكود فاضي."; return; }
+      try { window.localStorage.setItem(TG_KEY, v); } catch (e) { tgstate.textContent = "المتصفح مش سامح بالحفظ."; return; }
+      tgkey.value = "";
+      showTg();
+    });
+    showTg();
+  }
+
+  /* one id per message, so a retry can never send the same notification twice */
+  function notifyId(text) {
+    var h = 0;
+    for (var i = 0; i < text.length; i += 1) { h = ((h << 5) - h + text.charCodeAt(i)) | 0; }
+    return "nx-" + Math.abs(h).toString(36) + "-" + text.length;
+  }
+
+  function notify(payload) {
+    var body = Object.assign({ secret: tgSecret(), title: TITLE, url: "/" }, payload);
+    return fetch(NOTIFY, {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify(body)
+    }).then(function (r) { return r.json(); });
+  }
+
+  /* the audience, asked for before anything goes out */
+  function askAudience(text) {
+    if (!tgSecret()) { audience.textContent = "تلجرام مش موصول من المتصفح ده: مفيش كود محفوظ. إشعارات الموقع هتوصل عادي."; return; }
+    notify({ body: text, id: notifyId(text), dryRun: true }).then(function (d) {
+      if (!d || !d.ok) { audience.textContent = "تلجرام مردّش على السؤال (عدّ الجمهور)."; return; }
+      audience.textContent = "هيوصل على تلجرام لـ " + (d.audience || 0) + "، وعلى إشعارات الموقع لكل الأجهزة المشتركة. "
+        + "الفرق ده هو الحقيقة: البوت ما سجّلش الطلبة، فالموقع هو اللي بيوصلهم.";
+    }).catch(function () { audience.textContent = "معرفتش أسأل تلجرام عن عدّ الجمهور."; });
+  }
   var pvTitle = document.getElementById("pv-title");
   var pvBody = document.getElementById("pv-body");
 
@@ -177,6 +235,7 @@
     if (!text) { say("اكتب الرسالة الأول."); body.focus(); return; }
     if (text.length > 200) { say("الرسالة أطول من ٢٠٠ حرف."); return; }
     openGate(text);
+    askAudience(text);
     say("");
     phone.scrollIntoView({ block: "center", behavior: "smooth" });
   });
@@ -232,9 +291,48 @@
     }
 
     function finish() {
-      send.disabled = false;
-      say("خلص: اتبعت لـ <b>" + total + "</b> جهاز" + (gone ? " · " + gone + " اشتراك قديم اتشال" : "") + ".");
+      say("خلص على إشعارات الموقع: <b>" + total + "</b> جهاز" + (gone ? " · " + gone + " اشتراك قديم اتشال" : "") + ".");
       loadCount();
+      sendTelegram(previewed, total);
+    }
+
+    /* telegram, then the channel: same id on every call, looped until the worker
+       says done, and the counts printed are the ones that came back */
+    function sendTelegram(text, pushed) {
+      if (!tgSecret()) {
+        send.disabled = false;
+        say(sayText(pushed, 0, 0, false) + " · تلجرام: مفيش كود محفوظ على المتصفح ده.");
+        return;
+      }
+      var id = notifyId(text), sent = 0, failed = 0, rounds = 0, channel = false;
+      say("بيبعت على تلجرام…");
+      function step() {
+        rounds += 1;
+        if (rounds > 25) { done(); return; }
+        notify({ body: text, id: id }).then(function (d) {
+          if (!d || !d.ok) {
+            send.disabled = false;
+            say(sayText(pushed, sent, failed, channel) + " · تلجرام وقف: " + ((d && d.error) || "مردّش"));
+            return;
+          }
+          if (d.telegram) { sent += d.telegram.sent || 0; failed += d.telegram.failed || 0; }
+          channel = !!d.channel;
+          if (d.done) { done(); return; }
+          say("تلجرام: <b>" + sent + "</b> لحد دلوقتي…");
+          step();
+        }).catch(function () {
+          send.disabled = false;
+          say(sayText(pushed, sent, failed, channel) + " · تلجرام: الاتصال قطع.");
+        });
+      }
+      function done() { send.disabled = false; say(sayText(pushed, sent, failed, channel)); }
+      step();
+    }
+
+    function sayText(pushed, tgSent, tgFailed, channel) {
+      return "خلص · الموقع: <b>" + pushed + "</b> جهاز"
+        + " · تلجرام: <b>" + tgSent + "</b>" + (tgFailed ? " (" + tgFailed + " فشل)" : "")
+        + " · القناة: <b>" + (channel ? "اتنشرت" : "لأ") + "</b>";
     }
 
     say("بيبعت…");
