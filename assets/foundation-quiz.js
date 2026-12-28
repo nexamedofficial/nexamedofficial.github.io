@@ -183,9 +183,32 @@
     const at = NATURAL_RANK[String(value).toLowerCase()];
     return at === undefined ? NATURAL_ORDER.length : at;
   };
+  /* A list of chapters reads 1, 2, 3, 10: the number in the name decides, never
+     the order the bank happens to hold them in. "Ch. 4: ...", "Chapter 12" and a
+     leading roman numeral ("IV/VI: ...", "VII: ...") all count as a chapter; the
+     arabic-numbered ones lead as one sequence, the roman-numbered ones follow as
+     another, and anything with no number keeps the study order below. */
+  const ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10,
+    xi: 11, xii: 12, xiii: 13, xiv: 14, xv: 15, xvi: 16, xvii: 17, xviii: 18, xix: 19, xx: 20 };
+  const chapterKey = (value) => {
+    const text = String(value == null ? '' : value);
+    const arabic = text.match(/^\s*ch(?:apter)?\.?\s*(\d+)/i);
+    if (arabic) return [0, Number(arabic[1])];
+    const roman = text.match(/^\s*([IVX]+)\s*(?:[/,]\s*[IVX]+)?\s*[:.\-]/);
+    if (roman) {
+      const n = ROMAN[roman[1].toLowerCase()];
+      if (n) return [1, n];
+    }
+    return null;
+  };
   const inStudyOrder = (list) => list
-    .map((value, i) => ({ value, i }))
-    .sort((a, b) => (rankOf(a.value) - rankOf(b.value)) || (a.i - b.i))
+    .map((value, i) => ({ value, i, ch: chapterKey(value) }))
+    .sort((a, b) => {
+      if (a.ch && b.ch) return (a.ch[0] - b.ch[0]) || (a.ch[1] - b.ch[1]) || (a.i - b.i);
+      if (a.ch) return -1;
+      if (b.ch) return 1;
+      return (rankOf(a.value) - rankOf(b.value)) || (a.i - b.i);
+    })
     .map((entry) => entry.value);
   const subjects = inStudyOrder([...new Set(pool.map(subjectOf).filter(Boolean))]);
   const sources = inStudyOrder([...new Set(pool.map((q) => q.source).filter(Boolean))]);

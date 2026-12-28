@@ -42,11 +42,41 @@ function group(questions, key) {
   return [...map.entries()].map(([t, c]) => ({ t, c }));
 }
 
+/* A list of chapters reads 1, 2, 3, 10, whatever order the bank stores them in.
+   "Ch. 4: ..." and a leading roman numeral ("IV/VI: ...") both carry a number;
+   a topic with no number keeps the order the bank gave it. */
+const ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10,
+  xi: 11, xii: 12, xiii: 13, xiv: 14, xv: 15, xvi: 16, xvii: 17, xviii: 18, xix: 19, xx: 20 };
+
+function chapterKey(name) {
+  const text = String(name == null ? '' : name);
+  const arabic = text.match(/^\s*ch(?:apter)?\.?\s*(\d+)/i);
+  if (arabic) return [0, Number(arabic[1])];
+  const roman = text.match(/^\s*([IVX]+)\s*(?:[/,]\s*[IVX]+)?\s*[:.\-]/);
+  if (roman) {
+    const n = ROMAN[roman[1].toLowerCase()];
+    if (n) return [1, n];
+  }
+  return null;
+}
+
+function inChapterOrder(topics) {
+  return topics
+    .map((t, i) => ({ t, i, ch: chapterKey(t.t) }))
+    .sort((a, b) => {
+      if (a.ch && b.ch) return (a.ch[0] - b.ch[0]) || (a.ch[1] - b.ch[1]) || (a.i - b.i);
+      if (a.ch) return -1;
+      if (b.ch) return 1;
+      return a.i - b.i;
+    })
+    .map((entry) => entry.t);
+}
+
 const sections = [];
 for (const block of BLOCK_ORDER) {
   const rows = own.questions.filter((q) => q.block === block);
   if (!rows.length) continue;
-  sections.push({ name: block, topics: group(rows, 'subject').sort((a, b) => b.c - a.c) });
+  sections.push({ name: block, topics: inChapterOrder(group(rows, 'subject')) });
 }
 for (const q of own.questions) {
   if (!BLOCK_ORDER.includes(q.block)) {
@@ -54,7 +84,7 @@ for (const q of own.questions) {
   }
 }
 if (past.questions.length) {
-  sections.push({ name: 'Previous years', topics: group(past.questions, 'subject').sort((a, b) => b.c - a.c) });
+  sections.push({ name: 'Previous years', topics: inChapterOrder(group(past.questions, 'subject')) });
 }
 sections.push({
   name: 'ANKI',
