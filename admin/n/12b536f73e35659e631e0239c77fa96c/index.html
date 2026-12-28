@@ -78,8 +78,8 @@
     </div>
     <div class="chans">
       <span class="chan is-on" id="ch-web">الموقع · إشعارات المتصفح</span>
-      <span class="chan is-off" id="ch-tg">تلجرام · لسه</span>
-      <span class="chan is-off" id="ch-ch">القناة · لسه</span>
+      <span class="chan is-off" id="ch-tg">تلجرام · محتاج الكود</span>
+      <span class="chan is-off" id="ch-ch">القناة · بتبعت مع الإرسال</span>
     </div>
     <p class="hint" id="audience">الحقيقة اللي لازم تتعرف: تلجرام بيوصل دلوقتي لعدد صغير جداً، لأن البوت ما سجّلش الطلبة. القناة اللي بتوصل الطلبة فعلاً هي إشعارات الموقع.</p>
   </div>
@@ -160,6 +160,8 @@
   var audience = document.getElementById("audience");
   function showTg() {
     var has = !!tgSecret();
+    var chip = document.getElementById("ch-tg");
+    if (chip) { chip.textContent = has ? "تلجرام · موصول" : "تلجرام · محتاج الكود"; chip.className = "chan " + (has ? "is-on" : "is-off"); }
     if (tgstate) tgstate.textContent = has ? "الكود محفوظ على المتصفح ده." : "مفيش كود محفوظ، وتلجرام مش هيشتغل من غير ما تحطه.";
   }
   if (savetg) {
