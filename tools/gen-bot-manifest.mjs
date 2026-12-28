@@ -10,7 +10,7 @@
    their folders. Nothing is typed by hand.
 */
 
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, statSync } from 'node:fs';
 import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -23,7 +23,7 @@ const decode = (s) => String(s).replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').
   .replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ')
   .replace(/\s+/g, ' ').trim();
 const h1 = (html) => { const m = /<h1[^>]*>([\s\S]*?)<\/h1>/i.exec(html || ''); return m ? decode(m[1]) : ''; };
-const title = (html) => { const m = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(html || ''); return m ? decode(m[1]).replace(/^NEXAMED\s*[|·—-]\s*/i, '') : ''; };
+const title = (html) => { const m = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(html || ''); return m ? decode(m[1]).replace(/^NEXAMED\s*[|·—-]\s*/i, '').replace(/\s*[|·—-]\s*NEXAMED$/i, '') : ''; };
 const human = (s) => s.replace(/[-_]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/^\w/, (c) => c.toUpperCase());
 
 /* the year pages are the site's own grouping */
@@ -55,6 +55,9 @@ const MATERIAL_MODULES = {
   tropical: ['tropical-medicine'],
 };
 
+const sizeOf = (p) => { try { return statSync(join(ROOT, p)).size; } catch { return 0; } };
+const exists = (p) => { try { return statSync(join(ROOT, p)).isFile(); } catch { return false; } };
+
 function walk(dir, out = []) {
   let entries = [];
   try { entries = readdirSync(join(ROOT, dir), { withFileTypes: true }); } catch { return out; }
@@ -82,7 +85,10 @@ for (const key of moduleKeys) {
   if (key === 'foundation') {
     for (const f of files.filter((x) => /^theory\/theory-\d\d-.*\.html$/.test(x)).sort()) {
       const html = read(f);
-      theoryItems.push({ t: h1(html) || title(html) || human(basename(f, '.html')), u: `${ORIGIN}/${f}` });
+      const t = h1(html) || title(html) || human(basename(f, '.html'));
+      /* a page that only says the content moved is not an item of its own */
+      if (/^moved to mind maps$/i.test(t)) continue;
+      theoryItems.push({ t, u: `${ORIGIN}/${f}` });
     }
   }
   for (const f of files.filter((x) => x.startsWith(`theory/${key}/`) && x.endsWith('.html')).sort()) {
@@ -103,10 +109,21 @@ for (const key of moduleKeys) {
   for (const sub of MATERIAL_MODULES[key] || []) {
     const inSub = pdfs.filter((p) => p.startsWith(`assets/materials/${sub}/`));
     if (!inSub.length) continue;
-    groups.push({
-      t: human(sub),
-      items: inSub.sort().map((p) => ({ t: human(basename(p, '.pdf').replace(/-[0-9a-f]{8}$/i, '')), u: `${ORIGIN}/${p}` })),
-    });
+    const items = [];
+    for (const p of inSub.sort()) {
+      const name = human(basename(p, '.pdf').replace(/-[0-9a-f]{8}$/i, ''));
+      const size = sizeOf(p);
+      if (size > 20 * 1024 * 1024) {
+        const base = p.replace(/\.pdf$/i, '');
+        const part1 = `${base} part 1.pdf`, part2 = `${base} part 2.pdf`;
+        if (exists(part1) && exists(part2)) {
+          items.push({ t: name, parts: [`${ORIGIN}/${part1}`, `${ORIGIN}/${part2}`] });
+          continue;
+        }
+      }
+      items.push({ t: name, u: `${ORIGIN}/${p}` });
+    }
+    groups.push({ t: human(sub), items });
   }
   if (groups.length) sections.push({ key: 'materials', title: 'Materials', groups });
 
