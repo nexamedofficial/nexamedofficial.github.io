@@ -9,10 +9,22 @@
 
   var PDF = /^\/assets\/materials\/[^?#]+\.pdf$/i;
 
+  /* the same file can be linked two ways: written into the page as
+     /assets/materials/..., or handed over by the bot's list as a full address
+     on this site. Both are the same lecture, so both are read as a path, and
+     the reader keys a student's notes on that path. */
+  function pathOf(href) {
+    try {
+      var url = new URL(href, window.location.href);
+      if (url.origin !== window.location.origin) return '';
+      return url.pathname;
+    } catch (err) { return ''; }
+  }
+
   function viewerUrl(href) {
     var hash = '';
     var parts = href.split('#');
-    var path = parts[0];
+    var path = pathOf(parts[0]);
     if (parts[1] && /^page=\d+$/.test(parts[1])) hash = '&p=' + parts[1].slice(5);
     return '/viewer/?f=' + encodeURIComponent(path) + hash;
   }
@@ -22,7 +34,7 @@
     if (a.hasAttribute('download')) return false;          /* the reader's own download */
     if (a.closest && a.closest('.vw-bar')) return false;
     var href = a.getAttribute('href') || '';
-    if (!PDF.test(href.split('#')[0])) return false;
+    if (!PDF.test(pathOf(href.split('#')[0]))) return false;
     return true;
   }
 

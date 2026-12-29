@@ -57,9 +57,34 @@
     return (bytes / (1024 * 1024)).toFixed(bytes < 10 * 1024 * 1024 ? 1 : 0) + ' MB';
   }
 
+  /* The card reads "<Lecture NN> <topic>", with the number the PDF itself
+     prints on its first page. The list's own name carries the subject on the
+     front and sometimes a lecture number of its own, so both come off here: the
+     page already says which subject it is, and a number that disagrees with the
+     material is worse than no number at all. A file that prints no number keeps
+     a plain topic title. */
+  var NUMBERS = {};
+
+  function topicOf(row) {
+    var name = String(row.title || '');
+    var mod = String(row.module || '');
+    if (mod) {
+      var pre = new RegExp('^' + mod.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s+', 'i');
+      name = name.replace(pre, '');
+    }
+    return name.replace(/\b(Lecture|Chapter)\s*\d{1,2}\b[\s:.-]*/gi, '').trim();
+  }
+
+  function cardTitle(row) {
+    var file = String(row.href || '').split('?')[0].split('/').pop();
+    var num = NUMBERS[file];
+    var topic = topicOf(row) || String(row.title || '');
+    return num ? (num.kind + ' ' + num.n + ' ' + topic) : topic;
+  }
+
   function card(row) {
     var meta = ['PDF', mb(row.size)].filter(Boolean).join(' &middot; ');
-    var inner = '<h3 class="card-title">' + esc(row.title) + '</h3>'
+    var inner = '<h3 class="card-title">' + esc(cardTitle(row)) + '</h3>'
       + '<p class="sum">' + meta + '</p>';
     return row.href
       ? '<a class="card chap-card" href="' + esc(row.href) + '" target="_blank" rel="noopener">' + inner + '</a>'
@@ -111,7 +136,13 @@
     return;
   }
 
-  get(MAPS).then(function (payload) {
+  var numbersReady = get('/assets/data/mindmap-numbers.json')
+    .then(function (data) { NUMBERS = (data && typeof data === 'object') ? data : {}; })
+    .catch(function () { NUMBERS = {}; });
+
+  numbersReady.then(function () {
+    return get(MAPS);
+  }).then(function (payload) {
     var mine = normalise(payload).filter(function (r) { return r.module === page; });
     if (!mine.length) { note('The list could not be loaded just now.'); return; }
     if (listHost) listHost.innerHTML = mine.map(card).join('');

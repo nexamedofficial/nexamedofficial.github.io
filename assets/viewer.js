@@ -18,6 +18,13 @@ if (pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = '/assets/pdfjs/pdf.worker
 
 var params = new URLSearchParams(window.location.search);
 var FILE = params.get('f') || '';
+/* a link may name the file by its full address; the notes are keyed on the path
+   of the file, so a full address is cut back to its path before anything uses
+   it. A student's notes then open with the same file however it was linked. */
+try {
+  var fileUrl = new URL(FILE, window.location.href);
+  if (fileUrl.origin === window.location.origin) FILE = fileUrl.pathname + fileUrl.search;
+} catch (err) { /* a plain path stays as it is */ }
 var START_PAGE = parseInt(params.get('p') || '1', 10);
 
 var stage = document.getElementById('vwStage');
