@@ -88,7 +88,7 @@
 @media (max-width:520px){.hero-avatar{left:-6%;bottom:1%}}
 .orb-label--c{left:31%}
 </style>
-<style>.nx-greeting{margin:0 0 10px;font-size:.95rem;color:var(--gold);font-weight:600}.hero-alt{display:inline-flex;align-items:center;font-size:.92rem;text-decoration:underline;text-underline-offset:3px;opacity:.88}.tg-card{height:auto}.tg-card .tg-lines{margin-top:10px}.tg-card .tg-note{margin:12px 0 0;font-size:.8rem;line-height:1.5;opacity:.88}</style>
+<style>.plan-home-form{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:6px}.plan-home-form input{font:inherit;font-size:.9rem;color:inherit;background:transparent;border:1px solid var(--line-2,rgba(255,255,255,.14));border-radius:10px;padding:9px 12px;color-scheme:dark}.plan-home-form input[type=date]{min-width:150px}.plan-home-form input[type=number]{min-width:132px}.plan-home .card-sub{max-width:56ch}.nx-greeting{margin:0 0 10px;font-size:.95rem;color:var(--gold);font-weight:600}.hero-alt{display:inline-flex;align-items:center;font-size:.92rem;text-decoration:underline;text-underline-offset:3px;opacity:.88}.tg-card{height:auto}.tg-card .tg-lines{margin-top:10px}.tg-card .tg-note{margin:12px 0 0;font-size:.8rem;line-height:1.5;opacity:.88}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/","url":"https://nexamedofficial.github.io/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
 <script src="/assets/install.js?v=4" defer></script>
 </head>
@@ -116,6 +116,7 @@
             <div class="hero-actions">
               <a class="btn" id="heroCta" href="/id1-quiz/">Start studying <span aria-hidden="true">&rarr;</span></a>
               <a class="hero-alt" href="#years">Browse the years</a>
+              <a class="hero-alt" href="/plan/">Your study plan</a>
             </div>
             <div class="hero-stats">
               <span class="hero-stat"><b data-stat="years">3</b><span>Years</span></span>
@@ -145,6 +146,21 @@
     </div>
   </section>
   <div class="wrap" id="nxProgress" data-shape="ring" hidden></div>
+
+  <section class="section" id="plan-cta">
+    <div class="wrap">
+      <div class="card plan-home">
+        <div class="card-top"><span class="pill pill--live"><span class="dot"></span>Plan</span><span class="card-code">Your pace</span></div>
+        <h2 class="card-title">Plan to your exam date</h2>
+        <p class="card-sub">Pick the date and how many questions a day you want. The plan puts your weakest chapters first and follows your numbers, not ours.</p>
+        <form class="plan-home-form" action="/plan/" method="get">
+          <input type="date" name="date" aria-label="Your exam date">
+          <input type="number" name="perDay" min="1" max="500" step="5" placeholder="Per day" aria-label="Questions a day">
+          <button class="btn" type="submit">Build my plan <span aria-hidden="true">&rarr;</span></button>
+        </form>
+      </div>
+    </div>
+  </section>
 
 
   <section class="section" id="years">

@@ -41,6 +41,17 @@
   .plan-empty{border:1px dashed var(--line);border-radius:16px;padding:20px;text-align:center}
   .plan-empty h2{margin:0 0 6px;font-size:1.02rem}
   .plan-empty p{margin:0;opacity:.78;font-size:.9rem;line-height:1.6}
+  .plan-chapters{flex:1 1 100%;border-top:1px solid var(--line);padding-top:12px;margin-top:2px}
+  .plan-chapters summary{cursor:pointer;font-size:.86rem;font-weight:700;opacity:.9}
+  .plan-chapter-list{margin-top:10px;max-height:320px;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+  .plan-pickgroup{margin:0 0 6px}
+  .plan-pickgroup summary{cursor:pointer;font-size:.82rem;font-weight:700;color:var(--gold);padding:3px 0}
+  .plan-pickgroup summary i{font-style:normal;opacity:.6;font-weight:400;font-size:.76rem}
+  .plan-pick{display:flex;gap:8px;align-items:baseline;font-size:.8rem;line-height:1.5;padding:2px 0 2px 12px;cursor:pointer}
+  .plan-pick input{margin:2px 0 0;accent-color:var(--gold)}
+  .plan-pick span{flex:1 1 auto}
+  .plan-pick i{font-style:normal;opacity:.55;font-size:.74rem}
+  .plan-day .plan-chapter .plan-count{font-size:.74rem;margin-inline-start:6px}
   @media (max-width:600px){.plan-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/plan/","url":"https://nexamedofficial.github.io/plan/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
@@ -70,9 +81,17 @@
     </div>
     <div class="plan-field">
       <label for="planBank">Which banks</label>
-      <select id="planBank" class="plan-bank-select"></select>
+      <select id="planBank"></select>
+    </div>
+    <div class="plan-field">
+      <label for="planPerDay">Questions a day</label>
+      <input id="planPerDay" type="number" min="1" max="500" step="5" inputmode="numeric">
     </div>
     <button id="planBuild" type="button">Build my plan</button>
+    <details class="plan-chapters" id="planChapterWrap">
+      <summary>Choose the chapters</summary>
+      <div id="planChapters" class="plan-chapter-list"></div>
+    </details>
   </div>
 
   <div class="plan-summary" id="planSummary" hidden></div>
@@ -86,7 +105,7 @@
 </div>
 </main>
 <script src="/assets/plan-topics.js"></script>
-<script src="/assets/plan.js?v=1"></script>
+<script src="/assets/plan.js?v=2"></script>
 <script src="/assets/nexamed.js" defer></script>
 <script src="/assets/page-fade.js" defer></script>
 <script src="/assets/install.js?v=4" defer></script>
