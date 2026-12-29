@@ -1,0 +1,126 @@
+{
+ "items": [
+  {
+   "title": "Foundation of Medical Sciences · Part 1",
+   "group": "Curriculum books",
+   "href": "https://nexamed-bot.nexamed.workers.dev/d/683713fbdace/Foundation%20of%20Medical%20Sciences%20-%20Part%201.pdf",
+   "bytes": 23219664,
+   "note": "bot"
+  },
+  {
+   "title": "Foundation of Medical Sciences · Part 2",
+   "group": "Curriculum books",
+   "href": "https://nexamed-bot.nexamed.workers.dev/d/377c87eeb30a/Foundation%20of%20Medical%20Sciences%20-%20Part%202.pdf",
+   "bytes": 31700619,
+   "note": "bot"
+  },
+  {
+   "title": "Dr Agha Biochemistry Book",
+   "group": "Curriculum books",
+   "href": "https://nexamed-bot.nexamed.workers.dev/d/1a76c2c41238/Dr%20Agha%20Biochemistry%20Book.pdf",
+   "bytes": 46367528,
+   "note": "bot"
+  },
+  {
+   "title": "GIT 2026",
+   "group": "Curriculum books",
+   "href": "https://nexamed-bot.nexamed.workers.dev/d/fe15a14a9e8e/GIT%202026.pdf",
+   "bytes": 41025985,
+   "note": "bot"
+  },
+  {
+   "title": "MSK Book 2023",
+   "group": "Curriculum books",
+   "href": "https://nexamed-bot.nexamed.workers.dev/d/b26b1f259de3/MSK%20Book%202023.pdf",
+   "bytes": 39758426,
+   "note": "bot"
+  },
+  {
+   "title": "CVS Book 2023 (Oin)",
+   "group": "Curriculum books",
+   "href": "https://nexamed-bot.nexamed.workers.dev/d/a10a9d0386ba/CVS%20Book%202023%20(Oin).pdf",
+   "bytes": 42250025,
+   "note": "bot"
+  },
+  {
+   "title": "CNS Book 2026",
+   "group": "Curriculum books",
+   "href": "https://nexamed-bot.nexamed.workers.dev/d/33c36a690df3/CNS%20Book%202026.pdf",
+   "bytes": 47300639,
+   "note": "bot"
+  },
+  {
+   "title": "Block 2 · ID1 General Bacteriology",
+   "group": "ID1 · block books and notes",
+   "href": "/assets/materials/id1/pdf/ID1_MCQs_NEXAMED_Block_2_General_Bacteriology-117Q-2e026b13.pdf",
+   "bytes": 6213745,
+   "note": "already on the site"
+  },
+  {
+   "title": "Block 3 · ID1 Virology",
+   "group": "ID1 · block books and notes",
+   "path": "assets/materials/books/NEXAMED-ID1-Block-3-Virology-2.pdf",
+   "bytes": 6441176
+  },
+  {
+   "title": "ID1 · Parasitology",
+   "group": "ID1 · block books and notes",
+   "path": "assets/materials/books/NEXAMED-ID1-Parasitology.pdf",
+   "bytes": 4694005
+  },
+  {
+   "title": "ID1 · Microbiology",
+   "group": "ID1 · block books and notes",
+   "path": "assets/materials/books/NEXAMED-ID1-Microbiology.pdf",
+   "bytes": 5007555
+  },
+  {
+   "title": "ID1 · Pharmacology (Antibiotics)",
+   "group": "ID1 · block books and notes",
+   "path": "assets/materials/books/NEXAMED-ID1-Pharmacology-Antibiotics.pdf",
+   "bytes": 961977
+  },
+  {
+   "title": "ID1 · Community Medicine",
+   "group": "ID1 · block books and notes",
+   "path": "assets/materials/books/NEXAMED-ID1-Community-Medicine.pdf",
+   "bytes": 635829
+  },
+  {
+   "title": "Bacteriology Exam",
+   "group": "ID1 · quizzes",
+   "path": "assets/materials/books/NEXAMED-ID1-Bacteriology-Exam.html",
+   "bytes": 1819946
+  },
+  {
+   "title": "Virology Exam",
+   "group": "ID1 · quizzes",
+   "path": "assets/materials/books/NEXAMED-ID1-Virology-Exam.html",
+   "bytes": 2089673
+  },
+  {
+   "title": "ID1 Past Exams",
+   "group": "ID1 · quizzes",
+   "path": "assets/materials/books/NEXAMED-ID1-Past-Exams.html",
+   "bytes": 980049
+  },
+  {
+   "title": "Immunology Quiz 2",
+   "group": "ID1 · quizzes",
+   "path": "assets/materials/books/NEXAMED-ID1-Immunology-Quiz-2.html",
+   "bytes": 4592866
+  },
+  {
+   "title": "Practical Histology Book",
+   "group": "Foundation and GIT",
+   "path": "assets/materials/books/NEXAMED-Practical-Histology-Book-GIT.pdf",
+   "bytes": 20478623
+  },
+  {
+   "title": "14 · 2nd Year GIT",
+   "group": "Foundation and GIT",
+   "path": "assets/materials/books/NEXAMED-14-2nd-Year-GIT.pdf",
+   "bytes": 3570479
+  }
+ ]
+}
