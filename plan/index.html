@@ -52,6 +52,25 @@
   .plan-pick span{flex:1 1 auto}
   .plan-pick i{font-style:normal;opacity:.55;font-size:.74rem}
   .plan-day .plan-chapter .plan-count{font-size:.74rem;margin-inline-start:6px}
+  .plan-hint{font-weight:400;opacity:.6;font-size:.76rem}
+  .plan-bank-actions{display:flex;gap:8px;margin:2px 0 8px 12px}
+  .plan-bank-actions button{font:inherit;font-size:.76rem;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--gold);cursor:pointer}
+  .plan-chapter-block{margin:0 0 4px}
+  .plan-pick--ch{font-weight:700}
+  .plan-pick--lec{padding-left:26px;font-weight:400;opacity:.92}
+  .plan-lecs{margin:0 0 4px 12px}
+  .plan-lecs summary{cursor:pointer;font-size:.74rem;opacity:.6;padding:2px 0}
+  .plan-order-head{display:flex;justify-content:flex-end;margin:8px 0}
+  .plan-order-head button{font:inherit;font-size:.78rem;padding:6px 12px;border-radius:999px;border:1px solid var(--gold);background:rgba(196,148,52,.12);color:var(--gold);cursor:pointer}
+  .plan-order-row{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);overflow:hidden;max-width:100%}
+  .plan-order-row:last-child{border-bottom:0}
+  .plan-order-n{flex:0 0 24px;text-align:center;font-size:.74rem;opacity:.55;font-variant-numeric:tabular-nums}
+  .plan-order-t{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
+  .plan-order-t b{font-size:.86rem;font-weight:700;line-height:1.35;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .plan-order-t i{font-style:normal;font-size:.72rem;opacity:.6}
+  .plan-order-b{flex:0 0 auto;display:flex;gap:6px}
+  .plan-order-b button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:none;color:inherit;font-size:.9rem;cursor:pointer}
+  .plan-order-b button:active{border-color:var(--gold);color:var(--gold)}
   @media (max-width:600px){.plan-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/plan/","url":"https://nexamedofficial.github.io/plan/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
@@ -80,17 +99,18 @@
       <input id="planDate" type="date">
     </div>
     <div class="plan-field">
-      <label for="planBank">Which banks</label>
-      <select id="planBank"></select>
-    </div>
-    <div class="plan-field">
       <label for="planPerDay">Questions a day</label>
       <input id="planPerDay" type="number" min="1" max="500" step="5" inputmode="numeric">
     </div>
     <button id="planBuild" type="button">Build my plan</button>
-    <details class="plan-chapters" id="planChapterWrap">
-      <summary>Choose the chapters</summary>
+    <details class="plan-chapters">
+      <summary>Choose the lectures</summary>
       <div id="planChapters" class="plan-chapter-list"></div>
+    </details>
+    <details class="plan-chapters" id="planOrderWrap">
+      <summary>Set the order <span class="plan-hint">weakest first to begin with</span></summary>
+      <div class="plan-order-head"><button type="button" id="planWeakest">Use weakest first</button></div>
+      <div id="planOrder" class="plan-chapter-list" style="max-height:420px"></div>
     </details>
   </div>
 
@@ -105,7 +125,7 @@
 </div>
 </main>
 <script src="/assets/plan-topics.js"></script>
-<script src="/assets/plan.js?v=2"></script>
+<script src="/assets/plan.js?v=3"></script>
 <script src="/assets/nexamed.js" defer></script>
 <script src="/assets/page-fade.js" defer></script>
 <script src="/assets/install.js?v=4" defer></script>

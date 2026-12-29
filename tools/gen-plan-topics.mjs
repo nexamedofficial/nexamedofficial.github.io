@@ -27,7 +27,9 @@ function questions(file) {
   ctx.window = ctx;
   vm.createContext(ctx);
   vm.runInContext(read(file), ctx);
-  return ctx.QUIZ_QUESTIONS || [];
+  /* banks do not all use the same global */
+  return ctx.QUIZ_QUESTIONS || ctx.FOUNDATION_QUESTIONS || ctx.CONCEPT2_QUESTIONS
+    || ctx.CNS_QUESTIONS || ctx.GENERAL_QUESTIONS || [];
 }
 
 const out = [];
@@ -37,13 +39,19 @@ for (const bank of BANKS) {
   const chapters = new Map();
   for (const q of qs) {
     const name = String(q.subject || q.source || 'General').trim();
-    if (!chapters.has(name)) chapters.set(name, { name, count: 0, hard: 0 });
+    const lecture = String(q.source || q.subject || 'General').trim();
+    if (!chapters.has(name)) chapters.set(name, { name, count: 0, hard: 0, lectures: new Map() });
     const c = chapters.get(name);
     c.count += 1;
     const band = (q.difficulty && q.difficulty.band) || q.difficultyLabel;
     if (band === 'hard') c.hard += 1;
+    if (!c.lectures.has(lecture)) c.lectures.set(lecture, { name: lecture, count: 0 });
+    c.lectures.get(lecture).count += 1;
   }
-  const list = [...chapters.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+  const list = [...chapters.values()].map((c) => ({
+    name: c.name, count: c.count, hard: c.hard,
+    lectures: [...c.lectures.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+  })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
   out.push({ id: bank.id, label: bank.label, href: bank.href, store: bank.store, total: qs.length, chapters: list });
 }
 
