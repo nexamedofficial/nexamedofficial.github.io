@@ -14,7 +14,7 @@
      - recordings (m4a/mp4/mp3) keep their own on-demand cache.
      - the Worker API and anything cross-origin: untouched.
    Bump VERSION when the rules change; old caches are dropped on activate. */
-var VERSION = "v24";
+var VERSION = "v25";
 /* one shell cache, not one per version: an upgrade overwrites entries in place
    instead of holding two copies of the whole site on his phone, and an install
    that dies half way leaves everything it already had still there. */
@@ -119,6 +119,9 @@ function cacheFonts(cache) {
 }
 
 self.addEventListener("install", function (event) {
+  /* a new worker does not sit and wait behind the old one: the pages it refreshes
+     are wanted on the next open, not after every tab has been closed */
+  self.skipWaiting();
   event.waitUntil(
     caches.open(SHELL).then(function (cache) {
       /* six at a time: a single missing file must not cost the rest */
@@ -369,25 +372,27 @@ self.addEventListener("fetch", function (event) {
   }
 
   if (request.mode === "navigate" || /\.html$/.test(url.pathname)) {
-    /* A page is served from the device the moment it is there, and the network copy
-       replaces it quietly for the next open: the site has to open at once on a phone,
-       and it has to open at all with the network gone. */
-    event.respondWith(
-      caches.match(request, { ignoreSearch: true }).then(function (hit) {
-        var network = fetch(request).then(function (response) {
-          if (response && response.ok) {
-            var copy = response.clone();
-            event.waitUntil(caches.open(SHELL).then(function (cache) { return cache.put(request, copy); }));
-          }
+    /* The live page wins. A page that changed on the site has to reach the phone on
+       the next open, so the network copy is asked for first and revalidated instead of
+       trusting the browser's own cache; the copy on the device answers only when the
+       network is gone or slow, which is what keeps the site opening on a phone. */
+    event.respondWith((function () {
+      var network = fetch(request, { cache: "no-cache" }).then(function (response) {
+        if (response && response.ok) {
+          var copy = response.clone();
+          event.waitUntil(caches.open(SHELL).then(function (cache) { return cache.put(request, copy); }));
           return response;
-        });
-        if (hit) {
-          event.waitUntil(network.catch(function () { return null; }));
-          return hit;
         }
-        return network.catch(function () { return pageFromCache(request, url); });
-      })
-    );
+        return null;
+      }).catch(function () { return null; });
+      var slow = new Promise(function (resolve) { setTimeout(function () { resolve("slow"); }, 2500); });
+      return Promise.race([network, slow]).then(function (first) {
+        if (first && first !== "slow") return first;
+        return caches.match(request, { ignoreSearch: true }).then(function (hit) {
+          return hit || network.then(function (response) { return response || pageFromCache(request, url); });
+        });
+      });
+    })());
   }
 });
 
