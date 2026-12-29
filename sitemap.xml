@@ -19,6 +19,7 @@
   <url><loc>https://nexamedofficial.github.io/foundation-quiz/videos/histology/</loc></url>
   <url><loc>https://nexamedofficial.github.io/foundation-quiz/videos/physiology/</loc></url>
   <url><loc>https://nexamedofficial.github.io/id1-quiz/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/id1-quiz/past/</loc></url>
   <url><loc>https://nexamedofficial.github.io/materials/</loc></url>
   <url><loc>https://nexamedofficial.github.io/materials/assistant/</loc></url>
   <url><loc>https://nexamedofficial.github.io/materials/tropical-medicine/</loc></url>
@@ -62,6 +63,7 @@
   <url><loc>https://nexamedofficial.github.io/mind-maps/theory-27-lymphatic-system.html</loc></url>
   <url><loc>https://nexamedofficial.github.io/mind-maps/theory-28-embryology.html</loc></url>
   <url><loc>https://nexamedofficial.github.io/mind-maps/theory-29-autonomic-nervous-system.html</loc></url>
+  <url><loc>https://nexamedofficial.github.io/mind-maps/tropical/</loc></url>
   <url><loc>https://nexamedofficial.github.io/modules/blood/</loc></url>
   <url><loc>https://nexamedofficial.github.io/modules/cns/</loc></url>
   <url><loc>https://nexamedofficial.github.io/modules/communication/</loc></url>
@@ -73,6 +75,7 @@
   <url><loc>https://nexamedofficial.github.io/modules/foundation/practical/</loc></url>
   <url><loc>https://nexamedofficial.github.io/modules/git/</loc></url>
   <url><loc>https://nexamedofficial.github.io/modules/id1/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/modules/id1/questions/</loc></url>
   <url><loc>https://nexamedofficial.github.io/modules/id2/</loc></url>
   <url><loc>https://nexamedofficial.github.io/modules/msk/</loc></url>
   <url><loc>https://nexamedofficial.github.io/modules/orientation/</loc></url>
@@ -87,21 +90,17 @@
   <url><loc>https://nexamedofficial.github.io/theory/</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/anatomy/</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/biochemistry/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/theory/cns/</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/embryology/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/theory/foundation/</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/histology/</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/histology/practical/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/theory/id1/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/theory/id1/revision.html</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/physiology/</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/physiology/practical/</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/theory-revision.html</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/theory-therapy.html</loc></url>
-  <url><loc>https://nexamedofficial.github.io/viewer/</loc></url>
-  <url><loc>https://nexamedofficial.github.io/year-1/</loc></url>
-  <url><loc>https://nexamedofficial.github.io/year-2/</loc></url>
-  <url><loc>https://nexamedofficial.github.io/year-3/</loc></url>
-  <url><loc>https://nexamedofficial.github.io/tropical-quiz/</loc></url>
-  <url><loc>https://nexamedofficial.github.io/tropical-quiz/nexamed/</loc></url>
-  <url><loc>https://nexamedofficial.github.io/tropical-quiz/wagdy/</loc></url>
-  <url><loc>https://nexamedofficial.github.io/tropical-quiz/end/</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/tropical/</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/tropical/chapter-01-rabies.html</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/tropical/chapter-02-typhoid-fever.html</loc></url>
@@ -111,4 +110,13 @@
   <url><loc>https://nexamedofficial.github.io/theory/tropical/chapter-06-brucellosis.html</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/tropical/chapter-07-shigellosis.html</loc></url>
   <url><loc>https://nexamedofficial.github.io/theory/tropical/chapter-08-campylobacter-jejuni.html</loc></url>
+  <url><loc>https://nexamedofficial.github.io/tropical-quiz/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/tropical-quiz/end/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/tropical-quiz/nexamed/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/tropical-quiz/wagdy/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/updates/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/viewer/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/year-1/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/year-2/</loc></url>
+  <url><loc>https://nexamedofficial.github.io/year-3/</loc></url>
 </urlset>
