@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nexamed.app",
+      "sha256_cert_fingerprints": [
+        "70:7A:F5:08:EF:7C:95:8F:C8:71:9B:0D:F9:20:5A:72:E1:01:A1:35:BC:4A:83:32:F1:64:09:39:4C:9D:40:AA"
+      ]
+    }
+  }
+]
