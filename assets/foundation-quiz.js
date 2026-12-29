@@ -864,6 +864,21 @@
   }
 
     const q = state.list[state.index]; if (!q) return;
+    /* the report button follows the card: it is told which question is on screen,
+       so a report can name the exact card it came from */
+    if (window.NXReport) {
+      try {
+        window.NXReport.bind({
+          bank: bankName(),
+          chapter: String(q.subject || q.chapter || ''),
+          paper: String(chosenSource() || q.source || ''),
+          num: String(displayNum(q, state.index)),
+          qid: q.id,
+          stem: String(q.stem || ''),
+          page: location.pathname
+        });
+      } catch (e) { /* a report button must never break the card */ }
+    }
     state.selected = Object.prototype.hasOwnProperty.call(state.answers, q.id) ? state.answers[q.id] : null;
     byId('questionCounter').textContent = `${state.index + 1} / ${state.list.length}`;
     if (store.lastSet) saveLastSet();
@@ -1172,9 +1187,36 @@
   /* once a set is open, practice or exam, the page belongs to it: the header,
      the site nav, the block selector and the footer step out of the way. The
      class comes off in exitQuiz and backToSetup. */
+  /* A question, once open, is the first thing on the page. The hero already steps
+     aside in exam-focus, but the source catalogue did not: SOURCE 01, 02, 03 and
+     their chapter tiles stayed above the card, so a phone had to scroll past all
+     of it before reaching the question. Everything that holds the catalogue is
+     marked once, and the mark only bites while a question is open, so exiting
+     puts the page back exactly as it was. */
+  function nxCatalogue() {
+    if (!document.getElementById('nx-cat-css')) {
+      const st = document.createElement('style');
+      st.id = 'nx-cat-css';
+      st.textContent = 'body.exam-focus .nx-cat{display:none!important}';
+      document.head.appendChild(st);
+    }
+    document.querySelectorAll('.bank-list, .bank-block, .theory-index, .qkinds').forEach((el) => {
+      if (el.closest('.quiz-panel')) return;
+      /* the highest wrapper that still holds only the catalogue, never the quiz
+         panel itself, so a section heading above the sources goes with them */
+      let top = el;
+      while (top.parentElement && top.parentElement !== document.body
+             && !top.parentElement.querySelector('.quiz-panel')) {
+        top = top.parentElement;
+      }
+      top.classList.add('nx-cat');
+    });
+  }
   const openQuestionView = () => {
     byId('setupPane').hidden = true; byId('resultsView').hidden = true; byId('questionView').hidden = false;
     document.body.classList.add('exam-focus');
+    nxCatalogue();
+    try { window.scrollTo(0, 0); } catch (e) { /* a browser that refuses the scroll keeps the card below */ }
     dockAiPill();
   };
   /* The order a set is worked through: the topic in the order the subject is

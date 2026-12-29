@@ -125,8 +125,32 @@
     bar.appendChild(x);
 
     document.body.appendChild(bar);
-    document.body.style.paddingBottom = bar.offsetHeight + "px";
+    measure();
+    watchBar();
     return bar;
+  }
+
+  /* the bar's height changes with its text: the first line is drawn before the
+     sentence under it, so a padding set at build time is short by a line and the
+     last of the page ends up under the bar. Measure whenever the bar's content
+     or the window changes, so the page always ends above it. */
+  function measure() {
+    if (!bar) return;
+    var h = bar.offsetHeight;
+    document.body.style.paddingBottom = h ? h + "px" : "";
+  }
+  /* the bar is measured again once it has slid in and its text has wrapped, and
+     kept in step from then on, so the padding is never a line short */
+  var watcher = null;
+  function watchBar() {
+    if (!bar) return;
+    if (typeof ResizeObserver === "function") {
+      if (watcher) watcher.disconnect();
+      watcher = new ResizeObserver(measure);
+      watcher.observe(bar);
+    }
+    setTimeout(measure, 60);
+    setTimeout(measure, 400);
   }
 
   function instructions() {
@@ -136,6 +160,7 @@
   function setBody(text) {
     var el = bar && bar.querySelector(".nx-body");
     if (el) el.textContent = text;
+    measure();
   }
 
   function show() {
@@ -146,7 +171,7 @@
     var el = build();
     setBody(deferred ? "Open the questions and the books without a browser, and the questions keep working offline after the first visit." : instructions());
     goButton.hidden = !deferred;
-    var open = function () { el.classList.add("nx-in"); };
+    var open = function () { el.classList.add("nx-in"); watchBar(); };
     requestAnimationFrame(function () { requestAnimationFrame(open); });
     setTimeout(open, 120);   /* a hidden tab may never paint a frame */
   }
@@ -155,6 +180,7 @@
     if (permanent) write(KEY, String(Date.now()));
     if (!bar) return;
     bar.classList.remove("nx-in");
+    if (watcher) { watcher.disconnect(); watcher = null; }
     document.body.style.paddingBottom = "";
     var el = bar;
     bar = null;
@@ -217,6 +243,8 @@
   });
 
   window.addEventListener("appinstalled", function () { write(INSTALLED, "1"); hide(true); });
+  window.addEventListener("resize", measure);
+  window.addEventListener("orientationchange", function () { setTimeout(measure, 120); });
 
   /* no install event yet: the bar still explains the two taps */
   setTimeout(show, 2600);
