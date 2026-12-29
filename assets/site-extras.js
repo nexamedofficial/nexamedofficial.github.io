@@ -887,6 +887,36 @@
     "mKCyq9JF09g": "/assets/materials/histology/pdf/NEXAMED-Histology-Intercellular-junctions.pdf",
   /* the vertebral column, cut out of the bones chapter at the section boundary */
     "gDjv8ypZDhg": "/assets/materials/anatomy/pdf/NEXAMED-Anatomy-Vertebral-column.pdf",
+    /* the skin and the connective tissue were the two chapters whose lectures
+       carried no summary. Both chapters have their own section file, so every
+       lecture of the chapter, revision included, opens that file. */
+    "NQoW-_U8onM": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "BD9AwlRt_5M": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "b_HOI6onZeg": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "bWRCEN9RVFI": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "957d260HHT4": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "b93XPOr1-lM": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "4wOw3fzaifA": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "J-gdYcG9AMg": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "CKkFyXwV-CM": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "fvUXC5UktSA": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "BzQk_CMtfY8": "/assets/materials/histology/pdf/NEXAMED-Histology-The-skin.pdf",
+    "-VOjsSHcqhY": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    "G8-XNk0xBG4": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    "Rz-MqEjkUfE": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    "fxErP2a0_po": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    "Z2lJx0OBgs4": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    "S5cC0oE0FLs": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    "-7Dftbd_dWc": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    "3-w6MPtTm5k": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    "DPiS_LVEHmI": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    "Tnb1XVIKoek": "/assets/materials/histology/pdf/NEXAMED-Histology-Connective-tissue.pdf",
+    /* the apical and basal modifications are the two surfaces the polarity
+       section of the epithelium chapter is built on */
+    "jAK-JYJbco4": "/assets/materials/histology/pdf/NEXAMED-Histology-Lecture-06-Epithelial-polarity.pdf",
+    "5LOgB-UrAlU": "/assets/materials/histology/pdf/NEXAMED-Histology-Lecture-06-Epithelial-polarity.pdf",
+    /* the one lecture on the all-videos pages that has a section of its own */
+    "T1o_KwEgjw8": "/assets/materials/histology/pdf/NEXAMED-Histology-Lecture-14-The-cell-membrane.pdf",
   };
 
   /* the same, for Dr El-Agha's readings, which are audio rows with no video id */
