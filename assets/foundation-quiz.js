@@ -1544,6 +1544,25 @@
     if (view) view.scrollIntoView({ block: 'start' });
   })();
 
+  /* A whole block or one lesson, linked from the question-set page and from a
+     channel post: ?block=Block%205 opens every question of that block, ?set=<the
+     lesson's subject> opens just that lesson, both straight into practice the
+     way ?ids= does. Nothing else on the site uses these two names. */
+  (function blockAndSetLink() {
+    let params;
+    try { params = new URLSearchParams(location.search); } catch (e) { return; }
+    const block = params.get('block');
+    const set = params.get('set');
+    if (!block && !set) return;
+    const want = (v) => String(v || '').trim().toLowerCase();
+    const list = questions.filter((q) => (block ? want(q.block) === want(block) : want(q.subject) === want(set)));
+    if (!list.length) return;
+    state.mode = 'practice'; state.list = list; state.index = 0; state.answers = {}; state.reviewed = false;
+    buildIndex(); openQuestionView(); renderQuestion();
+    const view = byId('questionView');
+    if (view) view.scrollIntoView({ block: 'start' });
+  })();
+
   const optOut = byId('cohortOptOut');
   if (optOut && cohort()) {
     optOut.checked = cohort().optedOut();

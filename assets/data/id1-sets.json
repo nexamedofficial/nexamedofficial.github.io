@@ -99,6 +99,76 @@
       ]
     },
     {
+      "name": "Block 5",
+      "topics": [
+        {
+          "t": "Block 5 · Medical Importance, Fungal Toxins & Topographical Classification",
+          "c": 9,
+          "s": [
+            "MICRO"
+          ]
+        },
+        {
+          "t": "Block 5 · Fungal Cell Structure, Bacteria vs. Fungi & Morphological Classification",
+          "c": 10,
+          "s": [
+            "MICRO"
+          ]
+        },
+        {
+          "t": "Block 5 · Opportunistic Mycoses: Aspergillosis & Candidosis",
+          "c": 14,
+          "s": []
+        }
+      ]
+    },
+    {
+      "name": "Block 5 · Mastery Mix",
+      "topics": [
+        {
+          "t": "Block 5 · Mastery Mix",
+          "c": 16,
+          "s": []
+        }
+      ]
+    },
+    {
+      "name": "Block 6",
+      "topics": [
+        {
+          "t": "Block 6 · Principles of Vaccines & Live Attenuated Vaccines",
+          "c": 10,
+          "s": [
+            "MICRO"
+          ]
+        },
+        {
+          "t": "Block 6 · Inactivated & Component (Subunit) Vaccines",
+          "c": 11,
+          "s": [
+            "MICRO"
+          ]
+        },
+        {
+          "t": "Block 6 · Toxoid, Naked DNA & mRNA Vaccines",
+          "c": 7,
+          "s": [
+            "MICRO"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Block 6 · Mastery Mix",
+      "topics": [
+        {
+          "t": "Block 6 · Mastery Mix",
+          "c": 16,
+          "s": []
+        }
+      ]
+    },
+    {
       "name": "Previous years",
       "topics": [
         {

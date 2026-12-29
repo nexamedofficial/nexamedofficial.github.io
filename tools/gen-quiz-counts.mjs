@@ -116,7 +116,9 @@ const stats = JSON.parse(read('assets/data/site-stats.json'));
 const ct = stats.cardTotals || {};
 const facts = { ...stats, ...ct,
   cardFoundation: ct.foundation, cardId1: ct.id1, cardTropical: ct.tropical,
-  cardCns: ct.cns, cardConcept2: ct.concept2 };
+  cardCns: ct.cns, cardConcept2: ct.concept2,
+  /* the ID1 block bank on its own, without the past papers that cardId1 adds up */
+  id1Own: stats.id1 };
 const skip = new Set(['.git', 'node_modules', 'assets', 'pdfjs', 'tools']);
 const htmlFiles = [];
 (function walk(dir) {
