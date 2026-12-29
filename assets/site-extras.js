@@ -917,6 +917,24 @@
     "5LOgB-UrAlU": "/assets/materials/histology/pdf/NEXAMED-Histology-Lecture-06-Epithelial-polarity.pdf",
     /* the one lecture on the all-videos pages that has a section of its own */
     "T1o_KwEgjw8": "/assets/materials/histology/pdf/NEXAMED-Histology-Lecture-14-The-cell-membrane.pdf",
+    /* the epithelium revision lectures cover the chapter section by section, so
+       they open the sections in the chapter's own order rather than one file */
+    "fiwVvCW4cGw": [
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Simple-epithelium.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Stratified-epithelium.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Glandular-epithelium.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Special-types-of-epithelium.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Lecture-06-Epithelial-polarity.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Intercellular-junctions.pdf"
+    ],
+    "1picohuWtyw": [
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Simple-epithelium.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Stratified-epithelium.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Glandular-epithelium.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Special-types-of-epithelium.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Lecture-06-Epithelial-polarity.pdf",
+      "/assets/materials/histology/pdf/NEXAMED-Histology-Intercellular-junctions.pdf"
+    ],
   };
 
   /* the same, for Dr El-Agha's readings, which are audio rows with no video id */
