@@ -144,6 +144,22 @@
     return get(MAPS);
   }).then(function (payload) {
     var mine = normalise(payload).filter(function (r) { return r.module === page; });
+    /* a subject reads in the order its lectures are taught: the numbered ones by
+       their own number, then the ones whose material prints no number, in the
+       order the list gives them. The sort is stable, so that second group keeps
+       the order it arrived in. */
+    var numberOf = function (row) {
+      var file = String(row.href || '').split('?')[0].split('/').pop();
+      return NUMBERS[file] ? Number(NUMBERS[file].n) : null;
+    };
+    mine.sort(function (a, b) {
+      var na = numberOf(a);
+      var nb = numberOf(b);
+      if (na !== null && nb !== null) return na - nb;
+      if (na !== null) return -1;
+      if (nb !== null) return 1;
+      return 0;
+    });
     if (!mine.length) { note('The list could not be loaded just now.'); return; }
     if (listHost) listHost.innerHTML = mine.map(card).join('');
     if (countHost) countHost.textContent = mine.length + (mine.length === 1 ? ' chapter' : ' chapters');
