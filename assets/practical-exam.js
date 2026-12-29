@@ -4,7 +4,8 @@
   var DATA = window.NX_PRACTICAL_CNS;
   var mount = document.getElementById('nxExam');
   if (!DATA || !mount) return;
-  var KEY = 'nx.practical.cns.exam.v1';
+  var LEGACY_KEY = 'nx.practical.cns.exam.v1';
+  var KEY_PREFIX = 'nx.practical.cns.exam.v2.';
   var state = null, timer = null, filter = 'all';
 
   function $(s, r) { return (r || mount).querySelector(s); }
@@ -14,7 +15,6 @@
     if (txt != null) n.textContent = txt;
     return n;
   }
-  function esc(s) { return String(s == null ? '' : s); }
 
   /* ---------- matching ---------- */
   var STOP = ['the', 'of', 'in', 'and', 'with', 'nerve', 'nerves', 'n', 'artery', 'arteries', 'a',
@@ -48,28 +48,53 @@
     if (tail2 !== answer) out.push(tail2);
     return out;
   }
+  /* Exact key equality counts at any length, including a single word: a one-word
+     answer such as "dendrite" must match a compound model answer that lists it.
+     Prefix matching stays limited to variants and to answers of two words or more. */
+  /* Singular form, so a plural on one side and not the other still counts as the
+     same word ("dendrite" against "dendrites"). Symmetric, so it only ever
+     widens a match that already agrees word for word. */
+  function sing(k) {
+    return k.split(' ').map(function (w) {
+      return (w.length > 3 && /s$/.test(w) && !/ss$/.test(w)) ? w.slice(0, -1) : w;
+    }).join(' ');
+  }
   function autoMatch(student, answer) {
     var ks = key(student);
-    if (!ks || ks.length < 3) return false;
-    var vs = variants(answer);
+    if (!ks) return false;
+    var ss = sing(ks), vs = variants(answer);
     for (var i = 0; i < vs.length; i++) {
       var ka = key(vs[i]);
       if (!ka) continue;
-      if (ka === ks) return true;
-      if (i > 0 && ks.split(' ').length >= 2 && (ka === ks || ka.indexOf(ks) === 0)) return true;
+      if (ka === ks || sing(ka) === ss) return true;
+      if (i > 0 && ks.split(' ').length >= 2 && ka.indexOf(ks) === 0) return true;
     }
     return false;
   }
 
   /* ---------- storage ---------- */
-  function read() {
-    try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; }
+  function keyFor(setId) { return KEY_PREFIX + setId; }
+  function readSet(setId) {
+    try { return JSON.parse(localStorage.getItem(keyFor(setId)) || 'null'); } catch (e) { return null; }
   }
   function write() {
-    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+    try { localStorage.setItem(keyFor(state.setId), JSON.stringify(state)); } catch (e) {}
   }
-  function drop() {
-    try { localStorage.removeItem(KEY); } catch (e) {}
+  function drop(setId) {
+    try { localStorage.removeItem(keyFor(setId)); } catch (e) {}
+  }
+  /* One move of the old shared key into the per-set key it belongs to. */
+  function migrateLegacy() {
+    try {
+      var raw = localStorage.getItem(LEGACY_KEY);
+      if (!raw) return;
+      var old = JSON.parse(raw);
+      if (old && old.setId) {
+        var target = keyFor(old.setId);
+        if (!localStorage.getItem(target)) localStorage.setItem(target, raw);
+      }
+      localStorage.removeItem(LEGACY_KEY);
+    } catch (e) {}
   }
   function setOf(id) {
     for (var i = 0; i < DATA.sets.length; i++) if (DATA.sets[i].id === id) return DATA.sets[i];
@@ -83,6 +108,17 @@
     var t = Math.round(ms / 1000), m = Math.floor(t / 60), s = t % 60;
     return m + ':' + (s < 10 ? '0' : '') + s;
   }
+  function countOf(saved, set) {
+    var c = 0, u = 0, t = 0;
+    set.spots.forEach(function (sp) {
+      sp.answers.forEach(function (_, i) {
+        t++;
+        var m = (saved.marks[sp.id] || [])[i];
+        if (m === 'c') c++; else if (m !== 'w') u++;
+      });
+    });
+    return { c: c, u: u, t: t, pct: t ? Math.round(c / t * 100) : 0 };
+  }
   function score() {
     var set = setOf(state.setId), c = 0, w = 0, u = 0, total = 0;
     set.spots.forEach(function (spot) {
@@ -94,61 +130,89 @@
     });
     return { c: c, w: w, u: u, total: total, pct: total ? Math.round(c / total * 100) : 0 };
   }
+  function modeLabel(mode) {
+    return mode === 'spot' ? 'answers after each spot' : 'answers at the end';
+  }
 
   /* ---------- home ---------- */
   function renderHome() {
     stopTimer();
     focusMode(false);
     mount.innerHTML = '';
-    var saved = read();
-    if (saved && !saved.submitted && saved.endsAt <= Date.now()) { state = saved; submit(true); return; }
+    /* A draft whose time ran out is submitted before anything else is drawn. */
+    for (var i = 0; i < DATA.sets.length; i++) {
+      var expired = readSet(DATA.sets[i].id);
+      if (expired && !expired.submitted && expired.endsAt <= Date.now()) { state = expired; submit(true); return; }
+    }
     DATA.sets.forEach(function (set) {
+      var saved = readSet(set.id);
       var card = el('div', 'nx-card');
-      var h = el('h3', null, set.title);
-      var meta = el('p', 'nx-meta', set.spots.length + ' spots · ' + totalParts(set) + ' answers · ' + set.minutes + ' minutes');
-      card.appendChild(h); card.appendChild(meta);
-      var live = saved && saved.setId === set.id;
-      if (live && !saved.submitted) {
+      card.appendChild(el('h3', null, set.title));
+      card.appendChild(el('p', 'nx-meta', set.spots.length + ' spots · ' + totalParts(set) + ' answers · ' + set.minutes + ' minutes'));
+      if (saved && !saved.submitted) {
         var left = Math.max(0, saved.endsAt - Date.now());
-        card.appendChild(el('p', 'nx-note', 'Attempt in progress · ' + fmt(left) + ' left'));
+        card.appendChild(el('p', 'nx-note', 'Attempt in progress · ' + fmt(left) + ' left · ' + modeLabel(saved.mode)));
         var b = el('button', 'button nx-start', 'Resume exam');
         b.onclick = function () { state = saved; renderExam(); };
         card.appendChild(b);
         var d = el('button', 'button secondary nx-start', 'Discard attempt');
         d.onclick = function () {
           if (!confirm('Discard this attempt? Your answers in it will be lost.')) return;
-          drop(); renderHome();
+          drop(set.id); renderHome();
         };
         card.appendChild(d);
-      } else if (live && saved.submitted) {
-        var s = (function () {
-          var c = 0, t = 0;
-          set.spots.forEach(function (sp) { sp.answers.forEach(function (_, i) { t++; if ((saved.marks[sp.id] || [])[i] === 'c') c++; }); });
-          return { c: c, t: t, pct: t ? Math.round(c / t * 100) : 0 };
-        })();
-        card.appendChild(el('p', 'nx-note', 'Last attempt: ' + s.c + ' of ' + s.t + ' correct · ' + s.pct + '%'));
+      } else if (saved && saved.submitted) {
+        var s = countOf(saved, set);
+        card.appendChild(el('p', 'nx-note', 'Last attempt: ' + (s.u
+          ? s.c + ' matched correct · ' + s.u + ' still to mark'
+          : s.c + ' of ' + s.t + ' correct · ' + s.pct + '%') + ' · ' + modeLabel(saved.mode)));
         var r = el('button', 'button nx-start', 'Review that attempt');
         r.onclick = function () { state = saved; renderResult(); };
         card.appendChild(r);
         var a = el('button', 'button secondary nx-start', 'Start again');
-        a.onclick = function () { start(set); };
+        a.onclick = function () { start(set, 'end'); };
         card.appendChild(a);
       } else {
-        var st = el('button', 'button nx-start', 'Start exam');
-        st.onclick = function () { start(set); };
-        card.appendChild(st);
+        card.appendChild(modeChoice(set));
       }
       mount.appendChild(card);
     });
-    var help = el('p', 'nx-help', 'Answer every spot in writing, no marking until you submit. The timer keeps running if you leave; come back and pick up where you stopped.');
-    mount.appendChild(help);
+    mount.appendChild(el('p', 'nx-help',
+      'Answer every spot in writing. The score is worked out when you submit, never before. ' +
+      'The timer keeps running if you leave; come back and pick up where you stopped.'));
   }
 
-  function start(set) {
+  function modeChoice(set) {
+    var wrap = el('div', 'nx-modes');
+    wrap.appendChild(el('p', 'nx-modes-t', 'Choose how the answers appear'));
+    var opts = [
+      ['end', 'Exam mode', 'the answers appear at the end, after you submit'],
+      ['spot', 'Study mode', 'each answer appears under the spot once you have written it']
+    ];
+    var chosen = 'end';
+    opts.forEach(function (o, i) {
+      var lab = el('label', 'nx-modeopt');
+      var inp = el('input');
+      inp.type = 'radio'; inp.name = 'nxmode-' + set.id; inp.value = o[0];
+      inp.checked = i === 0;
+      inp.onchange = function () { if (inp.checked) chosen = o[0]; };
+      var txt = el('span');
+      txt.appendChild(el('b', null, o[1]));
+      txt.appendChild(document.createTextNode(' · ' + o[2]));
+      lab.appendChild(inp); lab.appendChild(txt);
+      wrap.appendChild(lab);
+    });
+    var st = el('button', 'button nx-start', 'Start exam');
+    st.onclick = function () { start(set, chosen); };
+    wrap.appendChild(st);
+    return wrap;
+  }
+
+  function start(set, mode) {
     state = {
       setId: set.id, idx: 0, startedAt: Date.now(),
       endsAt: Date.now() + set.minutes * 60000,
-      answers: {}, marks: {}, submitted: false
+      answers: {}, marks: {}, submitted: false, mode: mode === 'spot' ? 'spot' : 'end'
     };
     write();
     renderExam();
@@ -175,16 +239,18 @@
     var set = setOf(state.setId), spot = set.spots[state.idx];
     mount.innerHTML = '';
     var bar = el('div', 'nx-bar');
-    var title = el('div', 'nx-bar-t', set.title);
-    var pos = el('div', 'nx-bar-p', 'Spot ' + (state.idx + 1) + ' of ' + set.spots.length + ' · ' + spot.subject);
+    bar.appendChild(el('div', 'nx-bar-t', set.title));
+    bar.appendChild(el('div', 'nx-bar-p', 'Spot ' + (state.idx + 1) + ' of ' + set.spots.length + ' · ' + spot.subject));
+    bar.appendChild(el('span', 'nx-mode', modeLabel(state.mode)));
     var clock = el('div', 'nx-clock', fmt(state.endsAt - Date.now()));
-    bar.appendChild(title); bar.appendChild(pos); bar.appendChild(clock);
+    bar.appendChild(clock);
     mount.appendChild(bar);
 
     var body = el('div', 'nx-q');
     body.appendChild(imageLink(spot.img, set.title + ' spot ' + spot.n, 'nx-img'));
 
     var saved = state.answers[spot.id] || [];
+    var inputs = [];
     spot.answers.forEach(function (a, i) {
       var wrap = el('label', 'nx-field');
       wrap.appendChild(el('span', 'nx-field-l', 'Answer ' + (i + 1)));
@@ -192,13 +258,37 @@
       inp.type = 'text'; inp.autocomplete = 'off'; inp.spellcheck = 'false';
       inp.placeholder = 'Write your answer';
       inp.value = saved[i] || '';
+      inputs.push(inp);
       inp.oninput = function () {
         var cur = state.answers[spot.id] || [];
         cur[i] = inp.value; state.answers[spot.id] = cur; write();
+        reveal();
       };
       wrap.appendChild(inp);
       body.appendChild(wrap);
     });
+
+    /* Study mode: the spot's model answers appear once every field of this spot
+       has something written. Nothing is marked here; the score is still at submit. */
+    var ansBox = null;
+    if (state.mode === 'spot') {
+      ansBox = el('div', 'nx-ans');
+      ansBox.appendChild(el('p', 'nx-ans-t', 'Model answer'));
+      spot.answers.forEach(function (a, i) {
+        var p = el('p');
+        p.appendChild(el('span', 'nx-lab', 'Answer ' + (i + 1)));
+        p.appendChild(el('span', null, a.text));
+        ansBox.appendChild(p);
+      });
+      ansBox.style.display = 'none';
+      body.appendChild(ansBox);
+    }
+    function reveal() {
+      if (!ansBox) return;
+      var done = inputs.every(function (inp) { return String(inp.value || '').trim().length > 0; });
+      ansBox.style.display = done ? '' : 'none';
+    }
+    reveal();
     mount.appendChild(body);
 
     var nav = el('div', 'nx-nav');
@@ -217,12 +307,14 @@
     end.onclick = finish;
     mount.appendChild(end);
 
-    timer = setInterval(function () {
+    function tick() {
       var left = state.endsAt - Date.now();
       clock.textContent = fmt(left);
-      clock.className = 'nx-clock' + (left < 60000 ? ' is-low' : '');
+      clock.className = 'nx-clock' + (left <= 60000 ? ' is-low' : left <= 300000 ? ' is-warn' : '');
       if (left <= 0) { stopTimer(); submit(true); }
-    }, 1000);
+    }
+    tick();
+    timer = setInterval(tick, 1000);
     focusMode(true);
     window.scrollTo(0, 0);
   }
@@ -272,7 +364,11 @@
     var head = el('div', 'nx-res');
     head.appendChild(el('h3', null, set.title + ' · result'));
     var sc = score();
-    head.appendChild(el('p', 'nx-score', sc.c + ' of ' + sc.total + ' correct · ' + sc.pct + '%'));
+    /* A percentage while answers are still unmarked reads as a grade, so it only
+       appears once nothing is left to mark. */
+    head.appendChild(el('p', 'nx-score', sc.u
+      ? sc.c + ' matched correct · ' + sc.u + ' still to mark'
+      : sc.c + ' of ' + sc.total + ' correct · ' + sc.pct + '%'));
     head.appendChild(el('p', 'nx-meta',
       'Matched automatically: ' + sc.c + ' · marked wrong: ' + sc.w + ' · still to mark: ' + sc.u +
       (expired ? ' · time ran out, the exam was submitted for you' : '')));
@@ -321,7 +417,7 @@
 
     var foot = el('div', 'nx-nav');
     var again = el('button', 'button', 'Retake this exam');
-    again.onclick = function () { start(set); };
+    again.onclick = function () { start(set, state.mode); };
     var back = el('button', 'button secondary', 'Back to the exams');
     back.onclick = renderHome;
     foot.appendChild(again); foot.appendChild(back);
@@ -337,5 +433,6 @@
     window.scrollTo(0, scroll);
   }
 
+  migrateLegacy();
   renderHome();
 })();

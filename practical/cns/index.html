@@ -76,8 +76,25 @@
   background:var(--surface-tile-c);backdrop-filter:blur(6px)}
 .nx-bar-t{font-weight:800;font-size:.95rem}
 .nx-bar-p{font-size:.82rem;opacity:.72;flex:1 1 auto}
-.nx-clock{font-variant-numeric:tabular-nums;font-weight:800;font-size:1rem;letter-spacing:.02em}
-.nx-clock.is-low{color:#ff8a8a}
+.nx-clock{display:inline-flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-weight:800;
+  font-size:1.02rem;letter-spacing:.06em;line-height:1;padding:7px 12px 6px;border-radius:999px;
+  color:var(--gold);border:1px solid var(--gold-line-soft);background:var(--gold-soft);
+  transition:color .35s ease,border-color .35s ease,background .35s ease}
+.nx-clock::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.8;flex:0 0 auto}
+.nx-clock.is-warn{color:var(--gold-hi);border-color:var(--gold-line);background:rgba(239,182,74,.16)}
+.nx-clock.is-low{color:#ff8a8a;border-color:rgba(255,138,138,.5);background:rgba(255,138,138,.12);
+  animation:nxPulse 1.6s ease-in-out infinite}
+@keyframes nxPulse{0%,100%{opacity:1}50%{opacity:.6}}
+@media (prefers-reduced-motion:reduce){.nx-clock.is-low{animation:none}}
+.nx-mode{font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;padding:4px 9px 3px;border-radius:999px;
+  color:var(--gold);border:1px solid var(--gold-line-soft);opacity:.9;white-space:nowrap}
+.nx-modes{margin:10px 0 0}
+.nx-modes-t{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 8px}
+.nx-modeopt{display:flex;gap:9px;align-items:flex-start;font-size:.88rem;line-height:1.45;margin:0 0 8px;cursor:pointer}
+.nx-modeopt input{margin:3px 0 0;accent-color:var(--gold)}
+.nx-ans{margin:12px 0 0;padding:11px 12px;border:1px solid var(--gold-line-soft);border-radius:10px;background:var(--gold-soft)}
+.nx-ans-t{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 7px}
+.nx-ans p{margin:0 0 5px;font-size:.9rem;line-height:1.5;display:flex;gap:8px}
 .nx-q{border:1px solid var(--line-2);border-radius:14px;padding:12px;background:var(--surface-tile-c)}
 .nx-img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
 .nx-img-sm{max-width:520px;margin:0 0 10px}
@@ -234,7 +251,7 @@
 <script src="/assets/nexamed.js" defer></script>
 <script src="/assets/push.js?v=4" defer></script>
 <script src="/assets/practical-cns-exams.js?v=1" defer></script>
-<script src="/assets/practical-exam.js?v=1" defer></script>
+<script src="/assets/practical-exam.js?v=2" defer></script>
 <script src="/assets/site-extras.js?v=21" defer></script>
 <script src="/assets/back.js" defer></script>
 <script src="/assets/bot.js" defer></script>
