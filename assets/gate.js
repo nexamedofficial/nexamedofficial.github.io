@@ -9,10 +9,12 @@
    once and is not asked again - not on the next visit, not the next day, not
    after closing the browser.
 
-   The one time it asks again is after a long absence: if the last visit was more
-   than four days ago, the session is dropped and the account screen comes back.
-   That is the rule he asked for, and it is the only thing that ends a session
-   here.
+   The one time it asks again is after a very long absence: if the last visit was
+   more than six months ago, the session is dropped and the account screen comes
+   back. It used to be four days, which asked students to sign in again far more
+   often than they expected; the server itself never expires a session (no
+   timebox, no inactivity timeout, no rotation), so this rule was the only thing
+   ending one.
 
    Two rules keep it from looping:
    - the account pages are never gated, so the card can never send itself back
@@ -30,7 +32,7 @@
   var CRAWLER = /googlebot|google-inspectiontool|adsbot-google|mediapartners-google|bingbot|bingpreview|duckduckbot|baiduspider|yandex(?:bot)?|sogou|exabot|applebot|petalbot|seznambot|slurp/i;
   var SESSION_KEY = /^sb-.*-auth-token/;
   var SEEN = 'nx.seen';
-  var MAX_ABSENCE_DAYS = 4;
+  var MAX_ABSENCE_DAYS = 180;
 
   try {
     if (CRAWLER.test(navigator.userAgent || '')) return;
