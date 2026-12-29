@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/assets/gate.js?v=5"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMED | Your study plan</title>
+<meta name="description" content="A day-by-day study plan to your exam date, built from the questions you have answered and the chapters of your banks.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06131d">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=32">
+<script src="/assets/theme.js"></script>
+<style>
+  .plan-wrap{max-width:860px;margin:0 auto;padding:26px 20px 70px}
+  .plan-head .eyebrow{margin:0 0 6px}
+  .plan-head h1{margin:0 0 8px;font-size:clamp(1.5rem,4vw,2rem)}
+  .plan-head p{margin:0 0 18px;font-size:.95rem;opacity:.82;max-width:60ch;line-height:1.6}
+  .plan-setup{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;border:1px solid var(--line);border-radius:16px;background:var(--surface-tile);padding:14px;margin:0 0 18px}
+  .plan-field{display:flex;flex-direction:column;gap:5px;min-width:170px}
+  .plan-field label{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+  .plan-field input{font:inherit;font-size:.95rem;color:inherit;background:transparent;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color-scheme:dark}
+  .plan-setup button{font:inherit;font-weight:700;font-size:.92rem;padding:11px 18px;border-radius:999px;border:1px solid var(--gold);background:rgba(196,148,52,.14);color:var(--gold);cursor:pointer}
+  .plan-setup button:hover{background:rgba(196,148,52,.22)}
+  .plan-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 16px}
+  .plan-cell{border:1px solid var(--line);border-radius:14px;background:var(--surface-tile);padding:14px}
+  .plan-cell b{display:block;font-size:1.15rem;line-height:1.2;color:var(--gold)}
+  .plan-cell i{display:block;font-style:normal;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-top:4px}
+  .plan-day{border:1px solid var(--line);border-radius:14px;background:var(--surface-tile);padding:13px 15px;margin:0 0 9px}
+  .plan-day.is-today{border-color:var(--gold)}
+  .plan-day-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin:0 0 6px}
+  .plan-date{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+  .plan-count{font-size:.78rem;color:var(--gold);font-weight:700;white-space:nowrap}
+  .plan-chapter{font-weight:700;font-size:.98rem;line-height:1.45;margin:0 0 4px}
+  .plan-bank{font-size:.78rem;opacity:.66;margin:0}
+  .plan-bank a{color:var(--gold);text-decoration:none}
+  .plan-note{margin:14px 0 0;font-size:.86rem;opacity:.75;line-height:1.6}
+  .plan-empty{border:1px dashed var(--line);border-radius:16px;padding:20px;text-align:center}
+  .plan-empty h2{margin:0 0 6px;font-size:1.02rem}
+  .plan-empty p{margin:0;opacity:.78;font-size:.9rem;line-height:1.6}
+  @media (max-width:600px){.plan-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/plan/","url":"https://nexamedofficial.github.io/plan/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40">
+      <span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span>
+    </a>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/account/"><span aria-hidden="true">&larr;</span> Account</a><a class="nav-link" href="/updates/">تحديثات</a></nav>
+  </div>
+</header>
+<main class="nx-gated">
+<div class="plan-wrap">
+  <div class="plan-head">
+    <p class="eyebrow">Your plan</p>
+    <h1>A plan to your date, from what you have answered.</h1>
+    <p>Every chapter you have touched is read from your own answers on this device, the same record the progress page counts. The plan fills the days to your date, weakest chapter first, and tells you how many questions to do each day.</p>
+  </div>
+
+  <div class="plan-setup">
+    <div class="plan-field">
+      <label for="planDate">Your exam date</label>
+      <input id="planDate" type="date">
+    </div>
+    <div class="plan-field">
+      <label for="planBank">Which banks</label>
+      <select id="planBank" class="plan-bank-select"></select>
+    </div>
+    <button id="planBuild" type="button">Build my plan</button>
+  </div>
+
+  <div class="plan-summary" id="planSummary" hidden></div>
+  <div id="planDays"></div>
+  <div class="plan-empty" id="planEmpty">
+    <h2>Pick your date.</h2>
+    <p>The plan is built the moment you press the button: it needs nothing from us and no exam dates from your college.</p>
+  </div>
+  <p class="plan-note" id="planNote" role="status" aria-live="polite"></p>
+  <p class="plan-note"><a href="/progress/" style="color:var(--gold)">Your progress</a> &middot; <a href="/account/" style="color:var(--gold)">Your account</a></p>
+</div>
+</main>
+<script src="/assets/plan-topics.js"></script>
+<script src="/assets/plan.js?v=1"></script>
+<script src="/assets/nexamed.js" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+<script src="/assets/install.js?v=4" defer></script>
+</body>
+</html>
