@@ -337,6 +337,41 @@
       "name": "protein - chemistry - 4",
       "href": "/assets/materials/biochem/pdf/protein-chemistry-4.pdf"
     },
+    "assets/materials/books/NEXAMED-14-2nd-Year-GIT.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - 14 - 2nd - Year - GIT",
+      "href": "/assets/materials/books/NEXAMED-14-2nd-Year-GIT.pdf"
+    },
+    "assets/materials/books/NEXAMED-ID1-Block-3-Virology-2.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - ID1 - Block - 3 - Virology - 2",
+      "href": "/assets/materials/books/NEXAMED-ID1-Block-3-Virology-2.pdf"
+    },
+    "assets/materials/books/NEXAMED-ID1-Community-Medicine.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - ID1 - Community - Medicine",
+      "href": "/assets/materials/books/NEXAMED-ID1-Community-Medicine.pdf"
+    },
+    "assets/materials/books/NEXAMED-ID1-Microbiology.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - ID1 - Microbiology",
+      "href": "/assets/materials/books/NEXAMED-ID1-Microbiology.pdf"
+    },
+    "assets/materials/books/NEXAMED-ID1-Parasitology.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - ID1 - Parasitology",
+      "href": "/assets/materials/books/NEXAMED-ID1-Parasitology.pdf"
+    },
+    "assets/materials/books/NEXAMED-ID1-Pharmacology-Antibiotics.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - ID1 - Pharmacology - Antibiotics",
+      "href": "/assets/materials/books/NEXAMED-ID1-Pharmacology-Antibiotics.pdf"
+    },
+    "assets/materials/books/NEXAMED-Practical-Histology-Book-GIT.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Practical - Histology - Book - GIT",
+      "href": "/assets/materials/books/NEXAMED-Practical-Histology-Book-GIT.pdf"
+    },
     "assets/materials/embryology/pdf/NEXAMED-Embryology-Fertilization.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Embryology - Fertilization",
