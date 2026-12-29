@@ -1,0 +1,2187 @@
+{
+ "source": "GIT Practical 1 day 2030",
+ "spots": [
+  {
+   "subject": "Histology",
+   "n": 1,
+   "section": "Histology slides",
+   "title": "Sublingual gland",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope."
+    },
+    {
+     "label": "B",
+     "text": "In the diagram, identify structure no. 2."
+    },
+    {
+     "label": "C",
+     "text": "In the diagram, identify structure no. 5."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Sublingual gland"
+    },
+    {
+     "label": "B",
+     "text": "Mucous acinus"
+    },
+    {
+     "label": "C",
+     "text": "Secretory (striated) duct"
+    }
+   ],
+   "note": "غامق أكترSubmandibular  غامق بدهن، وParotid .الميكروسكوب: عنيبات مخاطية فاتحة في كل حتة تقري ًبا ومفيش دهن .من فاتح",
+   "images": [
+    "/assets/practical/git/histology-01-1.jpg",
+    "/assets/practical/git/histology-01-2.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Histology",
+   "n": 2,
+   "section": "Histology slides",
+   "title": "Pylorus",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope."
+    },
+    {
+     "label": "B",
+     "text": "In the diagram, identify structure no. 2."
+    },
+    {
+     "label": "C",
+     "text": "In the diagram, identify structure no. 3."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Stomach (pylorus)"
+    },
+    {
+     "label": "B",
+     "text": "Deep and wide gastric pits"
+    },
+    {
+     "label": "C",
+     "text": "Coiled tubular pyloric glands"
+    }
+   ],
+   "note": ".villi نقر عميقة وواسعة وغدد فاتحة ملفوفة، من غير",
+   "images": [
+    "/assets/practical/git/histology-02-1.jpg",
+    "/assets/practical/git/histology-02-2.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Histology",
+   "n": 3,
+   "section": "Histology slides",
+   "title": "Appendix",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope."
+    },
+    {
+     "label": "B",
+     "text": "In the diagram, identify structure no. 2."
+    },
+    {
+     "label": "C",
+     "text": "In the diagram, identify structure no. 3."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Appendix"
+    },
+    {
+     "label": "B",
+     "text": "Crypts of Lieberkühn"
+    },
+    {
+     "label": "C",
+     "text": "Lamina propria with diffuse and nodular lymphoid tissue"
+    }
+   ],
+   "note": ".villi ، ومفيشlumen مقطع دائري، وكتل ليمفاوية مدورة كبيرة حوالين الـ",
+   "images": [
+    "/assets/practical/git/histology-03-1.jpg",
+    "/assets/practical/git/histology-03-2.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Histology",
+   "n": 4,
+   "section": "Histology slides",
+   "title": "Jejunum",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope."
+    },
+    {
+     "label": "B",
+     "text": "In the diagram, identify structure no. 4."
+    },
+    {
+     "label": "C",
+     "text": "In the diagram, identify cells no. 5."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Jejunum"
+    },
+    {
+     "label": "B",
+     "text": "Central lacteal"
+    },
+    {
+     "label": "C",
+     "text": "Goblet cells"
+    }
+   ],
+   "note": ".submucosa  في الـPeyer’s patches  والBrunner  طويلة، ومفيش غددVilli",
+   "images": [
+    "/assets/practical/git/histology-04-1.jpg",
+    "/assets/practical/git/histology-04-2.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Histology",
+   "n": 5,
+   "section": "Histology slides",
+   "title": "Esophagus",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope."
+    },
+    {
+     "label": "B",
+     "text": "In the diagram, identify structure no. 2."
+    },
+    {
+     "label": "C",
+     "text": "In the diagram, identify structure no. 3."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Esophagus"
+    },
+    {
+     "label": "B",
+     "text": "Non-keratinized stratified squamous epithelium"
+    },
+    {
+     "label": "C",
+     "text": "Submucosal esophageal glands"
+    }
+   ],
+   "note": ".submucosa العالمة: غدد مخاطية متجمعة في الـ",
+   "images": [
+    "/assets/practical/git/histology-05-1.jpg",
+    "/assets/practical/git/histology-05-2.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Histology",
+   "n": 6,
+   "section": "Histology slides",
+   "title": "Lip",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope."
+    },
+    {
+     "label": "B",
+     "text": "In the diagram, identify structure no. 6."
+    },
+    {
+     "label": "C",
+     "text": "In the diagram, identify structure no. 9."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Lip"
+    },
+    {
+     "label": "B",
+     "text": "Labial glands"
+    },
+    {
+     "label": "C",
+     "text": "Red margin of the lip"
+    }
+   ],
+   "note": ".GIT جلد فيه شعر وغدد من ناحية، وده مش موجود في أي جزء تاني من الـ",
+   "images": [
+    "/assets/practical/git/histology-06-1.jpg",
+    "/assets/practical/git/histology-06-2.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 1,
+   "section": "Skull and mandible",
+   "title": "Temporal fossa",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the coloured area."
+    },
+    {
+     "label": "B",
+     "text": "Mention one muscle attached to it."
+    },
+    {
+     "label": "C",
+     "text": "Mention one of its actions."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Temporal fossa"
+    },
+    {
+     "label": "B",
+     "text": "Temporalis"
+    },
+    {
+     "label": "C",
+     "text": "Elevation of the mandible; retraction (posterior fibres)"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-01-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 2,
+   "section": "Skull and mandible",
+   "title": "Temporal fossa",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the coloured part."
+    },
+    {
+     "label": "B",
+     "text": "Mention one muscle attached to it."
+    },
+    {
+     "label": "C",
+     "text": "Mention one of its actions."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Temporal fossa"
+    },
+    {
+     "label": "B",
+     "text": "Temporalis"
+    },
+    {
+     "label": "C",
+     "text": "Elevation of the mandible; retraction (posterior fibres)"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-02-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 3,
+   "section": "Skull and mandible",
+   "title": "Mandible, outer surface of ramus",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the bone."
+    },
+    {
+     "label": "B",
+     "text": "Which muscle is attached to the area marked by the arrow?"
+    },
+    {
+     "label": "C",
+     "text": "Mention its nerve supply."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Mandible"
+    },
+    {
+     "label": "B",
+     "text": "Masseter"
+    },
+    {
+     "label": "C",
+     "text": "Masseteric nerve (anterior division of mandibular nerve)"
+    }
+   ],
+   "note": "ramus ). السهم على السطح الخارجي للـmedial pterygoid( تصحيح: دي الصورة اللي كان تحتها سؤال السطح الداخلي .masseter )، فاإلجابةmental foramen (ناحية الـ",
+   "images": [
+    "/assets/practical/git/anatomy-03-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 4,
+   "section": "Skull and mandible",
+   "title": "Mandible, inner surface of ramus",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Which muscle is attached to the coloured area on the inner surface of the ramus?"
+    },
+    {
+     "label": "B",
+     "text": "Mention its nerve supply."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Medial pterygoid"
+    },
+    {
+     "label": "B",
+     "text": "Nerve to medial pterygoid (main trunk of mandibular nerve)"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-04-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 5,
+   "section": "Skull and mandible",
+   "title": "Mandible (diagram)",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the black area."
+    },
+    {
+     "label": "B",
+     "text": "Which muscle is attached to it?"
+    },
+    {
+     "label": "C",
+     "text": "Mention its nerve supply. Mouth, pharynx and salivary glands"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Inner surface of the ramus of the mandible"
+    },
+    {
+     "label": "B",
+     "text": "Medial pterygoid"
+    },
+    {
+     "label": "C",
+     "text": "Nerve to medial pterygoid (trunk of mandibular nerve)"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-05-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 6,
+   "section": "Skull and mandible",
+   "title": "Auditory tube",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the opening labelled 1."
+    },
+    {
+     "label": "B",
+     "text": "It connects which two cavities?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Pharyngeal opening of the auditory tube"
+    },
+    {
+     "label": "B",
+     "text": "Middle ear and nasopharynx"
+    }
+   ],
+   "note": ".tubal elevation  وحواليهاnasopharynx فتحة على الجدار الجانبي للـ",
+   "images": [
+    "/assets/practical/git/anatomy-06-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 7,
+   "section": "Skull and mandible",
+   "title": "Auditory tube",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify number (4)."
+    },
+    {
+     "label": "B",
+     "text": "Mention its two sites of opening."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Pharyngeal opening of the auditory tube"
+    },
+    {
+     "label": "B",
+     "text": "Nasopharynx and middle ear"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-07-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 8,
+   "section": "Skull and mandible",
+   "title": "Soft palate",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify structure no. 2."
+    },
+    {
+     "label": "B",
+     "text": "Mention two sensory nerves supplying it."
+    },
+    {
+     "label": "C",
+     "text": "Mention its motor supply."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Soft palate"
+    },
+    {
+     "label": "B",
+     "text": "Lesser palatine and glossopharyngeal"
+    },
+    {
+     "label": "C",
+     "text": "Pharyngeal plexus, except tensor veli palatini (mandibular nerve)"
+    }
+   ],
+   "note": ". بس، اكتب الحسي والحركيnerve supply لو قال",
+   "images": [
+    "/assets/practical/git/anatomy-08-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 9,
+   "section": "Skull and mandible",
+   "title": "Palatine tonsil",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure labelled 4."
+    },
+    {
+     "label": "B",
+     "text": "Mention its nerve supply."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Palatine tonsil"
+    },
+    {
+     "label": "B",
+     "text": "Glossopharyngeal and lesser palatine nerves"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-09-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 10,
+   "section": "Skull and mandible",
+   "title": "Palatine tonsil",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify structure no. 2."
+    },
+    {
+     "label": "B",
+     "text": "Mention two sensory nerves supplying it."
+    },
+    {
+     "label": "C",
+     "text": "Mention its arterial supply."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Palatine tonsil"
+    },
+    {
+     "label": "B",
+     "text": "Glossopharyngeal and lesser palatine"
+    },
+    {
+     "label": "C",
+     "text": "Tonsillar artery (from facial); also greater palatine"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-10-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 11,
+   "section": "Skull and mandible",
+   "title": "Genioglossus",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure labelled 3."
+    },
+    {
+     "label": "B",
+     "text": "Mention its nerve supply."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Genioglossus muscle"
+    },
+    {
+     "label": "B",
+     "text": "Hypoglossal nerve"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-11-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 12,
+   "section": "Skull and mandible",
+   "title": "Tongue",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the organ pointed at (1)."
+    },
+    {
+     "label": "B",
+     "text": "Mention two lymphatic drainage groups."
+    },
+    {
+     "label": "C",
+     "text": "What is the drainage of its tip?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Tongue"
+    },
+    {
+     "label": "B",
+     "text": "Submental and deep cervical (also submandibular)"
+    },
+    {
+     "label": "C",
+     "text": "Submental lymph nodes"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-12-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 13,
+   "section": "Skull and mandible",
+   "title": "Tongue",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the organ pointed at (1)."
+    },
+    {
+     "label": "B",
+     "text": "Mention two lymphatic drainage groups."
+    },
+    {
+     "label": "C",
+     "text": "What is the drainage of the tip?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Tongue (tip)"
+    },
+    {
+     "label": "B",
+     "text": "Submental and deep cervical (also submandibular)"
+    },
+    {
+     "label": "C",
+     "text": "Submental lymph nodes"
+    }
+   ],
+   "note": ".. اإلجابة المكتوبة هنا هي إجابة المصدرhard palate  شكله واصل للـ1 خلي بالك: في الصورة دي خط",
+   "images": [
+    "/assets/practical/git/anatomy-13-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 14,
+   "section": "Skull and mandible",
+   "title": "Parotid duct",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify structure no. 2."
+    },
+    {
+     "label": "B",
+     "text": "Mention two structures it pierces."
+    },
+    {
+     "label": "C",
+     "text": "Where does it open?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Parotid duct"
+    },
+    {
+     "label": "B",
+     "text": "Buccal pad of fat and buccinator (also buccopharyngeal fascia and mucosa)"
+    },
+    {
+     "label": "C",
+     "text": "Vestibule of the mouth, opposite the upper 2nd molar"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-14-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 15,
+   "section": "Skull and mandible",
+   "title": "Parotid gland",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the pointed structure."
+    },
+    {
+     "label": "B",
+     "text": "Mention two structures pierced by its duct."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Parotid gland"
+    },
+    {
+     "label": "B",
+     "text": "Buccal pad of fat and buccinator"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-15-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 16,
+   "section": "Skull and mandible",
+   "title": "Submandibular gland",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the gland (no. 4)."
+    },
+    {
+     "label": "B",
+     "text": "Mention its medial relations (include two muscles)."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Submandibular gland"
+    },
+    {
+     "label": "B",
+     "text": "Mylohyoid, hyoglossus, lingual nerve, hypoglossal nerve, submandibular ganglion"
+    }
+   ],
+   "note": ".تحت حرف الفك",
+   "images": [
+    "/assets/practical/git/anatomy-16-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 17,
+   "section": "Skull and mandible",
+   "title": "Submandibular gland",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the pointed structure."
+    },
+    {
+     "label": "B",
+     "text": "Mention two nerves medial to it. Stomach and liver"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Submandibular gland"
+    },
+    {
+     "label": "B",
+     "text": "Lingual and hypoglossal nerves"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-17-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 18,
+   "section": "Skull and mandible",
+   "title": "Lesser curvature",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the border pointed by the arrow."
+    },
+    {
+     "label": "B",
+     "text": "Mention the arteries along it."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Lesser curvature of the stomach"
+    },
+    {
+     "label": "B",
+     "text": "Right and left gastric arteries"
+    }
+   ],
+   "note": ".greater (gastroepiploic) = . الطويل المحدبlesser (gastric) = القصير المقعر",
+   "images": [
+    "/assets/practical/git/anatomy-18-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 19,
+   "section": "Skull and mandible",
+   "title": "Greater curvature",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the pointed part."
+    },
+    {
+     "label": "B",
+     "text": "Mention two arteries related to it."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Greater curvature of the stomach"
+    },
+    {
+     "label": "B",
+     "text": "Right and left gastroepiploic arteries"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-19-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 20,
+   "section": "Skull and mandible",
+   "title": "Stomach, posterior",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify this surface."
+    },
+    {
+     "label": "B",
+     "text": "Mention two relations."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Posterior surface of the stomach"
+    },
+    {
+     "label": "B",
+     "text": "Pancreas, splenic artery (also left kidney, left suprarenal, spleen, left crus, transverse mesocolon)"
+    }
+   ],
+   "note": ".stomach bed كل العالقات دي اسمها",
+   "images": [
+    "/assets/practical/git/anatomy-20-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 21,
+   "section": "Skull and mandible",
+   "title": "Stomach, posterior",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Posterior surface of the stomach: mention two relations."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Pancreas, left kidney (also spleen, left suprarenal, splenic artery, left crus, transverse mesocolon)"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-21-1.jpg"
+   ],
+   "marks": 1
+  },
+  {
+   "subject": "Anatomy",
+   "n": 22,
+   "section": "Skull and mandible",
+   "title": "Bare area",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the area pointed by the blue arrow."
+    },
+    {
+     "label": "B",
+     "text": "Mention two groups of its lymphatic drainage."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Bare area of the liver"
+    },
+    {
+     "label": "B",
+     "text": "Subphrenic and posterior mediastinal lymph nodes"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-22-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 23,
+   "section": "Skull and mandible",
+   "title": "Liver",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the organ and surface."
+    },
+    {
+     "label": "B",
+     "text": "Mention its relations."
+    },
+    {
+     "label": "C",
+     "text": "Mention a ligament attached to the organ."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Liver, right surface"
+    },
+    {
+     "label": "B",
+     "text": "Diaphragm; right lung and pleura; ribs 7–11"
+    },
+    {
+     "label": "C",
+     "text": "Falciform ligament"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-23-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Anatomy",
+   "n": 24,
+   "section": "Skull and mandible",
+   "title": "Liver, right surface",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the organ and the marked surface."
+    },
+    {
+     "label": "B",
+     "text": "Which ribs are related to this surface?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Liver, right surface"
+    },
+    {
+     "label": "B",
+     "text": "Ribs 7–11"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-24-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 25,
+   "section": "Skull and mandible",
+   "title": "Liver, right surface",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the surface marked by the arrow."
+    },
+    {
+     "label": "B",
+     "text": "Mention two ribs related to it. Duodenum and pancreas"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Right (lateral) surface of the liver"
+    },
+    {
+     "label": "B",
+     "text": "Any two of ribs 7–11"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-25-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 26,
+   "section": "Skull and mandible",
+   "title": "Pancreas",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify part (c)."
+    },
+    {
+     "label": "B",
+     "text": "Mention two posterior relations."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Body of the pancreas"
+    },
+    {
+     "label": "B",
+     "text": "Aorta, left kidney (also left crus, left psoas, left suprarenal, splenic vein)"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-26-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 27,
+   "section": "Skull and mandible",
+   "title": "Pancreas",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify part (h)."
+    },
+    {
+     "label": "B",
+     "text": "Mention two posterior relations."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Body of the pancreas"
+    },
+    {
+     "label": "B",
+     "text": "Left psoas major, left kidney (also aorta, splenic vein)"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-27-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 28,
+   "section": "Skull and mandible",
+   "title": "Pancreas",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify part (e)."
+    },
+    {
+     "label": "B",
+     "text": "Mention two posterior relations."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Head of the pancreas"
+    },
+    {
+     "label": "B",
+     "text": "IVC, renal veins, common bile duct"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-28-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 29,
+   "section": "Skull and mandible",
+   "title": "Duodenum",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify part (c)."
+    },
+    {
+     "label": "B",
+     "text": "Mention two posterior relations. Posterior abdominal wall and vessels"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "3rd part of the duodenum"
+    },
+    {
+     "label": "B",
+     "text": "Abdominal aorta and IVC"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-29-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 30,
+   "section": "Skull and mandible",
+   "title": "Abdominal aorta",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify structure (b)."
+    },
+    {
+     "label": "B",
+     "text": "At what level does it end, and into what?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Abdominal aorta"
+    },
+    {
+     "label": "B",
+     "text": "At L4, into the two common iliac arteries"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-30-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 31,
+   "section": "Skull and mandible",
+   "title": "Abdominal aorta",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify (b)."
+    },
+    {
+     "label": "B",
+     "text": "Mention two of its branches at the level of L4."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Abdominal aorta"
+    },
+    {
+     "label": "B",
+     "text": "Two common iliac arteries and median sacral artery"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-31-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 32,
+   "section": "Skull and mandible",
+   "title": "Abdominal aorta",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the pointed part at (b)."
+    },
+    {
+     "label": "B",
+     "text": "Mention a branch at the upper border of L1."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Abdominal aorta"
+    },
+    {
+     "label": "B",
+     "text": "Coeliac trunk"
+    }
+   ],
+   "note": ".)T12 ، لكنها بتطلع أعلى شوية (حواليinferior phrenic تصحيح: المصدر كتب كمان",
+   "images": [
+    "/assets/practical/git/anatomy-32-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 33,
+   "section": "Skull and mandible",
+   "title": "IVC",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify structure (c)."
+    },
+    {
+     "label": "B",
+     "text": "Where and how is it formed?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Inferior vena cava"
+    },
+    {
+     "label": "B",
+     "text": "At L5, by union of the two common iliac veins"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-33-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 34,
+   "section": "Skull and mandible",
+   "title": "IVC",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify structure (c)."
+    },
+    {
+     "label": "B",
+     "text": "Mention its formation and level of beginning."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Inferior vena cava"
+    },
+    {
+     "label": "B",
+     "text": "Union of the two common iliac veins at L5"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-34-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Anatomy",
+   "n": 35,
+   "section": "Skull and mandible",
+   "title": "Psoas major",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify muscle (c)."
+    },
+    {
+     "label": "B",
+     "text": "Mention the nerve emerging from its anterior surface."
+    },
+    {
+     "label": "C",
+     "text": "Mention its root value."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Psoas major"
+    },
+    {
+     "label": "B",
+     "text": "Genitofemoral nerve"
+    },
+    {
+     "label": "C",
+     "text": "L1, L2"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/anatomy-35-1.jpg"
+   ],
+   "marks": 3
+  },
+  {
+   "subject": "Physiology",
+   "n": 1,
+   "section": "Measuring tools",
+   "title": "Measuring tape",
+   "questions": [
+    {
+     "label": "A",
+     "text": "What is this device used to measure?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the device."
+    },
+    {
+     "label": "C",
+     "text": "Which material is best?"
+    },
+    {
+     "label": "D",
+     "text": "What is the healthy waist limit in adults?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Waist circumference (also hip circumference)"
+    },
+    {
+     "label": "B",
+     "text": "Measuring tape"
+    },
+    {
+     "label": "C",
+     "text": "Flexible, non-stretchable (plastic / fibreglass)"
+    },
+    {
+     "label": "D",
+     "text": "Men < 102 cm, women < 88 cm"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/physiology-01-1.jpg"
+   ],
+   "marks": 4
+  },
+  {
+   "subject": "Physiology",
+   "n": 2,
+   "section": "Measuring tools",
+   "title": "Tools",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Which tape measurement indicates abdominal obesity?"
+    },
+    {
+     "label": "B",
+     "text": "What is measured by a weighing scale?"
+    },
+    {
+     "label": "C",
+     "text": "With a scale and a stadiometer we can calculate ......"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Waist circumference"
+    },
+    {
+     "label": "B",
+     "text": "Body weight"
+    },
+    {
+     "label": "C",
+     "text": "BMI"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 3
+  },
+  {
+   "subject": "Physiology",
+   "n": 3,
+   "section": "Measuring tools",
+   "title": "Body composition analyser",
+   "questions": [
+    {
+     "label": "A",
+     "text": "What does this device measure? BMI"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Body fat percentage (body composition)"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/physiology-03-1.jpg"
+   ],
+   "marks": 1
+  },
+  {
+   "subject": "Physiology",
+   "n": 4,
+   "section": "Measuring tools",
+   "title": "BMI calculations",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Write the formula of BMI."
+    },
+    {
+     "label": "B",
+     "text": "Female, 160 cm, 110 kg: calculate BMI."
+    },
+    {
+     "label": "C",
+     "text": "Female, 160 cm, 90 kg: calculate BMI."
+    },
+    {
+     "label": "D",
+     "text": "Male, 1.90 m, 150 kg: is he obese, and which class? a) not obese   b) class 1   c) class 2   d) class 3"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Weight (kg) / height² (m²)"
+    },
+    {
+     "label": "B",
+     "text": "110 / 1.6² = 43.0 (class III)"
+    },
+    {
+     "label": "C",
+     "text": "90 / 1.6² = 35.2 (class II)"
+    },
+    {
+     "label": "D",
+     "text": "d) Class 3 (BMI = 41.6)"
+    }
+   ],
+   "note": ".class 3  فأكترoverweight، 30–34.9 class 1، 35–39.9 class 2، 40 29.9–25 ، طبيعي24.9–18.5",
+   "images": [],
+   "marks": 4
+  },
+  {
+   "subject": "Physiology",
+   "n": 5,
+   "section": "Measuring tools",
+   "title": "BMI classes",
+   "questions": [
+    {
+     "label": "A",
+     "text": "A male has BMI = 42. Which class of obesity? (1, 2, 3)"
+    },
+    {
+     "label": "B",
+     "text": "A male has BMI = 24. He is: a) healthy   b) overweight   c) obese Body fat and waist/hip ratio"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Class 3"
+    },
+    {
+     "label": "B",
+     "text": "a) Healthy"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 2
+  },
+  {
+   "subject": "Physiology",
+   "n": 6,
+   "section": "Measuring tools",
+   "title": "26% body fat",
+   "questions": [
+    {
+     "label": "A",
+     "text": "A male and a female both have 26% body fat. Who is obese? a) both   b) male only   c) female only"
+    },
+    {
+     "label": "B",
+     "text": "Why?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "b) Male only"
+    },
+    {
+     "label": "B",
+     "text": "Male cut-off > 25%; female cut-off about > 32%"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 2
+  },
+  {
+   "subject": "Physiology",
+   "n": 7,
+   "section": "Measuring tools",
+   "title": "Body fat",
+   "questions": [
+    {
+     "label": "A",
+     "text": "A male has 42% body fat. Is he obese? Why?"
+    },
+    {
+     "label": "B",
+     "text": "Is a female with 27% body fat obese? a) yes, above 25   b) no, below 30   c) no, below 32"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Yes, above the male cut-off of 25%"
+    },
+    {
+     "label": "B",
+     "text": "c) No, below 32%"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 2
+  },
+  {
+   "subject": "Physiology",
+   "n": 8,
+   "section": "Measuring tools",
+   "title": "Waist/hip ratio",
+   "questions": [
+    {
+     "label": "A",
+     "text": "A female has a waist/hip ratio of 0.75. She is: a) normal, below 0.9   b) normal, below 0.8   c) obese, above 0.7"
+    },
+    {
+     "label": "B",
+     "text": "A measuring tape is used in: a) hip circumference   b) BMI   c) body fat"
+    },
+    {
+     "label": "C",
+     "text": "Female: hip 105, waist 95. Calculate the waist/hip ratio. Athletes, disease and metabolic rate"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "b) Normal"
+    },
+    {
+     "label": "B",
+     "text": "a) Hip circumference"
+    },
+    {
+     "label": "C",
+     "text": "95 / 105 = 0.90 (above 0.85: abdominal obesity)"
+    }
+   ],
+   "note": ".0.9  والراجل فوق0.85 الحد المعتاد: الست فوق",
+   "images": [],
+   "marks": 3
+  },
+  {
+   "subject": "Physiology",
+   "n": 9,
+   "section": "Measuring tools",
+   "title": "Athletes",
+   "questions": [
+    {
+     "label": "A",
+     "text": "What is the most accurate method to assess obesity in an athlete?"
+    },
+    {
+     "label": "B",
+     "text": "Why is BMI inaccurate in muscular people?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Body fat percentage (e.g. DEXA)"
+    },
+    {
+     "label": "B",
+     "text": "High muscle mass raises weight and BMI without excess fat"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 2
+  },
+  {
+   "subject": "Physiology",
+   "n": 10,
+   "section": "Measuring tools",
+   "title": "Obesity risk",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Which disease is he most likely to get? (hypotension / coronary heart disease / diabetes insipidus)"
+    },
+    {
+     "label": "B",
+     "text": "Mention one method to measure abdominal obesity."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Coronary heart disease"
+    },
+    {
+     "label": "B",
+     "text": "Waist circumference"
+    }
+   ],
+   "note": "",
+   "images": [
+    "/assets/practical/git/physiology-10-1.jpg"
+   ],
+   "marks": 2
+  },
+  {
+   "subject": "Physiology",
+   "n": 11,
+   "section": "Measuring tools",
+   "title": "Obesity diseases",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Which disease is present in an obese patient? a) hypotension   b) diabetes mellitus   c) healthy coronary arteries"
+    },
+    {
+     "label": "B",
+     "text": "Mention one disease associated with obesity."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "b) Diabetes mellitus"
+    },
+    {
+     "label": "B",
+     "text": "Hypertension"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 2
+  },
+  {
+   "subject": "Physiology",
+   "n": 12,
+   "section": "Measuring tools",
+   "title": "Active metabolic rate",
+   "questions": [
+    {
+     "label": "A",
+     "text": "A very active female trains 6 days a week, BMR 1700. Active metabolic rate?"
+    },
+    {
+     "label": "B",
+     "text": "A male trains 6 days a week, BMR 1800. a) ×1.2   b) ×1.3   c) ×1.5   d) ×1.7"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "1700 × 1.7 = 2890 kcal/day"
+    },
+    {
+     "label": "B",
+     "text": "d) 1800 × 1.7 = 3060 kcal/day"
+    }
+   ],
+   "note": ". لو دي اللي في الختيارات1.7  للنشاط ده، اختار1.725 بعض الجداول بتكتب",
+   "images": [],
+   "marks": 2
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 1,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "AAS",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention two applications of AAS."
+    },
+    {
+     "label": "B",
+     "text": "What is the principle of AAS?"
+    },
+    {
+     "label": "C",
+     "text": "List two components of AAS."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Metals in biological fluids (blood/urine); monitoring heavy metals in the environment; pharmaceutical industry"
+    },
+    {
+     "label": "B",
+     "text": "Atoms absorb light at specific wavelengths; absorbance is proportional to concentration (read from a calibration curve)"
+    },
+    {
+     "label": "C",
+     "text": "Nebulizer and hollow cathode lamp"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 3
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 2,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Atomization",
+   "questions": [
+    {
+     "label": "A",
+     "text": "What is atomization?"
+    },
+    {
+     "label": "B",
+     "text": "What is the function of the atomizer?"
+    },
+    {
+     "label": "C",
+     "text": "Mention the two types of atomizer. Plasma proteins"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Converting the sample into free ground-state gaseous atoms"
+    },
+    {
+     "label": "B",
+     "text": "Produces free atoms using high temperature"
+    },
+    {
+     "label": "C",
+     "text": "Flame and graphite furnace"
+    }
+   ],
+   "note": ". يعمل ذراتAtomizer  يعمل رذاذ، والـNebulizer الـ",
+   "images": [],
+   "marks": 3
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 3,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Calculations",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Name the equation used with the standard."
+    },
+    {
+     "label": "B",
+     "text": "A sample 0.3, A standard 0.2, standard 8 g/dL. Calculate and comment."
+    },
+    {
+     "label": "C",
+     "text": "A sample 0.2, A standard 0.4, standard 8 g/dL. Calculate and comment."
+    },
+    {
+     "label": "D",
+     "text": "A sample 0.06, A standard 0.09, standard 10 g/dL. Calculate and comment."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "C sample = (A sample / A standard) × C standard"
+    },
+    {
+     "label": "B",
+     "text": "12 g/dL: hyperproteinaemia"
+    },
+    {
+     "label": "C",
+     "text": "4 g/dL: hypoproteinaemia"
+    },
+    {
+     "label": "D",
+     "text": "6.7 g/dL: normal"
+    }
+   ],
+   "note": ".standard  هو تركيز الـ8 ، والصح إن8 تصحيح: في المصدر مكتوب إن تركيز العينة",
+   "images": [],
+   "marks": 4
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 4,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Plasma proteins",
+   "questions": [
+    {
+     "label": "A",
+     "text": "What is the normal level of total plasma proteins?"
+    },
+    {
+     "label": "B",
+     "text": "When might it increase?"
+    },
+    {
+     "label": "C",
+     "text": "All plasma proteins are synthesized in ...... except ...... which are synthesized in ...... Sodium and potassium"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "6–8 g/dL"
+    },
+    {
+     "label": "B",
+     "text": "Dehydration or chronic inflammation"
+    },
+    {
+     "label": "C",
+     "text": "Liver; gamma globulins; reticuloendothelial system"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 3
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 5,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Na and K",
+   "questions": [
+    {
+     "label": "A",
+     "text": "What are the normal serum Na and K levels?"
+    },
+    {
+     "label": "B",
+     "text": "What is the main regulatory function of aldosterone?"
+    },
+    {
+     "label": "C",
+     "text": "What is the effect of kidney failure on Na and K?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Na 135–145 mmol/L; K 3.5–5.5 mmol/L"
+    },
+    {
+     "label": "B",
+     "text": "Na/K balance and blood pressure: Na reabsorption and K excretion"
+    },
+    {
+     "label": "C",
+     "text": "Hyperkalaemia; Na usually decreases (water retention)"
+    }
+   ],
+   "note": ".145–135 ، والمعتمدNa 135–150 تصحيح: ساليد من المصدر كتب",
+   "images": [],
+   "marks": 3
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 6,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Hypernatraemia",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention 3 causes of hypernatraemia."
+    },
+    {
+     "label": "B",
+     "text": "What is the Na level in diabetes insipidus?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Diabetes insipidus, Cushing, Conn, hypertonic saline / NaHCO3, saltwater drowning, excessive sweating, osmotic diuresis"
+    },
+    {
+     "label": "B",
+     "text": "Increased (hypernatraemia)"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 2
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 7,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Hypokalaemia",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention 3 causes of hypokalaemia."
+    },
+    {
+     "label": "B",
+     "text": "How does diarrhoea cause hypokalaemia?"
+    },
+    {
+     "label": "C",
+     "text": "How does metabolic alkalosis cause hypokalaemia?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Diarrhoea/vomiting, thiazide or loop diuretics, Conn or Cushing, metabolic alkalosis, insulin therapy, refeeding syndrome"
+    },
+    {
+     "label": "B",
+     "text": "Increased gastrointestinal loss of K"
+    },
+    {
+     "label": "C",
+     "text": "K moves from plasma into cells in exchange for H+ .alkalosis"
+    }
+   ],
+   "note": "هوhypokalaemia . اللي بيعملhyperkalaemia  بيعملacidosis ، لكن الـmetabolic acidosis تصحيح: المصدر كتب",
+   "images": [],
+   "marks": 3
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 8,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Hyperkalaemia",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention three causes of hyperkalaemia. Uric acid and newborn screening"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Metabolic acidosis, hypoaldosteronism, KCl salt substitutes"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 1
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 9,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Uric acid",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Uric acid is the main end product of ......"
+    },
+    {
+     "label": "B",
+     "text": "What are its sources?"
+    },
+    {
+     "label": "C",
+     "text": "Mention two dietary sources."
+    },
+    {
+     "label": "D",
+     "text": "Normal level in males and females?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Purine catabolism"
+    },
+    {
+     "label": "B",
+     "text": "Dietary purines and body nucleic acids"
+    },
+    {
+     "label": "C",
+     "text": "Red meat, liver (also kidney, shellfish, alcohol, fructose-rich drinks)"
+    },
+    {
+     "label": "D",
+     "text": "Males 3–7 mg/dL; females 2–6 mg/dL"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 4
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 10,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Hyperuricaemia",
+   "questions": [
+    {
+     "label": "A",
+     "text": "In 90–95% of cases, hyperuricaemia is ......"
+    },
+    {
+     "label": "B",
+     "text": "High cellular turnover, such as ...... and ......, could ...... the uric acid level."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Asymptomatic"
+    },
+    {
+     "label": "B",
+     "text": "Tumour lysis syndrome; leukaemia; raise"
+    }
+   ],
+   "note": "",
+   "images": [],
+   "marks": 2
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 11,
+   "section": "Atomic absorption spectroscopy (AAS)",
+   "title": "Newborn screening",
+   "questions": [
+    {
+     "label": "A",
+     "text": "In newborn screening it is measured twice: first time ......, second time ......"
+    },
+    {
+     "label": "B",
+     "text": "By which method?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "After birth; 48 hours after milk feeding"
+    },
+    {
+     "label": "B",
+     "text": "Fluorometric ninhydrin method"
+    }
+   ],
+   "note": ".phenylalanine (PKU) السؤال في المصدر من غير اسم المادة، والمقصود غال ًبا",
+   "images": [],
+   "marks": 2
+  }
+ ]
+}
