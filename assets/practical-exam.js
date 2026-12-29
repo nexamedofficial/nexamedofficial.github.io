@@ -7,6 +7,7 @@
   var LEGACY_KEY = 'nx.practical.cns.exam.v1';
   var KEY_PREFIX = 'nx.practical.cns.exam.v2.';
   var state = null, timer = null, filter = 'all';
+  var examOpen = false, tickFn = null, lastWrite = 0;
 
   function $(s, r) { return (r || mount).querySelector(s); }
   function el(tag, cls, txt) {
@@ -137,12 +138,20 @@
   /* ---------- home ---------- */
   function renderHome() {
     stopTimer();
+    examOpen = false; tickFn = null;
     focusMode(false);
     mount.innerHTML = '';
-    /* A draft whose time ran out is submitted before anything else is drawn. */
+    /* An attempt saved before the clock learned to pause carries a deadline and
+       no remaining time of its own. Give it one, once, from that deadline: it
+       comes back as a paused attempt, and only one whose time had already run
+       out is submitted. */
     for (var i = 0; i < DATA.sets.length; i++) {
-      var expired = readSet(DATA.sets[i].id);
-      if (expired && !expired.submitted && expired.endsAt <= Date.now()) { state = expired; submit(true); return; }
+      var old = readSet(DATA.sets[i].id);
+      if (!old || old.submitted || typeof old.remainingMs === 'number') continue;
+      old.remainingMs = Math.max(0, (old.endsAt || 0) - Date.now());
+      if (old.remainingMs <= 0) { state = old; submit(true); return; }
+      old.paused = true;
+      try { localStorage.setItem(keyFor(old.setId), JSON.stringify(old)); } catch (e) {}
     }
     DATA.sets.forEach(function (set) {
       var saved = readSet(set.id);
@@ -150,10 +159,17 @@
       card.appendChild(el('h3', null, set.title));
       card.appendChild(el('p', 'nx-meta', set.spots.length + ' spots · ' + totalParts(set) + ' answers · ' + set.minutes + ' minutes'));
       if (saved && !saved.submitted) {
-        var left = Math.max(0, saved.endsAt - Date.now());
+        var left = typeof saved.remainingMs === 'number' ? saved.remainingMs : Math.max(0, saved.endsAt - Date.now());
         card.appendChild(el('p', 'nx-note', 'Attempt in progress · ' + fmt(left) + ' left · ' + modeLabel(saved.mode)));
         var b = el('button', 'button nx-start', 'Resume exam');
-        b.onclick = function () { state = saved; renderExam(); };
+        b.onclick = function () {
+          state = saved;
+          if (typeof state.remainingMs !== 'number') {
+            state.remainingMs = Math.max(0, (state.endsAt || 0) - Date.now());
+            state.paused = true;
+          }
+          renderExam();
+        };
         card.appendChild(b);
         var d = el('button', 'button secondary nx-start', 'Discard attempt');
         d.onclick = function () {
@@ -179,7 +195,7 @@
     });
     mount.appendChild(el('p', 'nx-help',
       'Answer every spot in writing. The score is worked out when you submit, never before. ' +
-      'The timer keeps running if you leave; come back and pick up where you stopped.'));
+      'The clock stops while you are away and picks up from the same time when you come back.'));
   }
 
   function modeChoice(set) {
@@ -211,7 +227,9 @@
   function start(set, mode) {
     state = {
       setId: set.id, idx: 0, startedAt: Date.now(),
+      remainingMs: set.minutes * 60000,
       endsAt: Date.now() + set.minutes * 60000,
+      paused: false,
       answers: {}, marks: {}, submitted: false, mode: mode === 'spot' ? 'spot' : 'end'
     };
     write();
@@ -220,6 +238,23 @@
 
   /* ---------- exam ---------- */
   function stopTimer() { if (timer) { clearInterval(timer); timer = null; } }
+  /* The clock stops when the student leaves and starts again from the same time
+     when they come back. remainingMs is the value that is kept; endsAt is only how
+     a running clock is drawn, so a suspended tab can never eat the time. */
+  function pauseClock() {
+    if (!state || state.submitted || !examOpen || state.paused) return;
+    state.remainingMs = Math.max(0, state.endsAt - Date.now());
+    state.paused = true;
+    stopTimer();
+    write();
+  }
+  function resumeClock() {
+    if (!state || state.submitted || !examOpen || !state.paused) return;
+    state.endsAt = Date.now() + state.remainingMs;
+    state.paused = false;
+    write();
+    if (tickFn) { stopTimer(); tickFn(); timer = setInterval(tickFn, 1000); }
+  }
   function focusMode(on) {
     var sp = document.querySelector('.sp');
     if (sp) sp.classList.toggle('nx-focus', !!on);
@@ -236,13 +271,18 @@
 
   function renderExam() {
     stopTimer();
+    examOpen = true;
+    /* opening the exam always means the student is here: a paused attempt starts
+       its clock again from the time it was paused with */
+    if (typeof state.remainingMs !== 'number') state.remainingMs = Math.max(0, (state.endsAt || 0) - Date.now());
+    if (state.paused) { state.endsAt = Date.now() + state.remainingMs; state.paused = false; write(); }
     var set = setOf(state.setId), spot = set.spots[state.idx];
     mount.innerHTML = '';
     var bar = el('div', 'nx-bar');
     bar.appendChild(el('div', 'nx-bar-t', set.title));
     bar.appendChild(el('div', 'nx-bar-p', 'Spot ' + (state.idx + 1) + ' of ' + set.spots.length + ' · ' + spot.subject));
     bar.appendChild(el('span', 'nx-mode', modeLabel(state.mode)));
-    var clock = el('div', 'nx-clock', fmt(state.endsAt - Date.now()));
+    var clock = el('div', 'nx-clock', fmt(state.paused ? state.remainingMs : state.endsAt - Date.now()));
     bar.appendChild(clock);
     mount.appendChild(bar);
 
@@ -308,11 +348,18 @@
     mount.appendChild(end);
 
     function tick() {
-      var left = state.endsAt - Date.now();
+      var left = state.paused ? state.remainingMs : state.endsAt - Date.now();
+      if (!state.paused) {
+        state.remainingMs = Math.max(0, left);
+        /* the kept value is refreshed as it goes, so a tab that is killed without
+           a pagehide still comes back with the time it had */
+        if (Date.now() - lastWrite > 5000) { lastWrite = Date.now(); write(); }
+      }
       clock.textContent = fmt(left);
       clock.className = 'nx-clock' + (left <= 60000 ? ' is-low' : left <= 300000 ? ' is-warn' : '');
-      if (left <= 0) { stopTimer(); submit(true); }
+      if (left <= 0 && !state.paused) { stopTimer(); submit(true); }
     }
+    tickFn = tick;
     tick();
     timer = setInterval(tick, 1000);
     focusMode(true);
@@ -356,6 +403,7 @@
   /* ---------- result / review ---------- */
   function renderResult(expired) {
     stopTimer();
+    examOpen = false; tickFn = null;
     focusMode(true);
     autoMark();
     write();
@@ -432,6 +480,17 @@
     renderResult();
     window.scrollTo(0, scroll);
   }
+
+  /* leaving the page, hiding the tab and locking the phone all stop the clock;
+     coming back starts it again from the same time. The interval alone cannot be
+     trusted for this: a backgrounded tab has its timers suspended. */
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) pauseClock(); else resumeClock();
+  });
+  window.addEventListener('pagehide', pauseClock);
+  window.addEventListener('beforeunload', pauseClock);
+  window.addEventListener('pageshow', function () { if (examOpen) resumeClock(); });
+  window.addEventListener('focus', function () { if (examOpen) resumeClock(); });
 
   migrateLegacy();
   renderHome();
