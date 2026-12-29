@@ -1,15 +1,19 @@
-/* NEXAMED practical spot exams. Data: /assets/practical-cns-exams.js */
+/* NEXAMED practical spot exams. Data: /assets/practical-cns-exams.js (CNS) or
+   /assets/practical-<bank>-exams.js (window.NX_PRACTICAL_DATA). Every bank keeps
+   its own attempts: the storage keys carry the bank's id, so a GIT attempt and a
+   CNS attempt never overwrite each other. */
 (function () {
   'use strict';
-  var DATA = window.NX_PRACTICAL_CNS;
+  var DATA = window.NX_PRACTICAL_DATA || window.NX_PRACTICAL_CNS;
   var mount = document.getElementById('nxExam');
   if (!DATA || !mount) return;
-  var LEGACY_KEY = 'nx.practical.cns.exam.v1';
-  var KEY_PREFIX = 'nx.practical.cns.exam.v2.';
+  var BANK = DATA.id || 'cns';
+  var LEGACY_KEY = 'nx.practical.' + BANK + '.exam.v1';
+  var KEY_PREFIX = 'nx.practical.' + BANK + '.exam.v2.';
   /* every finished attempt is kept, per exam, newest first. The answers are text,
      so twenty of them are a few kilobytes; the cap keeps the browser's storage
      from growing without a limit. */
-  var HISTORY_PREFIX = 'nx.practical.cns.history.v1.';
+  var HISTORY_PREFIX = 'nx.practical.' + BANK + '.history.v1.';
   var HISTORY_CAP = 20;
   var state = null, timer = null, filter = 'all';
   var examOpen = false, tickFn = null, lastWrite = 0;
@@ -323,6 +327,22 @@
     var sp = document.querySelector('.sp');
     if (sp) sp.classList.toggle('nx-focus', !!on);
   }
+  /* a spot may carry one image or several (a slide and a diagram, say) */
+  function spotImages(spot) {
+    var list = (spot.images && spot.images.length) ? spot.images : (spot.img ? [spot.img] : []);
+    return list;
+  }
+  /* the book's own Arabic note, kept in its own script and direction */
+  function noteEl(text) {
+    var n = el('p', 'nx-note-ar', text);
+    n.setAttribute('dir', 'rtl');
+    n.setAttribute('lang', 'ar');
+    return n;
+  }
+  function questionOf(spot, i) {
+    var q = (spot.questions || [])[i];
+    return q && q.text ? q : null;
+  }
   function imageLink(src, alt, cls) {
     var a = el('a', 'nx-open');
     a.href = src; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open full size';
@@ -351,13 +371,16 @@
     mount.appendChild(bar);
 
     var body = el('div', 'nx-q');
-    body.appendChild(imageLink(spot.img, set.title + ' spot ' + spot.n, 'nx-img'));
+    spotImages(spot).forEach(function (src, k, all) {
+      body.appendChild(imageLink(src, set.title + ' spot ' + spot.n + (all.length > 1 ? ' · image ' + (k + 1) : ''), 'nx-img'));
+    });
 
     var saved = state.answers[spot.id] || [];
     var inputs = [];
     spot.answers.forEach(function (a, i) {
       var wrap = el('label', 'nx-field');
-      wrap.appendChild(el('span', 'nx-field-l', 'Answer ' + (i + 1)));
+      var qq = questionOf(spot, i);
+      wrap.appendChild(el('span', 'nx-field-l', qq ? ((qq.label ? qq.label + ') ' : '') + qq.text) : 'Answer ' + (i + 1)));
       var inp = el('input', 'nx-input');
       inp.type = 'text'; inp.autocomplete = 'off'; inp.spellcheck = 'false';
       inp.placeholder = 'Write your answer';
@@ -380,10 +403,12 @@
       ansBox.appendChild(el('p', 'nx-ans-t', 'Model answer'));
       spot.answers.forEach(function (a, i) {
         var p = el('p');
-        p.appendChild(el('span', 'nx-lab', 'Answer ' + (i + 1)));
+        var qq = questionOf(spot, i);
+        p.appendChild(el('span', 'nx-lab', qq && qq.label ? qq.label : 'Answer ' + (i + 1)));
         p.appendChild(el('span', null, a.text));
         ansBox.appendChild(p);
       });
+      if (spot.note) ansBox.appendChild(noteEl(spot.note));
       ansBox.style.display = 'none';
       body.appendChild(ansBox);
     }
@@ -506,9 +531,19 @@
       if (filter === 'todo' && !todo) return;
       var card = el('article', 'nx-rspot' + (missed ? ' is-missed' : ''));
       card.appendChild(el('p', 'nx-rno', spot.subject + ' · spot ' + spot.n));
-      card.appendChild(imageLink(spot.img, 'spot ' + spot.n, 'nx-img nx-img-sm'));
+      spotImages(spot).forEach(function (src, k, all) {
+        card.appendChild(imageLink(src, 'spot ' + spot.n + (all.length > 1 ? ' · image ' + (k + 1) : ''), 'nx-img nx-img-sm'));
+      });
+      if (spot.title) card.appendChild(el('p', 'nx-rnote', spot.title));
       spot.answers.forEach(function (ans, i) {
         var row = el('div', 'nx-part' + (m[i] === 'c' ? ' is-c' : m[i] === 'w' ? ' is-w' : ''));
+        var qq = questionOf(spot, i);
+        if (qq) {
+          var qp = el('p', 'nx-qtext');
+          qp.appendChild(el('span', 'nx-lab', qq.label || 'Q'));
+          qp.appendChild(el('span', null, qq.text));
+          row.appendChild(qp);
+        }
         var you = el('p', 'nx-you');
         you.appendChild(el('span', 'nx-lab', 'You'));
         you.appendChild(el('span', null, (a[i] || '').trim() || '—'));
@@ -526,6 +561,7 @@
         row.appendChild(mk);
         card.appendChild(row);
       });
+      if (spot.note) card.appendChild(noteEl(spot.note));
       list.appendChild(card);
     });
     mount.appendChild(list);

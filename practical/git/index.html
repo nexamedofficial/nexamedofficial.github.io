@@ -2,56 +2,150 @@
 <html lang="en">
 <head>
 <script src="/assets/gate.js?v=5"></script>
+<script>try{if(!sessionStorage.getItem('nx-splash')&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){var r=document.documentElement;r.className=(r.className+' nx-splash').trim();sessionStorage.setItem('nx-splash','1');}}catch(e){}</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NEXAMED | GIT practical spots — 64 spots</title>
-<meta name="description" content="64 GIT practical spots from the GIT Practical book, subject by subject, each with its image, its questions, its model answer and its marks.">
+<meta name="description" content="64 GIT practical spots: look at the image or read the question, answer it yourself, then open the answer.">
+<!-- nx-seo -->
 <link rel="canonical" href="https://nexamedofficial.github.io/practical/git/">
+<meta property="og:site_name" content="NEXAMED">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GIT | 64 spots">
+<meta property="og:description" content="64 GIT practical spots: look at the image or read the question, answer it yourself, then open the answer.">
+<meta property="og:url" content="https://nexamedofficial.github.io/practical/git/">
+<meta property="og:image" content="https://nexamedofficial.github.io/assets/share/nexamed-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NEXAMED, a medical study platform">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GIT | 64 spots">
+<meta name="twitter:description" content="64 GIT practical spots: look at the image or read the question, answer it yourself, then open the answer.">
+<meta name="twitter:image" content="https://nexamedofficial.github.io/assets/share/nexamed-share.png">
+<!-- /nx-seo -->
+<meta name="theme-color" content="#06131d">
 <link rel="icon" href="/assets/favicon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NEXAMED">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=32">
 <script src="/assets/theme.js"></script>
 <style>
-  .gi{max-width:980px;margin:0 auto;padding:8px 16px 56px}
-  .gi h1{margin:.15em 0 .2em}
-  .gi .lede{opacity:.82;margin:0 0 18px}
-  .gi-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
-  .gi-nav a{padding:7px 14px;border:1px solid var(--line-2,#d8d2c6);border-radius:999px;text-decoration:none;font-size:.9rem;color:inherit;background:var(--surface-tile-c,#fff)}
-  .gi-section h2{margin:34px 0 14px;font-size:1.15rem;letter-spacing:.01em}
-  .gi-section h2 span{font-size:.8rem;font-weight:500;opacity:.6;margin-left:8px}
-  .gi-spot{display:grid;grid-template-columns:196px 1fr;border:1px solid var(--line-2,#e2ddd2);border-radius:16px;overflow:hidden;margin:0 0 18px;background:var(--surface-tile-c,#fff)}
-  .gi-side{background:#5c1230;color:#f7e9ee;padding:16px 16px 18px;display:flex;flex-direction:column;gap:2px}
-  .gi-side .gi-exam{font-family:Orbitron,Manrope,sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#e8b7c6;margin:0}
-  .gi-side .gi-subj{font-size:.95rem;font-weight:700;margin:10px 0 0}
-  .gi-side .gi-no{font-size:1.5rem;font-weight:800;line-height:1.1;margin:2px 0 0}
-  .gi-side .gi-sec{font-size:.8rem;opacity:.85;margin:6px 0 0;line-height:1.35}
-  .gi-side .gi-marks{margin:auto 0 0;padding-top:12px;font-size:.8rem;letter-spacing:.06em;color:#e8b7c6}
-  .gi-body{padding:16px 18px 18px;min-width:0}
-  .gi-label{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;opacity:.55;margin:0 0 8px}
-  .gi-figs{display:grid;gap:10px;margin:0 0 12px;max-width:560px}
-  .gi-fig{display:block;border:1px solid var(--line-2,#e2ddd2);border-radius:10px;overflow:hidden;background:#fff}
-  .gi-fig img{display:block;width:100%;height:auto;max-height:320px;object-fit:contain;background:#fff}
-  .gi-qs{margin:0 0 12px;padding-left:0;list-style:none;line-height:1.6}
-  .gi-qs li{margin:0 0 6px}
-  .gi-ans{border-top:1px dashed var(--line-2,#e2ddd2);padding-top:10px}
-  .gi-ans summary{cursor:pointer;font-weight:700;color:#5c1230;list-style:none}
-  html[data-theme="dark"] .gi-ans summary{color:#e8b7c6}
-  .gi-ans summary::-webkit-details-marker{display:none}
-  .gi-ans summary::before{content:"▸ ";opacity:.7}
-  .gi-ans[open] summary::before{content:"▾ "}
-  .gi-title{font-weight:700;margin:10px 0 4px}
-  .gi-as{margin:0;padding-left:0;list-style:none;line-height:1.6}
-  .gi-note{margin:10px 0 0;padding:8px 10px;background:rgba(92,18,48,.06);border-radius:8px;font-size:.86rem;line-height:1.7}
-  @media (max-width:640px){
-    .gi-spot{grid-template-columns:1fr}
-    .gi-side{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:10px;padding:12px 14px}
-    .gi-side .gi-subj,.gi-side .gi-sec{display:none}
-    .gi-side .gi-exam{font-size:.66rem}
-    .gi-side .gi-no{font-size:1.1rem;margin:0}
-    .gi-side .gi-marks{margin:0 0 0 auto;padding:0}
-  }
+.sp{max-width:880px;margin:0 auto;padding:8px 16px 48px}
+.sp h1{margin:.2em 0}.sp .lede{opacity:.8;margin:0 0 18px}
+.sp-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.sp-nav a{padding:6px 12px;border:1px solid currentColor;border-radius:999px;text-decoration:none;font-size:.9rem;opacity:.85}
+.sp h2{margin:34px 0 10px}
+.spot{border:1px solid var(--line-2);border-radius:14px;padding:12px;margin:0 0 16px;background:var(--surface-tile-c)}
+.spot .no{font-weight:700;letter-spacing:.04em;font-size:.8rem;opacity:.7;margin:0 0 8px}
+.spot img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}
+.spot details{margin-top:10px}.spot summary{cursor:pointer;font-weight:700;padding:8px 0}
+.spot .hint{margin:6px 0 0;font-size:.85rem;text-align:right}.spot .hint a{opacity:.8}.spot a.full{display:block}
+.spot .ans{white-space:pre-line;margin:6px 0 2px;line-height:1.55}
+</style>
+<style>
+.sp .q{font-size:.95rem;line-height:1.5;margin:0 0 10px;opacity:.92}
+.spot .subj{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;opacity:.6;margin:0 0 6px}
+.ans-list{margin:6px 0 2px;padding-left:18px;line-height:1.55}
+.ans-list li{margin:0 0 4px}
+.spot .multi img+img{margin-top:8px}
+.spot .cap{font-size:.8rem;opacity:.6;margin:6px 0 0}
+.atag{display:inline-block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;opacity:.65;border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+</style>
+<style>
+.nx-exam{margin:0 0 8px;scroll-margin-top:84px}
+.sp.nx-focus h1,.sp.nx-focus .lede,.sp.nx-focus .sp-nav,.sp.nx-focus #exams,.sp.nx-focus #nxSpots,.sp.nx-focus .nx-intro,.sp.nx-focus .nx-help{display:none}
+.nx-open{display:block;text-align:right;font-size:.8rem;opacity:.7;margin:6px 0 0}
+.nx-card{border:1px solid var(--line-2);border-radius:14px;padding:14px;margin:0 0 12px;background:var(--surface-tile-c)}
+.nx-card h3{margin:0 0 4px;font-size:1.02rem}
+.nx-meta{margin:0 0 10px;font-size:.86rem;opacity:.72}
+.nx-note{margin:0 0 10px;font-size:.88rem;opacity:.9}
+.nx-start{margin:0 8px 0 0}
+.nx-help{margin:14px 0 26px;font-size:.85rem;opacity:.7;line-height:1.5}
+.nx-hist{margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line-2)}
+.nx-hist-t{margin:0 0 8px;font-size:.82rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;opacity:.72}
+.nx-hrow{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;padding:7px 0;border-top:1px solid var(--line-2)}
+.nx-hrow:first-of-type{border-top:0}
+.nx-hwhen{margin:0;font-size:.82rem;opacity:.72;flex:1 1 100%}
+.nx-hscore{margin:0;font-size:.88rem;font-weight:700;flex:1 1 auto}
+.nx-hopen{margin:0;padding:4px 12px;font-size:.8rem}
+.nx-hist-note{margin:8px 0 0;font-size:.78rem;opacity:.6}
+.nx-bar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;position:sticky;top:64px;z-index:4;
+  padding:10px 12px;margin:0 0 12px;border:1px solid var(--line-2);border-radius:12px;
+  background:var(--surface-tile-c);backdrop-filter:blur(6px)}
+.nx-bar-t{font-weight:800;font-size:.95rem;flex:1 1 100%}
+@media (min-width:420px){.nx-bar-t{flex:1 1 auto}}
+.nx-bar-p{font-size:.82rem;opacity:.72;flex:1 1 auto}
+.nx-clock{display:inline-flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-weight:800;
+  font-size:1.02rem;letter-spacing:.06em;line-height:1;padding:7px 12px 6px;border-radius:999px;
+  color:var(--gold);border:1px solid var(--gold-line-soft);background:var(--gold-soft);
+  transition:color .35s ease,border-color .35s ease,background .35s ease}
+.nx-clock::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.8;flex:0 0 auto}
+.nx-clock.is-warn{color:var(--gold-hi);border-color:var(--gold-line);background:rgba(239,182,74,.16)}
+.nx-clock.is-low{color:#ff8a8a;border-color:rgba(255,138,138,.5);background:rgba(255,138,138,.12);
+  animation:nxPulse 1.6s ease-in-out infinite}
+@keyframes nxPulse{0%,100%{opacity:1}50%{opacity:.6}}
+@media (prefers-reduced-motion:reduce){.nx-clock.is-low{animation:none}}
+.nx-mode{font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;padding:4px 9px 3px;border-radius:999px;
+  color:var(--gold);border:1px solid var(--gold-line-soft);opacity:.9;white-space:nowrap}
+.nx-modes{margin:10px 0 0}
+.nx-modes-t{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 8px}
+.nx-modeopt{display:flex;gap:9px;align-items:flex-start;font-size:.88rem;line-height:1.45;margin:0 0 8px;cursor:pointer}
+.nx-modeopt input{margin:3px 0 0;accent-color:var(--gold)}
+.nx-ans{margin:12px 0 0;padding:11px 12px;border:1px solid var(--gold-line-soft);border-radius:10px;background:var(--gold-soft)}
+.nx-ans-t{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 7px}
+.nx-ans p{margin:0 0 5px;font-size:.9rem;line-height:1.5;display:flex;gap:8px}
+.nx-q{border:1px solid var(--line-2);border-radius:14px;padding:12px;background:var(--surface-tile-c)}
+.nx-img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
+.nx-img-sm{max-width:520px;margin:0 0 10px}
+.nx-field{display:block;margin:12px 0 0}
+.nx-field-l{display:block;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 5px}
+.nx-input{width:100%;padding:11px 12px;font:inherit;font-size:.95rem;color:inherit;
+  background:transparent;border:1px solid var(--line-2);border-radius:10px}
+.nx-input:focus{outline:2px solid currentColor;outline-offset:1px;opacity:.95}
+.nx-nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.nx-end{display:block;margin:14px auto 0;padding:6px 10px;font:inherit;font-size:.82rem;opacity:.85;
+  background:none;border:0;border-bottom:1px dashed currentColor;cursor:pointer}
+.nx-res{margin:0 0 10px}
+.nx-res h3{margin:0 0 4px}
+.nx-score{font-size:1.5rem;font-weight:800;margin:2px 0 6px}
+.nx-chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.nx-chip{padding:6px 12px;border:1px solid var(--line-2);border-radius:999px;background:none;color:inherit;
+  font:inherit;font-size:.82rem;cursor:pointer;opacity:.8}
+.nx-chip.is-on{opacity:1;border-color:currentColor;font-weight:700}
+.nx-rspot{border:1px solid var(--line-2);border-radius:14px;padding:12px;margin:0 0 12px;background:var(--surface-tile-c)}
+.nx-rspot.is-missed{border-color:#ff8a8a66}
+.nx-rno{font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;opacity:.62;margin:0 0 8px}
+.nx-part{border-top:1px solid var(--line-2);padding:10px 0 0;margin:10px 0 0}
+.nx-part:first-of-type{border-top:0;margin-top:6px;padding-top:0}
+.nx-you,.nx-key{margin:0 0 5px;font-size:.9rem;line-height:1.5;display:flex;gap:8px}
+.nx-lab{flex:0 0 58px;font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;opacity:.55;padding-top:3px}
+.nx-key span:last-child{opacity:.85}
+.nx-part.is-c .nx-key span:last-child{opacity:1;font-weight:600}
+.nx-mark{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 0}
+.nx-m{padding:5px 11px;border:1px solid var(--line-2);border-radius:999px;background:none;color:inherit;
+  font:inherit;font-size:.8rem;cursor:pointer;opacity:.75}
+.nx-m.is-on{opacity:1;font-weight:700;border-color:currentColor}
+.nx-part.is-c .nx-m.is-on:first-child{background:#2f8f6b33}
+.nx-part.is-w .nx-m.is-on:last-child{background:#ff8a8a26}
+.nx-auto{font-size:.72rem;opacity:.6;font-style:normal}
+@media (max-width:520px){.nx-lab{flex-basis:52px}.nx-score{font-size:1.3rem}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/practical/cns/","url":"https://nexamedofficial.github.io/practical/cns/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
+<script src="/assets/install.js?v=5" defer></script>
+<style>
+.nx-note-ar,.note-ar{margin:10px 0 0;font-size:.9rem;line-height:1.95;font-family:'Noto Sans Arabic',sans-serif;opacity:.92}
+.nx-qtext{margin:0 0 5px;font-size:.9rem;line-height:1.55}
+.spot .qq{margin:6px 0;font-size:.92rem;line-height:1.55}
 </style>
 </head>
 <body>
@@ -61,1471 +155,107 @@
       <img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40">
       <span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span>
     </a>
-    <nav class="header-nav" aria-label="Primary"><a class="back" href="/practical/"><span aria-hidden="true">&larr;</span> Practical</a><a class="nav-link" href="/modules/id1/">ID1</a><a class="nav-link" href="/materials/">Materials</a><a class="nav-link" href="/books/">Books</a><a class="nav-link" href="/updates/">تحديثات</a></nav>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/modules/id1/"><span aria-hidden="true">&larr;</span> ID1</a><a class="nav-link" href="/theory/id1/">Theory</a><a class="nav-link" href="/mind-maps/files/">Mind maps</a><a class="nav-link" href="/materials/">Materials</a><a class="nav-link" href="/books/">Books</a><a class="nav-link" href="/updates/">تحديثات</a></nav>
   </div>
 </header>
-<main class="nx-gated"><div class="gi">
-  <p class="eyebrow">NEXAMED / PRACTICAL / GIT</p>
-  <h1>GIT practical spots</h1>
-  <p class="lede">64 spots from the GIT practical book, in the book's own order: Histology 6, Anatomy 35, Physiology 12, Biochemistry 11. Look at the image, answer the three questions yourself, then open the model answer.</p>
-  <nav class="gi-nav" aria-label="Subjects"><a href="#histology">Histology · 6</a><a href="#anatomy">Anatomy · 35</a><a href="#physiology">Physiology · 12</a><a href="#biochemistry">Biochemistry · 11</a></nav>
-  
-    <section class="gi-section" id="histology">
-      <h2>Histology <span>6 spots</span></h2>
-      
-      <article class="gi-spot" id="shistology-1">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Histology</p>
-          <p class="gi-no">Spot 1</p>
-          <p class="gi-sec">Histology slides</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/histology-01-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-01-1.jpg" alt="Histology spot 1 figure 1" loading="lazy" decoding="async">
-          </a>
-          <a class="gi-fig" href="/assets/practical/git/histology-01-2.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-01-2.jpg" alt="Histology spot 1 figure 2" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the slide on the microscope.</li><li><b>B.</b> In the diagram, identify structure no. 2.</li><li><b>C.</b> In the diagram, identify structure no. 5.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Sublingual gland</p>
-            <ol class="gi-as"><li><b>A.</b> Sublingual gland</li><li><b>B.</b> Mucous acinus</li><li><b>C.</b> Secretory (striated) duct</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">غامق أكترSubmandibular  غامق بدهن، وParotid .الميكروسكوب: عنيبات مخاطية فاتحة في كل حتة تقري ًبا ومفيش دهن .من فاتح</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="shistology-2">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Histology</p>
-          <p class="gi-no">Spot 2</p>
-          <p class="gi-sec">Histology slides</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/histology-02-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-02-1.jpg" alt="Histology spot 2 figure 1" loading="lazy" decoding="async">
-          </a>
-          <a class="gi-fig" href="/assets/practical/git/histology-02-2.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-02-2.jpg" alt="Histology spot 2 figure 2" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the slide on the microscope.</li><li><b>B.</b> In the diagram, identify structure no. 2.</li><li><b>C.</b> In the diagram, identify structure no. 3.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Pylorus</p>
-            <ol class="gi-as"><li><b>A.</b> Stomach (pylorus)</li><li><b>B.</b> Deep and wide gastric pits</li><li><b>C.</b> Coiled tubular pyloric glands</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.villi نقر عميقة وواسعة وغدد فاتحة ملفوفة، من غير</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="shistology-3">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Histology</p>
-          <p class="gi-no">Spot 3</p>
-          <p class="gi-sec">Histology slides</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/histology-03-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-03-1.jpg" alt="Histology spot 3 figure 1" loading="lazy" decoding="async">
-          </a>
-          <a class="gi-fig" href="/assets/practical/git/histology-03-2.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-03-2.jpg" alt="Histology spot 3 figure 2" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the slide on the microscope.</li><li><b>B.</b> In the diagram, identify structure no. 2.</li><li><b>C.</b> In the diagram, identify structure no. 3.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Appendix</p>
-            <ol class="gi-as"><li><b>A.</b> Appendix</li><li><b>B.</b> Crypts of Lieberkühn</li><li><b>C.</b> Lamina propria with diffuse and nodular lymphoid tissue</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.villi ، ومفيشlumen مقطع دائري، وكتل ليمفاوية مدورة كبيرة حوالين الـ</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="shistology-4">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Histology</p>
-          <p class="gi-no">Spot 4</p>
-          <p class="gi-sec">Histology slides</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/histology-04-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-04-1.jpg" alt="Histology spot 4 figure 1" loading="lazy" decoding="async">
-          </a>
-          <a class="gi-fig" href="/assets/practical/git/histology-04-2.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-04-2.jpg" alt="Histology spot 4 figure 2" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the slide on the microscope.</li><li><b>B.</b> In the diagram, identify structure no. 4.</li><li><b>C.</b> In the diagram, identify cells no. 5.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Jejunum</p>
-            <ol class="gi-as"><li><b>A.</b> Jejunum</li><li><b>B.</b> Central lacteal</li><li><b>C.</b> Goblet cells</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.submucosa  في الـPeyer’s patches  والBrunner  طويلة، ومفيش غددVilli</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="shistology-5">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Histology</p>
-          <p class="gi-no">Spot 5</p>
-          <p class="gi-sec">Histology slides</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/histology-05-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-05-1.jpg" alt="Histology spot 5 figure 1" loading="lazy" decoding="async">
-          </a>
-          <a class="gi-fig" href="/assets/practical/git/histology-05-2.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-05-2.jpg" alt="Histology spot 5 figure 2" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the slide on the microscope.</li><li><b>B.</b> In the diagram, identify structure no. 2.</li><li><b>C.</b> In the diagram, identify structure no. 3.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Esophagus</p>
-            <ol class="gi-as"><li><b>A.</b> Esophagus</li><li><b>B.</b> Non-keratinized stratified squamous epithelium</li><li><b>C.</b> Submucosal esophageal glands</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.submucosa العالمة: غدد مخاطية متجمعة في الـ</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="shistology-6">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Histology</p>
-          <p class="gi-no">Spot 6</p>
-          <p class="gi-sec">Histology slides</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/histology-06-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-06-1.jpg" alt="Histology spot 6 figure 1" loading="lazy" decoding="async">
-          </a>
-          <a class="gi-fig" href="/assets/practical/git/histology-06-2.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/histology-06-2.jpg" alt="Histology spot 6 figure 2" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the slide on the microscope.</li><li><b>B.</b> In the diagram, identify structure no. 6.</li><li><b>C.</b> In the diagram, identify structure no. 9.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Lip</p>
-            <ol class="gi-as"><li><b>A.</b> Lip</li><li><b>B.</b> Labial glands</li><li><b>C.</b> Red margin of the lip</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.GIT جلد فيه شعر وغدد من ناحية، وده مش موجود في أي جزء تاني من الـ</p>
-          </details>
-        </div>
-      </article>
-    </section>
-    <section class="gi-section" id="anatomy">
-      <h2>Anatomy <span>35 spots</span></h2>
-      
-      <article class="gi-spot" id="sanatomy-1">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 1</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-01-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-01-1.jpg" alt="Anatomy spot 1 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the coloured area.</li><li><b>B.</b> Mention one muscle attached to it.</li><li><b>C.</b> Mention one of its actions.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Temporal fossa</p>
-            <ol class="gi-as"><li><b>A.</b> Temporal fossa</li><li><b>B.</b> Temporalis</li><li><b>C.</b> Elevation of the mandible; retraction (posterior fibres)</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-2">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 2</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-02-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-02-1.jpg" alt="Anatomy spot 2 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the coloured part.</li><li><b>B.</b> Mention one muscle attached to it.</li><li><b>C.</b> Mention one of its actions.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Temporal fossa</p>
-            <ol class="gi-as"><li><b>A.</b> Temporal fossa</li><li><b>B.</b> Temporalis</li><li><b>C.</b> Elevation of the mandible; retraction (posterior fibres)</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-3">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 3</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-03-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-03-1.jpg" alt="Anatomy spot 3 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the bone.</li><li><b>B.</b> Which muscle is attached to the area marked by the arrow?</li><li><b>C.</b> Mention its nerve supply.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Mandible, outer surface of ramus</p>
-            <ol class="gi-as"><li><b>A.</b> Mandible</li><li><b>B.</b> Masseter</li><li><b>C.</b> Masseteric nerve (anterior division of mandibular nerve)</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">ramus ). السهم على السطح الخارجي للـmedial pterygoid( تصحيح: دي الصورة اللي كان تحتها سؤال السطح الداخلي .masseter )، فاإلجابةmental foramen (ناحية الـ</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-4">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 4</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-04-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-04-1.jpg" alt="Anatomy spot 4 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Which muscle is attached to the coloured area on the inner surface of the ramus?</li><li><b>B.</b> Mention its nerve supply.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Mandible, inner surface of ramus</p>
-            <ol class="gi-as"><li><b>A.</b> Medial pterygoid</li><li><b>B.</b> Nerve to medial pterygoid (main trunk of mandibular nerve)</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-5">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 5</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-05-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-05-1.jpg" alt="Anatomy spot 5 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the black area.</li><li><b>B.</b> Which muscle is attached to it?</li><li><b>C.</b> Mention its nerve supply. Mouth, pharynx and salivary glands</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Mandible (diagram)</p>
-            <ol class="gi-as"><li><b>A.</b> Inner surface of the ramus of the mandible</li><li><b>B.</b> Medial pterygoid</li><li><b>C.</b> Nerve to medial pterygoid (trunk of mandibular nerve)</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-6">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 6</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-06-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-06-1.jpg" alt="Anatomy spot 6 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the opening labelled 1.</li><li><b>B.</b> It connects which two cavities?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Auditory tube</p>
-            <ol class="gi-as"><li><b>A.</b> Pharyngeal opening of the auditory tube</li><li><b>B.</b> Middle ear and nasopharynx</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.tubal elevation  وحواليهاnasopharynx فتحة على الجدار الجانبي للـ</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-7">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 7</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-07-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-07-1.jpg" alt="Anatomy spot 7 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify number (4).</li><li><b>B.</b> Mention its two sites of opening.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Auditory tube</p>
-            <ol class="gi-as"><li><b>A.</b> Pharyngeal opening of the auditory tube</li><li><b>B.</b> Nasopharynx and middle ear</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-8">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 8</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-08-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-08-1.jpg" alt="Anatomy spot 8 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify structure no. 2.</li><li><b>B.</b> Mention two sensory nerves supplying it.</li><li><b>C.</b> Mention its motor supply.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Soft palate</p>
-            <ol class="gi-as"><li><b>A.</b> Soft palate</li><li><b>B.</b> Lesser palatine and glossopharyngeal</li><li><b>C.</b> Pharyngeal plexus, except tensor veli palatini (mandibular nerve)</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">. بس، اكتب الحسي والحركيnerve supply لو قال</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-9">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 9</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-09-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-09-1.jpg" alt="Anatomy spot 9 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the structure labelled 4.</li><li><b>B.</b> Mention its nerve supply.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Palatine tonsil</p>
-            <ol class="gi-as"><li><b>A.</b> Palatine tonsil</li><li><b>B.</b> Glossopharyngeal and lesser palatine nerves</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-10">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 10</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-10-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-10-1.jpg" alt="Anatomy spot 10 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify structure no. 2.</li><li><b>B.</b> Mention two sensory nerves supplying it.</li><li><b>C.</b> Mention its arterial supply.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Palatine tonsil</p>
-            <ol class="gi-as"><li><b>A.</b> Palatine tonsil</li><li><b>B.</b> Glossopharyngeal and lesser palatine</li><li><b>C.</b> Tonsillar artery (from facial); also greater palatine</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-11">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 11</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-11-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-11-1.jpg" alt="Anatomy spot 11 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the structure labelled 3.</li><li><b>B.</b> Mention its nerve supply.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Genioglossus</p>
-            <ol class="gi-as"><li><b>A.</b> Genioglossus muscle</li><li><b>B.</b> Hypoglossal nerve</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-12">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 12</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-12-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-12-1.jpg" alt="Anatomy spot 12 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the organ pointed at (1).</li><li><b>B.</b> Mention two lymphatic drainage groups.</li><li><b>C.</b> What is the drainage of its tip?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Tongue</p>
-            <ol class="gi-as"><li><b>A.</b> Tongue</li><li><b>B.</b> Submental and deep cervical (also submandibular)</li><li><b>C.</b> Submental lymph nodes</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-13">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 13</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-13-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-13-1.jpg" alt="Anatomy spot 13 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the organ pointed at (1).</li><li><b>B.</b> Mention two lymphatic drainage groups.</li><li><b>C.</b> What is the drainage of the tip?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Tongue</p>
-            <ol class="gi-as"><li><b>A.</b> Tongue (tip)</li><li><b>B.</b> Submental and deep cervical (also submandibular)</li><li><b>C.</b> Submental lymph nodes</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.. اإلجابة المكتوبة هنا هي إجابة المصدرhard palate  شكله واصل للـ1 خلي بالك: في الصورة دي خط</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-14">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 14</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-14-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-14-1.jpg" alt="Anatomy spot 14 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify structure no. 2.</li><li><b>B.</b> Mention two structures it pierces.</li><li><b>C.</b> Where does it open?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Parotid duct</p>
-            <ol class="gi-as"><li><b>A.</b> Parotid duct</li><li><b>B.</b> Buccal pad of fat and buccinator (also buccopharyngeal fascia and mucosa)</li><li><b>C.</b> Vestibule of the mouth, opposite the upper 2nd molar</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-15">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 15</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-15-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-15-1.jpg" alt="Anatomy spot 15 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the pointed structure.</li><li><b>B.</b> Mention two structures pierced by its duct.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Parotid gland</p>
-            <ol class="gi-as"><li><b>A.</b> Parotid gland</li><li><b>B.</b> Buccal pad of fat and buccinator</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-16">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 16</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-16-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-16-1.jpg" alt="Anatomy spot 16 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the gland (no. 4).</li><li><b>B.</b> Mention its medial relations (include two muscles).</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Submandibular gland</p>
-            <ol class="gi-as"><li><b>A.</b> Submandibular gland</li><li><b>B.</b> Mylohyoid, hyoglossus, lingual nerve, hypoglossal nerve, submandibular ganglion</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.تحت حرف الفك</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-17">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 17</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-17-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-17-1.jpg" alt="Anatomy spot 17 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the pointed structure.</li><li><b>B.</b> Mention two nerves medial to it. Stomach and liver</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Submandibular gland</p>
-            <ol class="gi-as"><li><b>A.</b> Submandibular gland</li><li><b>B.</b> Lingual and hypoglossal nerves</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-18">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 18</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-18-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-18-1.jpg" alt="Anatomy spot 18 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the border pointed by the arrow.</li><li><b>B.</b> Mention the arteries along it.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Lesser curvature</p>
-            <ol class="gi-as"><li><b>A.</b> Lesser curvature of the stomach</li><li><b>B.</b> Right and left gastric arteries</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.greater (gastroepiploic) = . الطويل المحدبlesser (gastric) = القصير المقعر</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-19">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 19</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-19-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-19-1.jpg" alt="Anatomy spot 19 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the pointed part.</li><li><b>B.</b> Mention two arteries related to it.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Greater curvature</p>
-            <ol class="gi-as"><li><b>A.</b> Greater curvature of the stomach</li><li><b>B.</b> Right and left gastroepiploic arteries</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-20">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 20</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-20-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-20-1.jpg" alt="Anatomy spot 20 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify this surface.</li><li><b>B.</b> Mention two relations.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Stomach, posterior</p>
-            <ol class="gi-as"><li><b>A.</b> Posterior surface of the stomach</li><li><b>B.</b> Pancreas, splenic artery (also left kidney, left suprarenal, spleen, left crus, transverse mesocolon)</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.stomach bed كل العالقات دي اسمها</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-21">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 21</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /1</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-21-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-21-1.jpg" alt="Anatomy spot 21 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Posterior surface of the stomach: mention two relations.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Stomach, posterior</p>
-            <ol class="gi-as"><li><b>A.</b> Pancreas, left kidney (also spleen, left suprarenal, splenic artery, left crus, transverse mesocolon)</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-22">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 22</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-22-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-22-1.jpg" alt="Anatomy spot 22 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the area pointed by the blue arrow.</li><li><b>B.</b> Mention two groups of its lymphatic drainage.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Bare area</p>
-            <ol class="gi-as"><li><b>A.</b> Bare area of the liver</li><li><b>B.</b> Subphrenic and posterior mediastinal lymph nodes</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-23">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 23</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-23-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-23-1.jpg" alt="Anatomy spot 23 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the organ and surface.</li><li><b>B.</b> Mention its relations.</li><li><b>C.</b> Mention a ligament attached to the organ.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Liver</p>
-            <ol class="gi-as"><li><b>A.</b> Liver, right surface</li><li><b>B.</b> Diaphragm; right lung and pleura; ribs 7–11</li><li><b>C.</b> Falciform ligament</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-24">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 24</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-24-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-24-1.jpg" alt="Anatomy spot 24 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the organ and the marked surface.</li><li><b>B.</b> Which ribs are related to this surface?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Liver, right surface</p>
-            <ol class="gi-as"><li><b>A.</b> Liver, right surface</li><li><b>B.</b> Ribs 7–11</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-25">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 25</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-25-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-25-1.jpg" alt="Anatomy spot 25 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the surface marked by the arrow.</li><li><b>B.</b> Mention two ribs related to it. Duodenum and pancreas</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Liver, right surface</p>
-            <ol class="gi-as"><li><b>A.</b> Right (lateral) surface of the liver</li><li><b>B.</b> Any two of ribs 7–11</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-26">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 26</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-26-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-26-1.jpg" alt="Anatomy spot 26 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify part (c).</li><li><b>B.</b> Mention two posterior relations.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Pancreas</p>
-            <ol class="gi-as"><li><b>A.</b> Body of the pancreas</li><li><b>B.</b> Aorta, left kidney (also left crus, left psoas, left suprarenal, splenic vein)</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-27">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 27</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-27-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-27-1.jpg" alt="Anatomy spot 27 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify part (h).</li><li><b>B.</b> Mention two posterior relations.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Pancreas</p>
-            <ol class="gi-as"><li><b>A.</b> Body of the pancreas</li><li><b>B.</b> Left psoas major, left kidney (also aorta, splenic vein)</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-28">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 28</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-28-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-28-1.jpg" alt="Anatomy spot 28 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify part (e).</li><li><b>B.</b> Mention two posterior relations.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Pancreas</p>
-            <ol class="gi-as"><li><b>A.</b> Head of the pancreas</li><li><b>B.</b> IVC, renal veins, common bile duct</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-29">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 29</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-29-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-29-1.jpg" alt="Anatomy spot 29 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify part (c).</li><li><b>B.</b> Mention two posterior relations. Posterior abdominal wall and vessels</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Duodenum</p>
-            <ol class="gi-as"><li><b>A.</b> 3rd part of the duodenum</li><li><b>B.</b> Abdominal aorta and IVC</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-30">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 30</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-30-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-30-1.jpg" alt="Anatomy spot 30 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify structure (b).</li><li><b>B.</b> At what level does it end, and into what?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Abdominal aorta</p>
-            <ol class="gi-as"><li><b>A.</b> Abdominal aorta</li><li><b>B.</b> At L4, into the two common iliac arteries</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-31">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 31</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-31-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-31-1.jpg" alt="Anatomy spot 31 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify (b).</li><li><b>B.</b> Mention two of its branches at the level of L4.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Abdominal aorta</p>
-            <ol class="gi-as"><li><b>A.</b> Abdominal aorta</li><li><b>B.</b> Two common iliac arteries and median sacral artery</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-32">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 32</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-32-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-32-1.jpg" alt="Anatomy spot 32 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify the pointed part at (b).</li><li><b>B.</b> Mention a branch at the upper border of L1.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Abdominal aorta</p>
-            <ol class="gi-as"><li><b>A.</b> Abdominal aorta</li><li><b>B.</b> Coeliac trunk</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.)T12 ، لكنها بتطلع أعلى شوية (حواليinferior phrenic تصحيح: المصدر كتب كمان</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-33">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 33</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-33-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-33-1.jpg" alt="Anatomy spot 33 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify structure (c).</li><li><b>B.</b> Where and how is it formed?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">IVC</p>
-            <ol class="gi-as"><li><b>A.</b> Inferior vena cava</li><li><b>B.</b> At L5, by union of the two common iliac veins</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-34">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 34</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-34-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-34-1.jpg" alt="Anatomy spot 34 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify structure (c).</li><li><b>B.</b> Mention its formation and level of beginning.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">IVC</p>
-            <ol class="gi-as"><li><b>A.</b> Inferior vena cava</li><li><b>B.</b> Union of the two common iliac veins at L5</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sanatomy-35">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Anatomy</p>
-          <p class="gi-no">Spot 35</p>
-          <p class="gi-sec">Skull and mandible</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/anatomy-35-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/anatomy-35-1.jpg" alt="Anatomy spot 35 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Identify muscle (c).</li><li><b>B.</b> Mention the nerve emerging from its anterior surface.</li><li><b>C.</b> Mention its root value.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Psoas major</p>
-            <ol class="gi-as"><li><b>A.</b> Psoas major</li><li><b>B.</b> Genitofemoral nerve</li><li><b>C.</b> L1, L2</li></ol>
-            
-          </details>
-        </div>
-      </article>
-    </section>
-    <section class="gi-section" id="physiology">
-      <h2>Physiology <span>12 spots</span></h2>
-      
-      <article class="gi-spot" id="sphysiology-1">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 1</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /4</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/physiology-01-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/physiology-01-1.jpg" alt="Physiology spot 1 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> What is this device used to measure?</li><li><b>B.</b> Identify the device.</li><li><b>C.</b> Which material is best?</li><li><b>D.</b> What is the healthy waist limit in adults?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Measuring tape</p>
-            <ol class="gi-as"><li><b>A.</b> Waist circumference (also hip circumference)</li><li><b>B.</b> Measuring tape</li><li><b>C.</b> Flexible, non-stretchable (plastic / fibreglass)</li><li><b>D.</b> Men &lt; 102 cm, women &lt; 88 cm</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-2">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 2</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> Which tape measurement indicates abdominal obesity?</li><li><b>B.</b> What is measured by a weighing scale?</li><li><b>C.</b> With a scale and a stadiometer we can calculate ......</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Tools</p>
-            <ol class="gi-as"><li><b>A.</b> Waist circumference</li><li><b>B.</b> Body weight</li><li><b>C.</b> BMI</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-3">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 3</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /1</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/physiology-03-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/physiology-03-1.jpg" alt="Physiology spot 3 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> What does this device measure? BMI</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Body composition analyser</p>
-            <ol class="gi-as"><li><b>A.</b> Body fat percentage (body composition)</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-4">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 4</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /4</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> Write the formula of BMI.</li><li><b>B.</b> Female, 160 cm, 110 kg: calculate BMI.</li><li><b>C.</b> Female, 160 cm, 90 kg: calculate BMI.</li><li><b>D.</b> Male, 1.90 m, 150 kg: is he obese, and which class? a) not obese   b) class 1   c) class 2   d) class 3</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">BMI calculations</p>
-            <ol class="gi-as"><li><b>A.</b> Weight (kg) / height² (m²)</li><li><b>B.</b> 110 / 1.6² = 43.0 (class III)</li><li><b>C.</b> 90 / 1.6² = 35.2 (class II)</li><li><b>D.</b> d) Class 3 (BMI = 41.6)</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.class 3  فأكترoverweight، 30–34.9 class 1، 35–39.9 class 2، 40 29.9–25 ، طبيعي24.9–18.5</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-5">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 5</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> A male has BMI = 42. Which class of obesity? (1, 2, 3)</li><li><b>B.</b> A male has BMI = 24. He is: a) healthy   b) overweight   c) obese Body fat and waist/hip ratio</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">BMI classes</p>
-            <ol class="gi-as"><li><b>A.</b> Class 3</li><li><b>B.</b> a) Healthy</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-6">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 6</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> A male and a female both have 26% body fat. Who is obese? a) both   b) male only   c) female only</li><li><b>B.</b> Why?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">26% body fat</p>
-            <ol class="gi-as"><li><b>A.</b> b) Male only</li><li><b>B.</b> Male cut-off &gt; 25%; female cut-off about &gt; 32%</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-7">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 7</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> A male has 42% body fat. Is he obese? Why?</li><li><b>B.</b> Is a female with 27% body fat obese? a) yes, above 25   b) no, below 30   c) no, below 32</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Body fat</p>
-            <ol class="gi-as"><li><b>A.</b> Yes, above the male cut-off of 25%</li><li><b>B.</b> c) No, below 32%</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-8">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 8</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> A female has a waist/hip ratio of 0.75. She is: a) normal, below 0.9   b) normal, below 0.8   c) obese, above 0.7</li><li><b>B.</b> A measuring tape is used in: a) hip circumference   b) BMI   c) body fat</li><li><b>C.</b> Female: hip 105, waist 95. Calculate the waist/hip ratio. Athletes, disease and metabolic rate</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Waist/hip ratio</p>
-            <ol class="gi-as"><li><b>A.</b> b) Normal</li><li><b>B.</b> a) Hip circumference</li><li><b>C.</b> 95 / 105 = 0.90 (above 0.85: abdominal obesity)</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.0.9  والراجل فوق0.85 الحد المعتاد: الست فوق</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-9">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 9</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> What is the most accurate method to assess obesity in an athlete?</li><li><b>B.</b> Why is BMI inaccurate in muscular people?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Athletes</p>
-            <ol class="gi-as"><li><b>A.</b> Body fat percentage (e.g. DEXA)</li><li><b>B.</b> High muscle mass raises weight and BMI without excess fat</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-10">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 10</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs">
-          <a class="gi-fig" href="/assets/practical/git/physiology-10-1.jpg" target="_blank" rel="noopener">
-            <img src="/assets/practical/git/physiology-10-1.jpg" alt="Physiology spot 10 figure 1" loading="lazy" decoding="async">
-          </a></div>
-          <ol class="gi-qs"><li><b>A.</b> Which disease is he most likely to get? (hypotension / coronary heart disease / diabetes insipidus)</li><li><b>B.</b> Mention one method to measure abdominal obesity.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Obesity risk</p>
-            <ol class="gi-as"><li><b>A.</b> Coronary heart disease</li><li><b>B.</b> Waist circumference</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-11">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 11</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> Which disease is present in an obese patient? a) hypotension   b) diabetes mellitus   c) healthy coronary arteries</li><li><b>B.</b> Mention one disease associated with obesity.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Obesity diseases</p>
-            <ol class="gi-as"><li><b>A.</b> b) Diabetes mellitus</li><li><b>B.</b> Hypertension</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sphysiology-12">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Physiology</p>
-          <p class="gi-no">Spot 12</p>
-          <p class="gi-sec">Measuring tools</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> A very active female trains 6 days a week, BMR 1700. Active metabolic rate?</li><li><b>B.</b> A male trains 6 days a week, BMR 1800. a) ×1.2   b) ×1.3   c) ×1.5   d) ×1.7</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Active metabolic rate</p>
-            <ol class="gi-as"><li><b>A.</b> 1700 × 1.7 = 2890 kcal/day</li><li><b>B.</b> d) 1800 × 1.7 = 3060 kcal/day</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">. لو دي اللي في الختيارات1.7  للنشاط ده، اختار1.725 بعض الجداول بتكتب</p>
-          </details>
-        </div>
-      </article>
-    </section>
-    <section class="gi-section" id="biochemistry">
-      <h2>Biochemistry <span>11 spots</span></h2>
-      
-      <article class="gi-spot" id="sbiochemistry-1">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 1</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> Mention two applications of AAS.</li><li><b>B.</b> What is the principle of AAS?</li><li><b>C.</b> List two components of AAS.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">AAS</p>
-            <ol class="gi-as"><li><b>A.</b> Metals in biological fluids (blood/urine); monitoring heavy metals in the environment; pharmaceutical industry</li><li><b>B.</b> Atoms absorb light at specific wavelengths; absorbance is proportional to concentration (read from a calibration curve)</li><li><b>C.</b> Nebulizer and hollow cathode lamp</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-2">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 2</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> What is atomization?</li><li><b>B.</b> What is the function of the atomizer?</li><li><b>C.</b> Mention the two types of atomizer. Plasma proteins</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Atomization</p>
-            <ol class="gi-as"><li><b>A.</b> Converting the sample into free ground-state gaseous atoms</li><li><b>B.</b> Produces free atoms using high temperature</li><li><b>C.</b> Flame and graphite furnace</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">. يعمل ذراتAtomizer  يعمل رذاذ، والـNebulizer الـ</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-3">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 3</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /4</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> Name the equation used with the standard.</li><li><b>B.</b> A sample 0.3, A standard 0.2, standard 8 g/dL. Calculate and comment.</li><li><b>C.</b> A sample 0.2, A standard 0.4, standard 8 g/dL. Calculate and comment.</li><li><b>D.</b> A sample 0.06, A standard 0.09, standard 10 g/dL. Calculate and comment.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Calculations</p>
-            <ol class="gi-as"><li><b>A.</b> C sample = (A sample / A standard) × C standard</li><li><b>B.</b> 12 g/dL: hyperproteinaemia</li><li><b>C.</b> 4 g/dL: hypoproteinaemia</li><li><b>D.</b> 6.7 g/dL: normal</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.standard  هو تركيز الـ8 ، والصح إن8 تصحيح: في المصدر مكتوب إن تركيز العينة</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-4">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 4</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> What is the normal level of total plasma proteins?</li><li><b>B.</b> When might it increase?</li><li><b>C.</b> All plasma proteins are synthesized in ...... except ...... which are synthesized in ...... Sodium and potassium</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Plasma proteins</p>
-            <ol class="gi-as"><li><b>A.</b> 6–8 g/dL</li><li><b>B.</b> Dehydration or chronic inflammation</li><li><b>C.</b> Liver; gamma globulins; reticuloendothelial system</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-5">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 5</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> What are the normal serum Na and K levels?</li><li><b>B.</b> What is the main regulatory function of aldosterone?</li><li><b>C.</b> What is the effect of kidney failure on Na and K?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Na and K</p>
-            <ol class="gi-as"><li><b>A.</b> Na 135–145 mmol/L; K 3.5–5.5 mmol/L</li><li><b>B.</b> Na/K balance and blood pressure: Na reabsorption and K excretion</li><li><b>C.</b> Hyperkalaemia; Na usually decreases (water retention)</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.145–135 ، والمعتمدNa 135–150 تصحيح: ساليد من المصدر كتب</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-6">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 6</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> Mention 3 causes of hypernatraemia.</li><li><b>B.</b> What is the Na level in diabetes insipidus?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Hypernatraemia</p>
-            <ol class="gi-as"><li><b>A.</b> Diabetes insipidus, Cushing, Conn, hypertonic saline / NaHCO3, saltwater drowning, excessive sweating, osmotic diuresis</li><li><b>B.</b> Increased (hypernatraemia)</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-7">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 7</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /3</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> Mention 3 causes of hypokalaemia.</li><li><b>B.</b> How does diarrhoea cause hypokalaemia?</li><li><b>C.</b> How does metabolic alkalosis cause hypokalaemia?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Hypokalaemia</p>
-            <ol class="gi-as"><li><b>A.</b> Diarrhoea/vomiting, thiazide or loop diuretics, Conn or Cushing, metabolic alkalosis, insulin therapy, refeeding syndrome</li><li><b>B.</b> Increased gastrointestinal loss of K</li><li><b>C.</b> K moves from plasma into cells in exchange for H+ .alkalosis</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">هوhypokalaemia . اللي بيعملhyperkalaemia  بيعملacidosis ، لكن الـmetabolic acidosis تصحيح: المصدر كتب</p>
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-8">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 8</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /1</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> Mention three causes of hyperkalaemia. Uric acid and newborn screening</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Hyperkalaemia</p>
-            <ol class="gi-as"><li><b>A.</b> Metabolic acidosis, hypoaldosteronism, KCl salt substitutes</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-9">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 9</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /4</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> Uric acid is the main end product of ......</li><li><b>B.</b> What are its sources?</li><li><b>C.</b> Mention two dietary sources.</li><li><b>D.</b> Normal level in males and females?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Uric acid</p>
-            <ol class="gi-as"><li><b>A.</b> Purine catabolism</li><li><b>B.</b> Dietary purines and body nucleic acids</li><li><b>C.</b> Red meat, liver (also kidney, shellfish, alcohol, fructose-rich drinks)</li><li><b>D.</b> Males 3–7 mg/dL; females 2–6 mg/dL</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-10">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 10</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> In 90–95% of cases, hyperuricaemia is ......</li><li><b>B.</b> High cellular turnover, such as ...... and ......, could ...... the uric acid level.</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Hyperuricaemia</p>
-            <ol class="gi-as"><li><b>A.</b> Asymptomatic</li><li><b>B.</b> Tumour lysis syndrome; leukaemia; raise</li></ol>
-            
-          </details>
-        </div>
-      </article>
-      <article class="gi-spot" id="sbiochemistry-11">
-        <div class="gi-side">
-          <p class="gi-exam">GIT Practical</p>
-          <p class="gi-subj">Biochemistry</p>
-          <p class="gi-no">Spot 11</p>
-          <p class="gi-sec">Atomic absorption spectroscopy (AAS)</p>
-          <p class="gi-marks">Marks: /2</p>
-        </div>
-        <div class="gi-body">
-          <p class="gi-label">Question</p>
-          <div class="gi-figs"></div>
-          <ol class="gi-qs"><li><b>A.</b> In newborn screening it is measured twice: first time ......, second time ......</li><li><b>B.</b> By which method?</li></ol>
-          <details class="gi-ans">
-            <summary>Show the model answer</summary>
-            <p class="gi-title">Newborn screening</p>
-            <ol class="gi-as"><li><b>A.</b> After birth; 48 hours after milk feeding</li><li><b>B.</b> Fluorometric ninhydrin method</li></ol>
-            <p class="gi-note" dir="rtl" lang="ar">.phenylalanine (PKU) السؤال في المصدر من غير اسم المادة، والمقصود غال ًبا</p>
-          </details>
-        </div>
-      </article>
-    </section>
+<main class="sp-main nx-gated"><div class="sp">
+<p class="eyebrow">NEXAMED / ID1 / GIT / PRACTICAL</p><h1>GIT practical spots</h1>
+<p class="lede">64 spots from the GIT practical book, in the book's own order. Sit it as a timed exam spot by spot, or read a spot and open its answer.</p>
+<nav class="sp-nav" aria-label="Sets"><a href="#exams">Exams</a><a href="#set1">GIT Practical 1 · 64 spots</a></nav>
+<h2 id="exams">Exams</h2>
+<p class="q nx-intro">One timed exam of 45 minutes, the paper as it runs: 64 spots, 157 answers. Write your answer for every spot; marking comes after you submit, with the image and the book's own model answer side by side. Your attempt is kept if you leave: the clock stops while you are away and picks up from the same time when you come back.</p>
+<div id="nxExam" class="nx-exam"></div>
+<div id="nxSpots">
+<h2 id="set1">GIT Practical 1</h2>
+<article class="spot" id="git01"><p class="no">GIT PRACTICAL 1 · HISTOLOGY · SPOT 1</p><div class="multi"><a class="full" href="/assets/practical/git/histology-01-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 1 image 1 at full size"><img src="/assets/practical/git/histology-01-1.jpg" alt="GIT Practical 1 spot 1 image 1" loading="lazy" decoding="async"></a></div><div class="multi"><a class="full" href="/assets/practical/git/histology-01-2.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 1 image 2 at full size"><img src="/assets/practical/git/histology-01-2.jpg" alt="GIT Practical 1 spot 1 image 2" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/histology-01-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the slide on the microscope.</p><p class="qq"><span class="atag">B</span> In the diagram, identify structure no. 2.</p><p class="qq"><span class="atag">C</span> In the diagram, identify structure no. 5.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Sublingual gland</li><li><span class="atag">B</span> Mucous acinus</li><li><span class="atag">C</span> Secretory (striated) duct</li></ul><p class="note-ar" dir="rtl" lang="ar">غامق أكترSubmandibular  غامق بدهن، وParotid .الميكروسكوب: عنيبات مخاطية فاتحة في كل حتة تقري ًبا ومفيش دهن .من فاتح</p></details></article>
+<article class="spot" id="git02"><p class="no">GIT PRACTICAL 1 · HISTOLOGY · SPOT 2</p><div class="multi"><a class="full" href="/assets/practical/git/histology-02-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 2 image 1 at full size"><img src="/assets/practical/git/histology-02-1.jpg" alt="GIT Practical 1 spot 2 image 1" loading="lazy" decoding="async"></a></div><div class="multi"><a class="full" href="/assets/practical/git/histology-02-2.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 2 image 2 at full size"><img src="/assets/practical/git/histology-02-2.jpg" alt="GIT Practical 1 spot 2 image 2" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/histology-02-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the slide on the microscope.</p><p class="qq"><span class="atag">B</span> In the diagram, identify structure no. 2.</p><p class="qq"><span class="atag">C</span> In the diagram, identify structure no. 3.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Stomach (pylorus)</li><li><span class="atag">B</span> Deep and wide gastric pits</li><li><span class="atag">C</span> Coiled tubular pyloric glands</li></ul><p class="note-ar" dir="rtl" lang="ar">.villi نقر عميقة وواسعة وغدد فاتحة ملفوفة، من غير</p></details></article>
+<article class="spot" id="git03"><p class="no">GIT PRACTICAL 1 · HISTOLOGY · SPOT 3</p><div class="multi"><a class="full" href="/assets/practical/git/histology-03-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 3 image 1 at full size"><img src="/assets/practical/git/histology-03-1.jpg" alt="GIT Practical 1 spot 3 image 1" loading="lazy" decoding="async"></a></div><div class="multi"><a class="full" href="/assets/practical/git/histology-03-2.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 3 image 2 at full size"><img src="/assets/practical/git/histology-03-2.jpg" alt="GIT Practical 1 spot 3 image 2" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/histology-03-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the slide on the microscope.</p><p class="qq"><span class="atag">B</span> In the diagram, identify structure no. 2.</p><p class="qq"><span class="atag">C</span> In the diagram, identify structure no. 3.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Appendix</li><li><span class="atag">B</span> Crypts of Lieberkühn</li><li><span class="atag">C</span> Lamina propria with diffuse and nodular lymphoid tissue</li></ul><p class="note-ar" dir="rtl" lang="ar">.villi ، ومفيشlumen مقطع دائري، وكتل ليمفاوية مدورة كبيرة حوالين الـ</p></details></article>
+<article class="spot" id="git04"><p class="no">GIT PRACTICAL 1 · HISTOLOGY · SPOT 4</p><div class="multi"><a class="full" href="/assets/practical/git/histology-04-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 4 image 1 at full size"><img src="/assets/practical/git/histology-04-1.jpg" alt="GIT Practical 1 spot 4 image 1" loading="lazy" decoding="async"></a></div><div class="multi"><a class="full" href="/assets/practical/git/histology-04-2.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 4 image 2 at full size"><img src="/assets/practical/git/histology-04-2.jpg" alt="GIT Practical 1 spot 4 image 2" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/histology-04-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the slide on the microscope.</p><p class="qq"><span class="atag">B</span> In the diagram, identify structure no. 4.</p><p class="qq"><span class="atag">C</span> In the diagram, identify cells no. 5.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Jejunum</li><li><span class="atag">B</span> Central lacteal</li><li><span class="atag">C</span> Goblet cells</li></ul><p class="note-ar" dir="rtl" lang="ar">.submucosa  في الـPeyer’s patches  والBrunner  طويلة، ومفيش غددVilli</p></details></article>
+<article class="spot" id="git05"><p class="no">GIT PRACTICAL 1 · HISTOLOGY · SPOT 5</p><div class="multi"><a class="full" href="/assets/practical/git/histology-05-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 5 image 1 at full size"><img src="/assets/practical/git/histology-05-1.jpg" alt="GIT Practical 1 spot 5 image 1" loading="lazy" decoding="async"></a></div><div class="multi"><a class="full" href="/assets/practical/git/histology-05-2.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 5 image 2 at full size"><img src="/assets/practical/git/histology-05-2.jpg" alt="GIT Practical 1 spot 5 image 2" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/histology-05-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the slide on the microscope.</p><p class="qq"><span class="atag">B</span> In the diagram, identify structure no. 2.</p><p class="qq"><span class="atag">C</span> In the diagram, identify structure no. 3.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Esophagus</li><li><span class="atag">B</span> Non-keratinized stratified squamous epithelium</li><li><span class="atag">C</span> Submucosal esophageal glands</li></ul><p class="note-ar" dir="rtl" lang="ar">.submucosa العالمة: غدد مخاطية متجمعة في الـ</p></details></article>
+<article class="spot" id="git06"><p class="no">GIT PRACTICAL 1 · HISTOLOGY · SPOT 6</p><div class="multi"><a class="full" href="/assets/practical/git/histology-06-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 6 image 1 at full size"><img src="/assets/practical/git/histology-06-1.jpg" alt="GIT Practical 1 spot 6 image 1" loading="lazy" decoding="async"></a></div><div class="multi"><a class="full" href="/assets/practical/git/histology-06-2.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 6 image 2 at full size"><img src="/assets/practical/git/histology-06-2.jpg" alt="GIT Practical 1 spot 6 image 2" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/histology-06-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the slide on the microscope.</p><p class="qq"><span class="atag">B</span> In the diagram, identify structure no. 6.</p><p class="qq"><span class="atag">C</span> In the diagram, identify structure no. 9.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Lip</li><li><span class="atag">B</span> Labial glands</li><li><span class="atag">C</span> Red margin of the lip</li></ul><p class="note-ar" dir="rtl" lang="ar">.GIT جلد فيه شعر وغدد من ناحية، وده مش موجود في أي جزء تاني من الـ</p></details></article>
+<article class="spot" id="git07"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 1</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-01-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 1 image 1 at full size"><img src="/assets/practical/git/anatomy-01-1.jpg" alt="GIT Practical 1 spot 1" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-01-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the coloured area.</p><p class="qq"><span class="atag">B</span> Mention one muscle attached to it.</p><p class="qq"><span class="atag">C</span> Mention one of its actions.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Temporal fossa</li><li><span class="atag">B</span> Temporalis</li><li><span class="atag">C</span> Elevation of the mandible; retraction (posterior fibres)</li></ul></details></article>
+<article class="spot" id="git08"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 2</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-02-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 2 image 1 at full size"><img src="/assets/practical/git/anatomy-02-1.jpg" alt="GIT Practical 1 spot 2" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-02-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the coloured part.</p><p class="qq"><span class="atag">B</span> Mention one muscle attached to it.</p><p class="qq"><span class="atag">C</span> Mention one of its actions.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Temporal fossa</li><li><span class="atag">B</span> Temporalis</li><li><span class="atag">C</span> Elevation of the mandible; retraction (posterior fibres)</li></ul></details></article>
+<article class="spot" id="git09"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 3</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-03-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 3 image 1 at full size"><img src="/assets/practical/git/anatomy-03-1.jpg" alt="GIT Practical 1 spot 3" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-03-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the bone.</p><p class="qq"><span class="atag">B</span> Which muscle is attached to the area marked by the arrow?</p><p class="qq"><span class="atag">C</span> Mention its nerve supply.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Mandible</li><li><span class="atag">B</span> Masseter</li><li><span class="atag">C</span> Masseteric nerve (anterior division of mandibular nerve)</li></ul><p class="note-ar" dir="rtl" lang="ar">ramus ). السهم على السطح الخارجي للـmedial pterygoid( تصحيح: دي الصورة اللي كان تحتها سؤال السطح الداخلي .masseter )، فاإلجابةmental foramen (ناحية الـ</p></details></article>
+<article class="spot" id="git10"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 4</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-04-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 4 image 1 at full size"><img src="/assets/practical/git/anatomy-04-1.jpg" alt="GIT Practical 1 spot 4" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-04-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Which muscle is attached to the coloured area on the inner surface of the ramus?</p><p class="qq"><span class="atag">B</span> Mention its nerve supply.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Medial pterygoid</li><li><span class="atag">B</span> Nerve to medial pterygoid (main trunk of mandibular nerve)</li></ul></details></article>
+<article class="spot" id="git11"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 5</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-05-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 5 image 1 at full size"><img src="/assets/practical/git/anatomy-05-1.jpg" alt="GIT Practical 1 spot 5" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-05-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the black area.</p><p class="qq"><span class="atag">B</span> Which muscle is attached to it?</p><p class="qq"><span class="atag">C</span> Mention its nerve supply. Mouth, pharynx and salivary glands</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Inner surface of the ramus of the mandible</li><li><span class="atag">B</span> Medial pterygoid</li><li><span class="atag">C</span> Nerve to medial pterygoid (trunk of mandibular nerve)</li></ul></details></article>
+<article class="spot" id="git12"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 6</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-06-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 6 image 1 at full size"><img src="/assets/practical/git/anatomy-06-1.jpg" alt="GIT Practical 1 spot 6" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-06-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the opening labelled 1.</p><p class="qq"><span class="atag">B</span> It connects which two cavities?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Pharyngeal opening of the auditory tube</li><li><span class="atag">B</span> Middle ear and nasopharynx</li></ul><p class="note-ar" dir="rtl" lang="ar">.tubal elevation  وحواليهاnasopharynx فتحة على الجدار الجانبي للـ</p></details></article>
+<article class="spot" id="git13"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 7</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-07-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 7 image 1 at full size"><img src="/assets/practical/git/anatomy-07-1.jpg" alt="GIT Practical 1 spot 7" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-07-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify number (4).</p><p class="qq"><span class="atag">B</span> Mention its two sites of opening.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Pharyngeal opening of the auditory tube</li><li><span class="atag">B</span> Nasopharynx and middle ear</li></ul></details></article>
+<article class="spot" id="git14"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 8</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-08-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 8 image 1 at full size"><img src="/assets/practical/git/anatomy-08-1.jpg" alt="GIT Practical 1 spot 8" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-08-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify structure no. 2.</p><p class="qq"><span class="atag">B</span> Mention two sensory nerves supplying it.</p><p class="qq"><span class="atag">C</span> Mention its motor supply.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Soft palate</li><li><span class="atag">B</span> Lesser palatine and glossopharyngeal</li><li><span class="atag">C</span> Pharyngeal plexus, except tensor veli palatini (mandibular nerve)</li></ul><p class="note-ar" dir="rtl" lang="ar">. بس، اكتب الحسي والحركيnerve supply لو قال</p></details></article>
+<article class="spot" id="git15"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 9</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-09-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 9 image 1 at full size"><img src="/assets/practical/git/anatomy-09-1.jpg" alt="GIT Practical 1 spot 9" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-09-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the structure labelled 4.</p><p class="qq"><span class="atag">B</span> Mention its nerve supply.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Palatine tonsil</li><li><span class="atag">B</span> Glossopharyngeal and lesser palatine nerves</li></ul></details></article>
+<article class="spot" id="git16"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 10</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-10-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 10 image 1 at full size"><img src="/assets/practical/git/anatomy-10-1.jpg" alt="GIT Practical 1 spot 10" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-10-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify structure no. 2.</p><p class="qq"><span class="atag">B</span> Mention two sensory nerves supplying it.</p><p class="qq"><span class="atag">C</span> Mention its arterial supply.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Palatine tonsil</li><li><span class="atag">B</span> Glossopharyngeal and lesser palatine</li><li><span class="atag">C</span> Tonsillar artery (from facial); also greater palatine</li></ul></details></article>
+<article class="spot" id="git17"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 11</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-11-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 11 image 1 at full size"><img src="/assets/practical/git/anatomy-11-1.jpg" alt="GIT Practical 1 spot 11" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-11-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the structure labelled 3.</p><p class="qq"><span class="atag">B</span> Mention its nerve supply.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Genioglossus muscle</li><li><span class="atag">B</span> Hypoglossal nerve</li></ul></details></article>
+<article class="spot" id="git18"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 12</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-12-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 12 image 1 at full size"><img src="/assets/practical/git/anatomy-12-1.jpg" alt="GIT Practical 1 spot 12" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-12-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the organ pointed at (1).</p><p class="qq"><span class="atag">B</span> Mention two lymphatic drainage groups.</p><p class="qq"><span class="atag">C</span> What is the drainage of its tip?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Tongue</li><li><span class="atag">B</span> Submental and deep cervical (also submandibular)</li><li><span class="atag">C</span> Submental lymph nodes</li></ul></details></article>
+<article class="spot" id="git19"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 13</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-13-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 13 image 1 at full size"><img src="/assets/practical/git/anatomy-13-1.jpg" alt="GIT Practical 1 spot 13" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-13-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the organ pointed at (1).</p><p class="qq"><span class="atag">B</span> Mention two lymphatic drainage groups.</p><p class="qq"><span class="atag">C</span> What is the drainage of the tip?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Tongue (tip)</li><li><span class="atag">B</span> Submental and deep cervical (also submandibular)</li><li><span class="atag">C</span> Submental lymph nodes</li></ul><p class="note-ar" dir="rtl" lang="ar">.. اإلجابة المكتوبة هنا هي إجابة المصدرhard palate  شكله واصل للـ1 خلي بالك: في الصورة دي خط</p></details></article>
+<article class="spot" id="git20"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 14</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-14-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 14 image 1 at full size"><img src="/assets/practical/git/anatomy-14-1.jpg" alt="GIT Practical 1 spot 14" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-14-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify structure no. 2.</p><p class="qq"><span class="atag">B</span> Mention two structures it pierces.</p><p class="qq"><span class="atag">C</span> Where does it open?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Parotid duct</li><li><span class="atag">B</span> Buccal pad of fat and buccinator (also buccopharyngeal fascia and mucosa)</li><li><span class="atag">C</span> Vestibule of the mouth, opposite the upper 2nd molar</li></ul></details></article>
+<article class="spot" id="git21"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 15</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-15-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 15 image 1 at full size"><img src="/assets/practical/git/anatomy-15-1.jpg" alt="GIT Practical 1 spot 15" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-15-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the pointed structure.</p><p class="qq"><span class="atag">B</span> Mention two structures pierced by its duct.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Parotid gland</li><li><span class="atag">B</span> Buccal pad of fat and buccinator</li></ul></details></article>
+<article class="spot" id="git22"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 16</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-16-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 16 image 1 at full size"><img src="/assets/practical/git/anatomy-16-1.jpg" alt="GIT Practical 1 spot 16" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-16-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the gland (no. 4).</p><p class="qq"><span class="atag">B</span> Mention its medial relations (include two muscles).</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Submandibular gland</li><li><span class="atag">B</span> Mylohyoid, hyoglossus, lingual nerve, hypoglossal nerve, submandibular ganglion</li></ul><p class="note-ar" dir="rtl" lang="ar">.تحت حرف الفك</p></details></article>
+<article class="spot" id="git23"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 17</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-17-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 17 image 1 at full size"><img src="/assets/practical/git/anatomy-17-1.jpg" alt="GIT Practical 1 spot 17" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-17-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the pointed structure.</p><p class="qq"><span class="atag">B</span> Mention two nerves medial to it. Stomach and liver</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Submandibular gland</li><li><span class="atag">B</span> Lingual and hypoglossal nerves</li></ul></details></article>
+<article class="spot" id="git24"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 18</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-18-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 18 image 1 at full size"><img src="/assets/practical/git/anatomy-18-1.jpg" alt="GIT Practical 1 spot 18" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-18-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the border pointed by the arrow.</p><p class="qq"><span class="atag">B</span> Mention the arteries along it.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Lesser curvature of the stomach</li><li><span class="atag">B</span> Right and left gastric arteries</li></ul><p class="note-ar" dir="rtl" lang="ar">.greater (gastroepiploic) = . الطويل المحدبlesser (gastric) = القصير المقعر</p></details></article>
+<article class="spot" id="git25"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 19</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-19-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 19 image 1 at full size"><img src="/assets/practical/git/anatomy-19-1.jpg" alt="GIT Practical 1 spot 19" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-19-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the pointed part.</p><p class="qq"><span class="atag">B</span> Mention two arteries related to it.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Greater curvature of the stomach</li><li><span class="atag">B</span> Right and left gastroepiploic arteries</li></ul></details></article>
+<article class="spot" id="git26"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 20</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-20-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 20 image 1 at full size"><img src="/assets/practical/git/anatomy-20-1.jpg" alt="GIT Practical 1 spot 20" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-20-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify this surface.</p><p class="qq"><span class="atag">B</span> Mention two relations.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Posterior surface of the stomach</li><li><span class="atag">B</span> Pancreas, splenic artery (also left kidney, left suprarenal, spleen, left crus, transverse mesocolon)</li></ul><p class="note-ar" dir="rtl" lang="ar">.stomach bed كل العالقات دي اسمها</p></details></article>
+<article class="spot" id="git27"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 21</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-21-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 21 image 1 at full size"><img src="/assets/practical/git/anatomy-21-1.jpg" alt="GIT Practical 1 spot 21" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-21-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Posterior surface of the stomach: mention two relations.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Pancreas, left kidney (also spleen, left suprarenal, splenic artery, left crus, transverse mesocolon)</li></ul></details></article>
+<article class="spot" id="git28"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 22</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-22-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 22 image 1 at full size"><img src="/assets/practical/git/anatomy-22-1.jpg" alt="GIT Practical 1 spot 22" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-22-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the area pointed by the blue arrow.</p><p class="qq"><span class="atag">B</span> Mention two groups of its lymphatic drainage.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Bare area of the liver</li><li><span class="atag">B</span> Subphrenic and posterior mediastinal lymph nodes</li></ul></details></article>
+<article class="spot" id="git29"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 23</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-23-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 23 image 1 at full size"><img src="/assets/practical/git/anatomy-23-1.jpg" alt="GIT Practical 1 spot 23" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-23-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the organ and surface.</p><p class="qq"><span class="atag">B</span> Mention its relations.</p><p class="qq"><span class="atag">C</span> Mention a ligament attached to the organ.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Liver, right surface</li><li><span class="atag">B</span> Diaphragm; right lung and pleura; ribs 7–11</li><li><span class="atag">C</span> Falciform ligament</li></ul></details></article>
+<article class="spot" id="git30"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 24</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-24-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 24 image 1 at full size"><img src="/assets/practical/git/anatomy-24-1.jpg" alt="GIT Practical 1 spot 24" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-24-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the organ and the marked surface.</p><p class="qq"><span class="atag">B</span> Which ribs are related to this surface?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Liver, right surface</li><li><span class="atag">B</span> Ribs 7–11</li></ul></details></article>
+<article class="spot" id="git31"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 25</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-25-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 25 image 1 at full size"><img src="/assets/practical/git/anatomy-25-1.jpg" alt="GIT Practical 1 spot 25" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-25-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the surface marked by the arrow.</p><p class="qq"><span class="atag">B</span> Mention two ribs related to it. Duodenum and pancreas</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Right (lateral) surface of the liver</li><li><span class="atag">B</span> Any two of ribs 7–11</li></ul></details></article>
+<article class="spot" id="git32"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 26</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-26-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 26 image 1 at full size"><img src="/assets/practical/git/anatomy-26-1.jpg" alt="GIT Practical 1 spot 26" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-26-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify part (c).</p><p class="qq"><span class="atag">B</span> Mention two posterior relations.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Body of the pancreas</li><li><span class="atag">B</span> Aorta, left kidney (also left crus, left psoas, left suprarenal, splenic vein)</li></ul></details></article>
+<article class="spot" id="git33"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 27</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-27-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 27 image 1 at full size"><img src="/assets/practical/git/anatomy-27-1.jpg" alt="GIT Practical 1 spot 27" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-27-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify part (h).</p><p class="qq"><span class="atag">B</span> Mention two posterior relations.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Body of the pancreas</li><li><span class="atag">B</span> Left psoas major, left kidney (also aorta, splenic vein)</li></ul></details></article>
+<article class="spot" id="git34"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 28</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-28-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 28 image 1 at full size"><img src="/assets/practical/git/anatomy-28-1.jpg" alt="GIT Practical 1 spot 28" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-28-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify part (e).</p><p class="qq"><span class="atag">B</span> Mention two posterior relations.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Head of the pancreas</li><li><span class="atag">B</span> IVC, renal veins, common bile duct</li></ul></details></article>
+<article class="spot" id="git35"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 29</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-29-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 29 image 1 at full size"><img src="/assets/practical/git/anatomy-29-1.jpg" alt="GIT Practical 1 spot 29" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-29-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify part (c).</p><p class="qq"><span class="atag">B</span> Mention two posterior relations. Posterior abdominal wall and vessels</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> 3rd part of the duodenum</li><li><span class="atag">B</span> Abdominal aorta and IVC</li></ul></details></article>
+<article class="spot" id="git36"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 30</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-30-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 30 image 1 at full size"><img src="/assets/practical/git/anatomy-30-1.jpg" alt="GIT Practical 1 spot 30" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-30-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify structure (b).</p><p class="qq"><span class="atag">B</span> At what level does it end, and into what?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Abdominal aorta</li><li><span class="atag">B</span> At L4, into the two common iliac arteries</li></ul></details></article>
+<article class="spot" id="git37"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 31</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-31-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 31 image 1 at full size"><img src="/assets/practical/git/anatomy-31-1.jpg" alt="GIT Practical 1 spot 31" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-31-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify (b).</p><p class="qq"><span class="atag">B</span> Mention two of its branches at the level of L4.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Abdominal aorta</li><li><span class="atag">B</span> Two common iliac arteries and median sacral artery</li></ul></details></article>
+<article class="spot" id="git38"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 32</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-32-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 32 image 1 at full size"><img src="/assets/practical/git/anatomy-32-1.jpg" alt="GIT Practical 1 spot 32" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-32-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify the pointed part at (b).</p><p class="qq"><span class="atag">B</span> Mention a branch at the upper border of L1.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Abdominal aorta</li><li><span class="atag">B</span> Coeliac trunk</li></ul><p class="note-ar" dir="rtl" lang="ar">.)T12 ، لكنها بتطلع أعلى شوية (حواليinferior phrenic تصحيح: المصدر كتب كمان</p></details></article>
+<article class="spot" id="git39"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 33</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-33-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 33 image 1 at full size"><img src="/assets/practical/git/anatomy-33-1.jpg" alt="GIT Practical 1 spot 33" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-33-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify structure (c).</p><p class="qq"><span class="atag">B</span> Where and how is it formed?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Inferior vena cava</li><li><span class="atag">B</span> At L5, by union of the two common iliac veins</li></ul></details></article>
+<article class="spot" id="git40"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 34</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-34-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 34 image 1 at full size"><img src="/assets/practical/git/anatomy-34-1.jpg" alt="GIT Practical 1 spot 34" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-34-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify structure (c).</p><p class="qq"><span class="atag">B</span> Mention its formation and level of beginning.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Inferior vena cava</li><li><span class="atag">B</span> Union of the two common iliac veins at L5</li></ul></details></article>
+<article class="spot" id="git41"><p class="no">GIT PRACTICAL 1 · ANATOMY · SPOT 35</p><div class="multi"><a class="full" href="/assets/practical/git/anatomy-35-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 35 image 1 at full size"><img src="/assets/practical/git/anatomy-35-1.jpg" alt="GIT Practical 1 spot 35" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/anatomy-35-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Identify muscle (c).</p><p class="qq"><span class="atag">B</span> Mention the nerve emerging from its anterior surface.</p><p class="qq"><span class="atag">C</span> Mention its root value.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Psoas major</li><li><span class="atag">B</span> Genitofemoral nerve</li><li><span class="atag">C</span> L1, L2</li></ul></details></article>
+<article class="spot" id="git42"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 1</p><div class="multi"><a class="full" href="/assets/practical/git/physiology-01-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 1 image 1 at full size"><img src="/assets/practical/git/physiology-01-1.jpg" alt="GIT Practical 1 spot 1" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/physiology-01-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> What is this device used to measure?</p><p class="qq"><span class="atag">B</span> Identify the device.</p><p class="qq"><span class="atag">C</span> Which material is best?</p><p class="qq"><span class="atag">D</span> What is the healthy waist limit in adults?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Waist circumference (also hip circumference)</li><li><span class="atag">B</span> Measuring tape</li><li><span class="atag">C</span> Flexible, non-stretchable (plastic / fibreglass)</li><li><span class="atag">D</span> Men &lt; 102 cm, women &lt; 88 cm</li></ul></details></article>
+<article class="spot" id="git43"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 2</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Which tape measurement indicates abdominal obesity?</p><p class="qq"><span class="atag">B</span> What is measured by a weighing scale?</p><p class="qq"><span class="atag">C</span> With a scale and a stadiometer we can calculate ......</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Waist circumference</li><li><span class="atag">B</span> Body weight</li><li><span class="atag">C</span> BMI</li></ul></details></article>
+<article class="spot" id="git44"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 3</p><div class="multi"><a class="full" href="/assets/practical/git/physiology-03-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 3 image 1 at full size"><img src="/assets/practical/git/physiology-03-1.jpg" alt="GIT Practical 1 spot 3" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/physiology-03-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> What does this device measure? BMI</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Body fat percentage (body composition)</li></ul></details></article>
+<article class="spot" id="git45"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 4</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Write the formula of BMI.</p><p class="qq"><span class="atag">B</span> Female, 160 cm, 110 kg: calculate BMI.</p><p class="qq"><span class="atag">C</span> Female, 160 cm, 90 kg: calculate BMI.</p><p class="qq"><span class="atag">D</span> Male, 1.90 m, 150 kg: is he obese, and which class? a) not obese   b) class 1   c) class 2   d) class 3</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Weight (kg) / height² (m²)</li><li><span class="atag">B</span> 110 / 1.6² = 43.0 (class III)</li><li><span class="atag">C</span> 90 / 1.6² = 35.2 (class II)</li><li><span class="atag">D</span> d) Class 3 (BMI = 41.6)</li></ul><p class="note-ar" dir="rtl" lang="ar">.class 3  فأكترoverweight، 30–34.9 class 1، 35–39.9 class 2، 40 29.9–25 ، طبيعي24.9–18.5</p></details></article>
+<article class="spot" id="git46"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 5</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> A male has BMI = 42. Which class of obesity? (1, 2, 3)</p><p class="qq"><span class="atag">B</span> A male has BMI = 24. He is: a) healthy   b) overweight   c) obese Body fat and waist/hip ratio</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Class 3</li><li><span class="atag">B</span> a) Healthy</li></ul></details></article>
+<article class="spot" id="git47"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 6</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> A male and a female both have 26% body fat. Who is obese? a) both   b) male only   c) female only</p><p class="qq"><span class="atag">B</span> Why?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> b) Male only</li><li><span class="atag">B</span> Male cut-off &gt; 25%; female cut-off about &gt; 32%</li></ul></details></article>
+<article class="spot" id="git48"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 7</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> A male has 42% body fat. Is he obese? Why?</p><p class="qq"><span class="atag">B</span> Is a female with 27% body fat obese? a) yes, above 25   b) no, below 30   c) no, below 32</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Yes, above the male cut-off of 25%</li><li><span class="atag">B</span> c) No, below 32%</li></ul></details></article>
+<article class="spot" id="git49"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 8</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> A female has a waist/hip ratio of 0.75. She is: a) normal, below 0.9   b) normal, below 0.8   c) obese, above 0.7</p><p class="qq"><span class="atag">B</span> A measuring tape is used in: a) hip circumference   b) BMI   c) body fat</p><p class="qq"><span class="atag">C</span> Female: hip 105, waist 95. Calculate the waist/hip ratio. Athletes, disease and metabolic rate</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> b) Normal</li><li><span class="atag">B</span> a) Hip circumference</li><li><span class="atag">C</span> 95 / 105 = 0.90 (above 0.85: abdominal obesity)</li></ul><p class="note-ar" dir="rtl" lang="ar">.0.9  والراجل فوق0.85 الحد المعتاد: الست فوق</p></details></article>
+<article class="spot" id="git50"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 9</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> What is the most accurate method to assess obesity in an athlete?</p><p class="qq"><span class="atag">B</span> Why is BMI inaccurate in muscular people?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Body fat percentage (e.g. DEXA)</li><li><span class="atag">B</span> High muscle mass raises weight and BMI without excess fat</li></ul></details></article>
+<article class="spot" id="git51"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 10</p><div class="multi"><a class="full" href="/assets/practical/git/physiology-10-1.jpg" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot 10 image 1 at full size"><img src="/assets/practical/git/physiology-10-1.jpg" alt="GIT Practical 1 spot 10" loading="lazy" decoding="async"></a></div><p class="hint"><a href="/assets/practical/git/physiology-10-1.jpg" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Which disease is he most likely to get? (hypotension / coronary heart disease / diabetes insipidus)</p><p class="qq"><span class="atag">B</span> Mention one method to measure abdominal obesity.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Coronary heart disease</li><li><span class="atag">B</span> Waist circumference</li></ul></details></article>
+<article class="spot" id="git52"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 11</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Which disease is present in an obese patient? a) hypotension   b) diabetes mellitus   c) healthy coronary arteries</p><p class="qq"><span class="atag">B</span> Mention one disease associated with obesity.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> b) Diabetes mellitus</li><li><span class="atag">B</span> Hypertension</li></ul></details></article>
+<article class="spot" id="git53"><p class="no">GIT PRACTICAL 1 · PHYSIOLOGY · SPOT 12</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> A very active female trains 6 days a week, BMR 1700. Active metabolic rate?</p><p class="qq"><span class="atag">B</span> A male trains 6 days a week, BMR 1800. a) ×1.2   b) ×1.3   c) ×1.5   d) ×1.7</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> 1700 × 1.7 = 2890 kcal/day</li><li><span class="atag">B</span> d) 1800 × 1.7 = 3060 kcal/day</li></ul><p class="note-ar" dir="rtl" lang="ar">. لو دي اللي في الختيارات1.7  للنشاط ده، اختار1.725 بعض الجداول بتكتب</p></details></article>
+<article class="spot" id="git54"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 1</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Mention two applications of AAS.</p><p class="qq"><span class="atag">B</span> What is the principle of AAS?</p><p class="qq"><span class="atag">C</span> List two components of AAS.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Metals in biological fluids (blood/urine); monitoring heavy metals in the environment; pharmaceutical industry</li><li><span class="atag">B</span> Atoms absorb light at specific wavelengths; absorbance is proportional to concentration (read from a calibration curve)</li><li><span class="atag">C</span> Nebulizer and hollow cathode lamp</li></ul></details></article>
+<article class="spot" id="git55"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 2</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> What is atomization?</p><p class="qq"><span class="atag">B</span> What is the function of the atomizer?</p><p class="qq"><span class="atag">C</span> Mention the two types of atomizer. Plasma proteins</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Converting the sample into free ground-state gaseous atoms</li><li><span class="atag">B</span> Produces free atoms using high temperature</li><li><span class="atag">C</span> Flame and graphite furnace</li></ul><p class="note-ar" dir="rtl" lang="ar">. يعمل ذراتAtomizer  يعمل رذاذ، والـNebulizer الـ</p></details></article>
+<article class="spot" id="git56"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 3</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Name the equation used with the standard.</p><p class="qq"><span class="atag">B</span> A sample 0.3, A standard 0.2, standard 8 g/dL. Calculate and comment.</p><p class="qq"><span class="atag">C</span> A sample 0.2, A standard 0.4, standard 8 g/dL. Calculate and comment.</p><p class="qq"><span class="atag">D</span> A sample 0.06, A standard 0.09, standard 10 g/dL. Calculate and comment.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> C sample = (A sample / A standard) × C standard</li><li><span class="atag">B</span> 12 g/dL: hyperproteinaemia</li><li><span class="atag">C</span> 4 g/dL: hypoproteinaemia</li><li><span class="atag">D</span> 6.7 g/dL: normal</li></ul><p class="note-ar" dir="rtl" lang="ar">.standard  هو تركيز الـ8 ، والصح إن8 تصحيح: في المصدر مكتوب إن تركيز العينة</p></details></article>
+<article class="spot" id="git57"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 4</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> What is the normal level of total plasma proteins?</p><p class="qq"><span class="atag">B</span> When might it increase?</p><p class="qq"><span class="atag">C</span> All plasma proteins are synthesized in ...... except ...... which are synthesized in ...... Sodium and potassium</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> 6–8 g/dL</li><li><span class="atag">B</span> Dehydration or chronic inflammation</li><li><span class="atag">C</span> Liver; gamma globulins; reticuloendothelial system</li></ul></details></article>
+<article class="spot" id="git58"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 5</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> What are the normal serum Na and K levels?</p><p class="qq"><span class="atag">B</span> What is the main regulatory function of aldosterone?</p><p class="qq"><span class="atag">C</span> What is the effect of kidney failure on Na and K?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Na 135–145 mmol/L; K 3.5–5.5 mmol/L</li><li><span class="atag">B</span> Na/K balance and blood pressure: Na reabsorption and K excretion</li><li><span class="atag">C</span> Hyperkalaemia; Na usually decreases (water retention)</li></ul><p class="note-ar" dir="rtl" lang="ar">.145–135 ، والمعتمدNa 135–150 تصحيح: ساليد من المصدر كتب</p></details></article>
+<article class="spot" id="git59"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 6</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Mention 3 causes of hypernatraemia.</p><p class="qq"><span class="atag">B</span> What is the Na level in diabetes insipidus?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Diabetes insipidus, Cushing, Conn, hypertonic saline / NaHCO3, saltwater drowning, excessive sweating, osmotic diuresis</li><li><span class="atag">B</span> Increased (hypernatraemia)</li></ul></details></article>
+<article class="spot" id="git60"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 7</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Mention 3 causes of hypokalaemia.</p><p class="qq"><span class="atag">B</span> How does diarrhoea cause hypokalaemia?</p><p class="qq"><span class="atag">C</span> How does metabolic alkalosis cause hypokalaemia?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Diarrhoea/vomiting, thiazide or loop diuretics, Conn or Cushing, metabolic alkalosis, insulin therapy, refeeding syndrome</li><li><span class="atag">B</span> Increased gastrointestinal loss of K</li><li><span class="atag">C</span> K moves from plasma into cells in exchange for H+ .alkalosis</li></ul><p class="note-ar" dir="rtl" lang="ar">هوhypokalaemia . اللي بيعملhyperkalaemia  بيعملacidosis ، لكن الـmetabolic acidosis تصحيح: المصدر كتب</p></details></article>
+<article class="spot" id="git61"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 8</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Mention three causes of hyperkalaemia. Uric acid and newborn screening</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Metabolic acidosis, hypoaldosteronism, KCl salt substitutes</li></ul></details></article>
+<article class="spot" id="git62"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 9</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> Uric acid is the main end product of ......</p><p class="qq"><span class="atag">B</span> What are its sources?</p><p class="qq"><span class="atag">C</span> Mention two dietary sources.</p><p class="qq"><span class="atag">D</span> Normal level in males and females?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Purine catabolism</li><li><span class="atag">B</span> Dietary purines and body nucleic acids</li><li><span class="atag">C</span> Red meat, liver (also kidney, shellfish, alcohol, fructose-rich drinks)</li><li><span class="atag">D</span> Males 3–7 mg/dL; females 2–6 mg/dL</li></ul></details></article>
+<article class="spot" id="git63"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 10</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> In 90–95% of cases, hyperuricaemia is ......</p><p class="qq"><span class="atag">B</span> High cellular turnover, such as ...... and ......, could ...... the uric acid level.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> Asymptomatic</li><li><span class="atag">B</span> Tumour lysis syndrome; leukaemia; raise</li></ul></details></article>
+<article class="spot" id="git64"><p class="no">GIT PRACTICAL 1 · BIOCHEMISTRY · SPOT 11</p><p class="hint"><a href="" target="_blank" rel="noopener">Open full size</a></p><p class="qq"><span class="atag">A</span> In newborn screening it is measured twice: first time ......, second time ......</p><p class="qq"><span class="atag">B</span> By which method?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">A</span> After birth; 48 hours after milk feeding</li><li><span class="atag">B</span> Fluorometric ninhydrin method</li></ul><p class="note-ar" dir="rtl" lang="ar">.phenylalanine (PKU) السؤال في المصدر من غير اسم المادة، والمقصود غال ًبا</p></details></article>
+</div>
+<p class="nx-help">Histology 6 · Anatomy 35 · Physiology 12 · Biochemistry 11.</p>
 </div></main>
 <footer class="site-footer">
   <div class="wrap">
     <a class="footer-brand" href="/"><img src="/assets/logo.png" alt="Nexamed, Home of Peace"></a>
-    <div class="footer-links"><a href="/">Home</a><a href="/practical/">Practical</a><a href="/materials/">Materials</a><a href="/credits/">Image credits</a><a class="footer-tg" href="https://t.me/Ahmedayman456" target="_blank" rel="noopener">Telegram contact</a></div>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/year-1">First year</a>
+      <a href="/modules/foundation">Foundation</a>
+      <a href="/concept-2-quiz">Concept 2 questions</a>
+      <a href="/credits">Image credits</a>
+    <a class="footer-tg" href="https://t.me/Ahmedayman456" target="_blank" rel="noopener">Telegram contact</a></div>
     <span class="footer-note">Team NEXAMED &middot; Alexandria</span>
   </div>
 </footer>
-<script src="/assets/install.js?v=5" defer></script>
+<script src="/assets/practical-git-exams.js?v=1" defer></script>
+<script src="/assets/practical-exam.js?v=5" defer></script>
 <script src="/assets/site-extras.js?v=23" defer></script>
 <script src="/assets/back.js" defer></script>
+<script src="/assets/bot.js" defer></script>
+<script src="/assets/ai.js?v=90" defer></script>
+<script src="/assets/pdf-open.js?v=2" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+<script src="/assets/seen.js" defer></script>
+<script src="/assets/suggest.js?v=2" defer></script>
 </body>
 </html>
