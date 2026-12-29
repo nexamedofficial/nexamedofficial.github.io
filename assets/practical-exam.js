@@ -405,7 +405,13 @@
         var p = el('p');
         var qq = questionOf(spot, i);
         p.appendChild(el('span', 'nx-lab', qq && qq.label ? qq.label : 'Answer ' + (i + 1)));
-        p.appendChild(el('span', null, a.text));
+        if (a.img) {
+          var aim = el('img', 'nx-ansimg');
+          aim.src = a.img; aim.alt = 'Model answer'; aim.loading = 'lazy';
+          p.appendChild(aim);
+        } else {
+          p.appendChild(el('span', null, a.text));
+        }
         ansBox.appendChild(p);
       });
       if (spot.note) ansBox.appendChild(noteEl(spot.note));
@@ -549,7 +555,13 @@
         you.appendChild(el('span', null, (a[i] || '').trim() || '—'));
         var keyp = el('p', 'nx-key');
         keyp.appendChild(el('span', 'nx-lab', 'Answer'));
-        keyp.appendChild(el('span', null, ans.text));
+        if (ans.img) {
+          var kim = el('img', 'nx-ansimg');
+          kim.src = ans.img; kim.alt = 'Model answer'; kim.loading = 'lazy';
+          keyp.appendChild(kim);
+        } else {
+          keyp.appendChild(el('span', null, ans.text));
+        }
         row.appendChild(you); row.appendChild(keyp);
         var mk = el('div', 'nx-mark');
         var ok = el('button', 'nx-m' + (m[i] === 'c' ? ' is-on' : ''), '✓ Correct');
