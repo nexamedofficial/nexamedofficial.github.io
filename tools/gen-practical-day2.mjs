@@ -48,7 +48,7 @@ head = head
 
 head = head.replace('</head>', `<style>
 .nx-note-ar,.note-ar{margin:10px 0 0;font-size:.9rem;line-height:1.95;font-family:'Noto Sans Arabic',sans-serif;opacity:.92}
-.nx-ansimg{display:block;max-width:100%;height:auto;margin:6px 0 0;border:1px solid var(--line-2,#e2ddd2);border-radius:8px}
+.nx-ansimg{display:block;max-width:100%;max-height:110px;width:auto;height:auto;margin:6px 0 0;border:1px solid var(--line-2,#e2ddd2);border-radius:8px;background:#fff}
 </style>
 </head>`);
 
@@ -57,13 +57,13 @@ const header = cns.slice(cns.indexOf('<header class="site-header">'), cns.indexO
   .replace(/<a class="nav-link" href="\/theory\/cns\/">Theory<\/a>/, '<a class="nav-link" href="/theory/id1/">Theory</a>');
 const footer = cns.slice(cns.indexOf('<footer class="site-footer">'), cns.indexOf('</footer>') + '</footer>'.length);
 
-const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">PRACTICAL EXAM DAY 2 · ${esc(s.subject.toUpperCase())} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open spot ${s.n} question image at full size"><img src="${esc(src)}" alt="Practical Exam day 2 spot ${s.n} question${k ? ' ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p><details><summary>Show the deck's answer</summary>${s.answers.map((a) => `<div class="ans-list"><a href="${esc(a.img)}" target="_blank" rel="noopener"><img class="ansimg" src="${esc(a.img)}" alt="The deck's answer for spot ${s.n}" loading="lazy" decoding="async"></a></div>`).join('')}</details></article>`;
+const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">PRACTICAL EXAM DAY 2 · ${esc(s.subject.toUpperCase())} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open spot ${s.n} question image at full size"><img src="${esc(src)}" alt="Practical Exam day 2 spot ${s.n} question${k ? ' ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p><details><summary>Show the deck's answer</summary><div class="ans-list"><a href="${esc(s.answerPage || s.answers[0].img)}" target="_blank" rel="noopener"><img class="ansimg" src="${esc(s.answerPage || s.answers[0].img)}" alt="The deck's answer for spot ${s.n}" loading="lazy" decoding="async"></a></div></details></article>`;
 
 const page = `${head}
 <body>
 ${header}
 <main class="sp-main nx-gated"><div class="sp">
-<p class="eyebrow">NEXAMED / ID1 / GIT / PRACTICAL</p><h1>Practical Exam day 2</h1>
+<p class="eyebrow">NEXAMED / ID1 / PRACTICAL / DAY 2</p><h1>Practical Exam day 2</h1>
 <p class="lede">${spots.length} spots from the second practical paper, in the deck's own order: ${esc(split)}. The answer shown is the deck's own answer page.</p>
 <nav class="sp-nav" aria-label="Sets"><a href="#exams">Exams</a><a href="#set1">Practical Exam day 2 · ${spots.length} spots</a></nav>
 <h2 id="exams">Exams</h2>

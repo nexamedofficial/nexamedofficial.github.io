@@ -16,8 +16,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)coronoid process of the mandible & 2)Temporalis & 3)anterior division of mandibular nerve (deep temporal nerve",
-       "img": "/assets/practical/day2/q01-answer.jpg"
+       "text": "1)coronoid process of the mandible",
+       "img": "/assets/practical/day2/q01-a1.jpg"
+      },
+      {
+       "text": "2)Temporalis",
+       "img": "/assets/practical/day2/q01-a2.jpg"
+      },
+      {
+       "text": "3)anterior division of mandibular nerve (deep temporal nerve a",
+       "img": "/assets/practical/day2/q01-a3.jpg"
       }
      ]
     },
@@ -30,8 +38,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)soft palate & 2)palatoglossus and palatopharnygel",
-       "img": "/assets/practical/day2/q02-answer.jpg"
+       "text": "1)soft palate",
+       "img": "/assets/practical/day2/q02-a1.jpg"
+      },
+      {
+       "text": "2)palatoglossus and palatopharnygel f =",
+       "img": "/assets/practical/day2/q02-a2.jpg"
       }
      ]
     },
@@ -44,8 +56,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1) tubal elevation & 2) Tubal tonsil / cartilaginous end of auditoy tube - Nasopharnyx ¥ =",
-       "img": "/assets/practical/day2/q03-answer.jpg"
+       "text": "1) tubal elevation",
+       "img": "/assets/practical/day2/q03-a1.jpg"
+      },
+      {
+       "text": "2) Tubal tonsil / cartilaginous end of auditoy tube - Nasopharnyx",
+       "img": "/assets/practical/day2/q03-a2.jpg"
       }
      ]
     },
@@ -58,8 +74,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1) Parotid gland & 2)External carotid-superficial temporal- maxillary artery al",
-       "img": "/assets/practical/day2/q04-answer.jpg"
+       "text": "1) Parotid gland",
+       "img": "/assets/practical/day2/q04-a1.jpg"
+      },
+      {
+       "text": "2)External carotid-superficial temporal- maxillary artery",
+       "img": "/assets/practical/day2/q04-a2.jpg"
       }
      ]
     },
@@ -72,8 +92,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)Anterior surface of the stomach & 2)Liver-diaphragm-anterior abdominal wall",
-       "img": "/assets/practical/day2/q05-answer.jpg"
+       "text": "1)Anterior surface of the stomach",
+       "img": "/assets/practical/day2/q05-a1.jpg"
+      },
+      {
+       "text": "2)Liver-diaphragm-anterior abdominal wall ) > — — »",
+       "img": "/assets/practical/day2/q05-a2.jpg"
       }
      ]
     },
@@ -86,8 +110,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)Porta bepatis & 2)portal vein -bile duct-hepatic artery",
-       "img": "/assets/practical/day2/q06-answer.jpg"
+       "text": "1)Porta bepatis",
+       "img": "/assets/practical/day2/q06-a1.jpg"
+      },
+      {
+       "text": "2)portal vein -bile duct-hepatic artery",
+       "img": "/assets/practical/day2/q06-a2.jpg"
       }
      ]
     },
@@ -100,8 +128,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1) Left psoas major & 2) obturator nerve - lumbosacral trunk ¥ =",
-       "img": "/assets/practical/day2/q07-answer.jpg"
+       "text": "1) Left psoas major",
+       "img": "/assets/practical/day2/q07-a1.jpg"
+      },
+      {
+       "text": "2) obturator nerve - lumbosacral trunk f =",
+       "img": "/assets/practical/day2/q07-a2.jpg"
       }
      ]
     },
@@ -114,8 +146,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)1st part of doudnem & 2) % inch right to median plane at Li a» | =a",
-       "img": "/assets/practical/day2/q08-answer.jpg"
+       "text": "1)1st part of doudnem",
+       "img": "/assets/practical/day2/q08-a1.jpg"
+      },
+      {
+       "text": "2) % inch right to median plane at Li = —— — »",
+       "img": "/assets/practical/day2/q08-a2.jpg"
       }
      ]
     },
@@ -128,8 +164,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)Lip & 2)parotid gland & 3)serous acini",
-       "img": "/assets/practical/day2/q09-answer.jpg"
+       "text": "Lip",
+       "img": "/assets/practical/day2/q09-a1.jpg"
+      },
+      {
+       "text": "2)parotid gland",
+       "img": "/assets/practical/day2/q09-a2.jpg"
+      },
+      {
+       "text": "3)serous acini",
+       "img": "/assets/practical/day2/q09-a3.jpg"
       }
      ]
     },
@@ -142,8 +186,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)sublingual & 2)foliate papillae & 3)long secondary Ct papillae",
-       "img": "/assets/practical/day2/q10-answer.jpg"
+       "text": "i)sublingual",
+       "img": "/assets/practical/day2/q10-a1.jpg"
+      },
+      {
+       "text": "2)foliate papillae",
+       "img": "/assets/practical/day2/q10-a2.jpg"
+      },
+      {
+       "text": "3)long secondary Ct papillae",
+       "img": "/assets/practical/day2/q10-a3.jpg"
       }
      ]
     },
@@ -156,8 +208,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)stomach pylorus & 2)Taste bud & 3) afferent fivers of the gustatory nerve",
-       "img": "/assets/practical/day2/q11-answer.jpg"
+       "text": "1)stomach pylorus",
+       "img": "/assets/practical/day2/q11-a1.jpg"
+      },
+      {
+       "text": "2)Taste bud",
+       "img": "/assets/practical/day2/q11-a2.jpg"
+      },
+      {
+       "text": "3) afferent fivers of the gustatory nerve",
+       "img": "/assets/practical/day2/q11-a3.jpg"
       }
      ]
     },
@@ -170,8 +230,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "jejunum & 2)parietal cell(active) & 3)intracellular canalicilus",
-       "img": "/assets/practical/day2/q12-answer.jpg"
+       "text": "jejunum",
+       "img": "/assets/practical/day2/q12-a1.jpg"
+      },
+      {
+       "text": "2)parietal cell(active)",
+       "img": "/assets/practical/day2/q12-a2.jpg"
+      },
+      {
+       "text": "3)intracellular canalicilus",
+       "img": "/assets/practical/day2/q12-a3.jpg"
       }
      ]
     },
@@ -184,8 +252,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1appendix & 2)gallbladder & 3)mucosal folds",
-       "img": "/assets/practical/day2/q13-answer.jpg"
+       "text": "appendix",
+       "img": "/assets/practical/day2/q13-a1.jpg"
+      },
+      {
+       "text": "2)gallbladder",
+       "img": "/assets/practical/day2/q13-a2.jpg"
+      },
+      {
+       "text": "3)mucosal folds",
+       "img": "/assets/practical/day2/q13-a3.jpg"
       }
      ]
     },
@@ -198,8 +274,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "esophagus & 2)intestinal vili _ 3)central leactel",
-       "img": "/assets/practical/day2/q14-answer.jpg"
+       "text": "esophagus",
+       "img": "/assets/practical/day2/q14-a1.jpg"
+      },
+      {
+       "text": "2)intestinal vili",
+       "img": "/assets/practical/day2/q14-a2.jpg"
+      },
+      {
+       "text": "3)central leactel",
+       "img": "/assets/practical/day2/q14-a3.jpg"
       }
      ]
     },
@@ -212,8 +296,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)hepatocytes & 2)bile canalicilus & 3)space of disse",
-       "img": "/assets/practical/day2/q15-answer.jpg"
+       "text": "ihepatocytes",
+       "img": "/assets/practical/day2/q15-a1.jpg"
+      },
+      {
+       "text": "2)bile canalicilus",
+       "img": "/assets/practical/day2/q15-a2.jpg"
+      },
+      {
+       "text": "3)space of disse",
+       "img": "/assets/practical/day2/q15-a3.jpg"
       }
      ]
     },
@@ -226,8 +318,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)pylorodudenal junction & 2)pyloric sphincter (inner circular layer of smooth muscle) & 3)Submucosal bunner’s gland",
-       "img": "/assets/practical/day2/q16-answer.jpg"
+       "text": "1)pylorodudenal junction",
+       "img": "/assets/practical/day2/q16-a1.jpg"
+      },
+      {
+       "text": "2)pyloric sphincter (inner circular layer of smooth muscle)",
+       "img": "/assets/practical/day2/q16-a2.jpg"
+      },
+      {
+       "text": "3)Submucosal bunner’s gland",
+       "img": "/assets/practical/day2/q16-a3.jpg"
       }
      ]
     },
@@ -240,8 +340,8 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "Hypoaldosteronism-Renal failure-Addison's disease-excessive dietary intake- excessive IV intake -salt substitutes-Metabolic acidosis-ACE inhibitors and ARBs dec. aldosterone secretion Potassium-sparing diuretics block Kt excretion-Tissue breakdown ic —> nh —",
-       "img": "/assets/practical/day2/q17-answer.jpg"
+       "text": "Hypoaldosteronism-Renal failure-Addison's disease-excessive dietary intake- excessive IV intake -salt substitutes-Metabolic acidosis-ACE inhibitors and ARBs dec. aldosterone secretion Potassium-sparing = diuretics block Kt excretion-Tissue breakdown",
+       "img": "/assets/practical/day2/q17-a1.jpg"
       }
      ]
     },
@@ -254,8 +354,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)Increase NA+ levels (hypernateremia) & 2)maintain Na+and K+ concentration to maintain blood pressure by increasing reabsorption of Na+ and secretion of K+ @ —> nh —",
-       "img": "/assets/practical/day2/q18-answer.jpg"
+       "text": "1)Increase NA+ levels (hypernateremia)",
+       "img": "/assets/practical/day2/q18-a1.jpg"
+      },
+      {
+       "text": "2)maintain Na+and K+ concentration to maintain blood pressure by increasing reabsorption of Na+ and secretion of K+ € —— —",
+       "img": "/assets/practical/day2/q18-a2.jpg"
       }
      ]
     },
@@ -268,8 +372,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1) conc of sample=(abs of sample/abs of standard)xconc of standard & 2)=0.2/0.4x8=4 g/dl & 3)hypoproteinemia",
-       "img": "/assets/practical/day2/q19-answer.jpg"
+       "text": "1) conc of sample=(abs of sample/abs of standard)xconc of standard",
+       "img": "/assets/practical/day2/q19-a1.jpg"
+      },
+      {
+       "text": "2)=0.2/0.4x8=4 g/dl",
+       "img": "/assets/practical/day2/q19-a2.jpg"
+      },
+      {
+       "text": "3)hypoproteinemia",
+       "img": "/assets/practical/day2/q19-a3.jpg"
       }
      ]
     },
@@ -282,8 +394,8 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)T4 - competative elisa-TSH- sandwich elisa",
-       "img": "/assets/practical/day2/q20-answer.jpg"
+       "text": "1)T4 - competative elisa-TSH- sandwich elisa = —— — »",
+       "img": "/assets/practical/day2/q20-a1.jpg"
       }
      ]
     },
@@ -296,8 +408,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "ihyperuriciemia & 2)-inflammatory arthritis -Excess uric acid forms urate crystals, which deposit in joints and tissues-These crystals trigger inflammation, leading to pain, redness, swelling, and warmth-Most commonly affects peripheral joints, especially the big toe (podagra)-Crystal formation is enhanced in acidic and cooler environments-More common in men, with a 4:1 male- to-female ratio.",
-       "img": "/assets/practical/day2/q21-answer.jpg"
+       "text": "i)hyperuriciemia",
+       "img": "/assets/practical/day2/q21-a1.jpg"
+      },
+      {
+       "text": "2)-inflammatory arthritis -Excess uric acid forms urate crystals, which deposit in joints and tissues-These crystals trigger inflammation, leading to pain, redness, swelling, and warmth-Most = commonly affects peripheral joints, especially the big toe (podagra)-Crystal formation is enhanced in acidic and cooler environments-More common in men, with a 4:1 male- to-female ratio.",
+       "img": "/assets/practical/day2/q21-a2.jpg"
       }
      ]
     },
@@ -310,8 +426,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1) graphite furnace atomic absorption spectroscopy & 2)microcytic -basophilic stippling a ——> —> nh —",
-       "img": "/assets/practical/day2/q22-answer.jpg"
+       "text": "1) graphite furnace atomic absorption spectroscopy",
+       "img": "/assets/practical/day2/q22-a1.jpg"
+      },
+      {
+       "text": "2)microcytic -basophilic stippling f \\ — —",
+       "img": "/assets/practical/day2/q22-a2.jpg"
       }
      ]
     },
@@ -324,8 +444,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1)BMI=weight / (height )” 2)BMI-weight /(height)* =75/(1.75)* =24.49kg/m* _ 3) (b) abdominal obesity Db —> nh —",
-       "img": "/assets/practical/day2/q23-answer.jpg"
+       "text": ")BMI-weight / (height )”",
+       "img": "/assets/practical/day2/q23-a1.jpg"
+      },
+      {
+       "text": "2)BMI-weight /(height)* =75/(1.75)° =24.49kg/m?* _",
+       "img": "/assets/practical/day2/q23-a2.jpg"
+      },
+      {
+       "text": "3) (b) abdominal obesity",
+       "img": "/assets/practical/day2/q23-a3.jpg"
       }
      ]
     },
@@ -338,8 +466,12 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "1) No(b) bec he is less than 25% as the obese man is more than or equal to 25% = 2) 0.79 (b) Pp",
-       "img": "/assets/practical/day2/q24-answer.jpg"
+       "text": "1) No(b) bec he is less than 25% as the obese man is more than or fe equal to 25% a ,",
+       "img": "/assets/practical/day2/q24-a1.jpg"
+      },
+      {
+       "text": "2) 0.79 (b) p—",
+       "img": "/assets/practical/day2/q24-a2.jpg"
       }
      ]
     },
@@ -352,8 +484,16 @@ window.NX_PRACTICAL_DATA = {
      ],
      "answers": [
       {
-       "text": "height & 2)(b) intra abdominal obesity & 3) less than 2500 kcal p>",
-       "img": "/assets/practical/day2/q25-answer.jpg"
+       "text": "height",
+       "img": "/assets/practical/day2/q25-a1.jpg"
+      },
+      {
+       "text": "2)(b) intra abdominal obesity",
+       "img": "/assets/practical/day2/q25-a2.jpg"
+      },
+      {
+       "text": "3) less than 2500 keal p>",
+       "img": "/assets/practical/day2/q25-a3.jpg"
       }
      ]
     }
