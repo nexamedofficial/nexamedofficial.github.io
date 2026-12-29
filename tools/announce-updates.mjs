@@ -72,7 +72,71 @@ const url = (href) => {
   const full = /^https?:/i.test(href || '') ? href : ORIGIN + (href || '/');
   return full.replace(/ /g, '%20');
 };
-const message = (entry) => `${entry.title}\n${url(entry.href)}`;
+/* What landed, in words a student can read without opening anything: the kind,
+   the name, and the module it belongs to. A post that says only "مراجعة" leaves
+   the reader guessing which subject it is. */
+const MODULE_AR = {
+  orientation: 'موديول الأورنتيشن',
+  foundation: 'موديول الفاونديشن',
+  blood: 'موديول الدم',
+  msk: 'موديول العظام والعضلات',
+  'skill-lab': 'موديول السكيل لاب',
+  cvs: 'موديول القلب والأوعية',
+  git: 'موديول الجهاز الهضمي',
+  communication: 'موديول التواصل',
+  cns: 'موديول الجهاز العصبي',
+  'concept-1': 'موديول كونسبت ١',
+  'concept-2': 'موديول كونسبت ٢',
+  professionalism: 'موديول البروفيشناليزم',
+  id1: 'موديول الأمراض المعدية ١',
+  id2: 'موديول الأمراض المعدية ٢',
+  tropical: 'موديول التروبيكال',
+  community: 'موديول المجتمع'
+};
+const KIND_AR = { set: 'بنك أسئلة', theory: 'ثيوري', bank: 'ملف', film: 'فيلم', module: 'موديول' };
+/* the folders under assets/materials are subjects, not modules */
+const SUBJECT_AR = {
+  anatomy: 'أناتومي',
+  physiology: 'فسيولوجي',
+  biochem: 'بيوكيمستري',
+  histology: 'هيستولوجي',
+  embryology: 'إمبريولوجي',
+  'tropical-medicine': 'طب المناطق الحارة'
+};
+const WORD_AR = { revision: 'مراجعة', questions: 'أسئلة', theory: 'ثيوري', film: 'فيلم', films: 'أفلام', materials: 'ملفات' };
+
+function moduleKeyOf(href) {
+  const m = /^\/(?:modules|theory)\/([^/]+)/.exec(href || '') || /^\/assets\/(?:materials|videos)\/([^/]+)/.exec(href || '');
+  return m ? m[1] : '';
+}
+
+function nameOf(entry) {
+  const raw = String(entry.title || '').replace(/^New on NEXAMED:\s*/i, '').trim();
+  const tail = (raw.includes('·') ? raw.split('·').pop() : raw).split('—')[0].trim();
+  const clean = tail.replace(/\b[0-9a-f]{8}\b/gi, ' ').replace(/[-_]+/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!clean) return '';
+  const word = WORD_AR[clean.toLowerCase()];
+  if (word) return word;
+  /* a name that is only the module or only the kind again adds nothing */
+  const mk = moduleKeyOf(entry.href);
+  if (mk && clean.toLowerCase() === mk.toLowerCase()) return '';
+  if (/\b(theory|question sets|questions|films?|materials)\b/i.test(clean)) return '';
+  return clean.length > 58 ? clean.slice(0, 57).trim() + '…' : clean;
+}
+
+function message(entry) {
+  /* hand-written entries carry their own words; leave them alone */
+  if (!entry.href) {
+    return [entry.title, entry.body].filter(Boolean).join('\n');
+  }
+  const kind = KIND_AR[entry.kind] || '';
+  const name = nameOf(entry);
+  const key = moduleKeyOf(entry.href);
+  const mod = MODULE_AR[key] || SUBJECT_AR[key] || (key && !/^(modules|theory)$/i.test(key) ? key : '');
+  const head = [kind, name].filter(Boolean).join(' · ');
+  const line = [head, mod].filter(Boolean).join(' — ') || entry.title;
+  return `${line}\n${url(entry.href)}`;
+}
 
 /* the feed is newest first; send in the order things landed */
 const todo = feed.slice().reverse().filter((e) => e && e.id)
