@@ -74,7 +74,8 @@
 .nx-bar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;position:sticky;top:64px;z-index:4;
   padding:10px 12px;margin:0 0 12px;border:1px solid var(--line-2);border-radius:12px;
   background:var(--surface-tile-c);backdrop-filter:blur(6px)}
-.nx-bar-t{font-weight:800;font-size:.95rem}
+.nx-bar-t{font-weight:800;font-size:.95rem;flex:1 1 100%}
+@media (min-width:420px){.nx-bar-t{flex:1 1 auto}}
 .nx-bar-p{font-size:.82rem;opacity:.72;flex:1 1 auto}
 .nx-clock{display:inline-flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-weight:800;
   font-size:1.02rem;letter-spacing:.06em;line-height:1;padding:7px 12px 6px;border-radius:999px;
