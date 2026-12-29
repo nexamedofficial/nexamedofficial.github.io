@@ -44,6 +44,17 @@
   .chan.is-on{border-color:rgba(31,138,99,.7);color:#8fe0bd}
   .chan.is-off{border-color:rgba(255,255,255,.12);color:#8fa3b8}
 </style>
+
+  <style>
+    .rep{margin-top:12px;background:#0a2129;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px}
+    .rep .top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-size:.78rem;color:#9fb0c0}
+    .rep .why{font-size:.72rem;padding:2px 9px;border-radius:999px;border:1px solid rgba(212,175,55,.45);color:#e8c65a}
+    .rep .where{font-size:.9rem;font-weight:800;color:#fff;margin:4px 0 2px}
+    .rep .stem{font-size:.84rem;color:#dfe8ef;line-height:1.6;margin:0 0 6px;overflow-wrap:anywhere}
+    .rep .note{font-size:.82rem;color:#cfd8e3;background:rgba(255,255,255,.04);border-radius:9px;padding:7px 9px;margin:6px 0;overflow-wrap:anywhere}
+    .rep .go{display:inline-block;font-size:.8rem;font-weight:700;color:#e8c65a;text-decoration:none;border-bottom:1px solid rgba(212,175,55,.4)}
+    .rep.is-new{border-color:rgba(212,175,55,.5)}
+  </style>
 </head>
 <body>
 <div class="wrap">
@@ -108,6 +119,19 @@
     <input id="newpass" type="password" autocomplete="new-password" placeholder="اكتب كلمة السر الجديدة">
     <button id="savepass" type="button" class="ghost">احفظ كلمة السر</button>
     <p id="passstate" class="count"></p>
+  </div>
+
+  <div class="own-pass" id="repbox">
+    <h3>البلاغات</h3>
+    <p class="hint">البلاغات اللي الطلبة بيبعتها من كروت الأسئلة. الكود بيتحفظ في المتصفح ده بس، ومش موجود في الصفحة ولا في الريبو.</p>
+    <label for="repkey">كود البلاغات</label>
+    <input id="repkey" type="password" autocomplete="off" placeholder="الصق الكود مرة واحدة">
+    <div class="row">
+      <button id="saverep" type="button" class="ghost">احفظ الكود واعرض</button>
+      <button id="refreshrep" type="button" class="ghost">حدّث</button>
+    </div>
+    <p id="repstate" class="count"></p>
+    <div id="replist"></div>
   </div>
 </div>
 
@@ -340,6 +364,77 @@
     say("بيبعت…");
     step();
   });
+})();
+</script>
+
+<script>
+(function () {
+  var LIST = "https://nexamed-reports.nexamed.workers.dev/list";
+  var KEY = "nx.reports.key";
+  var REASON = { key: "الإجابة غلط", typo: "غلطة كتابة", wording: "الصياغة مش واضحة", figure: "الصورة ناقصة", other: "حاجة تانية" };
+  var input = document.getElementById("repkey");
+  var save = document.getElementById("saverep");
+  var refresh = document.getElementById("refreshrep");
+  var state = document.getElementById("repstate");
+  var list = document.getElementById("replist");
+
+  function read() { try { return window.localStorage.getItem(KEY) || ""; } catch (e) { return ""; } }
+  function write(v) { try { window.localStorage.setItem(KEY, v); } catch (e) { /* private mode */ } }
+  function esc(t) {
+    return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function when(iso) {
+    var d = new Date(iso);
+    if (isNaN(d)) return "";
+    var mins = Math.round((Date.now() - d.getTime()) / 60000);
+    if (mins < 1) return "الآن";
+    if (mins < 60) return "قبل " + mins + " دقيقة";
+    if (mins < 60 * 24) return "قبل " + Math.round(mins / 60) + " ساعة";
+    return d.toLocaleDateString("ar-EG", { day: "numeric", month: "short" }) + " · " +
+      d.toLocaleTimeString("ar-EG", { hour: "2-digit", minute: "2-digit" });
+  }
+  function row(r) {
+    var box = document.createElement("div");
+    box.className = "rep";
+    var where = [r.bank, r.chapter].filter(Boolean).join(" · ") || "بنك";
+    var line = [r.paper, r.num ? ("سؤال " + r.num) : ""].filter(Boolean).join(" · ");
+    var link = r.url || (r.page ? (location.origin + r.page + "?q=" + encodeURIComponent(r.qid || "")) : "");
+    box.innerHTML =
+      '<div class="top"><span>' + esc(when(r.at)) + '</span>'
+      + '<span class="why">' + esc(REASON[r.reason] || r.reason || "") + '</span>'
+      + (r.telegram === "repeat" ? '<span>· مكرر</span>' : "") + '</div>'
+      + '<div class="where">' + esc(where) + (line ? ' · ' + esc(line) : "") + '</div>'
+      + (r.stem ? '<p class="stem">' + esc(String(r.stem).slice(0, 140)) + '</p>' : '')
+      + (r.note ? '<div class="note">' + esc(r.note) + '</div>' : "")
+      + (link ? '<a class="go" href="' + esc(link) + '" target="_blank" rel="noopener">افتح السؤال</a>' : "");
+    return box;
+  }
+  function load() {
+    var key = read();
+    if (!key) { state.textContent = "محتاج الكود الأول."; list.innerHTML = ""; return; }
+    state.textContent = "بيجيب البلاغات…";
+    fetch(LIST + "?key=" + encodeURIComponent(key) + "&limit=30", { cache: "no-store" })
+      .then(function (r) { return r.json().catch(function () { return {}; }); })
+      .then(function (d) {
+        if (!d || !d.ok) {
+          state.textContent = (d && d.reason === "auth") ? "الكود مش مظبوط." : "مش قادر يجيب البلاغات دلوقتي.";
+          list.innerHTML = "";
+          return;
+        }
+        list.innerHTML = "";
+        if (!d.reports || !d.reports.length) { state.textContent = "مفيش بلاغات لسه."; return; }
+        state.textContent = d.reports.length + " بلاغ · الأحدث الأول";
+        d.reports.forEach(function (r) { list.appendChild(row(r)); });
+      })
+      .catch(function () { state.textContent = "مش قادر يجيب البلاغات دلوقتي."; });
+  }
+  save.addEventListener("click", function () {
+    var v = String(input.value || "").trim();
+    if (!v) { state.textContent = "الكود فاضي."; return; }
+    write(v); input.value = ""; load();
+  });
+  refresh.addEventListener("click", load);
+  if (read()) { input.placeholder = "الكود محفوظ — الصق واحد جديد لو غيّرته"; load(); }
 })();
 </script>
 <script src="/assets/install.js?v=5" defer></script>
