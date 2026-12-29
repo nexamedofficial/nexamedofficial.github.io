@@ -80,9 +80,9 @@
             <h3 class="card-title">Infectious Diseases I — revision film</h3>
             <p class="sum">1:48:16 &middot; 5 chapters &middot; 50 questions</p>
           </div>
-          <a class="btn btn--sm" href="https://github.com/nexamedofficial/Lectures/releases/download/id1-para-revision-v1/id1-para-revision-1080.mp4" target="_blank" rel="noopener">Watch the film <span aria-hidden="true">&rarr;</span></a>
+          <button class="btn btn--sm" type="button" id="film-play" aria-controls="film-video">Watch the film <span aria-hidden="true">&rarr;</span></button>
         </div>
-        <video class="film-video" src="https://github.com/nexamedofficial/Lectures/releases/download/id1-para-revision-v1/id1-para-revision-1080.mp4" controls playsinline preload="none" aria-label="Infectious Diseases I revision film"></video>
+        <video class="film-video" id="film-video" src="https://github.com/nexamedofficial/Lectures/releases/download/id1-para-revision-v1/id1-para-revision-1080.mp4" controls playsinline preload="none" aria-label="Infectious Diseases I revision film"></video>
         <ol class="videos-list film-list">
           <li class="vitem"><div class="mat-row"><span class="video-num">01</span><span class="mm-main"><span class="mm-title"><span class="video-name">Chapter One</span><span class="film-time">0:00:00</span></span></span><span class="mat-link">Questions 0:12:26</span></div></li><li class="vitem"><div class="mat-row"><span class="video-num">02</span><span class="mm-main"><span class="mm-title"><span class="video-name">Chapter Two — Introduction to Medical Helminthology</span><span class="film-time">0:17:51</span></span></span><span class="mat-link">Questions 0:32:05</span></div></li><li class="vitem"><div class="mat-row"><span class="video-num">03</span><span class="mm-main"><span class="mm-title"><span class="video-name">Chapter Three</span><span class="film-time">0:39:43</span></span></span><span class="mat-link">Questions 0:51:25</span></div></li><li class="vitem"><div class="mat-row"><span class="video-num">04</span><span class="mm-main"><span class="mm-title"><span class="video-name">Chapter Four</span><span class="film-time">0:59:17</span></span></span><span class="mat-link">Questions 1:20:24</span></div></li><li class="vitem"><div class="mat-row"><span class="video-num">05</span><span class="mm-main"><span class="mm-title"><span class="video-name">Chapter Five</span><span class="film-time">1:27:48</span></span></span><span class="mat-link">Questions 1:43:08</span></div></li>
         </ol>
@@ -98,6 +98,19 @@
     <span class="footer-note">Team NEXAMED &middot; Alexandria</span>
   </div>
 </footer>
+<script>
+/* the film stays on this page: the button plays the player above it, nothing opens elsewhere */
+(function () {
+  var btn = document.getElementById('film-play');
+  var film = document.getElementById('film-video');
+  if (!btn || !film) return;
+  btn.addEventListener('click', function () {
+    var p = film.play();
+    if (p && p.catch) p.catch(function () {});
+    if (film.scrollIntoView) film.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
+})();
+</script>
 <script src="/assets/nexamed.js" defer></script>
 <script src="/assets/site-extras.js?v=21" defer></script>
 <script src="/assets/back.js" defer></script>
