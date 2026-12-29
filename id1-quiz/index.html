@@ -40,7 +40,7 @@
 <div class="quiz-wrap">
 <div class="quiz-topline"><a href="/modules/id1">&larr; Back to ID1</a><span>Year 03 &middot; Module 01</span></div>
 <section class="quiz-hero"><p class="eyebrow">NEXAMED / ID1</p><h1>Learn it. <span class="gold">Test it.</span></h1><p>Every published block in one place, mastery mixes included: pick a block or a lecture, answer, and every question opens its explanation. Saved on this device, and on your account when you sign in.</p><div class="quiz-stats"><div class="quiz-stat"><strong id="totalCount">409</strong><span>Questions</span></div><div class="quiz-stat"><strong id="answeredCount">0</strong><span>Answered on this device</span></div><div class="quiz-stat"><strong id="accuracyCount">&mdash;</strong><span>Accuracy</span></div></div></section>
-<section class="qkinds qkinds--page" aria-label="Two kinds of questions"><div class="qkinds-grid"><a class="qkind" href="/id1-quiz/past/"><span class="qkind-head"><span class="qkind-badge">Available now</span><span class="qkind-count">333 questions</span></span><span class="qkind-title">Past exam papers</span><span class="qkind-text">Every question in the ID1 Past Exam Question Book: 333 questions from six past papers, filed by paper and chapter in the book&rsquo;s order, with the figure where the book prints one.</span><span class="qkind-go">Open the past exams <span aria-hidden="true">&rarr;</span></span></a><div class="qkind"><span class="qkind-head"><span class="qkind-badge">Available now</span><span class="qkind-count"><span data-stat="id1Own">409</span> questions</span></span><span class="qkind-title">General questions</span><span class="qkind-text">The block bank: questions written across the module by block and lecture rather than drawn from one paper. They are the questions below on this page.</span></div></div></section><!-- nx-source-cards:start -->
+<section class="qkinds qkinds--page" aria-label="Two kinds of questions"><div class="qkinds-grid"><a class="qkind" href="/id1-quiz/past/"><span class="qkind-head"><span class="qkind-badge">Available now</span><span class="qkind-count">333 questions</span></span><span class="qkind-title">Past exam papers</span><span class="qkind-text">Every question in the ID1 Past Exam Question Book: 333 questions from six past papers, filed by paper and chapter in the book&rsquo;s order, with the figure where the book prints one.</span><span class="qkind-go">Open the past exams <span aria-hidden="true">&rarr;</span></span></a><a class="qkind" href="/id1-quiz/general/"><span class="qkind-head"><span class="qkind-badge">Available now</span><span class="qkind-count"><span data-stat="id1Own">409</span> questions</span></span><span class="qkind-title">General questions</span><span class="qkind-text">The block bank: questions written across the module by block and lecture rather than drawn from one paper.</span><span class="qkind-go">Open the block bank <span aria-hidden="true">&rarr;</span></span></a></div></section><!-- nx-source-cards:start -->
 <style>
   .bank-block { margin: 0 0 20px; padding: clamp(16px, 2.4vw, 24px); border: 1px solid var(--line); border-radius: 20px; background: var(--surface-tile-c); }
   .bank-block:last-child { margin-bottom: 8px; }
@@ -310,6 +310,29 @@
     fillBlocks(block);
     block.addEventListener('change', function () { narrow(mode); });
   });
+  /* a link from the general-questions page lands on its block, or its lecture,
+     already chosen: /id1-quiz/?block=Block%203 or /id1-quiz/?subject=<lecture> */
+  var wantedBlock = null, wantedLecture = null;
+  try {
+    var params = new URLSearchParams(location.search);
+    wantedBlock = params.get('block');
+    wantedLecture = params.get('subject');
+  } catch (e) { wantedBlock = null; wantedLecture = null; }
+  if (wantedBlock || wantedLecture) {
+    ['practice', 'exam'].forEach(function (mode) {
+      var block = document.getElementById(mode + 'Block');
+      var subject = document.getElementById(mode + 'Subject');
+      if (!block || !subject) return;
+      if (wantedBlock) {
+        var found = Array.prototype.find.call(block.options, function (o) { return o.value === wantedBlock; });
+        if (found) { block.value = found.value; narrow(mode); }
+      }
+      if (wantedLecture) {
+        var lesson = Array.prototype.find.call(subject.options, function (o) { return o.value === wantedLecture; });
+        if (lesson) { subject.value = lesson.value; subject.dispatchEvent(new Event('change', { bubbles: true })); }
+      }
+    });
+  }
 })();
 </script>
 
