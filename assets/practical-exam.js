@@ -6,6 +6,11 @@
   if (!DATA || !mount) return;
   var LEGACY_KEY = 'nx.practical.cns.exam.v1';
   var KEY_PREFIX = 'nx.practical.cns.exam.v2.';
+  /* every finished attempt is kept, per exam, newest first. The answers are text,
+     so twenty of them are a few kilobytes; the cap keeps the browser's storage
+     from growing without a limit. */
+  var HISTORY_PREFIX = 'nx.practical.cns.history.v1.';
+  var HISTORY_CAP = 20;
   var state = null, timer = null, filter = 'all';
   var examOpen = false, tickFn = null, lastWrite = 0;
 
@@ -79,7 +84,43 @@
     try { return JSON.parse(localStorage.getItem(keyFor(setId)) || 'null'); } catch (e) { return null; }
   }
   function write() {
+    /* an attempt being reviewed is history, not the open draft: writing it back
+       would put a finished attempt under the draft key */
+    if (!state || state.archived) return;
     try { localStorage.setItem(keyFor(state.setId), JSON.stringify(state)); } catch (e) {}
+  }
+  function historyKeyFor(setId) { return HISTORY_PREFIX + setId; }
+  function readHistory(setId) {
+    try {
+      var list = JSON.parse(localStorage.getItem(historyKeyFor(setId)) || '[]');
+      return Array.isArray(list) ? list : [];
+    } catch (e) { return []; }
+  }
+  function writeHistory(setId, list) {
+    try { localStorage.setItem(historyKeyFor(setId), JSON.stringify(list.slice(0, HISTORY_CAP))); } catch (e) {}
+  }
+  /* a finished attempt goes into the list; nothing already there is touched */
+  function archiveAttempt(attempt) {
+    var list = readHistory(attempt.setId);
+    var entry = {
+      id: 'a' + (attempt.submittedAt || Date.now()) + '-' + Math.floor(Math.random() * 100000),
+      startedAt: attempt.startedAt || null,
+      submittedAt: attempt.submittedAt || Date.now(),
+      mode: attempt.mode === 'spot' ? 'spot' : 'end',
+      answers: attempt.answers || {},
+      marks: attempt.marks || {},
+      remainingMs: typeof attempt.remainingMs === 'number' ? attempt.remainingMs : null,
+      expired: !!attempt.expired
+    };
+    list.unshift(entry);
+    writeHistory(attempt.setId, list);
+    return entry;
+  }
+  function whenText(ms) {
+    if (!ms) return '';
+    try {
+      return new Date(ms).toLocaleString('en-GB', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+    } catch (e) { return ''; }
   }
   function drop(setId) {
     try { localStorage.removeItem(keyFor(setId)); } catch (e) {}
@@ -147,7 +188,15 @@
        out is submitted. */
     for (var i = 0; i < DATA.sets.length; i++) {
       var old = readSet(DATA.sets[i].id);
-      if (!old || old.submitted || typeof old.remainingMs === 'number') continue;
+      if (!old) continue;
+      /* an attempt the old engine finished was kept as the one and only draft:
+         move it into the history so it is not lost when this version starts */
+      if (old.submitted) {
+        archiveAttempt(old);
+        drop(old.setId);
+        continue;
+      }
+      if (typeof old.remainingMs === 'number') continue;
       old.remainingMs = Math.max(0, (old.endsAt || 0) - Date.now());
       if (old.remainingMs <= 0) { state = old; submit(true); return; }
       old.paused = true;
@@ -177,19 +226,34 @@
           drop(set.id); renderHome();
         };
         card.appendChild(d);
-      } else if (saved && saved.submitted) {
-        var s = countOf(saved, set);
-        card.appendChild(el('p', 'nx-note', 'Last attempt: ' + (s.u
-          ? s.c + ' matched correct · ' + s.u + ' still to mark'
-          : s.c + ' of ' + s.t + ' correct · ' + s.pct + '%') + ' · ' + modeLabel(saved.mode)));
-        var r = el('button', 'button nx-start', 'Review that attempt');
-        r.onclick = function () { state = saved; renderResult(); };
-        card.appendChild(r);
-        var a = el('button', 'button secondary nx-start', 'Start again');
-        a.onclick = function () { start(set, 'end'); };
-        card.appendChild(a);
       } else {
         card.appendChild(modeChoice(set));
+      }
+      /* every finished attempt is here, newest first, and any of them opens the
+         same way the last one does */
+      var past = readHistory(set.id);
+      if (past.length) {
+        var box = el('div', 'nx-hist');
+        box.appendChild(el('p', 'nx-hist-t', past.length === 1 ? 'One attempt kept' : past.length + ' attempts kept'));
+        past.forEach(function (attempt) {
+          var row = el('div', 'nx-hrow');
+          var sc = countOf(attempt, set);
+          row.appendChild(el('p', 'nx-hwhen', whenText(attempt.submittedAt) + ' · ' + modeLabel(attempt.mode)));
+          row.appendChild(el('p', 'nx-hscore', (sc.u
+            ? sc.c + ' matched correct · ' + sc.u + ' still to mark'
+            : sc.c + ' of ' + sc.t + ' correct · ' + sc.pct + '%') + (attempt.expired ? ' · time ran out' : '')));
+          var rev = el('button', 'button secondary nx-hopen', 'Review');
+          rev.onclick = function () {
+            state = attempt;
+            state.archived = true;
+            state.setId = set.id;
+            renderResult(attempt.expired);
+          };
+          row.appendChild(rev);
+          box.appendChild(row);
+        });
+        box.appendChild(el('p', 'nx-hist-note', 'The last ' + HISTORY_CAP + ' attempts are kept on this device.'));
+        card.appendChild(box);
       }
       mount.appendChild(card);
     });
@@ -396,7 +460,10 @@
     autoMark();
     state.submitted = true;
     state.submittedAt = Date.now();
-    write();
+    state.expired = !!expired;
+    archiveAttempt(state);
+    drop(state.setId);
+    state.archived = true;
     renderResult(expired);
   }
 
@@ -475,7 +542,14 @@
   function setMark(spotId, i, v) {
     state.marks[spotId] = state.marks[spotId] || [];
     state.marks[spotId][i] = v;
-    write();
+    if (state.archived) {
+      /* a mark changed while reviewing a past attempt belongs to that attempt */
+      var list = readHistory(state.setId);
+      for (var k = 0; k < list.length; k++) if (list[k].id === state.id) list[k].marks = state.marks;
+      writeHistory(state.setId, list);
+    } else {
+      write();
+    }
     var scroll = window.scrollY;
     renderResult();
     window.scrollTo(0, scroll);

@@ -41,6 +41,9 @@ const DRY = args.includes('--dry-run');
 const ONLY = (() => { const i = args.indexOf('--id'); return i >= 0 ? args[i + 1] : ''; })();
 const DO_TG = !args.includes('--no-telegram');
 const DO_PUSH = !args.includes('--no-push');
+/* a preview names entries that have already gone out, so the wording of a batch
+   can be read without sending anything and without touching the record */
+const PREVIEW = (() => { const i = args.indexOf('--preview'); return i >= 0 ? args[i + 1].split(',').map((x) => x.trim()).filter(Boolean) : []; })();
 
 /* the state file is the record of what has already gone out. It lives in the
    repo for the publish workflow; a run from a machine can point it elsewhere
@@ -138,10 +141,93 @@ function message(entry) {
   return `${line}\n${url(entry.href)}`;
 }
 
+/* The shelf's own groups, so a batch of books reads in the channel the way the
+   shelf reads on the site. A book that is not on the shelf falls back to its
+   kind, which is what keeps a book drop apart from a feature. */
+const SHELF = (readJson(join(ROOT, 'assets', 'data', 'books.json'), { items: [] }).items || [])
+  .map((i) => ({ ...i, full: /^https?:/i.test(i.href || '') ? i.href : ORIGIN + '/' + String(i.path || '').replace(/^\//, '') }));
+const shelfGroups = [...new Set(SHELF.map((i) => i.group))];
+
+function shelfHitOf(entry) {
+  const href = url(entry.href || '');
+  const name = String(entry.title || '');
+  return SHELF.find((i) => {
+    if (i.full && href && (href === i.full || href.endsWith(i.full) || i.full.endsWith(href))) return true;
+    return i.title && name && (name === i.title || name.endsWith(i.title));
+  });
+}
+function shelfGroupOf(entry) {
+  const hit = shelfHitOf(entry);
+  return hit ? hit.group : '';
+}
+
+/* One message for everything of the same kind that landed together: a run that
+   drops nine books is one post, not nine. Entries of a genuinely different kind
+   (a new feature next to a book drop) keep their own message. */
+function batchesOf(entries) {
+  if (entries.length === 1) return [{ key: 'single', entries, text: message(entries[0]), href: entries[0].href }];
+  const order = [];
+  const map = new Map();
+  for (const entry of entries) {
+    const key = familyOf(entry);
+    if (!map.has(key)) { map.set(key, []); order.push(key); }
+    map.get(key).push(entry);
+  }
+  return order.map((key) => {
+    const list = map.get(key);
+    if (list.length === 1) return { key, entries: list, text: message(list[0]), href: list[0].href };
+    return { key, entries: list, text: batchMessage(list), href: '/books/' };
+  });
+}
+
+/* Files travel together: a book, a bank file and a module PDF are all "something
+   landed to read", and they belong in one post. A question set, a theory page or
+   a film is a different kind of news and keeps its own message. */
+function familyOf(entry) {
+  const href = String(entry.href || '');
+  if (entry.kind === 'bank' || entry.kind === 'file' || /\/assets\/materials\//.test(href)) return 'files';
+  return 'kind:' + (entry.kind || 'other');
+}
+
+function batchMessage(list) {
+  const byGroup = new Map();
+  for (const entry of list) {
+    const group = shelfGroupOf(entry) || (familyOf(entry) === 'files' ? 'ملفات' : (KIND_AR[entry.kind] || 'تحديثات'));
+    if (!byGroup.has(group)) byGroup.set(group, []);
+    byGroup.get(group).push(entry);
+  }
+  const digits = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+  const head = list.every((e) => familyOf(e) === 'files')
+    ? `نزل على الموقع ${digits(list.length)} ملف`
+    : `نزل على الموقع ${digits(list.length)} تحديث`;
+  const lines = [head, ''];
+  /* the shelf's own order first, so a mixed drop reads the way the page reads */
+  const ordered = [...byGroup.entries()].sort((a, b) => {
+    const ai = shelfGroups.indexOf(a[0]), bi = shelfGroups.indexOf(b[0]);
+    return (ai < 0 ? 99 : ai) - (bi < 0 ? 99 : bi);
+  });
+  for (const [group, items] of ordered) {
+    lines.push(group);
+    for (const entry of items) {
+      const name = shelfNameOf(entry) || nameOf(entry) || String(entry.title || '').trim();
+      lines.push(`• ${name} — ${url(entry.href)}`);
+    }
+    lines.push('');
+  }
+  return lines.join('\n').trim();
+}
+
+/* the shelf's own title for a file, so the post names it the way the site does */
+function shelfNameOf(entry) {
+  const hit = shelfHitOf(entry);
+  return hit ? hit.title : '';
+}
+
 /* the feed is newest first; send in the order things landed */
 const todo = feed.slice().reverse().filter((e) => e && e.id)
   .filter((e) => !ONLY || e.id === ONLY)
   .filter((e) => {
+    if (PREVIEW.length) return PREVIEW.includes(e.id);
     const s = state.entries[e.id] || {};
     return (DO_TG && !s.telegramAt) || (DO_PUSH && !s.pushAt);
   });
@@ -153,10 +239,11 @@ if (!todo.length) {
 
 async function telegram(entry) {
   if (!TG_TOKEN) return { skipped: 'no TELEGRAM_BOT_TOKEN' };
+  const text = entry.text || message(entry);
   const res = await fetch(`https://api.telegram.org/bot${TG_TOKEN}/sendMessage`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ chat_id: TG_CHANNEL, text: message(entry), disable_web_page_preview: false }),
+    body: JSON.stringify({ chat_id: TG_CHANNEL, text, disable_web_page_preview: true }),
   });
   const data = await res.json().catch(() => ({}));
   if (!data.ok) return { error: (data && data.description) || `HTTP ${res.status}` };
@@ -167,13 +254,16 @@ async function telegram(entry) {
    it stops, the way the panel does, and count only what it reports back */
 async function push(entry) {
   if (!PUSH_SECRET || !PUSH_PASS) return { skipped: 'no PUSH_SECRET / PUSH_PASS' };
+  /* a phone notification is a line, not the whole post: the first line, and the
+     link opens the shelf */
+  const body = entry.body ? entry.body.split('\n').filter(Boolean).slice(0, 2).join(' · ') : message(entry);
   let cursor = '', sent = 0, gone = 0, rounds = 0;
   while (rounds < 25) {
     rounds += 1;
     const res = await fetch(`${PUSH_API}/push/send`, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ secret: PUSH_SECRET, pass: PUSH_PASS, title: 'NEXAMED', body: message(entry), url: url(entry.href), cursor }),
+      body: JSON.stringify({ secret: PUSH_SECRET, pass: PUSH_PASS, title: 'NEXAMED', body, url: url(entry.href), cursor }),
     });
     const data = await res.json().catch(() => ({}));
     if (!data || !data.ok) return { error: (data && (data.reason || data.error)) || `HTTP ${res.status}`, sent };
@@ -188,32 +278,45 @@ async function push(entry) {
 const report = [];
 let failed = 0;
 
-for (const entry of todo) {
-  const row = { id: entry.id, message: message(entry) };
-  if (DRY) {
+for (const batch of batchesOf(todo)) {
+  const first = batch.entries[0];
+  const row = { id: batch.entries.map((e) => e.id).join(','), count: batch.entries.length, message: batch.text };
+  if (DRY || PREVIEW.length) {
     row.telegram = TG_TOKEN ? 'would send' : 'would skip: no token';
     row.push = (PUSH_SECRET && PUSH_PASS) ? 'would send' : 'would skip: no push secrets';
     report.push(row);
     continue;
   }
-  const s = state.entries[entry.id] || (state.entries[entry.id] = {});
-  if (DO_TG && !s.telegramAt) {
-    const r = await telegram(entry);
+  const fresh = batch.entries.filter((e) => {
+    const s = state.entries[e.id] || {};
+    return (DO_TG && !s.telegramAt) || (DO_PUSH && !s.pushAt);
+  });
+  if (!fresh.length) continue;
+  const tgTarget = { href: batch.href, title: first.title };
+  if (DO_TG && fresh.some((e) => !(state.entries[e.id] || {}).telegramAt)) {
+    const r = await telegram({ text: batch.text, ...tgTarget });
     row.telegram = r.error ? `failed: ${r.error}` : (r.skipped || `sent, message ${r.messageId}`);
     if (r.error) failed += 1;
-    else if (!r.skipped) { s.telegramAt = new Date().toISOString(); s.messageId = r.messageId; }
+    else if (!r.skipped) {
+      const at = new Date().toISOString();
+      for (const e of fresh) { const s = state.entries[e.id] || (state.entries[e.id] = {}); s.telegramAt = at; s.messageId = r.messageId; }
+    }
   }
-  if (DO_PUSH && !s.pushAt) {
-    const r = await push(entry);
+  if (DO_PUSH && fresh.some((e) => !(state.entries[e.id] || {}).pushAt)) {
+    const r = await push({ href: batch.href, title: first.title, body: batch.text });
     row.push = r.error ? `failed: ${r.error}` : (r.skipped || `sent ${r.sent}`);
-    if (r.error) failed += 1; else if (!r.skipped) s.pushAt = new Date().toISOString();
+    if (r.error) failed += 1;
+    else if (!r.skipped) {
+      const at = new Date().toISOString();
+      for (const e of fresh) { const s = state.entries[e.id] || (state.entries[e.id] = {}); s.pushAt = at; }
+    }
   }
   report.push(row);
 }
 
 /* the state file only exists once something has actually gone out: a run with no
    credentials must not leave a file behind that says the work is done */
-if (!DRY && Object.keys(state.entries).length) writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');
+if (!DRY && !PREVIEW.length && Object.keys(state.entries).length) writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');
 console.log(JSON.stringify({ dry: DRY, count: report.length, failed, sent: report }, null, 2));
 
 /* A run with no credentials would look like a quiet success while nothing left
