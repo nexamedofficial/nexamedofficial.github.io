@@ -142,6 +142,12 @@
       localStorage.removeItem(LEGACY_KEY);
     } catch (e) {}
   }
+  /* the spots this attempt is about: the ones he picked, or all of them */
+  function attemptSpots(attempt, set) {
+    if (!attempt || !attempt.picks || !attempt.picks.length) return set.spots;
+    return attempt.picks.map(function (i) { return set.spots[i]; }).filter(Boolean);
+  }
+  function activeSpots(set) { return attemptSpots(state, set); }
   function setOf(id) {
     for (var i = 0; i < DATA.sets.length; i++) if (DATA.sets[i].id === id) return DATA.sets[i];
     return null;
@@ -156,7 +162,7 @@
   }
   function countOf(saved, set) {
     var c = 0, u = 0, t = 0;
-    set.spots.forEach(function (sp) {
+    attemptSpots(saved, set).forEach(function (sp) {
       sp.answers.forEach(function (_, i) {
         t++;
         var m = (saved.marks[sp.id] || [])[i];
@@ -167,7 +173,7 @@
   }
   function score() {
     var set = setOf(state.setId), c = 0, w = 0, u = 0, total = 0;
-    set.spots.forEach(function (spot) {
+    attemptSpots(state, set).forEach(function (spot) {
       spot.answers.forEach(function (_, i) {
         total++;
         var m = (state.marks[spot.id] || [])[i];
@@ -261,14 +267,16 @@
       }
       mount.appendChild(card);
     });
-    /* a route card can open the paper straight into exam mode:
-       /practical/git/?start=exam — a saved attempt is still resumed, not replaced */
+    /* a route card can open the paper at its start card (?start=exam). It never
+       starts anything: the choice of mode and spots comes first, and the exam is
+       only running once he has pressed start. */
     var wantedStart = null;
     try { wantedStart = new URLSearchParams(location.search).get('start'); } catch (e) { wantedStart = null; }
-    if (wantedStart === 'exam' && DATA.sets.length) {
-      var first = DATA.sets[0];
-      var open = readSet(first.id);
-      if (!open || open.submitted) { start(first, 'end'); return; }
+    if (wantedStart === 'exam') {
+      var firstCard = mount.querySelector('.nx-modes');
+      if (firstCard && firstCard.scrollIntoView) firstCard.scrollIntoView({ block: 'center' });
+      var examRadio = firstCard && firstCard.querySelector('input[value="end"]');
+      if (examRadio && !examRadio.checked) { examRadio.checked = true; examRadio.onchange(); }
     }
     mount.appendChild(el('p', 'nx-help',
       'Answer every spot in writing. The score is worked out when you submit, never before. ' +
@@ -277,36 +285,138 @@
 
   function modeChoice(set) {
     var wrap = el('div', 'nx-modes');
-    wrap.appendChild(el('p', 'nx-modes-t', 'Choose how the answers appear'));
-    var opts = [
-      ['end', 'Exam mode', 'the answers appear at the end, after you submit'],
-      ['spot', 'Study mode', 'each answer appears under the spot once you have written it']
-    ];
+    wrap.appendChild(el('p', 'nx-modes-t', 'How do you want to work?'));
     var chosen = 'end';
+    var opts = [
+      ['end', 'Exam mode', 'a timer, and the answers appear at the end'],
+      ['spot', 'Study mode', 'no timer, and each answer opens after the spot you wrote']
+    ];
     opts.forEach(function (o, i) {
       var lab = el('label', 'nx-modeopt');
       var inp = el('input');
       inp.type = 'radio'; inp.name = 'nxmode-' + set.id; inp.value = o[0];
       inp.checked = i === 0;
-      inp.onchange = function () { if (inp.checked) chosen = o[0]; };
+      inp.onchange = function () { if (inp.checked) { chosen = o[0]; paint(); } };
       var txt = el('span');
       txt.appendChild(el('b', null, o[1]));
       txt.appendChild(document.createTextNode(' · ' + o[2]));
       lab.appendChild(inp); lab.appendChild(txt);
       wrap.appendChild(lab);
     });
-    var st = el('button', 'button nx-start', 'Start exam');
-    st.onclick = function () { start(set, chosen); };
+
+    wrap.appendChild(el('p', 'nx-modes-t', 'Which spots?'));
+    var scope = 'all';
+    var scopeWrap = el('div');
+    [['all', 'Every spot', set.spots.length + ' spots'],
+     ['pick', 'Choose spots', 'a range, or single spots']].forEach(function (o, i) {
+      var lab = el('label', 'nx-modeopt');
+      var inp = el('input');
+      inp.type = 'radio'; inp.name = 'nxscope-' + set.id; inp.value = o[0];
+      inp.checked = i === 0;
+      inp.onchange = function () { if (inp.checked) { scope = o[0]; paint(); } };
+      var txt = el('span');
+      txt.appendChild(el('b', null, o[1]));
+      txt.appendChild(document.createTextNode(' · ' + o[2]));
+      lab.appendChild(inp); lab.appendChild(txt);
+      scopeWrap.appendChild(lab);
+    });
+    wrap.appendChild(scopeWrap);
+
+    /* the picker: a range sets the boxes, and any box can then be changed */
+    var picker = el('div');
+    picker.style.cssText = 'margin:10px 0 0;padding:12px;border:1px solid rgba(0,0,0,.12);border-radius:12px;display:none';
+    var rangeRow = el('div');
+    rangeRow.style.cssText = 'display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px';
+    var fromSel = document.createElement('select');
+    var toSel = document.createElement('select');
+    [fromSel, toSel].forEach(function (sel) {
+      sel.style.cssText = 'padding:6px 8px;border-radius:8px;border:1px solid rgba(0,0,0,.25);background:#fff;color:#0f232a;font:inherit';
+      set.spots.forEach(function (sp, i) {
+        var op = document.createElement('option');
+        op.value = String(i); op.textContent = 'Spot ' + sp.n;
+        sel.appendChild(op);
+      });
+    });
+    toSel.value = String(set.spots.length - 1);
+    rangeRow.appendChild(el('span', null, 'From'));
+    rangeRow.appendChild(fromSel);
+    rangeRow.appendChild(el('span', null, 'To'));
+    rangeRow.appendChild(toSel);
+    var rangeBtn = el('button', 'button secondary', 'Use this range');
+    rangeBtn.type = 'button';
+    rangeRow.appendChild(rangeBtn);
+    picker.appendChild(rangeRow);
+
+    var grid = el('div');
+    grid.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px;max-height:260px;overflow:auto';
+    var boxes = [];
+    set.spots.forEach(function (sp, i) {
+      var lab = document.createElement('label');
+      lab.style.cssText = 'display:flex;gap:6px;align-items:center;font-size:.8rem;padding:4px 6px;border-radius:8px;background:rgba(0,0,0,.03)';
+      var cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.checked = true; cb.dataset.i = String(i);
+      cb.onchange = function () { paint(); };
+      boxes.push(cb);
+      lab.appendChild(cb);
+      lab.appendChild(document.createTextNode('Spot ' + sp.n));
+      grid.appendChild(lab);
+    });
+    picker.appendChild(grid);
+    var quick = el('div');
+    quick.style.cssText = 'display:flex;gap:8px;margin-top:10px;flex-wrap:wrap';
+    var allBtn = el('button', 'button secondary', 'All spots');
+    allBtn.type = 'button';
+    allBtn.onclick = function () { boxes.forEach(function (b) { b.checked = true; }); paint(); };
+    var noneBtn = el('button', 'button secondary', 'No spots');
+    noneBtn.type = 'button';
+    noneBtn.onclick = function () { boxes.forEach(function (b) { b.checked = false; }); paint(); };
+    quick.appendChild(allBtn); quick.appendChild(noneBtn);
+    picker.appendChild(quick);
+    wrap.appendChild(picker);
+
+    rangeBtn.onclick = function () {
+      var a = Number(fromSel.value), b = Number(toSel.value);
+      if (a > b) { var t = a; a = b; b = t; }
+      boxes.forEach(function (cb, i) { cb.checked = i >= a && i <= b; });
+      paint();
+    };
+
+    var st = el('button', 'button nx-start', 'Start');
+    st.onclick = function () {
+      var picks = null;
+      if (scope === 'pick') {
+        picks = boxes.filter(function (b) { return b.checked; }).map(function (b) { return Number(b.dataset.i); });
+        if (!picks.length) { st.textContent = 'Pick at least one spot first'; return; }
+      }
+      start(set, chosen, picks);
+    };
     wrap.appendChild(st);
+
+    function pickedCount() {
+      if (scope !== 'pick') return set.spots.length;
+      return boxes.filter(function (b) { return b.checked; }).length;
+    }
+    function paint() {
+      picker.style.display = scope === 'pick' ? '' : 'none';
+      var n = pickedCount();
+      var mins = Math.max(1, Math.round(set.minutes * n / set.spots.length));
+      st.textContent = (chosen === 'spot' ? 'Start study · ' : 'Start the exam · ') + n + (n === 1 ? ' spot' : ' spots')
+        + (chosen === 'spot' ? '' : ' · ' + mins + ' minutes');
+    }
+    paint();
     return wrap;
   }
 
-  function start(set, mode) {
+  function start(set, mode, picks) {
+    var all = picks && picks.length ? picks : null;
+    var count = all ? all.length : set.spots.length;
+    var mins = Math.max(1, Math.round(set.minutes * count / set.spots.length));
     state = {
       setId: set.id, idx: 0, startedAt: Date.now(),
-      remainingMs: set.minutes * 60000,
-      endsAt: Date.now() + set.minutes * 60000,
+      remainingMs: mins * 60000,
+      endsAt: Date.now() + mins * 60000,
       paused: false,
+      picks: all,
       answers: {}, marks: {}, submitted: false, mode: mode === 'spot' ? 'spot' : 'end'
     };
     write();
@@ -370,14 +480,20 @@
        its clock again from the time it was paused with */
     if (typeof state.remainingMs !== 'number') state.remainingMs = Math.max(0, (state.endsAt || 0) - Date.now());
     if (state.paused) { state.endsAt = Date.now() + state.remainingMs; state.paused = false; write(); }
-    var set = setOf(state.setId), spot = set.spots[state.idx];
+    var set = setOf(state.setId), active = activeSpots(set), spot = active[state.idx];
     mount.innerHTML = '';
     var bar = el('div', 'nx-bar');
     bar.appendChild(el('div', 'nx-bar-t', set.title));
-    bar.appendChild(el('div', 'nx-bar-p', 'Spot ' + (state.idx + 1) + ' of ' + set.spots.length + ' · ' + spot.subject));
+    bar.appendChild(el('div', 'nx-bar-p', 'Spot ' + (state.idx + 1) + ' of ' + active.length + ' · ' + spot.subject));
     bar.appendChild(el('span', 'nx-mode', modeLabel(state.mode)));
-    var clock = el('div', 'nx-clock', fmt(state.paused ? state.remainingMs : state.endsAt - Date.now()));
-    bar.appendChild(clock);
+    var timed = state.mode !== 'spot';
+    var clock = null;
+    if (timed) {
+      clock = el('div', 'nx-clock', fmt(state.paused ? state.remainingMs : state.endsAt - Date.now()));
+      bar.appendChild(clock);
+    } else {
+      bar.appendChild(el('span', 'nx-mode', 'No timer'));
+    }
     mount.appendChild(bar);
 
     var body = el('div', 'nx-q');
@@ -446,9 +562,9 @@
     var prev = el('button', 'button secondary', 'Back');
     prev.disabled = state.idx === 0;
     prev.onclick = function () { state.idx--; write(); renderExam(); };
-    var next = el('button', 'button', state.idx === set.spots.length - 1 ? 'Finish exam' : 'Next spot');
+    var next = el('button', 'button', state.idx === active.length - 1 ? 'Finish exam' : 'Next spot');
     next.onclick = function () {
-      if (state.idx < set.spots.length - 1) { state.idx++; write(); renderExam(); }
+      if (state.idx < active.length - 1) { state.idx++; write(); renderExam(); }
       else finish();
     };
     nav.appendChild(prev); nav.appendChild(next);
@@ -459,6 +575,7 @@
     mount.appendChild(end);
 
     function tick() {
+      if (!clock) return;
       var left = state.paused ? state.remainingMs : state.endsAt - Date.now();
       if (!state.paused) {
         state.remainingMs = Math.max(0, left);
@@ -471,8 +588,7 @@
       if (left <= 0 && !state.paused) { stopTimer(); submit(true); }
     }
     tickFn = tick;
-    tick();
-    timer = setInterval(tick, 1000);
+    if (clock) { tick(); timer = setInterval(tick, 1000); }
     focusMode(true);
     window.scrollTo(0, 0);
   }
@@ -480,7 +596,7 @@
   function finish() {
     var set = setOf(state.setId);
     var answered = 0, parts = 0;
-    set.spots.forEach(function (sp) {
+    activeSpots(set).forEach(function (sp) {
       var a = state.answers[sp.id] || [];
       sp.answers.forEach(function (_, i) { parts++; if (String(a[i] || '').trim()) answered++; });
     });
@@ -493,7 +609,7 @@
   function autoMark() {
     var set = setOf(state.setId);
     state.marks = state.marks || {};
-    set.spots.forEach(function (sp) {
+    activeSpots(set).forEach(function (sp) {
       var a = state.answers[sp.id] || [], m = state.marks[sp.id] || [];
       sp.answers.forEach(function (ans, i) {
         if (m[i] === 'c' || m[i] === 'w') return;
@@ -545,7 +661,7 @@
     mount.appendChild(chips);
 
     var list = el('div', 'nx-list');
-    set.spots.forEach(function (spot) {
+    activeSpots(set).forEach(function (spot) {
       var a = state.answers[spot.id] || [], m = state.marks[spot.id] || [];
       var missed = spot.answers.some(function (_, i) { return m[i] === 'w'; });
       var todo = spot.answers.some(function (_, i) { return !m[i]; });
@@ -596,7 +712,7 @@
 
     var foot = el('div', 'nx-nav');
     var again = el('button', 'button', 'Retake this exam');
-    again.onclick = function () { start(set, state.mode); };
+    again.onclick = function () { start(set, state.mode, state.picks); };
     var back = el('button', 'button secondary', 'Back to the exams');
     back.onclick = renderHome;
     foot.appendChild(again); foot.appendChild(back);

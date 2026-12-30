@@ -113,7 +113,7 @@ ${spots.map(spotHtml).join('\n')}
 </div></main>
 ${footer}
 <script src="/assets/practical-${PAPER}-exams.js?v=1" defer></script>
-<script src="/assets/practical-exam.js?v=7" defer></script>
+<script src="/assets/practical-exam.js?v=8" defer></script>
 <script src="/assets/site-extras.js?v=23" defer></script>
 <script src="/assets/back.js" defer></script>
 <script src="/assets/bot.js" defer></script>
