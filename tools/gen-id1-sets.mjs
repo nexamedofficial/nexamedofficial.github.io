@@ -31,7 +31,7 @@ function bank(file) {
 const own = bank('assets/id1-questions.js');
 const past = bank('assets/id1-past-questions.js');
 
-const BLOCK_ORDER = ['Block 2', 'Block 3', 'Block 4', 'Block 4 · Mastery Mix',
+const BLOCK_ORDER = ['Block 1', 'Block 1 · Mastery Mix', 'Block 2', 'Block 3', 'Block 4', 'Block 4 · Mastery Mix',
                      'Block 5', 'Block 5 · Mastery Mix', 'Block 6', 'Block 6 · Mastery Mix'];
 
 function group(questions, key) {
