@@ -133,8 +133,8 @@
     <p id="repstate" class="count"></p>
     <div id="replist"></div>
   </div>
-  <div class="card">
-    <h2>الأسئلة والإجابات</h2>
+  <div class="own-pass">
+    <h3>الأسئلة والإجابات</h3>
     <p class="sub">كم جهاز جاوب، وكم إجابة النهاردة، وكم محاولة امتحان عملي بدأت. نفس القاعدة: رقم عشوائي على المتصفح بس، مفيش أسماء ولا عناوين ولا نص سؤال ولا إجابة.</p>
     <div class="row">
       <button class="btn" id="loadeng" type="button">اعرض الأرقام</button>
@@ -149,7 +149,7 @@
       var state = document.getElementById("engstate");
       var out = document.getElementById("englist");
       function box(label, value) {
-        return '<div style="display:inline-block;min-width:150px;margin:10px 14px 0 0"><div style="font-size:1.5rem;font-weight:800">' + value + '</div><div style="font-size:.75rem;opacity:.7">' + label + '</div></div>';
+        return '<div style="display:inline-block;min-width:150px;margin:10px 14px 0 0"><div style="font-size:1.5rem;font-weight:800;color:#d4af37">' + value + '</div><div style="font-size:.75rem;opacity:.7">' + label + '</div></div>';
       }
       function load() {
         btn.disabled = true;
@@ -167,9 +167,9 @@
             + box("إجمالي المحاولات", s.attempts_total || 0);
           var rows = d.byRef || [];
           if (rows.length) {
-            html += '<table style="width:100%;margin-top:18px;border-collapse:collapse;font-size:.82rem"><thead><tr><th style="text-align:right;padding:6px 4px;border-bottom:1px solid #ddd">الصفحة أو الورقة</th><th style="padding:6px 4px;border-bottom:1px solid #ddd">النوع</th><th style="padding:6px 4px;border-bottom:1px solid #ddd">العدد</th><th style="padding:6px 4px;border-bottom:1px solid #ddd">أجهزة</th><th style="padding:6px 4px;border-bottom:1px solid #ddd">آخر مرة</th></tr></thead><tbody>';
+            html += '<table style="width:100%;margin-top:18px;border-collapse:collapse;font-size:.82rem"><thead><tr><th style="text-align:right;padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.18)">الصفحة أو الورقة</th><th style="padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.18)">النوع</th><th style="padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.18)">العدد</th><th style="padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.18)">أجهزة</th><th style="padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.18)">آخر مرة</th></tr></thead><tbody>';
             rows.forEach(function (r) {
-              html += '<tr><td style="text-align:right;padding:6px 4px;border-bottom:1px solid #f0f0f0">' + r.ref + '</td><td style="padding:6px 4px;border-bottom:1px solid #f0f0f0">' + (r.kind === "answer" ? "إجابة" : "محاولة") + '</td><td style="padding:6px 4px;border-bottom:1px solid #f0f0f0">' + r.n + '</td><td style="padding:6px 4px;border-bottom:1px solid #f0f0f0">' + r.devices + '</td><td style="padding:6px 4px;border-bottom:1px solid #f0f0f0">' + String(r.last || "").replace("T", " ").slice(0, 16) + '</td></tr>';
+              html += '<tr><td style="text-align:right;padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.08)">' + r.ref + '</td><td style="padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.08)">' + (r.kind === "answer" ? "إجابة" : "محاولة") + '</td><td style="padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.08)">' + r.n + '</td><td style="padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.08)">' + r.devices + '</td><td style="padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.08)">' + String(r.last || "").replace("T", " ").slice(0, 16) + '</td></tr>';
             });
             html += '</tbody></table>';
           } else {
