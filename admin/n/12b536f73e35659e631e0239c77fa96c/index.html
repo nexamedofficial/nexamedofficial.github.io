@@ -134,6 +134,54 @@
     <div id="replist"></div>
   </div>
   <div class="card">
+    <h2>الأسئلة والإجابات</h2>
+    <p class="sub">كم جهاز جاوب، وكم إجابة النهاردة، وكم محاولة امتحان عملي بدأت. نفس القاعدة: رقم عشوائي على المتصفح بس، مفيش أسماء ولا عناوين ولا نص سؤال ولا إجابة.</p>
+    <div class="row">
+      <button class="btn" id="loadeng" type="button">اعرض الأرقام</button>
+      <span class="state" id="engstate"></span>
+    </div>
+    <div id="englist"></div>
+    <script>
+    (function () {
+      var API = "https://nexamed-ai.nexamed.workers.dev";
+      var SECRET = "12b536f73e35659e631e0239c77fa96c";
+      var btn = document.getElementById("loadeng");
+      var state = document.getElementById("engstate");
+      var out = document.getElementById("englist");
+      function box(label, value) {
+        return '<div style="display:inline-block;min-width:150px;margin:10px 14px 0 0"><div style="font-size:1.5rem;font-weight:800">' + value + '</div><div style="font-size:.75rem;opacity:.7">' + label + '</div></div>';
+      }
+      function load() {
+        btn.disabled = true;
+        state.textContent = "بجيب الأرقام…";
+        fetch(API + "/eng/stats?key=" + encodeURIComponent(SECRET)).then(function (r) { return r.json(); }).then(function (d) {
+          btn.disabled = false;
+          if (!d || !d.ok) { state.textContent = "مقدرتش أقرا الأرقام (" + ((d && d.reason) || "خطأ") + ")"; return; }
+          var s = d.stats || {};
+          state.textContent = "آخر تحديث: " + (s.day || "");
+          var html = box("جهاز جاوب", s.devices_answered || 0)
+            + box("إجابة النهاردة", s.answers_today || 0)
+            + box("إجمالي الإجابات", s.answers_total || 0)
+            + box("جهاز جرّب امتحان عملي", s.devices_practised || 0)
+            + box("محاولات النهاردة", s.attempts_today || 0)
+            + box("إجمالي المحاولات", s.attempts_total || 0);
+          var rows = d.byRef || [];
+          if (rows.length) {
+            html += '<table style="width:100%;margin-top:18px;border-collapse:collapse;font-size:.82rem"><thead><tr><th style="text-align:right;padding:6px 4px;border-bottom:1px solid #ddd">الصفحة أو الورقة</th><th style="padding:6px 4px;border-bottom:1px solid #ddd">النوع</th><th style="padding:6px 4px;border-bottom:1px solid #ddd">العدد</th><th style="padding:6px 4px;border-bottom:1px solid #ddd">أجهزة</th><th style="padding:6px 4px;border-bottom:1px solid #ddd">آخر مرة</th></tr></thead><tbody>';
+            rows.forEach(function (r) {
+              html += '<tr><td style="text-align:right;padding:6px 4px;border-bottom:1px solid #f0f0f0">' + r.ref + '</td><td style="padding:6px 4px;border-bottom:1px solid #f0f0f0">' + (r.kind === "answer" ? "إجابة" : "محاولة") + '</td><td style="padding:6px 4px;border-bottom:1px solid #f0f0f0">' + r.n + '</td><td style="padding:6px 4px;border-bottom:1px solid #f0f0f0">' + r.devices + '</td><td style="padding:6px 4px;border-bottom:1px solid #f0f0f0">' + String(r.last || "").replace("T", " ").slice(0, 16) + '</td></tr>';
+            });
+            html += '</tbody></table>';
+          } else {
+            html += '<p class="sub" style="margin-top:14px">مفيش إجابات ولا محاولات متسجلة لسه.</p>';
+          }
+          out.innerHTML = html;
+        }).catch(function () { btn.disabled = false; state.textContent = "مقدرتش أوصل للعداد."; });
+      }
+      btn.addEventListener("click", load);
+      load();
+    })();
+    </script>
     <h2>فتحات الملفات</h2>
     <p class="sub">كل ملف على الموقع: عدد الفتحات، وعدد الأجهزة، وآخر مرة اتفتح. مفيش أسماء ومفيش عناوين — الجهاز معرّف برقم عشوائي على المتصفح بس.</p>
     <div class="row">
