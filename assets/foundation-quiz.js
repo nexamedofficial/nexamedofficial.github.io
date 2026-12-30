@@ -1556,7 +1556,13 @@
     const set = params.get('set');
     if (!block && !set) return;
     const want = (v) => String(v || '').trim().toLowerCase();
-    const list = questions.filter((q) => (block ? want(q.block) === want(block) : want(q.subject) === want(set)));
+    /* a block card counts the block with its Mastery Mix, so the card must open both:
+       "Block 1" also takes "Block 1 · Mastery Mix" */
+    const inBlock = (q) => {
+      const b = want(q.block);
+      return b === want(block) || b.indexOf(want(block) + ' \u00b7 ') === 0;
+    };
+    const list = questions.filter((q) => (block ? inBlock(q) : want(q.subject) === want(set)));
     if (!list.length) return;
     state.mode = 'practice'; state.list = list; state.index = 0; state.answers = {}; state.reviewed = false;
     buildIndex(); openQuestionView(); renderQuestion();

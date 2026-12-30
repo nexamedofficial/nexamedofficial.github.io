@@ -19,7 +19,8 @@ const BANKS = [
   { id: 'wagdy', file: 'assets/tropical-end-wagdy-questions.js', store: 'nexamed.tropical.wagdy.quiz.progress.v1', label: 'Tropical · Dr Wagdy', href: '/tropical-quiz/wagdy/' },
   { id: 'cns', file: 'assets/cns-questions.js', store: 'nexamed.cns.quiz.progress.v1', label: 'CNS', href: '/cns-quiz/' },
   { id: 'concept2', file: 'assets/concept-2-questions.js', store: 'nexamed.concept2.quiz.progress.v1', label: 'Concept 2', href: '/concept-2-quiz/' },
-  { id: 'foundation', file: 'assets/foundation-questions.js', store: 'nexamed.foundation.quiz.progress.v1', label: 'Foundation', href: '/foundation-quiz/all/' }
+  { id: 'foundation', file: 'assets/foundation-questions.js', store: 'nexamed.foundation.quiz.progress.v1', label: 'Foundation', href: '/foundation-quiz/all/' },
+  { id: 'gitnebras', file: 'assets/git-nebras-questions.js', store: 'nexamed.git-nebras.progress.v1', label: 'Practical · GIT Nebras', href: '/practical/git-nebras/' }
 ];
 
 function questions(file) {

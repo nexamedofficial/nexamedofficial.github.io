@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/assets/gate.js?v=5"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMED | Every topic</title>
+<meta name="description" content="Every topic in every question bank, with the number of questions in each. Pick a topic and it opens just that set.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06131d">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=32">
+<script src="/assets/theme.js"></script>
+<style>
+  .tp-wrap{max-width:980px;margin:0 auto;padding:26px 20px 70px}
+  .tp-head .eyebrow{margin:0 0 6px}
+  .tp-head h1{margin:0 0 8px;font-size:clamp(1.5rem,4vw,2rem)}
+  .tp-head p{margin:0 0 18px;font-size:.95rem;opacity:.82;max-width:62ch;line-height:1.6}
+  .tp-bank{border:1px solid var(--line);border-radius:16px;background:var(--surface-tile);margin:0 0 14px;overflow:hidden}
+  .tp-bankhead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:13px 16px;border-bottom:1px solid var(--line);background:rgba(0,0,0,.18)}
+  .tp-bankhead h2{margin:0;font-size:1rem}
+  .tp-bankhead a{color:var(--gold);text-decoration:none;font-size:.8rem;font-weight:700;white-space:nowrap}
+  .tp-bankmeta{display:flex;gap:10px;align-items:baseline;font-size:.76rem;opacity:.7}
+  .tp-bankmeta b{color:var(--gold);font-size:.9rem}
+  .tp-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .tp-list li+li{border-top:1px solid var(--line)}
+  .tp-list a{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:9px 16px;text-decoration:none;color:inherit;font-size:.88rem;line-height:1.45}
+  .tp-list a:hover{background:rgba(196,148,52,.10)}
+  .tp-n{opacity:.6;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.8rem}
+  .tp-empty{padding:16px;opacity:.7;font-size:.9rem}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/topics/","url":"https://nexamedofficial.github.io/topics/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40">
+      <span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span>
+    </a>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/"><span aria-hidden="true">&larr;</span> Home</a><a class="nav-link" href="/plan/">Your plan</a><a class="nav-link" href="/updates/">تحديثات</a></nav>
+  </div>
+</header>
+<main class="nx-gated">
+<div class="tp-wrap">
+  <div class="tp-head">
+    <p class="eyebrow">Topics</p>
+    <h1>Every topic, by bank.</h1>
+    <p id="tpLede">Every topic in every bank, with its own count. The counts are counted from the banks themselves; picking a topic opens just that set, at its first question.</p>
+  </div>
+  <div id="tpIndex"><p class="tp-empty">Loading the topics…</p></div>
+</div>
+</main>
+<script src="/assets/plan-topics.js"></script>
+<script>
+(function () {
+  'use strict';
+  var banks = window.NX_PLAN_TOPICS || [];
+  var mount = document.getElementById('tpIndex');
+  var lede = document.getElementById('tpLede');
+  if (!mount) return;
+  var esc = function (s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  };
+  var totalQ = 0, totalT = 0;
+  banks.forEach(function (b) { totalQ += Number(b.total) || 0; totalT += (b.chapters || []).length; });
+  if (lede) {
+    lede.textContent = totalQ.toLocaleString('en-US') + ' questions in ' + totalT
+      + ' topics across ' + banks.length + ' banks. Every count is counted from the bank itself;'
+      + ' picking a topic opens just that set, at its first question.';
+  }
+  var html = '';
+  banks.forEach(function (b) {
+    var href = String(b.href || '/');
+    var base = href.replace(/index\.html$/, '');
+    if (base.charAt(base.length - 1) !== '/') base += '/';
+    html += '<section class="tp-bank">';
+    html += '<div class="tp-bankhead"><h2>' + esc(b.label) + '</h2>'
+      + '<span class="tp-bankmeta"><b>' + Number(b.total || 0).toLocaleString('en-US') + '</b> questions &middot; '
+      + (b.chapters || []).length + ' topics &middot; <a href="' + esc(href) + '">Open the bank &rarr;</a></span></div>';
+    html += '<ul class="tp-list">';
+    (b.chapters || []).forEach(function (c) {
+      html += '<li><a href="' + esc(base) + '?set=' + encodeURIComponent(c.name) + '">'
+        + '<span>' + esc(c.name) + '</span><span class="tp-n">' + Number(c.count || 0).toLocaleString('en-US') + '</span></a></li>';
+    });
+    html += '</ul></section>';
+  });
+  mount.innerHTML = html || '<p class="tp-empty">No banks yet.</p>';
+})();
+</script>
+<script src="/assets/nexamed.js" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+<script src="/assets/install.js?v=5" defer></script>
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="footer-brand" href="/"><img src="/assets/logo.png" alt="Nexamed, Home of Peace"></a>
+    <div class="footer-links"><a href="/">Home</a><a href="/topics/">Topics</a><a href="/modules/foundation">Foundation</a><a href="/foundation-quiz">Question bank</a><a href="/plan/">Your plan</a><a href="/theory/">Theory</a><a href="/credits">Image credits</a><a class="footer-tg" href="https://t.me/Ahmedayman456" target="_blank" rel="noopener">Telegram contact</a></div>
+    <span class="footer-note">Team NEXAMED &middot; Alexandria</span>
+  </div>
+</footer>
+</body>
+</html>
