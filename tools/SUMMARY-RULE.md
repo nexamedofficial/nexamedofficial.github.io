@@ -1,0 +1,85 @@
+# The standing rule for lecture summaries on the NEXAMED site
+
+Owner's words (via main, 23:12): «أي محاضرة تنزل على الموقع، يتعمل لها ملخص على طول بنفس الطريقة دي.»
+Any lecture that goes up on the site gets a summary made for it straight away, in the same way as the ones
+already built.
+
+Main, 00:58: «كل المواد وكل الكتب وكل محاضرة على الموقع» — every doctor's list counts, not only the first.
+Dr Eman Nabil and Dr Nada Gaber (Nebras) are in scope exactly like Dr Ahmed Sami, same design, same rules.
+
+## What "the same way" means
+
+1. One PDF per row of the subject's lecture list, built with the Lecture 01 book design: cover art, gold rule,
+   dark green title band, LECTURE / SUBJECT / SECTIONS / SOURCE strip, IN THIS LECTURE cards, cream section heads
+   with SECTION NN at the right, dark FIGURE cards, the same footer. No exceptions, for any subject, any book,
+   any doctor.
+2. Content comes from that row's own deck in `assets/materials/<subject>/pdf/`. Every sentence is checked against
+   the deck. Match the deck to the row **before** building: one deck can cover several rows (split it by its own
+   section headings, one file per row, never renumber) and a series may have decks under a different numbering
+   (Dr Eman Nabil's decks are named `NEXAMED-Histology-Lecture-NN-<topic>.pdf`). If no matching deck exists, say
+   so and do not invent a source.
+3. Figures are set in type from the deck's own content, at 800 units wide. No crops, no handwriting. A figure
+   header band is 50 units tall with the title at y=24 and the subtitle at y=40; a legend box beats inline labels.
+4. Each file is gs-compressed and linearised (`/prepress`, JPEG q88, subset fonts, `qpdf --linearize`) and lands
+   around 250 KB.
+5. Publish = copy to `assets/materials/<subject>/pdf/NEXAMED-Summary-<Subject>-Lecture-NN.pdf`, add the
+   `asm-slides` Summary link to that row in `theory/<subject>/index.html`, and append the `chap-card` to the
+   summaries block in `mind-maps/<subject>/index.html`. Never renumber rows.
+6. Verify from the served bytes at https://nexamedofficial.github.io (200 + exact byte size + `cmp` against the
+   repo copy + both links present), never from a commit hash. A Pages build takes 4-6 minutes and the repo's
+   updates bot pushes right after mine and restarts it, so poll with a cache-buster.
+7. Announcements stay under the hold in `/downloads/.push/`. This job never writes announcement copy and never
+   creates `HOLD_OFF`.
+
+## Pipeline
+
+    cd /downloads/pdfwork-l1/book
+    python3 mk.py --tmpl ../lectures/<key>/<key>.tmpl.html --out ../lectures/<key>/<key>.book.html
+    python3 build_book_pdf.py --content ../lectures/<key>/<key>.book.html --out build/<key>.pdf --k 7
+    gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dPDFSETTINGS=/prepress -dAutoFilterColorImages=false \
+       -dColorImageFilter=/DCTEncode -dJPEGQ=88 -dDownsampleColorImages=false -dSubsetFonts=true \
+       -dEmbedAllFonts=true -dCompatibilityLevel=1.5 -sOutputFile=/tmp/opt.pdf build/<key>.pdf
+    qpdf --linearize /tmp/opt.pdf /downloads/NEXAMED-...-summary.pdf
+    pdftoppm -r 100 -png <final>.pdf /tmp/p        # then inspect every page as pixels
+
+`--k 7` is the default: `--k 6` leaves a two-bullet tail page on files of this length, `--k 10` leaves orphans.
+`build_book_pdf.py` groups only *consecutive* `<li>` atoms into one list, so a figure between two bullets breaks
+the list; `<!--block-->` is a hard break only when the page already has content, and a trailing one adds a page.
+
+Figures are self-contained python scripts that write SVGs to `book/figs/`, one file per figure, palette
+GREEN `#1f5c4a`, DARK `#0c3b31`, GOLD `#b8862b`, INK `#1d3b32`, MUTE `#5d6f66`, font `Manrope, sans-serif`.
+The template uses `@@FIG_KEY_NAME@@`; `mk.py` maps it to `figs/fig-key-name.svg`.
+
+## Watching for new lectures
+
+`tools/watch-lectures.py` scans every `theory/<subject>/index.html` for lecture rows (video id, doctor list, row
+number, title, whether the row has a summary link) and diffs them against `tools/lecture-manifest.json`.
+
+    python3 tools/watch-lectures.py            # report only
+    python3 tools/watch-lectures.py --update    # report and store the new manifest
+
+A row that is on the page but not in the manifest is a **new lecture**: build its summary to this rule, publish,
+verify, then run with `--update`. Run it hourly. Exit 1 means a new row appeared, 2 means rows without summaries
+remain, 3 means both.
+
+## Order of work (main, 23:14 and 00:58)
+
+embryology → the rest of histology, i.e. Dr Eman Nabil (37) and Dr Nada Gaber (15) → anatomy → tropical →
+CNS (from the video's own audio, because no decks exist; report the quality gap) → physiology (only on the
+owner's word, row or topic).
+
+Done so far: Dr Ahmed Sami's histology list, 20 of 20 (rows 05-24), all live and verified.
+
+Held: rows 06-09 of the biochemistry set are built and unpublished until the owner says where they go.
+
+## Log
+
+- h05 cell membrane — 500a0e2f · h06 vesicular transport — 36de06cf · h07 organelles 1 — fc305e4f
+- h08 organelles 2 — 4ec50d29 · h09 organelles 3 — dd083129 · h10 cytoskeleton and centrosome — 72d9eadf
+- h11 intercellular junctions — bb11de0b · h12 cell cycle — 4178e2ff · h13 cell division — 2a35055d
+- h14 proliferation and differentiation — 02de5ee6 · h15 simple epithelium — b763816a · h16 glandular epithelium — 4291d052
+- h17 epithelial polarity — 5f805b91 · h18 lateral specialization — f9bcaea2 · h19 connective tissue fibers — ab903c0d
+- h20 connective tissue cells — facd523a · h21 types of connective tissue — 138eeeca
+- h22 skin epidermis — 8d621fa2 · h23 the dermis — ec9d39f3 · h24 skin appendages — c9e8b209
+- Each folder `lectures/<key>/` holds the template, the source text and a `state.md` with the deck used, the
+  figures, the fixes made, the page and word counts and the publish targets.

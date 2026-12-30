@@ -1,0 +1,1500 @@
+{
+ "rows": [
+  {
+   "subject": "anatomy",
+   "doctor": "0",
+   "row": "01",
+   "title": "Introduction",
+   "video": "5YlEADKis60",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "0",
+   "row": "02",
+   "title": "Layers of the body",
+   "video": "wm15RyYwLrU",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "0",
+   "row": "03",
+   "title": "Skeletal system",
+   "video": "fy3RVxoA6QM",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "0",
+   "row": "04",
+   "title": "Vertebral column",
+   "video": "gDjv8ypZDhg",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "0",
+   "row": "05",
+   "title": "Joints",
+   "video": "XcgLBLFrlO4",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "0",
+   "row": "06",
+   "title": "Muscles",
+   "video": "xjbdJNtlNEo",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "0",
+   "row": "07",
+   "title": "Lymphatic system",
+   "video": "tHBlVBm6D9s",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "1",
+   "row": "01",
+   "title": "Anatomy (Foundation) Lec. 1 \u2014 Anatomical position, planes and terms",
+   "video": "UlwRZ8X9tWw",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "1",
+   "row": "02",
+   "title": "Anatomy (Foundation) Lec. 2 \u2014 The skin and fascia",
+   "video": "P8ttHjoglBU",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "1",
+   "row": "03",
+   "title": "Anatomy (Foundation) Lec. 3 \u2014 Fascia revision and the bones",
+   "video": "YGoFNl7M67o",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "1",
+   "row": "04",
+   "title": "Anatomy (Foundation) Lec. 4 \u2014 Terms of movement",
+   "video": "7tkctnpzO2Y",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "1",
+   "row": "05",
+   "title": "Anatomy (Foundation) Lec. 6 \u2014 Bones, question revision",
+   "video": "ohCy-_ljwcA",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "1",
+   "row": "06",
+   "title": "Anatomy (Foundation) Lec. 7 \u2014 Joints, question revision",
+   "video": "R7OWfgIH7oY",
+   "summary": false
+  },
+  {
+   "subject": "anatomy",
+   "doctor": "1",
+   "row": "07",
+   "title": "Anatomy (Foundation) Lec. 8 \u2014 The lymphatic system",
+   "video": "T7eNGzQ08QM",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "01",
+   "title": "Introduction to biochemistry \u00b7 CHO chemistry \u00b7 Foundation module \u00b7 Lecture 1",
+   "video": "Lb-Of1GQwbA",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "02",
+   "title": "Monosaccharides part 2 \u00b7 CHO chemistry \u00b7 Foundation module \u00b7 Lecture 2",
+   "video": "x3QNUR_xZb8",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "03",
+   "title": "Disaccharides \u00b7 CHO chemistry \u00b7 Foundation module \u00b7 Lecture 3",
+   "video": "TR4vCZunkCw",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "04",
+   "title": "Polysaccharides \u00b7 CHO Chemistry \u00b7 Foundation Module \u00b7 Lecture 4",
+   "video": "4dxdrpV4Jhw",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "05",
+   "title": "Simple lipids \u00b7 Biochemistry \u00b7 Foundation module \u00b7 Lecture 1",
+   "video": "NkxfEgESwzI",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "06",
+   "title": "Complex lipids \u00b7 Lipid Biochemistry \u00b7 Foundation module \u00b7 Lecture 6",
+   "video": "iHTGUIulICg",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "07",
+   "title": "Derived lipids \u00b7 Lipid Biochemistry \u00b7 Foundation module \u00b7 Lecture 7",
+   "video": "Y86TR9pvgPg",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "08",
+   "title": "Introduction \u00b7 protein Biochemistry \u00b7 Foundation module \u00b7 Lecture 8",
+   "video": "Zt6NNhCnScw",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "09",
+   "title": "protein Biochemistry \u00b7 Foundation module \u00b7 Lecture 9",
+   "video": "ox4tN81UJ2A",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "10",
+   "title": "protein Biochemistry \u00b7 Foundation module \u00b7 Lecture 10",
+   "video": "3aPESKT47_8",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "11",
+   "title": "protein Biochemistry \u00b7 Foundation module \u00b7 Lecture 11",
+   "video": "UNf1Bm-brfs",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "12",
+   "title": "Enzymes Biochemistry \u00b7 Foundation module \u00b7 Lecture 12",
+   "video": "1r4Oirp4ASU",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "13",
+   "title": "Enzymes Biochemistry \u00b7 Foundation module \u00b7 Lecture 13",
+   "video": "DlNp-tiXYcc",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "14",
+   "title": "Enzymes Biochemistry \u00b7 Foundation module \u00b7 Lecture 14",
+   "video": "wRiN04oXDPw",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "16",
+   "title": "DNA Biochemistry \u00b7 molecular biology Foundation module \u00b7 Lecture 15",
+   "video": "ZagKIql4w0I",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "17",
+   "title": "DNA Replication \u00b7 molecular biology Foundation module \u00b7 Lecture 16",
+   "video": "ggXTjVe62_M",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "0",
+   "row": "18",
+   "title": "Transcription \u00b7 RNA synthesis \u00b7 molecular biology Foundation module \u00b7 Lecture 17",
+   "video": "aDCGkBDea1w",
+   "summary": true
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "01",
+   "title": "Carbohydrate Chemistry Part 1",
+   "video": "QfuMpNp2Mm0",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "02",
+   "title": "Carbohydrate Chemistry Part 2",
+   "video": "s0-EU427jUQ",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "03",
+   "title": "Carbohydrate Chemistry Part 3",
+   "video": "VvVlLDLIqp4",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "04",
+   "title": "Lipid Chemistry Part 1",
+   "video": "OcPO2pI0vyM",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "05",
+   "title": "Lipid Chemistry Part 2",
+   "video": "3ik0Hz11fvQ",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "06",
+   "title": "Protein Chemistry Part 1",
+   "video": "dC1lF_hvFUA",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "07",
+   "title": "Protein Chemistry Part 2",
+   "video": "XZxpxZIwZu0",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "08",
+   "title": "Protein Chemistry Part 3",
+   "video": "IEvToNuvoME",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "09",
+   "title": "Enzymes Chemistry Part 1",
+   "video": "dvtd6BoNXrk",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "10",
+   "title": "Enzymes Chemistry Part 2",
+   "video": "ObNJdMSJeog",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "11",
+   "title": "Enzymes Chemistry Part 3",
+   "video": "DtJEzdOv_DY",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "12",
+   "title": "Cell signaling",
+   "video": "dqTnbY4WITI",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "13",
+   "title": "DNA Part 1",
+   "video": "rgniz_XC2MA",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "14",
+   "title": "DNA Part 2",
+   "video": "4iJqTuABWtk",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "15",
+   "title": "DNA Part 3",
+   "video": "1YtZZsCfh5w",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "1",
+   "row": "16",
+   "title": "DNA Part 4",
+   "video": "vUa7irfzpic",
+   "summary": false
+  },
+  {
+   "subject": "biochemistry",
+   "doctor": "2",
+   "row": "01",
+   "title": "CHO Chemistry 1 \u00b7 Smart Board",
+   "video": "tFNRGD3oWSQ",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "02",
+   "title": "Cranial Cavity",
+   "video": "dEg59tZaq4Y",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "03",
+   "title": "Scalp",
+   "video": "SMVbJnUpoio",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "04",
+   "title": "Face",
+   "video": "dDvt4k15Jpc",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "05",
+   "title": "Posterior Triangle of the Neck",
+   "video": "huwQM4VPe5o",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "06",
+   "title": "Sup Occipital Triangle of the Neck",
+   "video": "FKrH1fpQyYM",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "07",
+   "title": "Anterior Triangle of the Neck",
+   "video": "4OEC6FIL4bo",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "08",
+   "title": "Cranial Nerves I",
+   "video": "kpsY4anNmL8",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "09",
+   "title": "Cranial Nerves II",
+   "video": "KzJfKGyvL0Q",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "10",
+   "title": "Lymphatics of Head and Neck",
+   "video": "IzzssT8B1m8",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "11",
+   "title": "Development of H&N I",
+   "video": "RiuRQ-9757E",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "12",
+   "title": "Development of H&N II",
+   "video": "57JPs99J--o",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "13",
+   "title": "Cerebrum I",
+   "video": "QLKg6Io0omo",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "14",
+   "title": "Cerebrum II",
+   "video": "Oz_2Xd9a4Oc",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "15",
+   "title": "Cerebrum III",
+   "video": "b3EfR9m1LEo",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "16",
+   "title": "Blood Supply of CNS",
+   "video": "74gH0nmSej4",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "17",
+   "title": "Brain Stem",
+   "video": "HG1hwURpp7U",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "18",
+   "title": "Interpeduncular Fossa",
+   "video": "ktA4XtTGlno",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "19",
+   "title": "Cranial Nerves Nuclei",
+   "video": "t1YdE73YUi4",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "20",
+   "title": "Diencephalon",
+   "video": "6sXDdov94nE",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "21",
+   "title": "Basal Ganglia",
+   "video": "Y7iUYgGP21o",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "22",
+   "title": "Cerebellum",
+   "video": "_-8mWZ7_k84",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "23",
+   "title": "Ventricular System \u2014 Lateral Ventricles",
+   "video": "H8HT7Q6wlW0",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "24",
+   "title": "Ventricular System \u2014 Third Ventricle",
+   "video": "tJ45LxjTtWk",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "25",
+   "title": "Ventricular System \u2014 Fourth Ventricle",
+   "video": "TEIyN0bl4tY",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "26",
+   "title": "CSF Circulation",
+   "video": "q5_vJ03nAKA",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "27",
+   "title": "Development of CNS",
+   "video": "VlP_y9NoIns",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "28",
+   "title": "Ear",
+   "video": "SPFtY8fioa0",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "0",
+   "row": "29",
+   "title": "Orbit",
+   "video": "OqJt2vTT0ec",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "3",
+   "row": "01",
+   "title": "Cranial Nerves",
+   "video": "Z41lZ7tQkxc",
+   "summary": false
+  },
+  {
+   "subject": "cns",
+   "doctor": "3",
+   "row": "02",
+   "title": "Cranial Nerves",
+   "video": "HUwN-jEn4aM",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "01",
+   "title": "Fertilization",
+   "video": "-ZqOoCBLgJQ",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "02",
+   "title": "Cleavage",
+   "video": "Wl5lQoFvUhQ",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "03",
+   "title": "Implantation",
+   "video": "cOAA5hEUiIc",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "04",
+   "title": "Second week development",
+   "video": "wpgBEP9ZzQY",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "05",
+   "title": "Third week development",
+   "video": "18oYsCJRcDQ",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "06",
+   "title": "Derivatives of 3rd:8th week",
+   "video": "o4pz3G5nVbk",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "07",
+   "title": "Folding",
+   "video": "Dhgu4sH-umI",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "08",
+   "title": "Amnion",
+   "video": "Ejk_hd57M0A",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "09",
+   "title": "Yolk Sac & allantois",
+   "video": "FqVQ7mTXby4",
+   "summary": false
+  },
+  {
+   "subject": "embryology",
+   "doctor": "0",
+   "row": "10",
+   "title": "Placenta",
+   "video": "Sa-uOf-n6JY",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "05",
+   "title": "Cell membrane",
+   "video": "I8L-6nrxh_0",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "06",
+   "title": "Vesicular Transport",
+   "video": "-n679CsPd-s",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "07",
+   "title": "Cytoplasmic Organelles 1",
+   "video": "cLOZ6e6PDmI",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "08",
+   "title": "Cytoplasmic Organelles 2",
+   "video": "GnZUKyPOf3k",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "09",
+   "title": "Cytoplasmic Organelles 3",
+   "video": "AyuOSOyQzHs",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "10",
+   "title": "Cytoskeleton",
+   "video": "ykpEWvd1kLc",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "11",
+   "title": "The Nucleus",
+   "video": "1gqMiXc-CK8",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "12",
+   "title": "Cell Cycle",
+   "video": "UWReiJ53vGU",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "13",
+   "title": "Cell Division",
+   "video": "eQKEHlgd2fc",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "14",
+   "title": "Cell Proliferation & Differentiation",
+   "video": "fVbhaRuXEbM",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "15",
+   "title": "Simple Epithelium",
+   "video": "-_nCzaXhUKo",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "16",
+   "title": "Glandular Epithelium",
+   "video": "5zQGVKyrLYI",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "17",
+   "title": "Epithelial Polarity",
+   "video": "K-kgNLdWJ9A",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "18",
+   "title": "Lateral Specialization",
+   "video": "5PraXRNvCJ8",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "19",
+   "title": "Connective Tissue Fibers",
+   "video": "-VOjsSHcqhY",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "20",
+   "title": "Connective Tissue Cells",
+   "video": "G8-XNk0xBG4",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "21",
+   "title": "Connective Tissue Types",
+   "video": "Rz-MqEjkUfE",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "22",
+   "title": "Skin Epidermis",
+   "video": "NQoW-_U8onM",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "23",
+   "title": "The Dermis",
+   "video": "BD9AwlRt_5M",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "0",
+   "row": "24",
+   "title": "Skin Appendages",
+   "video": "b_HOI6onZeg",
+   "summary": true
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "05",
+   "title": "Lipids and Proteins",
+   "video": "lO5lgPCKFNI",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "06",
+   "title": "Carbohydrates",
+   "video": "VFF4mGBFLbI",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "07",
+   "title": "Vesicular transport across the cell membrane",
+   "video": "pDdc50ROeVw",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "08",
+   "title": "Ribosomes",
+   "video": "oD0q2Scir-M",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "09",
+   "title": "Endoplasmic reticulum",
+   "video": "-Ejq674xbSA",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "10",
+   "title": "Golgi, endosomes, and lysosomes",
+   "video": "6f2xCso-1lg",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "11",
+   "title": "Mitochondria and peroxisome",
+   "video": "l0mmHpWj4q0",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "12",
+   "title": "Cytoskeleton \u2014 Part 1",
+   "video": "NwqNIuSI5kg",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "13",
+   "title": "Centrosome and cell inclusions",
+   "video": "r3rb9eT6iuY",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "14",
+   "title": "Nucleus",
+   "video": "5RshA2OVkig",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "15",
+   "title": "Interphase",
+   "video": "d8ScyX2MGt0",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "16",
+   "title": "Mitosis",
+   "video": "vP2Kr_Bgrlk",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "17",
+   "title": "Meiosis",
+   "video": "k--w25BI4lw",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "18",
+   "title": "Comparison between mitosis and meiosis",
+   "video": "0brvgDu6ekY",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "19",
+   "title": "Cell proliferation and stem cells",
+   "video": "Jy_fsR1PtD8",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "20",
+   "title": "Cell death",
+   "video": "TCf6O_24t0w",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "21",
+   "title": "Simple epithelium \u2014 Part 1 (2025)",
+   "video": "_hcnkrs9lDg",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "22",
+   "title": "Pseudostratified columnar epithelium",
+   "video": "67J9zv_taWU",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "23",
+   "title": "Stratified epithelium",
+   "video": "-XENuno86TU",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "24",
+   "title": "Glandular epithelium",
+   "video": "j-hBrjCqaaM",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "25",
+   "title": "Specialized types of epithelium",
+   "video": "o_cZo1WyAeA",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "26",
+   "title": "Cell polarity",
+   "video": "SJTKxLf8ovg",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "27",
+   "title": "Apical modifications of epithelial cells (2027)",
+   "video": "jAK-JYJbco4",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "28",
+   "title": "Basal modifications of epithelial cells (2027)",
+   "video": "5LOgB-UrAlU",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "29",
+   "title": "Intercellular junctions \u2014 Part 1",
+   "video": "GRlfphFQfnA",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "30",
+   "title": "Gap junction and hemidesmosome",
+   "video": "4lzg_gdqYtg",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "31",
+   "title": "Summary of intercellular junctions with animations",
+   "video": "mKCyq9JF09g",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "32",
+   "title": "Ground substances",
+   "video": "fxErP2a0_po",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "33",
+   "title": "Connective tissue fibers (2024)",
+   "video": "Z2lJx0OBgs4",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "34",
+   "title": "Connective tissue cells",
+   "video": "S5cC0oE0FLs",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "35",
+   "title": "Types of connective tissue \u2014 Part 1",
+   "video": "-7Dftbd_dWc",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "36",
+   "title": "Connective tissue proper",
+   "video": "3-w6MPtTm5k",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "37",
+   "title": "Introduction",
+   "video": "bWRCEN9RVFI",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "38",
+   "title": "Keratinocytes and epidermal layers",
+   "video": "957d260HHT4",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "39",
+   "title": "Non-keratinocytes",
+   "video": "b93XPOr1-lM",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "40",
+   "title": "Histology of the dermis \u2014 Part 1",
+   "video": "4wOw3fzaifA",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "1",
+   "row": "41",
+   "title": "Skin appendages",
+   "video": "J-gdYcG9AMg",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "01",
+   "title": "Cell membrane",
+   "video": "34YSpU2zd44",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "02",
+   "title": "Cytoplasmic organelles",
+   "video": "Cf-HakjUZrE",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "03",
+   "title": "Cytoskeleton and inclusions",
+   "video": "NDQEn7cT53I",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "04",
+   "title": "The nucleus",
+   "video": "tF63h4WHK3c",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "05",
+   "title": "The cell cycle and division",
+   "video": "itRE-8ssB7M",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "06",
+   "title": "Cell proliferation",
+   "video": "3pdGoH_OhJg",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "07",
+   "title": "Simple epithelium",
+   "video": "6UdvjV1i7Lk",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "08",
+   "title": "Glandular epithelium",
+   "video": "PFdUm8rnE-E",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "09",
+   "title": "Epithelial polarity",
+   "video": "jW7O92lf-No",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "10",
+   "title": "Lateral surface and junctions",
+   "video": "nH-5a0XRNS0",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "11",
+   "title": "Connective tissue fibers",
+   "video": "9e6eNR6yAyQ",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "12",
+   "title": "Connective tissue cells",
+   "video": "Bfqx3tngQaY",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "13",
+   "title": "Types of connective tissue",
+   "video": "gpuIPHJ7FVg",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "14",
+   "title": "The skin and epidermis",
+   "video": "_WtLe9xmEiw",
+   "summary": false
+  },
+  {
+   "subject": "histology",
+   "doctor": "2",
+   "row": "15",
+   "title": "The dermis and appendages",
+   "video": "JV993XOTA2I",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "1",
+   "row": "01",
+   "title": "Lecture 1 \u2014 Passive and Active Transport",
+   "video": "Vh2DDjipaU0",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "1",
+   "row": "02",
+   "title": "Lecture 2 \u2014 Resting membrane potential and body fluid exchange",
+   "video": "QXWewImw6P8",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "1",
+   "row": "03",
+   "title": "Lecture 3 \u2014 Homeostasis",
+   "video": "VlDx1JK30ik",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "1",
+   "row": "04",
+   "title": "Lecture 4 \u2014 Reflex action and Autonomic ganglia",
+   "video": "QLlnEeiJfK8",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "1",
+   "row": "05",
+   "title": "Lecture 5 \u2014 Sympathetic nervous system",
+   "video": "wfkT8-yCaYc",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "1",
+   "row": "06",
+   "title": "Lecture 6 \u2014 Parasympathetic nervous system",
+   "video": "BKtIMq0jLZg",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "1",
+   "row": "07",
+   "title": "Lecture 7 \u2014 Chemical transmission",
+   "video": "W2IYCpeUu5A",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "2",
+   "row": "01",
+   "title": "Passive transport \u00b7 introduction to Physiology",
+   "video": "CNaXJUfzCMU",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "2",
+   "row": "02",
+   "title": "Active transport",
+   "video": "X4geL2EaGvg",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "2",
+   "row": "03",
+   "title": "Osmosis",
+   "video": "xZfmho8T_iE",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "2",
+   "row": "04",
+   "title": "Homeostasis",
+   "video": "FIqcox6540w",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "2",
+   "row": "05",
+   "title": "Introduction to ANS",
+   "video": "MllAw9bw6ow",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "2",
+   "row": "06",
+   "title": "Sympathetic nervous system",
+   "video": "-BY20ZSp4NU",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "2",
+   "row": "07",
+   "title": "Parasympathetic nervous system \u00b7 Foundation",
+   "video": "Ln0OAGq1-Mw",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "2",
+   "row": "08",
+   "title": "Chemical transmission",
+   "video": "clkpe_UqYhA",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "3",
+   "row": "01",
+   "title": "Passive transport",
+   "video": "3zI6yT66Xhc",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "3",
+   "row": "02",
+   "title": "Active transport",
+   "video": "X6_BrqAEpSk",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "3",
+   "row": "03",
+   "title": "Vesicular transport (Histology)",
+   "video": "393RMkC0zOI",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "3",
+   "row": "04",
+   "title": "Introduction to the autonomic nervous system",
+   "video": "dQS7g3M8wV4",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "3",
+   "row": "05",
+   "title": "Function of sympathetic and parasympathetic",
+   "video": "bvbMMwxydC0",
+   "summary": false
+  },
+  {
+   "subject": "physiology",
+   "doctor": "3",
+   "row": "06",
+   "title": "Autonomic control, tone and reflexes",
+   "video": "CfIe6MF8A2U",
+   "summary": false
+  },
+  {
+   "subject": "tropical",
+   "doctor": null,
+   "row": "01",
+   "title": "Rabies",
+   "video": "5XeQe5M75Z4",
+   "summary": false
+  },
+  {
+   "subject": "tropical",
+   "doctor": null,
+   "row": "04",
+   "title": "Tetanus & Botulism",
+   "video": "VKxyWJqZJt8",
+   "summary": false
+  },
+  {
+   "subject": "tropical",
+   "doctor": null,
+   "row": "05",
+   "title": "Meningitis",
+   "video": "wLKVwM5wjCE",
+   "summary": false
+  },
+  {
+   "subject": "tropical",
+   "doctor": null,
+   "row": "06",
+   "title": "Brucellosis",
+   "video": "xl_mUW6i9j8",
+   "summary": false
+  },
+  {
+   "subject": "tropical",
+   "doctor": null,
+   "row": "07",
+   "title": "Shigellosis",
+   "video": "5pUjrxi3Iwg",
+   "summary": false
+  },
+  {
+   "subject": "tropical",
+   "doctor": null,
+   "row": "08",
+   "title": "Campylobacter",
+   "video": "aNH4wRKltAI",
+   "summary": false
+  }
+ ]
+}
