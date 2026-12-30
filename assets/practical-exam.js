@@ -417,11 +417,17 @@
       if (spot.note) ansBox.appendChild(noteEl(spot.note));
       ansBox.style.display = 'none';
       body.appendChild(ansBox);
+      /* Study mode: the model answer never appears on its own. The student asks
+         for it, after writing, with this button. */
+      var showBtn = el('button', 'button secondary nx-show', 'Show model answer');
+      showBtn.type = 'button';
+      showBtn.onclick = function () { ansBox.style.display = ''; showBtn.style.display = 'none'; };
+      body.appendChild(showBtn);
     }
     function reveal() {
+      /* nothing is revealed by typing: only the button or submit shows an answer */
       if (!ansBox) return;
-      var done = inputs.every(function (inp) { return String(inp.value || '').trim().length > 0; });
-      ansBox.style.display = done ? '' : 'none';
+      if (ansBox.style.display !== '') ansBox.style.display = 'none';
     }
     reveal();
     mount.appendChild(body);

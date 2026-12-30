@@ -45,7 +45,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Secretory (striated) duct"
       }
      ],
-     "note": "غامق أكترSubmandibular  غامق بدهن، وParotid .الميكروسكوب: عنيبات مخاطية فاتحة في كل حتة تقري ًبا ومفيش دهن .من فاتح",
      "marks": 3
     },
     {
@@ -86,7 +85,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Coiled tubular pyloric glands"
       }
      ],
-     "note": ".villi نقر عميقة وواسعة وغدد فاتحة ملفوفة، من غير",
      "marks": 3
     },
     {
@@ -127,7 +125,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Lamina propria with diffuse and nodular lymphoid tissue"
       }
      ],
-     "note": ".villi ، ومفيشlumen مقطع دائري، وكتل ليمفاوية مدورة كبيرة حوالين الـ",
      "marks": 3
     },
     {
@@ -168,7 +165,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Goblet cells"
       }
      ],
-     "note": ".submucosa  في الـPeyer’s patches  والBrunner  طويلة، ومفيش غددVilli",
      "marks": 3
     },
     {
@@ -209,7 +205,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Submucosal esophageal glands"
       }
      ],
-     "note": ".submucosa العالمة: غدد مخاطية متجمعة في الـ",
      "marks": 3
     },
     {
@@ -250,7 +245,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Red margin of the lip"
       }
      ],
-     "note": ".GIT جلد فيه شعر وغدد من ناحية، وده مش موجود في أي جزء تاني من الـ",
      "marks": 3
     },
     {
@@ -368,7 +362,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Masseteric nerve (anterior division of mandibular nerve)"
       }
      ],
-     "note": "ramus ). السهم على السطح الخارجي للـmedial pterygoid( تصحيح: دي الصورة اللي كان تحتها سؤال السطح الداخلي .masseter )، فاإلجابةmental foramen (ناحية الـ",
      "marks": 3
     },
     {
@@ -470,7 +463,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Middle ear and nasopharynx"
       }
      ],
-     "note": ".tubal elevation  وحواليهاnasopharynx فتحة على الجدار الجانبي للـ",
      "marks": 2
     },
     {
@@ -541,7 +533,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Pharyngeal plexus, except tensor veli palatini (mandibular nerve)"
       }
      ],
-     "note": ". بس، اكتب الحسي والحركيnerve supply لو قال",
      "marks": 3
     },
     {
@@ -721,7 +712,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Submental lymph nodes"
       }
      ],
-     "note": ".. اإلجابة المكتوبة هنا هي إجابة المصدرhard palate  شكله واصل للـ1 خلي بالك: في الصورة دي خط",
      "marks": 3
     },
     {
@@ -823,7 +813,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Mylohyoid, hyoglossus, lingual nerve, hypoglossal nerve, submandibular ganglion"
       }
      ],
-     "note": ".تحت حرف الفك",
      "marks": 2
     },
     {
@@ -886,7 +875,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Right and left gastric arteries"
       }
      ],
-     "note": ".greater (gastroepiploic) = . الطويل المحدبlesser (gastric) = القصير المقعر",
      "marks": 2
     },
     {
@@ -949,7 +937,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Pancreas, splenic artery (also left kidney, left suprarenal, spleen, left crus, transverse mesocolon)"
       }
      ],
-     "note": ".stomach bed كل العالقات دي اسمها",
      "marks": 2
     },
     {
@@ -1322,7 +1309,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Coeliac trunk"
       }
      ],
-     "note": ".)T12 ، لكنها بتطلع أعلى شوية (حواليinferior phrenic تصحيح: المصدر كتب كمان",
      "marks": 2
     },
     {
@@ -1576,7 +1562,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "d) Class 3 (BMI = 41.6)"
       }
      ],
-     "note": ".class 3  فأكترoverweight، 30–34.9 class 1، 35–39.9 class 2، 40 29.9–25 ، طبيعي24.9–18.5",
      "marks": 4
     },
     {
@@ -1701,7 +1686,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "95 / 105 = 0.90 (above 0.85: abdominal obesity)"
       }
      ],
-     "note": ".0.9  والراجل فوق0.85 الحد المعتاد: الست فوق",
      "marks": 3
     },
     {
@@ -1820,7 +1804,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "d) 1800 × 1.7 = 3060 kcal/day"
       }
      ],
-     "note": ". لو دي اللي في الختيارات1.7  للنشاط ده، اختار1.725 بعض الجداول بتكتب",
      "marks": 2
     },
     {
@@ -1895,7 +1878,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Flame and graphite furnace"
       }
      ],
-     "note": ". يعمل ذراتAtomizer  يعمل رذاذ، والـNebulizer الـ",
      "marks": 3
     },
     {
@@ -1941,7 +1923,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "6.7 g/dL: normal"
       }
      ],
-     "note": ".standard  هو تركيز الـ8 ، والصح إن8 تصحيح: في المصدر مكتوب إن تركيز العينة",
      "marks": 4
     },
     {
@@ -2016,7 +1997,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Hyperkalaemia; Na usually decreases (water retention)"
       }
      ],
-     "note": ".145–135 ، والمعتمدNa 135–150 تصحيح: ساليد من المصدر كتب",
      "marks": 3
     },
     {
@@ -2083,7 +2063,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "K moves from plasma into cells in exchange for H+ .alkalosis"
       }
      ],
-     "note": "هوhypokalaemia . اللي بيعملhyperkalaemia  بيعملacidosis ، لكن الـmetabolic acidosis تصحيح: المصدر كتب",
      "marks": 3
     },
     {
@@ -2208,7 +2187,6 @@ window.NX_PRACTICAL_DATA = {
        "text": "Fluorometric ninhydrin method"
       }
      ],
-     "note": ".phenylalanine (PKU) السؤال في المصدر من غير اسم المادة، والمقصود غال ًبا",
      "marks": 2
     }
    ]

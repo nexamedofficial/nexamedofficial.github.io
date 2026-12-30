@@ -27,7 +27,7 @@ const SET = {
     images: s.images,
     questions: s.questions,
     answers: s.answers,
-    note: s.note || undefined,
+    note: undefined,
     marks: s.marks
   }))
 };
@@ -64,7 +64,7 @@ const header = cns.slice(cns.indexOf('<header class="site-header">'), cns.indexO
   .replace(/<a class="nav-link" href="\/theory\/cns\/">Theory<\/a>/, '<a class="nav-link" href="/theory/id1/">Theory</a>');
 const footer = cns.slice(cns.indexOf('<footer class="site-footer">'), cns.indexOf('</footer>') + '</footer>'.length);
 
-const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">GIT PRACTICAL 1 · ${esc(s.subject.toUpperCase())} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot ${s.n} image ${k + 1} at full size"><img src="${esc(src)}" alt="GIT Practical 1 spot ${s.n}${s.images.length > 1 ? ' image ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p>${s.questions.map((q) => `<p class="qq"><span class="atag">${esc(q.label)}</span> ${esc(q.text)}</p>`).join('')}<details><summary>Show model answer</summary><ul class="ans-list">${s.answers.map((a) => `<li><span class="atag">${esc(a.label)}</span> ${esc(a.text)}</li>`).join('')}</ul>${s.note ? `<p class="note-ar" dir="rtl" lang="ar">${esc(s.note)}</p>` : ''}</details></article>`;
+const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">GIT PRACTICAL 1 · ${esc(s.subject.toUpperCase())} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot ${s.n} image ${k + 1} at full size"><img src="${esc(src)}" alt="GIT Practical 1 spot ${s.n}${s.images.length > 1 ? ' image ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p>${s.questions.map((q) => `<p class="qq"><span class="atag">${esc(q.label)}</span> ${esc(q.text)}</p>`).join('')}<details><summary>Show model answer</summary><ul class="ans-list">${s.answers.map((a) => `<li><span class="atag">${esc(a.label)}</span> ${esc(a.text)}</li>`).join('')}</ul></details></article>`;
 
 const extraStyle = `<style>
 .nx-note-ar,.note-ar{margin:10px 0 0;font-size:.9rem;line-height:1.95;font-family:'Noto Sans Arabic',sans-serif;opacity:.92}
@@ -91,7 +91,7 @@ ${spots.map(spotHtml).join('\n')}
 </div></main>
 ${footer}
 <script src="/assets/practical-git-exams.js?v=1" defer></script>
-<script src="/assets/practical-exam.js?v=5" defer></script>
+<script src="/assets/practical-exam.js?v=6" defer></script>
 <script src="/assets/site-extras.js?v=23" defer></script>
 <script src="/assets/back.js" defer></script>
 <script src="/assets/bot.js" defer></script>

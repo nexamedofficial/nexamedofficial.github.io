@@ -18,6 +18,7 @@ const blocks = window.QUIZ_BLOCKS || [];
 const esc = (s) => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+const BLOCK1 = JSON.parse(readFileSync(join(ROOT, 'assets/data/id1-block1.json'), 'utf8'));
 const total = questions.length;
 const order = blocks.map((b) => b.value);
 const groups = order.map((value) => {
@@ -82,6 +83,7 @@ const page = `<!doctype html>
   .gs-name{font-size:.95rem;line-height:1.4}
   .gs-n{font-size:.85rem;opacity:.6;font-variant-numeric:tabular-nums}
   .gs-go{opacity:.45}
+  .gs-note{margin:10px 2px 0;font-size:.82rem;opacity:.65;line-height:1.6}
 </style>
 </head>
 <body>
@@ -100,6 +102,18 @@ const page = `<!doctype html>
     <div><strong>${groups.length}</strong><span>Blocks</span></div>
     <div><strong>${groups.reduce((n, g) => n + g.subjects.length, 0)}</strong><span>Lectures</span></div>
   </div>
+      <section class="gs-block" id="block-1">
+        <div class="gs-head">
+          <div>
+            <p class="gs-eyebrow">Block 1 · Immunology</p>
+            <h2>Block 1</h2>
+          </div>
+        </div>
+        <ul class="gs-list">
+          ${BLOCK1.map((b) => `<li><a href="${esc(b.href)}"><span class="gs-name">${esc(b.title.replace(/\s*Open.*$/, ''))}</span><span class="gs-go" aria-hidden="true">&nearr;</span></a></li>`).join('\n          ')}
+        </ul>
+        <p class="gs-note">Block 1&rsquo;s questions are counted in their own bank, not in the ${total} here: they live in the immunology book and its lesson exam, and the ${total} on this page are the block bank for Blocks 2 to 6.</p>
+      </section>
 ${groups.map(section).join('\n')}
 </div></main>
 <footer class="site-footer">
