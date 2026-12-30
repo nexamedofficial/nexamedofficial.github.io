@@ -2,72 +2,82 @@
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-01-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 01",
+    "title": "ملخص د. أدهم صالح — المحاضرة الأولى",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-01.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "Introduction"
   },
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-02-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 02",
+    "title": "ملخص د. أدهم صالح — المحاضرة الثانية",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-02.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "Monosaccharides"
   },
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-03-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 03",
+    "title": "ملخص د. أدهم صالح — المحاضرة الثالثة",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-03.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "Disaccharides"
   },
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-04-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 04",
+    "title": "ملخص د. أدهم صالح — المحاضرة الرابعة",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-04.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "Polysaccharides"
   },
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-05-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 05",
+    "title": "ملخص د. أدهم صالح — المحاضرة الخامسة",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-05.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "Simple lipids"
   },
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-06-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 06",
+    "title": "ملخص د. أدهم صالح — المحاضرة السادسة",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-06.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "Complex lipids"
   },
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-07-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 07",
+    "title": "ملخص د. أدهم صالح — المحاضرة السابعة",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-07.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "Derived lipids"
   },
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-08-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 08",
+    "title": "ملخص د. أدهم صالح — المحاضرة الثامنة",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-08.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "Amino acids"
   },
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-09-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 09",
+    "title": "ملخص د. أدهم صالح — المحاضرة التاسعة",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-09.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "Properties of amino acids and peptides"
   },
   {
     "id": "upd-bank-nexamed-summary-biochem-lecture-10-2026-12-30",
     "date": "2026-12-30",
-    "title": "New on NEXAMED: NEXAMED - Summary - Biochem - Lecture - 10",
+    "title": "ملخص د. أدهم صالح — المحاضرة العاشرة",
     "href": "/assets/materials/biochem/pdf/NEXAMED-Summary-Biochem-Lecture-10.pdf",
-    "kind": "bank"
+    "kind": "bank",
+    "body": "The structure of proteins"
   },
   {
     "id": "upd-bank-nexamed-physiology-lecture-01-transport-across-the-cell-memb-2026-12-30",
