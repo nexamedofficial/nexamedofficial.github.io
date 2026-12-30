@@ -275,8 +275,32 @@ async function push(entry) {
   return { ok: true, sent, gone };
 }
 
+/* Quiet hours: nothing user-visible leaves between 23:00 and 08:00 Cairo. An
+   entry that comes due inside that window is not sent and nothing is recorded
+   for it, so the first run after 08:00 picks it up and sends it in the same
+   batched message. Nothing is lost and nothing can go twice. */
+const QUIET_FROM = 23;
+const QUIET_TO = 8;
+function cairoHour() {
+  if (process.env.NX_QUIET_TEST_HOUR) return Number(process.env.NX_QUIET_TEST_HOUR) % 24;
+  const h = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Cairo', hour: '2-digit', hour12: false })
+    .format(new Date());
+  return Number(h) % 24;
+}
+const HOUR_NOW = cairoHour();
+const QUIET = HOUR_NOW >= QUIET_FROM || HOUR_NOW < QUIET_TO;
+
 const report = [];
 let failed = 0;
+
+if (QUIET && !DRY && !PREVIEW.length && !args.includes('--ignore-quiet-hours')) {
+  const held = todo.length;
+  console.log(JSON.stringify({
+    quiet: true, cairoHour: HOUR_NOW, held,
+    note: 'held until 08:00 Cairo; nothing recorded, so the 08:00 run sends it once'
+  }));
+  process.exit(0);
+}
 
 for (const batch of batchesOf(todo)) {
   const first = batch.entries[0];
