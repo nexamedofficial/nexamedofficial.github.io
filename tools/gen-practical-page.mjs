@@ -77,6 +77,7 @@ head = head
   .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + spots.length + ' spots from ' + esc(LABEL) + ': look at the figure or read the question, answer it yourself, then open the answer.">')
   .replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://nexamedofficial.github.io/' + OUT_DIR + '">')
   .replace(/<meta name="twitter:title" content="[^"]*">/, '<meta name="twitter:title" content="NEXAMED | ' + esc(TITLE) + ' — ' + spots.length + ' spots">')
+  .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', '@id': 'https://nexamedofficial.github.io/' + OUT_DIR + '', url: 'https://nexamedofficial.github.io/' + OUT_DIR + '', name: 'NEXAMED | ' + TITLE + ' — ' + spots.length + ' spots', isAccessibleForFree: false, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.nx-gated' } }) + '</script>')
   .replace(/<meta name="twitter:description" content="[^"]*">/, '<meta name="twitter:description" content="' + spots.length + ' spots from ' + esc(LABEL) + ': look at the figure or read the question, answer it yourself, then open the answer.">');
 
 const header = cns.slice(cns.indexOf('<header class="site-header">'), cns.indexOf('</header>') + '</header>'.length)
