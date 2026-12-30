@@ -22,16 +22,18 @@ if (!DATA_FILE || !PAPER) {
   process.exit(2);
 }
 const OUT_DIR = (arg('out', 'practical/git/') || '').replace(/\/+$/, '') + '/';
-const TITLE = arg('title', 'GIT Practical 1');
+const TITLE = arg('title', 'Practical paper');
 const MINUTES = Number(arg('minutes', 45));
-const SECTION = arg('section', 'GIT PRACTICAL 1');
+const SECTION = arg('section', '');
 const SOURCE_NAME = arg('source-name', '');
+/* what the page calls the paper in labels and meta: its own source, never another book */
+const LABEL = SOURCE_NAME || TITLE;
 const DATA = JSON.parse(readFileSync(DATA_FILE.startsWith('/') ? DATA_FILE : join(ROOT, DATA_FILE), 'utf8'));
 
 const esc = (s) => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
 
-/* one set: the whole GIT book, in the book's own order */
+/* one set: the whole paper, in the paper's own order */
 const SET = {
   id: PAPER + '1',
   title: TITLE,
@@ -69,20 +71,20 @@ const cns = readFileSync(join(ROOT, 'practical/cns/index.html'), 'utf8');
 let head = cns.slice(0, cns.indexOf('</head>') + '</head>'.length);
 head = head
   .replace(/<title>[^<]*<\/title>/, '<title>NEXAMED | ' + TITLE + ' — ' + spots.length + ' spots</title>')
-  .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + spots.length + ' GIT practical spots: look at the image or read the question, answer it yourself, then open the answer.">')
-  .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://nexamedofficial.github.io/practical/git/">')
-  .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="GIT | ' + spots.length + ' spots">')
-  .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + spots.length + ' GIT practical spots: look at the image or read the question, answer it yourself, then open the answer.">')
+  .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + spots.length + ' spots from ' + esc(LABEL) + ': look at the figure or read the question, answer it yourself, then open the answer.">')
+  .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://nexamedofficial.github.io/' + OUT_DIR + '">')
+  .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="NEXAMED | ' + esc(TITLE) + ' — ' + spots.length + ' spots">')
+  .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + spots.length + ' spots from ' + esc(LABEL) + ': look at the figure or read the question, answer it yourself, then open the answer.">')
   .replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://nexamedofficial.github.io/' + OUT_DIR + '">')
-  .replace(/<meta name="twitter:title" content="[^"]*">/, '<meta name="twitter:title" content="GIT | ' + spots.length + ' spots">')
-  .replace(/<meta name="twitter:description" content="[^"]*">/, '<meta name="twitter:description" content="' + spots.length + ' GIT practical spots: look at the image or read the question, answer it yourself, then open the answer.">');
+  .replace(/<meta name="twitter:title" content="[^"]*">/, '<meta name="twitter:title" content="NEXAMED | ' + esc(TITLE) + ' — ' + spots.length + ' spots">')
+  .replace(/<meta name="twitter:description" content="[^"]*">/, '<meta name="twitter:description" content="' + spots.length + ' spots from ' + esc(LABEL) + ': look at the figure or read the question, answer it yourself, then open the answer.">');
 
 const header = cns.slice(cns.indexOf('<header class="site-header">'), cns.indexOf('</header>') + '</header>'.length)
   .replace(/<a class="back" href="[^"]*"><span aria-hidden="true">&larr;<\/span>[^<]*<\/a>/, '<a class="back" href="/modules/id1/"><span aria-hidden="true">&larr;</span> ID1</a>')
   .replace(/<a class="nav-link" href="\/theory\/cns\/">Theory<\/a>/, '<a class="nav-link" href="/theory/id1/">Theory</a>');
 const footer = cns.slice(cns.indexOf('<footer class="site-footer">'), cns.indexOf('</footer>') + '</footer>'.length);
 
-const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">${esc(SECTION)}${s.subject ? ' · ' + esc(s.subject.toUpperCase()) : ''} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot ${s.n} image ${k + 1} at full size"><img src="${esc(src)}" alt="GIT Practical 1 spot ${s.n}${s.images.length > 1 ? ' image ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}${s.images.length ? `<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p>` : ''}${s.questions.map((q) => `<p class="qq"><span class="atag">${esc(q.label)}</span> ${esc(q.text)}</p>`).join('')}<details><summary>Show model answer</summary><ul class="ans-list">${s.answers.map((a) => `<li><span class="atag">${esc(a.label)}</span> ${esc(a.text)}</li>`).join('')}</ul></details></article>`;
+const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">${esc(SECTION || LABEL)}${s.subject ? ' · ' + esc(s.subject.toUpperCase()) : ''} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open ${esc(LABEL)} spot ${s.n} image ${k + 1} at full size"><img src="${esc(src)}" alt="${esc(LABEL)} spot ${s.n}${s.images.length > 1 ? ' image ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}${s.images.length ? `<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p>` : ''}${s.questions.map((q) => `<p class="qq"><span class="atag">${esc(q.label)}</span> ${esc(q.text)}</p>`).join('')}<details><summary>Show model answer</summary><ul class="ans-list">${s.answers.map((a) => `<li><span class="atag">${esc(a.label)}</span> ${esc(a.text)}</li>`).join('')}</ul></details></article>`;
 
 const extraStyle = `<style>
 .src-name{margin:-6px 0 10px;font-size:.95rem;opacity:.65;letter-spacing:.01em}
@@ -97,7 +99,7 @@ const page = `${head}
 ${header}
 <main class="sp-main nx-gated"><div class="sp">
 <p class="eyebrow">NEXAMED / ID1 / PRACTICAL</p><h1>${esc(TITLE)}</h1>${SOURCE_NAME ? `<p class="src-name">${esc(SOURCE_NAME)}</p>` : ''}
-<p class="lede">${spots.length} spots from ${esc(TITLE)}, in the paper's own order. Sit it as a timed exam spot by spot, or read a spot and open its answer.</p>
+<p class="lede">${spots.length} spots from ${esc(LABEL)}, in the paper's own order. Sit it as a timed exam spot by spot, or read a spot and open its answer.</p>
 <nav class="sp-nav" aria-label="Sets"><a href="#exams">Exams</a><a href="#set1">${esc(TITLE)} · ${spots.length} spots</a></nav>
 <h2 id="exams">Exams</h2>
 <p class="q nx-intro">One timed exam of ${SET.minutes} minutes, the paper as it runs: ${spots.length} spots, ${parts} answers. Write your answer for every spot; marking comes after you submit, with the figure and the paper's own model answer side by side. Your attempt is kept if you leave: the clock stops while you are away and picks up from the same time when you come back.</p>
