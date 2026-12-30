@@ -48,6 +48,7 @@ const SET = {
     questions: s.questions,
     answers: s.answers,
     note: undefined,
+    source: s.source || '',
     marks: s.marks
   }))
 };
@@ -85,13 +86,14 @@ const header = cns.slice(cns.indexOf('<header class="site-header">'), cns.indexO
   .replace(/<a class="nav-link" href="\/theory\/cns\/">Theory<\/a>/, '<a class="nav-link" href="/theory/id1/">Theory</a>');
 const footer = cns.slice(cns.indexOf('<footer class="site-footer">'), cns.indexOf('</footer>') + '</footer>'.length);
 
-const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">${esc(SECTION || LABEL)}${s.subject ? ' · ' + esc(s.subject.toUpperCase()) : ''} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open ${esc(LABEL)} spot ${s.n} image ${k + 1} at full size"><img src="${esc(src)}" alt="${esc(LABEL)} spot ${s.n}${s.images.length > 1 ? ' image ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}${s.images.length ? `<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p>` : ''}${s.questions.map((q) => `<p class="qq"><span class="atag">${esc(q.label)}</span> ${esc(q.text)}</p>`).join('')}<details><summary>Show model answer</summary><ul class="ans-list">${s.answers.map((a) => `<li><span class="atag">${esc(a.label)}</span> ${esc(a.text)}</li>`).join('')}</ul></details></article>`;
+const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">${esc(SECTION || LABEL)}${s.subject ? ' · ' + esc(s.subject.toUpperCase()) : ''} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open ${esc(LABEL)} spot ${s.n} image ${k + 1} at full size"><img src="${esc(src)}" alt="${esc(LABEL)} spot ${s.n}${s.images.length > 1 ? ' image ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}${s.images.length ? `<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p>` : ''}${s.questions.map((q) => `<p class="qq"><span class="atag">${esc(q.label)}</span> ${esc(q.text)}</p>`).join('')}<details><summary>Show model answer</summary><ul class="ans-list">${s.answers.map((a) => `<li><span class="atag">${esc(a.label)}</span> ${esc(a.text)}</li>`).join('')}</ul>${s.source ? `<p class="src">Book: ${esc(s.source)}</p>` : ''}</details></article>`;
 
 const extraStyle = `<style>
 .src-name{margin:-6px 0 10px;font-size:.95rem;opacity:.65;letter-spacing:.01em}
 .nx-note-ar,.note-ar{margin:10px 0 0;font-size:.9rem;line-height:1.95;font-family:'Noto Sans Arabic',sans-serif;opacity:.92}
 .nx-qtext{margin:0 0 5px;font-size:.9rem;line-height:1.55}
 .spot .qq{margin:6px 0;font-size:.92rem;line-height:1.55}
+.spot details .src{margin:8px 0 0;font-size:.82rem;opacity:.62;font-style:italic}
 </style>`;
 head = head.replace('</head>', extraStyle + '\n</head>');
 

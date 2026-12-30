@@ -1,0 +1,1457 @@
+{
+ "source": "Practical GIT · By MCQs Team (Practical by MCQs 3)",
+ "title": "Practical by MCQs 3",
+ "spots": [
+  {
+   "subject": "Histology",
+   "n": 1,
+   "section": "Histology",
+   "title": "Spot 1",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the organ in the photo ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the structure labelled number 5 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "stomach (fundus)"
+    },
+    {
+     "label": "B",
+     "text": "stomach."
+    },
+    {
+     "label": "C",
+     "text": "muscularis mucosae (the smooth-muscle layer of the mucosa)"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-01.png"
+   ],
+   "source": "Histology (college) Fig II-3.5 'mucosa of stomach fundus', p. 93"
+  },
+  {
+   "subject": "Histology",
+   "n": 2,
+   "section": "Histology",
+   "title": "Spot 2",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the organ in the photo ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the structure labelled number 2 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "liver."
+    },
+    {
+     "label": "B",
+     "text": "liver (classic hepatic lobule)"
+    },
+    {
+     "label": "C",
+     "text": "interlobular branch of the portal vein in the portal canal (the deck's label 1 = central vein, 3 = interlobular bile duct, 4 = hepatocytes)"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-02.png"
+   ],
+   "source": "Histology (college) Figs II-4.5 and II-4.6 'portal canal', p. 103"
+  },
+  {
+   "subject": "Histology",
+   "n": 3,
+   "section": "Histology",
+   "title": "Spot 3",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure labelled number 1 ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the cell labelled number 5 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "small intestine (jejunum)"
+    },
+    {
+     "label": "B",
+     "text": "intestinal villus with its covering epithelium."
+    },
+    {
+     "label": "C",
+     "text": "Paneth cells at the base of the crypts of Lieberkuhn."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-03.png"
+   ],
+   "source": "Histology (college) Fig II-5.6 'crypts of Lieberkuhn' (Paneth cells, label 4), p. 112"
+  },
+  {
+   "subject": "Histology",
+   "n": 4,
+   "section": "Histology",
+   "title": "Spot 4",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure in the photo ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the structure labelled number 4 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "small intestine."
+    },
+    {
+     "label": "B",
+     "text": "intestinal villi."
+    },
+    {
+     "label": "C",
+     "text": "central lacteal (lymph vessel in the villus core)"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-04.png"
+   ],
+   "source": "Histology (college) Fig II-5.4 'intestinal villi', p. 111"
+  },
+  {
+   "subject": "Histology",
+   "n": 5,
+   "section": "Histology",
+   "title": "Spot 5",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the organ in the photo ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the structure labelled number 3 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "liver and gallbladder."
+    },
+    {
+     "label": "B",
+     "text": "gallbladder."
+    },
+    {
+     "label": "C",
+     "text": "adjacent hepatic tissue (liver) beside the gallbladder wall."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-05.png"
+   ],
+   "source": "Histology (college) Fig II-4.2 'liver & gallbladder', p. 100"
+  },
+  {
+   "subject": "Histology",
+   "n": 6,
+   "section": "Histology",
+   "title": "Spot 6",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the organ in the photo ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the structure labelled number 8?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "large intestine (colon)"
+    },
+    {
+     "label": "B",
+     "text": "colon."
+    },
+    {
+     "label": "C",
+     "text": "appendix epiploica (the fat tag hanging from the tenia coli)"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-06.png"
+   ],
+   "source": "Histology (college) Fig II-6.6 'colon', p. 122"
+  },
+  {
+   "subject": "Histology",
+   "n": 7,
+   "section": "Histology",
+   "title": "Spot 7",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the organ in the photo ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure labelled number 5 ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the structure labelled number 9 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "appendix."
+    },
+    {
+     "label": "B",
+     "text": "submucosa."
+    },
+    {
+     "label": "C",
+     "text": "serosa."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-07.png"
+   ],
+   "source": "Histology (college) Fig II-6.7 'appendix', p. 123"
+  },
+  {
+   "subject": "Histology",
+   "n": 8,
+   "section": "Histology",
+   "title": "Spot 8",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the organ in the photo ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure labelled number 2 ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the structure labelled number 3 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "pancreas."
+    },
+    {
+     "label": "B",
+     "text": "islet of Langerhans (pale rounded mass inside a lobule)"
+    },
+    {
+     "label": "C",
+     "text": "interlobular connective-tissue septum."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-08.png"
+   ],
+   "source": "Histology (college) Fig II-4.9 'pancreas', p. 105"
+  },
+  {
+   "subject": "Histology",
+   "n": 9,
+   "section": "Histology",
+   "title": "Spot 9",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the organ in the photo ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "esophagus (mucosa lined by non-keratinized stratified squamous epithelium, thrown into folds)"
+    },
+    {
+     "label": "B",
+     "text": "a fold of the esophageal mucosa."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s1-09.png"
+   ],
+   "source": "Histology (college) Fig II-3.1 'esophagus', p. 90"
+  },
+  {
+   "subject": "Histology",
+   "n": 10,
+   "section": "Histology",
+   "title": "Spot 10",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify number 6 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "taste bud (with its gustatory pore and hairs)"
+    },
+    {
+     "label": "B",
+     "text": "supporting (sustentacular) cells of the taste bud."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s1-10.png"
+   ],
+   "source": "Histology (college) Fig II-1.10 'taste buds' (oral cavity chapter), p. 89"
+  },
+  {
+   "subject": "Histology",
+   "n": 11,
+   "section": "Histology",
+   "title": "Spot 11",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure number 4 ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure number 5 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "striated (secretory) duct."
+    },
+    {
+     "label": "B",
+     "text": "mucous acinus (pale, mucus-filled cells)"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s1-11.png"
+   ],
+   "source": "Histology (college) Figs II-2.2/II-2.4/II-2.7 'submandibular gland', 83, 85"
+  },
+  {
+   "subject": "Histology",
+   "n": 12,
+   "section": "Histology",
+   "title": "Spot 12",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the image ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure number 4 ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the structure number 5 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "diagram of the small-intestine epithelium - a villus cut open with the types of cells that cover it."
+    },
+    {
+     "label": "B",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "C",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-12.png"
+   ],
+   "source": "Histology (college), small intestine chapter (Figs II-5.4 and II-5.5)"
+  },
+  {
+   "subject": "Histology",
+   "n": 13,
+   "section": "Histology",
+   "title": "Spot 13",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the organ ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure number 2 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "gallbladder."
+    },
+    {
+     "label": "B",
+     "text": "musculosa (the thin smooth-muscle coat). The deck's labels 1 (mucosa), 4 (mucosal folds), 5 (simple columnar epithelium) and 6 (vascular lamina propria) match the book's legend exactly, so label 2 is the musculosa on the same numbering."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s1-13.png"
+   ],
+   "source": "Histology (college) Fig II-4.8 'gallbladder' diagram, p. 104"
+  },
+  {
+   "subject": "Histology",
+   "n": 14,
+   "section": "Histology",
+   "title": "Spot 14",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure number 1?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure number 2 ?"
+    },
+    {
+     "label": "C",
+     "text": "Identify the structure number 5 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "enteroendocrine cell."
+    },
+    {
+     "label": "B",
+     "text": "basal secretory granules."
+    },
+    {
+     "label": "C",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s1-14.png"
+   ],
+   "source": "Histology (college) Fig II-5.5 'cells covering the intestinal villi (EM picture)', p. 111"
+  },
+  {
+   "subject": "Histology",
+   "n": 15,
+   "section": "Histology",
+   "title": "Spot 15",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the organ ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure number 2 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "appendix."
+    },
+    {
+     "label": "B",
+     "text": "a lymphoid nodule - nodular lymphoid tissue in the lamina propria."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s1-15.png"
+   ],
+   "source": "Histology (college) Fig II-6.7 'LM picture and diagram of appendix', p. 123"
+  },
+  {
+   "subject": "Histology",
+   "n": 16,
+   "section": "Histology",
+   "title": "Spot 16",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the photo ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify the structure number 6 ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "pyloro-duodenal junction."
+    },
+    {
+     "label": "B",
+     "text": "pyloric sphincter (thickened inner circular smooth muscle)"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s1-16.png"
+   ],
+   "source": "Histology (college) Fig II-6.9 'pyloro-duodenal junction', p. 125"
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 1,
+   "section": "Gross anatomy",
+   "title": "Spot 1",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the colored part ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention the muscle attached to it ?"
+    },
+    {
+     "label": "C",
+     "text": "Mention the nerve supply of this muscle ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "temporalis muscle (the colored area in the temporal fossa)"
+    },
+    {
+     "label": "B",
+     "text": "temporalis - origin from the floor of the temporal fossa and the inferior temporal line, inserted into the coronoid process of the mandible."
+    },
+    {
+     "label": "C",
+     "text": "anterior division of the mandibular nerve."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s2-01.png"
+   ],
+   "source": "Ibrahim part 1, table of muscles of mastication, p.1 of the PDF (the book prints no page numbers)"
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 2,
+   "section": "Gross anatomy",
+   "title": "Spot 2",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the surface labelled by X ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention two structures related to this surface ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "B",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s2-02.png"
+   ],
+   "source": ""
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 3,
+   "section": "Gross anatomy",
+   "title": "Spot 3",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify number 2 ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention two muscles which depress this structure ?"
+    },
+    {
+     "label": "C",
+     "text": "Mention sensory nerve ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "B",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "C",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s2-03.png"
+   ],
+   "source": ""
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 4,
+   "section": "Gross anatomy",
+   "title": "Spot 4",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure labelled by 1 ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention two nerves inside it ?"
+    },
+    {
+     "label": "C",
+     "text": "Mention the opening site of its duct ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "parotid gland."
+    },
+    {
+     "label": "B",
+     "text": "facial nerve and auriculo-temporal nerve (the external carotid artery and the retromandibular vein also lie within it)"
+    },
+    {
+     "label": "C",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s2-04.png"
+   ],
+   "source": "Ibrahim part 1, 'parotid gland - structures within', p.2 of the PDF (the book prints no page numbers)"
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 5,
+   "section": "Gross anatomy",
+   "title": "Spot 5",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the encircled part ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention two structures passing through it ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "porta hepatis (the hilum of the liver)"
+    },
+    {
+     "label": "B",
+     "text": "portal vein and hepatic artery (the bile duct also runs in it) - the lesser omentum attaches to it."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s2-05.png"
+   ],
+   "source": "Ibrahim part 2, 'Liver - porta hepatis', p.14 of the PDF"
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 6,
+   "section": "Gross anatomy",
+   "title": "Spot 6",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify number A ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention its surface anatomy ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "B",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s2-06.png"
+   ],
+   "source": ""
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 7,
+   "section": "Gross anatomy",
+   "title": "Spot 7",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify A and mention 2 posterior veins ?"
+    },
+    {
+     "label": "B",
+     "text": "Identify C and mention 2 posterior muscles ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "B",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s2-07.png"
+   ],
+   "source": ""
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 8,
+   "section": "Gross anatomy",
+   "title": "Spot 8",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure labelled by D ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention its nerve supply ?"
+    },
+    {
+     "label": "C",
+     "text": "Mention one of its actions ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "B",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "C",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s2-08.png"
+   ],
+   "source": ""
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 9,
+   "section": "Gross anatomy",
+   "title": "Spot 9",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure labelled by 3 ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention two structures forming it ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "B",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s2-09.png"
+   ],
+   "source": ""
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 10,
+   "section": "Gross anatomy",
+   "title": "Spot 10",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the pointed area and mention Lymphatic drainage ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "The bare area of the liver (the part of the liver not covered by peritoneum, between the two layers of the coronary ligament). Lymphatic drainage: the bare area drains to the subphrenic and posterior mediastinal lymph nodes, while the rest of the liver drains to the portal then coeliac lymph nodes."
+    }
+   ],
+   "marks": 1,
+   "images": [
+    "/assets/practical/mcq/s2-10.png"
+   ],
+   "source": "Ibrahim part 2, 'Liver - bare area and lymphatic drainage', p.14 of the PDF"
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 11,
+   "section": "Gross anatomy",
+   "title": "Spot 11",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the pointed structure ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention artery related and its origin ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "B",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s2-11.png"
+   ],
+   "source": ""
+  },
+  {
+   "subject": "Gross anatomy",
+   "n": 12,
+   "section": "Gross anatomy",
+   "title": "Spot 12",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify number 5 ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention its nerve supply and its action ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "The books do not print this one."
+    },
+    {
+     "label": "B",
+     "text": "The books do not print this one."
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/mcq/s2-12.png"
+   ],
+   "source": ""
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 1,
+   "section": "Clinical chemistry",
+   "title": "Spot 1",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention the principle of AAS ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention two of its components ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "all atoms absorb light at specific, unique wavelengths; the amount of light absorbed is proportional to the concentration of the absorbing atoms, so the concentration is read from a calibration curve of known standards."
+    },
+    {
+     "label": "B",
+     "text": "any two of nebulizer, hollow-cathode lamp, atomizer, monochromator, detector, read-out."
+    }
+   ],
+   "marks": 2,
+   "images": [],
+   "source": "Agha, 'Atomic absorption spectroscopy', 5 and 11"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 2,
+   "section": "Clinical chemistry",
+   "title": "Spot 2",
+   "questions": [
+    {
+     "label": "A",
+     "text": "In Colorimetric Determination of total Plasma Proteins if the absorbance of the sample is 0.1 while the absorbance of the standard is 0.2 and the Concentration of standard is 8 g/dL: mention the equation used to calculate the protein concentration"
+    },
+    {
+     "label": "B",
+     "text": "Calculate the protein concentration in the sample"
+    },
+    {
+     "label": "C",
+     "text": "Comment on the result"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "concentration of sample = (A sample / A standard) x concentration of standard."
+    },
+    {
+     "label": "B",
+     "text": "(0.1/0.2) x 8 = 4 g/dL."
+    },
+    {
+     "label": "C",
+     "text": "4 g/dL is below the normal 6-8 g/dL, i.e. low (hypoproteinemia)"
+    }
+   ],
+   "marks": 3,
+   "images": [],
+   "source": "Agha, colorimetric determination of total plasma proteins (Biuret), 25-28"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 3,
+   "section": "Clinical chemistry",
+   "title": "Spot 3",
+   "questions": [
+    {
+     "label": "",
+     "text": "Mention 3 causes of hyperkalemia ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Decreased renal excretion (renal failure, hypoaldosteronism, ACE inhibitors/ARBs, potassium-sparing diuretics, Addison's disease); redistribution from cells to plasma (metabolic acidosis, tissue breakdown - rhabdomyolysis, burns, hemolysis, tumor lysis); increased potassium intake; pseudohyperkalemia."
+    }
+   ],
+   "marks": 1,
+   "images": [],
+   "source": "Agha, 'Hyperkalemia - causes', 61-62"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 4,
+   "section": "Clinical chemistry",
+   "title": "Spot 4",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention the normal range of plasma proteins ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention two causes where the plasma protein concentration increases ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "6-8 g/dL."
+    },
+    {
+     "label": "B",
+     "text": "dehydration; chronic inflammation (and paraproteinemia)"
+    }
+   ],
+   "marks": 2,
+   "images": [],
+   "source": "Agha, 'Total protein', 26"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 5,
+   "section": "Clinical chemistry",
+   "title": "Spot 5",
+   "questions": [
+    {
+     "label": "",
+     "text": "Uric acid is a component of ........... products of the blood and it increases in ............... and ............."
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Component of non-protein nitrogenous (NPN) products of the blood; increases in gout and renal failure."
+    }
+   ],
+   "marks": 1,
+   "images": [],
+   "source": "Agha, 'Determination of serum uric acid', 37"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 6,
+   "section": "Clinical chemistry",
+   "title": "Spot 6",
+   "questions": [
+    {
+     "label": "A",
+     "text": "In a diabetes insipidus patient, what do you expect the sodium concentration ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention two dietary sources of potassium ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "hypernatremia (water loss raises serum sodium)"
+    },
+    {
+     "label": "B",
+     "text": "any two potassium-rich foods - e.g. bananas, oranges, potatoes, tomatoes, leafy vegetables."
+    }
+   ],
+   "marks": 2,
+   "images": [],
+   "source": "Agha, 'Hypernatremia' and 'Potassium', 50 and 58-59"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 7,
+   "section": "Clinical chemistry",
+   "title": "Spot 7",
+   "questions": [
+    {
+     "label": "A",
+     "text": "In a diabetes insipidus patient, what do you expect the sodium concentration ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention two dietary sources of potassium ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Same as C6: hypernatremia; two potassium-rich foods (bananas, oranges, potatoes, tomatoes, leafy vegetables)"
+    },
+    {
+     "label": "B",
+     "text": "Same as C6: hypernatremia; two potassium-rich foods (bananas, oranges, potatoes, tomatoes, leafy vegetables)"
+    }
+   ],
+   "marks": 2,
+   "images": [],
+   "source": "Agha, 'Hypernatremia' and 'Potassium', 50 and 58-59"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 8,
+   "section": "Clinical chemistry",
+   "title": "Spot 8",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention applications of AAS?"
+    },
+    {
+     "label": "B",
+     "text": "Mention the function of atomizer ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "measuring metals in biological fluids, monitoring heavy metals/environmental samples, pharmaceutical manufacturing (any two)"
+    },
+    {
+     "label": "B",
+     "text": "converts the sample into gaseous atoms that absorb radiation, using the high temperature of a flame or a graphite furnace."
+    }
+   ],
+   "marks": 2,
+   "images": [],
+   "source": "Agha, AAS applications and 'Main components of AAS', 15-17"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 9,
+   "section": "Clinical chemistry",
+   "title": "Spot 9",
+   "questions": [
+    {
+     "label": "",
+     "text": "Mention 3 causes for hypernatermia ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Water loss (decreased intake, diabetes insipidus - central or nephrogenic, osmotic diuresis, sweating, diarrhea); sodium gain (iatrogenic hypertonic saline/sodium bicarbonate, salt-water drowning, Conn's syndrome, Cushing's syndrome)"
+    }
+   ],
+   "marks": 1,
+   "images": [],
+   "source": "Agha, 'Hypernatremia - causes', 50-51"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 10,
+   "section": "Clinical chemistry",
+   "title": "Spot 10",
+   "questions": [
+    {
+     "label": "",
+     "text": "Mention the function of aldosteron that is related to Na and K ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "It promotes sodium reabsorption in the kidney at the expense of potassium excretion (sodium retention, potassium loss)"
+    }
+   ],
+   "marks": 1,
+   "images": [],
+   "source": "Agha, sodium/potassium regulation, 51"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 11,
+   "section": "Clinical chemistry",
+   "title": "Spot 11",
+   "questions": [
+    {
+     "label": "",
+     "text": "All protiens are synthesized in liver except....... that is synthesized in........"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "except gamma globulins, which are synthesized in the reticuloendothelial system (plasma cells)"
+    }
+   ],
+   "marks": 1,
+   "images": [],
+   "source": "Agha, 'Total protein', 26"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 12,
+   "section": "Clinical chemistry",
+   "title": "Spot 12",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Uric acid is the end product of.........."
+    },
+    {
+     "label": "B",
+     "text": "Mention its value in plasma M and F ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "purine metabolism."
+    },
+    {
+     "label": "B",
+     "text": "males 3-7 mg/dL, females 2-6 mg/dL."
+    }
+   ],
+   "marks": 2,
+   "images": [],
+   "source": "Agha, 'Determination of serum uric acid', 37"
+  },
+  {
+   "subject": "Clinical chemistry",
+   "n": 13,
+   "section": "Clinical chemistry",
+   "title": "Spot 13",
+   "questions": [
+    {
+     "label": "A",
+     "text": "IN DI , hyper or hyponatremia ?"
+    },
+    {
+     "label": "B",
+     "text": "Mention sources of potassium ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "hypernatremia."
+    },
+    {
+     "label": "B",
+     "text": "dietary sources - bananas, oranges, potatoes, tomatoes, leafy vegetables (any)"
+    }
+   ],
+   "marks": 2,
+   "images": [],
+   "source": "Agha, 'Hypernatremia' and 'Potassium', 50 and 58-59"
+  },
+  {
+   "subject": "Anthropometry",
+   "n": 1,
+   "section": "Anthropometry",
+   "title": "Spot 1",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention the equation of BMI"
+    },
+    {
+     "label": "B",
+     "text": "Calculate the BMI for a female patient weighing 90 kg and her height is 150 cm"
+    },
+    {
+     "label": "C",
+     "text": "Is she obese? a) yes b) No"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "BMI = weight (kg) / height (m) squared."
+    },
+    {
+     "label": "B",
+     "text": "90 / (1.5)^2 = 40 kg/m2."
+    },
+    {
+     "label": "C",
+     "text": "yes (a) - 40 is 30 or more, so obese."
+    }
+   ],
+   "marks": 3,
+   "images": [],
+   "source": "Gawad, Experiments 1 (BMI), 6-7"
+  },
+  {
+   "subject": "Anthropometry",
+   "n": 2,
+   "section": "Anthropometry",
+   "title": "Spot 2",
+   "questions": [
+    {
+     "label": "A",
+     "text": "If the body fat percentage of an adult male is 35%, is he obese? a) yes b) No"
+    },
+    {
+     "label": "B",
+     "text": "Why?"
+    },
+    {
+     "label": "C",
+     "text": "If the basal metabolic rate of an adult male is 1800 Kcal/day and he goes to the gym 3 times per week, what is his active metabolic rate a) 1800x1.2 b) 1800x1.3 c) 1800x1.5 d) 1800x1.9"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "yes."
+    },
+    {
+     "label": "B",
+     "text": "because body fat percentage measures adipose tissue directly, and BMI is not the most accurate way to determine obesity."
+    },
+    {
+     "label": "C",
+     "text": "1800 x 1.5 = 2700 kcal/day (option c)"
+    }
+   ],
+   "marks": 3,
+   "images": [],
+   "source": "Gawad, Experiment 3 (fatmeter) and Experiment 4 (BMR), 19-20 and 34-40"
+  },
+  {
+   "subject": "Anthropometry",
+   "n": 3,
+   "section": "Anthropometry",
+   "title": "Spot 3",
+   "questions": [
+    {
+     "label": "A",
+     "text": "What is measured in this photo?"
+    },
+    {
+     "label": "B",
+     "text": "To obtain an accurate result the patient should a) stand on one foot b) Stand equally on both feet c) Close his legs tightly"
+    },
+    {
+     "label": "C",
+     "text": "BMI is used to measure a) abdominal obesity b) General obesity c) Upper limb obesity"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "body height, on a stadiometer (back against it, movable head piece, measured in cm)"
+    },
+    {
+     "label": "B",
+     "text": "stand equally on both feet (b)"
+    },
+    {
+     "label": "C",
+     "text": "general obesity (b)"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/mcq/s4-03.png"
+   ],
+   "source": "Gawad, measurement of body height and hip circumference, 5 and 15-16"
+  },
+  {
+   "subject": "Anthropometry",
+   "n": 4,
+   "section": "Anthropometry",
+   "title": "Spot 4",
+   "questions": [
+    {
+     "label": "",
+     "text": "Which is the best material in tapes used in measuring a) Elastic b) Leather c) Rubber"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Leather (b) - the tape must not stretch; Gawad requires the tape flat, horizontal, not too tight or loose."
+    }
+   ],
+   "marks": 1,
+   "images": [],
+   "source": "Gawad, measurement of waist circumference, 13-14"
+  }
+ ]
+}
