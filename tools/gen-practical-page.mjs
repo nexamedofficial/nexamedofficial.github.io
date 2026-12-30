@@ -81,7 +81,7 @@ const header = cns.slice(cns.indexOf('<header class="site-header">'), cns.indexO
   .replace(/<a class="nav-link" href="\/theory\/cns\/">Theory<\/a>/, '<a class="nav-link" href="/theory/id1/">Theory</a>');
 const footer = cns.slice(cns.indexOf('<footer class="site-footer">'), cns.indexOf('</footer>') + '</footer>'.length);
 
-const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">${esc(SECTION)} · ${esc(s.subject.toUpperCase())} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot ${s.n} image ${k + 1} at full size"><img src="${esc(src)}" alt="GIT Practical 1 spot ${s.n}${s.images.length > 1 ? ' image ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p>${s.questions.map((q) => `<p class="qq"><span class="atag">${esc(q.label)}</span> ${esc(q.text)}</p>`).join('')}<details><summary>Show model answer</summary><ul class="ans-list">${s.answers.map((a) => `<li><span class="atag">${esc(a.label)}</span> ${esc(a.text)}</li>`).join('')}</ul></details></article>`;
+const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">${esc(SECTION)}${s.subject ? ' · ' + esc(s.subject.toUpperCase()) : ''} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot ${s.n} image ${k + 1} at full size"><img src="${esc(src)}" alt="GIT Practical 1 spot ${s.n}${s.images.length > 1 ? ' image ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}${s.images.length ? `<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p>` : ''}${s.questions.map((q) => `<p class="qq"><span class="atag">${esc(q.label)}</span> ${esc(q.text)}</p>`).join('')}<details><summary>Show model answer</summary><ul class="ans-list">${s.answers.map((a) => `<li><span class="atag">${esc(a.label)}</span> ${esc(a.text)}</li>`).join('')}</ul></details></article>`;
 
 const extraStyle = `<style>
 .nx-note-ar,.note-ar{margin:10px 0 0;font-size:.9rem;line-height:1.95;font-family:'Noto Sans Arabic',sans-serif;opacity:.92}
@@ -95,10 +95,10 @@ const page = `${head}
 ${header}
 <main class="sp-main nx-gated"><div class="sp">
 <p class="eyebrow">NEXAMED / ID1 / PRACTICAL</p><h1>${esc(TITLE)}</h1>
-<p class="lede">${spots.length} spots from the GIT practical book, in the book's own order. Sit it as a timed exam spot by spot, or read a spot and open its answer.</p>
+<p class="lede">${spots.length} spots from ${esc(TITLE)}, in the paper's own order. Sit it as a timed exam spot by spot, or read a spot and open its answer.</p>
 <nav class="sp-nav" aria-label="Sets"><a href="#exams">Exams</a><a href="#set1">${esc(TITLE)} · ${spots.length} spots</a></nav>
 <h2 id="exams">Exams</h2>
-<p class="q nx-intro">One timed exam of ${SET.minutes} minutes, the paper as it runs: ${spots.length} spots, ${parts} answers. Write your answer for every spot; marking comes after you submit, with the image and the book's own model answer side by side. Your attempt is kept if you leave: the clock stops while you are away and picks up from the same time when you come back.</p>
+<p class="q nx-intro">One timed exam of ${SET.minutes} minutes, the paper as it runs: ${spots.length} spots, ${parts} answers. Write your answer for every spot; marking comes after you submit, with the figure and the paper's own model answer side by side. Your attempt is kept if you leave: the clock stops while you are away and picks up from the same time when you come back.</p>
 <div id="nxExam" class="nx-exam"></div>
 <div id="nxSpots">
 <h2 id="set1">${esc(TITLE)}</h2>

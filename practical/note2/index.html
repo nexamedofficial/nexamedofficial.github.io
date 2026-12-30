@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/assets/gate.js?v=5"></script>
+<script>try{if(!sessionStorage.getItem('nx-splash')&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){var r=document.documentElement;r.className=(r.className+' nx-splash').trim();sessionStorage.setItem('nx-splash','1');}}catch(e){}</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXAMED | Practical Exam Blood — 15 spots</title>
+<meta name="description" content="15 GIT practical spots: look at the image or read the question, answer it yourself, then open the answer.">
+<!-- nx-seo -->
+<link rel="canonical" href="https://nexamedofficial.github.io/practical/git/">
+<meta property="og:site_name" content="NEXAMED">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GIT | 15 spots">
+<meta property="og:description" content="15 GIT practical spots: look at the image or read the question, answer it yourself, then open the answer.">
+<meta property="og:url" content="https://nexamedofficial.github.io/practical/note2/">
+<meta property="og:image" content="https://nexamedofficial.github.io/assets/share/nexamed-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NEXAMED, a medical study platform">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GIT | 15 spots">
+<meta name="twitter:description" content="15 GIT practical spots: look at the image or read the question, answer it yourself, then open the answer.">
+<meta name="twitter:image" content="https://nexamedofficial.github.io/assets/share/nexamed-share.png">
+<!-- /nx-seo -->
+<meta name="theme-color" content="#06131d">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NEXAMED">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=32">
+<script src="/assets/theme.js"></script>
+<style>
+.sp{max-width:880px;margin:0 auto;padding:8px 16px 48px}
+.sp h1{margin:.2em 0}.sp .lede{opacity:.8;margin:0 0 18px}
+.sp-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.sp-nav a{padding:6px 12px;border:1px solid currentColor;border-radius:999px;text-decoration:none;font-size:.9rem;opacity:.85}
+.sp h2{margin:34px 0 10px}
+.spot{border:1px solid var(--line-2);border-radius:14px;padding:12px;margin:0 0 16px;background:var(--surface-tile-c)}
+.spot .no{font-weight:700;letter-spacing:.04em;font-size:.8rem;opacity:.7;margin:0 0 8px}
+.spot img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}
+.spot details{margin-top:10px}.spot summary{cursor:pointer;font-weight:700;padding:8px 0}
+.spot .hint{margin:6px 0 0;font-size:.85rem;text-align:right}.spot .hint a{opacity:.8}.spot a.full{display:block}
+.spot .ans{white-space:pre-line;margin:6px 0 2px;line-height:1.55}
+</style>
+<style>
+.sp .q{font-size:.95rem;line-height:1.5;margin:0 0 10px;opacity:.92}
+.spot .subj{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;opacity:.6;margin:0 0 6px}
+.ans-list{margin:6px 0 2px;padding-left:18px;line-height:1.55}
+.ans-list li{margin:0 0 4px}
+.spot .multi img+img{margin-top:8px}
+.spot .cap{font-size:.8rem;opacity:.6;margin:6px 0 0}
+.atag{display:inline-block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;opacity:.65;border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+</style>
+<style>
+.nx-exam{margin:0 0 8px;scroll-margin-top:84px}
+.sp.nx-focus h1,.sp.nx-focus .lede,.sp.nx-focus .sp-nav,.sp.nx-focus #exams,.sp.nx-focus #nxSpots,.sp.nx-focus .nx-intro,.sp.nx-focus .nx-help{display:none}
+.nx-open{display:block;text-align:right;font-size:.8rem;opacity:.7;margin:6px 0 0}
+.nx-card{border:1px solid var(--line-2);border-radius:14px;padding:14px;margin:0 0 12px;background:var(--surface-tile-c)}
+.nx-card h3{margin:0 0 4px;font-size:1.02rem}
+.nx-meta{margin:0 0 10px;font-size:.86rem;opacity:.72}
+.nx-note{margin:0 0 10px;font-size:.88rem;opacity:.9}
+.nx-start{margin:0 8px 0 0}
+.nx-help{margin:14px 0 26px;font-size:.85rem;opacity:.7;line-height:1.5}
+.nx-hist{margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line-2)}
+.nx-hist-t{margin:0 0 8px;font-size:.82rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;opacity:.72}
+.nx-hrow{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;padding:7px 0;border-top:1px solid var(--line-2)}
+.nx-hrow:first-of-type{border-top:0}
+.nx-hwhen{margin:0;font-size:.82rem;opacity:.72;flex:1 1 100%}
+.nx-hscore{margin:0;font-size:.88rem;font-weight:700;flex:1 1 auto}
+.nx-hopen{margin:0;padding:4px 12px;font-size:.8rem}
+.nx-hist-note{margin:8px 0 0;font-size:.78rem;opacity:.6}
+.nx-bar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;position:sticky;top:64px;z-index:4;
+  padding:10px 12px;margin:0 0 12px;border:1px solid var(--line-2);border-radius:12px;
+  background:var(--surface-tile-c);backdrop-filter:blur(6px)}
+.nx-bar-t{font-weight:800;font-size:.95rem;flex:1 1 100%}
+@media (min-width:420px){.nx-bar-t{flex:1 1 auto}}
+.nx-bar-p{font-size:.82rem;opacity:.72;flex:1 1 auto}
+.nx-clock{display:inline-flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-weight:800;
+  font-size:1.02rem;letter-spacing:.06em;line-height:1;padding:7px 12px 6px;border-radius:999px;
+  color:var(--gold);border:1px solid var(--gold-line-soft);background:var(--gold-soft);
+  transition:color .35s ease,border-color .35s ease,background .35s ease}
+.nx-clock::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.8;flex:0 0 auto}
+.nx-clock.is-warn{color:var(--gold-hi);border-color:var(--gold-line);background:rgba(239,182,74,.16)}
+.nx-clock.is-low{color:#ff8a8a;border-color:rgba(255,138,138,.5);background:rgba(255,138,138,.12);
+  animation:nxPulse 1.6s ease-in-out infinite}
+@keyframes nxPulse{0%,100%{opacity:1}50%{opacity:.6}}
+@media (prefers-reduced-motion:reduce){.nx-clock.is-low{animation:none}}
+.nx-mode{font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;padding:4px 9px 3px;border-radius:999px;
+  color:var(--gold);border:1px solid var(--gold-line-soft);opacity:.9;white-space:nowrap}
+.nx-modes{margin:10px 0 0}
+.nx-modes-t{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 8px}
+.nx-modeopt{display:flex;gap:9px;align-items:flex-start;font-size:.88rem;line-height:1.45;margin:0 0 8px;cursor:pointer}
+.nx-modeopt input{margin:3px 0 0;accent-color:var(--gold)}
+.nx-ans{margin:12px 0 0;padding:11px 12px;border:1px solid var(--gold-line-soft);border-radius:10px;background:var(--gold-soft)}
+.nx-ans-t{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 7px}
+.nx-ans p{margin:0 0 5px;font-size:.9rem;line-height:1.5;display:flex;gap:8px}
+.nx-q{border:1px solid var(--line-2);border-radius:14px;padding:12px;background:var(--surface-tile-c)}
+.nx-img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
+.nx-img-sm{max-width:520px;margin:0 0 10px}
+.nx-field{display:block;margin:12px 0 0}
+.nx-field-l{display:block;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 5px}
+.nx-input{width:100%;padding:11px 12px;font:inherit;font-size:.95rem;color:inherit;
+  background:transparent;border:1px solid var(--line-2);border-radius:10px}
+.nx-input:focus{outline:2px solid currentColor;outline-offset:1px;opacity:.95}
+.nx-nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.nx-end{display:block;margin:14px auto 0;padding:6px 10px;font:inherit;font-size:.82rem;opacity:.85;
+  background:none;border:0;border-bottom:1px dashed currentColor;cursor:pointer}
+.nx-res{margin:0 0 10px}
+.nx-res h3{margin:0 0 4px}
+.nx-score{font-size:1.5rem;font-weight:800;margin:2px 0 6px}
+.nx-chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.nx-chip{padding:6px 12px;border:1px solid var(--line-2);border-radius:999px;background:none;color:inherit;
+  font:inherit;font-size:.82rem;cursor:pointer;opacity:.8}
+.nx-chip.is-on{opacity:1;border-color:currentColor;font-weight:700}
+.nx-rspot{border:1px solid var(--line-2);border-radius:14px;padding:12px;margin:0 0 12px;background:var(--surface-tile-c)}
+.nx-rspot.is-missed{border-color:#ff8a8a66}
+.nx-rno{font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;opacity:.62;margin:0 0 8px}
+.nx-part{border-top:1px solid var(--line-2);padding:10px 0 0;margin:10px 0 0}
+.nx-part:first-of-type{border-top:0;margin-top:6px;padding-top:0}
+.nx-you,.nx-key{margin:0 0 5px;font-size:.9rem;line-height:1.5;display:flex;gap:8px}
+.nx-lab{flex:0 0 58px;font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;opacity:.55;padding-top:3px}
+.nx-key span:last-child{opacity:.85}
+.nx-part.is-c .nx-key span:last-child{opacity:1;font-weight:600}
+.nx-mark{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 0}
+.nx-m{padding:5px 11px;border:1px solid var(--line-2);border-radius:999px;background:none;color:inherit;
+  font:inherit;font-size:.8rem;cursor:pointer;opacity:.75}
+.nx-m.is-on{opacity:1;font-weight:700;border-color:currentColor}
+.nx-part.is-c .nx-m.is-on:first-child{background:#2f8f6b33}
+.nx-part.is-w .nx-m.is-on:last-child{background:#ff8a8a26}
+.nx-auto{font-size:.72rem;opacity:.6;font-style:normal}
+@media (max-width:520px){.nx-lab{flex-basis:52px}.nx-score{font-size:1.3rem}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/practical/cns/","url":"https://nexamedofficial.github.io/practical/cns/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
+<script src="/assets/install.js?v=5" defer></script>
+<style>
+.nx-note-ar,.note-ar{margin:10px 0 0;font-size:.9rem;line-height:1.95;font-family:'Noto Sans Arabic',sans-serif;opacity:.92}
+.nx-qtext{margin:0 0 5px;font-size:.9rem;line-height:1.55}
+.spot .qq{margin:6px 0;font-size:.92rem;line-height:1.55}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40">
+      <span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span>
+    </a>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/modules/id1/"><span aria-hidden="true">&larr;</span> ID1</a><a class="nav-link" href="/theory/id1/">Theory</a><a class="nav-link" href="/mind-maps/files/">Mind maps</a><a class="nav-link" href="/materials/">Materials</a><a class="nav-link" href="/books/">Books</a><a class="nav-link" href="/updates/">تحديثات</a></nav>
+  </div>
+</header>
+<main class="sp-main nx-gated"><div class="sp">
+<p class="eyebrow">NEXAMED / ID1 / PRACTICAL</p><h1>Practical Exam Blood</h1>
+<p class="lede">15 spots from Practical Exam Blood, in the paper's own order. Sit it as a timed exam spot by spot, or read a spot and open its answer.</p>
+<nav class="sp-nav" aria-label="Sets"><a href="#exams">Exams</a><a href="#set1">Practical Exam Blood · 15 spots</a></nav>
+<h2 id="exams">Exams</h2>
+<p class="q nx-intro">One timed exam of 15 minutes, the paper as it runs: 15 spots, 75 answers. Write your answer for every spot; marking comes after you submit, with the figure and the paper's own model answer side by side. Your attempt is kept if you leave: the clock stops while you are away and picks up from the same time when you come back.</p>
+<div id="nxExam" class="nx-exam"></div>
+<div id="nxSpots">
+<h2 id="set1">Practical Exam Blood</h2>
+<article class="spot" id="note201"><p class="no">PRACTICAL EXAM BLOOD · SPOT 1</p><p class="qq"><span class="atag">1</span> What is the value shown in the tube?</p><p class="qq"><span class="atag">2</span> Mention a physiological cause that increases ESR in females.</p><p class="qq"><span class="atag">3</span> What is the effect of congenital afibrinogenemia on ESR?</p><p class="qq"><span class="atag">4</span> Complete : In cases of congenital afibrinogenemia, the ESR result will decrease.</p><p class="qq"><span class="atag">5</span> What is the effect of viral inflammation on ESR?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> 3 mm/hr.</li><li><span class="atag">2</span> Pregnancy or Menstruation.</li><li><span class="atag">3</span> Decreased.</li><li><span class="atag">4</span> decrease</li><li><span class="atag">5</span> It increases.</li></ul></details></article>
+<article class="spot" id="note202"><p class="no">PRACTICAL EXAM BLOOD · SPOT 2</p><p class="qq"><span class="atag">1</span> Define Hematocrit?</p><p class="qq"><span class="atag">2</span> Complete: The normal range of Hematocrit in males is 40% – 54%.</p><p class="qq"><span class="atag">3</span> Mention two causes for a decrease in Hematocrit value.</p><p class="qq"><span class="atag">4</span> What happens to the Hematocrit value after a saline infusion?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> The ratio of the volume of packed RBCs to the total volume of blood.</li><li><span class="atag">2</span> 40% – 54%</li><li><span class="atag">3</span> 1. Anemia | 2. Hemorrhage.</li><li><span class="atag">4</span> It decreases (due to hemodilution).</li></ul></details></article>
+<article class="spot" id="note203"><p class="no">PRACTICAL EXAM BLOOD · SPOT 3</p><p class="qq"><span class="atag">1</span> Which tube is hemolyzed by 0.1 NaOH?</p><p class="qq"><span class="atag">2</span> Complete: Mention a substance that is Isotonic but still causes hemolysis:</p><p class="qq"><span class="atag">3</span> What factors affect Osmotic Pressure?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> Tube A (The brown tube/Alkaline Hematin tube).</li><li><span class="atag">2</span> Urea (or certain concentrations of ammonium chloride).</li><li><span class="atag">3</span> The number of dissolved particles (solute concentration) and Temperature.</li></ul></details></article>
+<article class="spot" id="note204"><p class="no">PRACTICAL EXAM BLOOD · SPOT 4</p><p class="qq"><span class="atag">1</span> Complete: Factors affecting HbA1c levels include:</p><p class="qq"><span class="atag">2</span> What is the function of C-peptide?</p><p class="qq"><span class="atag">3</span> Complete: Normal Fasting Blood Glucose (FBG) in a healthy person is 70 – 100 mg/dL.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> RBC lifespan (e.g., hemolytic anemia decreases it), recent blood loss, or pregnancy.</li><li><span class="atag">2</span> It is used as a marker for endogenous insulin production (helps differentiate between Type 1 and Type 2 Diabetes).</li><li><span class="atag">3</span> 70 – 100 mg/dL</li></ul></details></article>
+<article class="spot" id="note205"><p class="no">PRACTICAL EXAM BLOOD · SPOT 5</p><p class="qq"><span class="atag">1</span> Complete: Normal hemoglobin level in males is 13.5 – 17.5 g/dL.</p><p class="qq"><span class="atag">2</span> Mention two causes for the decrease of hemoglobin (Anemia):</p><p class="qq"><span class="atag">3</span> Mention two causes for elevated Hemoglobin (Polycythemia):</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> 13.5 – 17.5 g/dL</li><li><span class="atag">2</span> 1. Iron deficiency 2. Acute or chronic hemorrhage.</li><li><span class="atag">3</span> 1. Hypoxia | 2. Heart failure.</li></ul></details></article>
+<article class="spot" id="note206"><p class="no">PRACTICAL EXAM BLOOD · SPOT 6</p><p class="qq"><span class="atag">1</span> If the Coagulation Time is shortened, the problem is related to:</p><p class="qq"><span class="atag">2</span> Mention an acquired disease that causes prolonged coagulation time:</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> Coagulation (Hypercoagulability).</li><li><span class="atag">2</span> Liver failure (due to decreased synthesis of clotting factors).</li></ul></details></article>
+<article class="spot" id="note207"><p class="no">PRACTICAL EXAM BLOOD · SPOT 7</p><p class="qq"><span class="atag">1</span> The test used to detect early renal damage (especially in diabetic patients) is:</p><p class="qq"><span class="atag">2</span> What is the diagnosis for Impaired Glucose Tolerance (IGT) in fasting, and what is the indicated test?</p><p class="qq"><span class="atag">3</span> An anticoagulant that works by forming insoluble calcium salts is:</p><p class="qq"><span class="atag">4</span> What is the mechanism of action for Heparin as an anticoagulant?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> Microalbuminuria test.</li><li><span class="atag">2</span> Diagnosis is Prediabetes, and the indicated test is the OGTT</li><li><span class="atag">3</span> Oxalate (e.g., Potassium Oxalate) or Sodium Fluoride (which also inhibits glycolysis).</li><li><span class="atag">4</span> It acts as an Antithrombin III cofactor (it potentiates antithrombin III which inhibits thrombin).</li></ul></details></article>
+<article class="spot" id="note208"><p class="no">PRACTICAL EXAM BLOOD · SPOT 8</p><p class="qq"><span class="atag">1</span> What is the name of the error related to the apparatus (device) or reagents during analysis?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> Analytical error.</li></ul></details></article>
+<article class="spot" id="note209"><p class="no">PRACTICAL EXAM BLOOD · SPOT 9</p><p class="qq"><span class="atag">1</span> Identify the blood group shown.</p><p class="qq"><span class="atag">2</span> Complete: This blood group (AB-) can donate to AB</p><p class="qq"><span class="atag">3</span> Mention the antigens which exist in this type</p><p class="qq"><span class="atag">4</span> Why is O Negative the universal donor?</p><p class="qq"><span class="atag">5</span> Identify the test (Filter paper spots).</p><p class="qq"><span class="atag">6</span> Tools of this test</p><p class="qq"><span class="atag">7</span> Its Normal value</p><p class="qq"><span class="atag">8</span> The test measures / reflects</p><p class="qq"><span class="atag">9</span> Complete: Bleeding time mainly measures the function of Blood Platelets.</p><p class="qq"><span class="atag">10</span> Mention a congenital condition that increases Coagulation Time.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> AB Negative (AB -).</li><li><span class="atag">2</span> AB</li><li><span class="atag">3</span> Antigen A &amp; Antigen B</li><li><span class="atag">4</span> Because it lacks A, B, and Rh antigens on the RBC surface.</li><li><span class="atag">5</span> Bleeding Time.</li><li><span class="atag">6</span> (Lancet- Blotting paper – stop watch – Gloves)</li><li><span class="atag">7</span> 2 - 5 minutes</li><li><span class="atag">8</span> Platelets</li><li><span class="atag">9</span> Blood Platelets</li><li><span class="atag">10</span> Hemophilia.</li></ul></details></article>
+<article class="spot" id="note210"><p class="no">PRACTICAL EXAM BLOOD · SPOT 11</p><p class="qq"><span class="atag">1</span> Which tube is hemolyzed by Saponin?</p><p class="qq"><span class="atag">2</span> Complete: Other substances that cause hemolysis by the same mechanism as Saponin are Bile salts, Soap, and Lysolecithin.</p><p class="qq"><span class="atag">3</span> Identify two fat solvents that cause hemolysis.</p><p class="qq"><span class="atag">4</span> Mention two causes for Methemoglobinemia.</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> The clear red tube.</li><li><span class="atag">2</span> Bile salts, Soap, and Lysolecithin</li><li><span class="atag">3</span> Ether and Benzene.</li><li><span class="atag">4</span> 1. Oxidizing agents (e.g., Nitrites) | 2. Congenital NADH-reductase deficiency.</li></ul></details></article>
+<article class="spot" id="note211"><p class="no">PRACTICAL EXAM BLOOD · SPOT 12</p><p class="qq"><span class="atag">1</span> Case: A child suffers from vomiting after eating fruits. What is the deficient enzyme?</p><p class="qq"><span class="atag">2</span> What is the name of the test used to diagnose this sugar?</p><p class="qq"><span class="atag">3</span> Complete: Essential fructosuria is caused by a deficiency in the Fructokinase enzyme.</p><p class="qq"><span class="atag">4</span> Complete : Renal glucosuria is defined as The urine contains a glucose while the Plasma glucose level is still below the normal renal threshold (less than 180mg ) and it can be ruled out by using OGTT test</p><p class="qq"><span class="atag">5</span> When urine contains glucose while plasma glucose is below Renal Sugar Threshold (RST = 180mg/dl)this is called.....</p><p class="qq"><span class="atag">6</span> This condition occurs due to .... and .....</p><p class="qq"><span class="atag">7</span> Mention two cases where the OGTT cannot be used?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> Aldolase B (Hereditary Fructose Intolerance).</li><li><span class="atag">2</span> Seliwanoff’s Test.</li><li><span class="atag">3</span> Fructokinase</li><li><span class="atag">4</span> The urine contains a glucose while the Plasma glucose level is still below the normal renal threshold (less than 180mg ) and it can be ruled out by using OGTT test</li><li><span class="atag">5</span> Renal Glucosuria</li><li><span class="atag">6</span> Genetically inherited low renal threshold. Late pregnancy. Tubular reabsorption defect e.g. Fanconi Syndrome</li><li><span class="atag">7</span> 1. Confirmed Diabetes Mellitus | 2. Severe stress or acute illness.</li></ul></details></article>
+<article class="spot" id="note212"><p class="no">PRACTICAL EXAM BLOOD · SPOT 13</p><p class="qq"><span class="atag">1</span> Complete: Pre-analytical errors include (1) Incorrect patient identification and (2) Improper sample collection.</p><p class="qq"><span class="atag">2</span> Complete: The Standard is a solution of known concentration, while the Blank is used to set the device to zero.</p><p class="qq"><span class="atag">3</span> How does a Spectrophotometer differ from a Colorimeter?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> (1) Incorrect patient identification and (2) Improper sample collection</li><li><span class="atag">2</span> The Standard is a solution of known concentration, while the Blank is used to set the device to zero</li><li><span class="atag">3</span> It uses a Prism or Grating to isolate specific wavelengths instead of filters.</li></ul></details></article>
+<article class="spot" id="note213"><p class="no">PRACTICAL EXAM BLOOD · SPOT 14</p><p class="qq"><span class="atag">1</span> Case 1: CBC shows low Hb, high MCV (e.g., 110 fl). Diagnosis:</p><p class="qq"><span class="atag">2</span> Case 2: CBC shows WBC = 18,000/mm³ and high Neutrophils. What does this indicate?</p><p class="qq"><span class="atag">3</span> What happens to the WBC count after taking antibiotics?</p><p class="qq"><span class="atag">4</span> Case 3 (Macrocytic Anemia): Mention one cause for this condition?</p><p class="qq"><span class="atag">5</span> Case4: A child presents with Purpura and Petechiae (small purple/red spots on the skin). What is the expected reason for this seen on a CBC?</p><p class="qq"><span class="atag">6</span> What is another test used to detect the same condition?</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> Macrocytic Normochromic Anemia. Cause: Vitamin B12 or Folic acid deficiency.</li><li><span class="atag">2</span> Acute Bacterial Infection (e.g., Bacterial Tonsillitis).</li><li><span class="atag">3</span> It returns to the normal range.</li><li><span class="atag">4</span> Vitamin B12 deficiency or Folic acid deficiency.</li><li><span class="atag">5</span> Platelet deficiency (Thrombocytopenia), specifically less than 50,000/mm³.</li><li><span class="atag">6</span> Bleeding Time.</li></ul></details></article>
+<article class="spot" id="note214"><p class="no">PRACTICAL EXAM BLOOD · SPOT 15</p><p class="qq"><span class="atag">1</span> Slide 1: Lymph Node (Silver Stain). Note:</p><p class="qq"><span class="atag">2</span> Slide 2: Thymus Gland. Note:</p><p class="qq"><span class="atag">3</span> Slide 3: Palatine Tonsil. Note:</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> Look for black reticular fibers.</li><li><span class="atag">2</span> Look for Hassall’s corpuscles in the medulla.</li><li><span class="atag">3</span> Look for stratified squamous non-keratinized epithelium.</li></ul></details></article>
+<article class="spot" id="note215"><p class="no">PRACTICAL EXAM BLOOD · SPOT 16</p><p class="qq"><span class="atag">1</span> Identify this diagram ? Give structures 1,3</p><p class="qq"><span class="atag">2</span> Identify this diagram ? The structures 1,6</p><p class="qq"><span class="atag">3</span> Identify this diagram ? The structures 1,2,6</p><p class="qq"><span class="atag">4</span> Identify this diagram ? The structures 1,5</p><p class="qq"><span class="atag">5</span> Identify this diagram ? The structures 2,9</p><p class="qq"><span class="atag">6</span> Identify this diagram ? The structures 1,3</p><p class="qq"><span class="atag">7</span> Identify The structures 2,3</p><p class="qq"><span class="atag">8</span> Identify The structures 5</p><p class="qq"><span class="atag">9</span> Identify The structures 3</p><p class="qq"><span class="atag">10</span> Identify The structures 3, 4</p><p class="qq"><span class="atag">11</span> Name of the test</p><p class="qq"><span class="atag">12</span> Its normal value :</p><p class="qq"><span class="atag">13</span> Aquired cause of its prolonging :</p><p class="qq"><span class="atag">14</span> Hemolysis is defined as...... and it is the most common cause of ....... lab errors.</p><p class="qq"><span class="atag">15</span> Number of molecules in solution depends on..... and ......</p><p class="qq"><span class="atag">16</span> ....... is anticoagulant which makes insoluble ca salt</p><p class="qq"><span class="atag">17</span> ……. Is better than the colorimeter in measuring turbidity</p><details><summary>Show model answer</summary><ul class="ans-list"><li><span class="atag">1</span> red bone marrow / 1-Blood sinusoids / 3-Stromal cells</li><li><span class="atag">2</span> Blood elements / 1-Eosinophil / 6- Monocyte</li><li><span class="atag">3</span> Spleen / 1- CT capsule, / 2 - 2 - Medulla of lymph node, / 3- 6- Germinal center.</li><li><span class="atag">4</span> Granulopoiesis / 1- Myeloblast, / 5-Eosinophilic metamyelocyte.</li><li><span class="atag">5</span> Lymph node / 2 - Medulla of lymph node, / 9- Lymph sinuses.</li><li><span class="atag">6</span> Palatine tonsil / 1- Non-keratinized stratified squamous epithelium of oro-pharynx. / 3 - Lymphoid nodules.</li><li><span class="atag">7</span> 2 - Secondary tonsillar crypt. / 3 - Lymphoid nodules.</li><li><span class="atag">8</span> 5-Normoblast.</li><li><span class="atag">9</span> 3- Circumferential bundle of microtubules.</li><li><span class="atag">10</span> 3-Lymphocyte. / 4- Neutro</li><li><span class="atag">11</span> coagulation time</li><li><span class="atag">12</span> (5 – 10 minutes)</li><li><span class="atag">13</span> (liver failure or Vit K deficiency)</li><li><span class="atag">14</span> (Rupture of red and other blood cells releasing its contents __ Preanalytical )</li><li><span class="atag">15</span> (Molecular weight &amp; Degree of Ionization)</li><li><span class="atag">16</span> (Potassium Oxalate or Sodium Fluoride)</li><li><span class="atag">17</span> (Nephelometer)</li></ul></details></article>
+</div>
+<p class="nx-help"> 15.</p>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="footer-brand" href="/"><img src="/assets/logo.png" alt="Nexamed, Home of Peace"></a>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/year-1">First year</a>
+      <a href="/modules/foundation">Foundation</a>
+      <a href="/concept-2-quiz">Concept 2 questions</a>
+      <a href="/credits">Image credits</a>
+    <a class="footer-tg" href="https://t.me/Ahmedayman456" target="_blank" rel="noopener">Telegram contact</a></div>
+    <span class="footer-note">Team NEXAMED &middot; Alexandria</span>
+  </div>
+</footer>
+<script src="/assets/practical-note2-exams.js?v=1" defer></script>
+<script src="/assets/practical-exam.js?v=6" defer></script>
+<script src="/assets/site-extras.js?v=23" defer></script>
+<script src="/assets/back.js" defer></script>
+<script src="/assets/bot.js" defer></script>
+<script src="/assets/ai.js?v=90" defer></script>
+<script src="/assets/pdf-open.js?v=2" defer></script>
+<script src="/assets/page-fade.js" defer></script>
+<script src="/assets/seen.js" defer></script>
+<script src="/assets/suggest.js?v=2" defer></script>
+</body>
+</html>

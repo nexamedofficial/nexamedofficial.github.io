@@ -1,0 +1,1035 @@
+{
+ "source": "Practical_Blood_Questions_20240329_05134.pdf",
+ "title": "Practical Blood Questions",
+ "spots": [
+  {
+   "subject": "Histology",
+   "n": 1,
+   "section": "Histology",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope"
+    },
+    {
+     "label": "B",
+     "text": "Mention the stain"
+    },
+    {
+     "label": "C",
+     "text": "Identify the cell"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Lymph Node"
+    },
+    {
+     "label": "B",
+     "text": "Silver Stain"
+    },
+    {
+     "label": "C",
+     "text": "Eosinophil"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/histology-01-1.jpg",
+    "/assets/practical/blood-nebras/histology-01-2.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 2,
+   "section": "Histology",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope"
+    },
+    {
+     "label": "B",
+     "text": "Identify the opposite figure"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure (4)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Thymus (H&E)"
+    },
+    {
+     "label": "B",
+     "text": "Diagram of the cytoskeleton of RBC membrane"
+    },
+    {
+     "label": "C",
+     "text": "Actin"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/histology-02-1.jpg",
+    "/assets/practical/blood-nebras/histology-02-2.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 3,
+   "section": "Histology",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention the name of the organ"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed Structure (4)"
+    },
+    {
+     "label": "C",
+     "text": "identify the pointed Structure (7)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Spleen"
+    },
+    {
+     "label": "B",
+     "text": "Germinal Center"
+    },
+    {
+     "label": "C",
+     "text": "Marginal Zone"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/histology-03-1.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 4,
+   "section": "Histology",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention the name of the opposite process"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed cell (2)"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed cell (7)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Granulopoiesis"
+    },
+    {
+     "label": "B",
+     "text": "Promyelocyte"
+    },
+    {
+     "label": "C",
+     "text": "Band Neutrophil"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/histology-04-1.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 5,
+   "section": "Histology",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope"
+    },
+    {
+     "label": "B",
+     "text": "Identify (5)"
+    },
+    {
+     "label": "C",
+     "text": "Identify (7)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Palatine tonsils (H&E)"
+    },
+    {
+     "label": "B",
+     "text": "Paracortical area"
+    },
+    {
+     "label": "C",
+     "text": "Medullary Lymph Sinuses"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/histology-05-1.jpg",
+    "/assets/practical/blood-nebras/histology-05-2.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 6,
+   "section": "Histology",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope"
+    },
+    {
+     "label": "B",
+     "text": "Identify (2)"
+    },
+    {
+     "label": "C",
+     "text": "Identify (4)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Spleen (Silver Stain)"
+    },
+    {
+     "label": "B",
+     "text": "Secondary tonsillar Crypt"
+    },
+    {
+     "label": "C",
+     "text": "Mucous Acini"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/histology-06-1.jpg",
+    "/assets/practical/blood-nebras/histology-06-2.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 7,
+   "section": "Histology",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the opposite figure"
+    },
+    {
+     "label": "B",
+     "text": "Identify (3)"
+    },
+    {
+     "label": "C",
+     "text": "Identify (5)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Diagram of the red bone marrow (myeloid tissue)"
+    },
+    {
+     "label": "B",
+     "text": "Stromal cells"
+    },
+    {
+     "label": "C",
+     "text": "Megakaryocyte"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/histology-07-1.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 8,
+   "section": "Histology",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the opposite figure"
+    },
+    {
+     "label": "B",
+     "text": "Identify (1)"
+    },
+    {
+     "label": "C",
+     "text": "Identify (2)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Diagram of the spleen"
+    },
+    {
+     "label": "B",
+     "text": "Splenic Cords of the red pulp"
+    },
+    {
+     "label": "C",
+     "text": "Central (follicular) artery"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/histology-08-1.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 9,
+   "section": "Histology",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide on the microscope"
+    },
+    {
+     "label": "B",
+     "text": "Identify (4)"
+    },
+    {
+     "label": "C",
+     "text": "Identify (8)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Lymph Node (H&E)"
+    },
+    {
+     "label": "B",
+     "text": "Alpha granules"
+    },
+    {
+     "label": "C",
+     "text": "Dense tubular System"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/histology-09-1.jpg",
+    "/assets/practical/blood-nebras/histology-09-2.jpg"
+   ]
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 1,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "In a hemolyzed sample, .......... and ......... will falsely increase"
+    },
+    {
+     "label": "2",
+     "text": "5% Sucrose is a .......... solution. The Osmotic Pressure is ................. the plasma's Osmotic Pressure"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "AST , LDH , Potassium , ALT"
+    },
+    {
+     "label": "2",
+     "text": "hypotonic , less than"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 2,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "0.9% NH4Cl Causes hemolysis because....................."
+    },
+    {
+     "label": "2",
+     "text": "....................... causes hemolysis by dissolving the lipid part of the membrane"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "the membrane of RBC is permeable to Ammonium ions and not to the chloride ions , so ammonium diffuses inside the RBCs consequently, water will flow from outside causing a rise in the Osmotic pressure and rupturing the membrane causing hemolysis"
+    },
+    {
+     "label": "2",
+     "text": "Ether"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 3,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "A woman went with her son to the doctor. He had episodes of vomiting whenever he ate especially when eating fruits. The doctor asked for a test to detect fructose in urine. 1. What is the test's name ?"
+    },
+    {
+     "label": "2",
+     "text": "Which tube will give a positive result to confirm diagnosis?"
+    },
+    {
+     "label": "3",
+     "text": "Which enzyme is deficient in the patient ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Seliwanoff's test"
+    },
+    {
+     "label": "2",
+     "text": "Tube A"
+    },
+    {
+     "label": "3",
+     "text": "Aldolase B"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/biochemistry-03-1.jpg"
+   ]
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 4,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Renal glucosuria is defined as ....................... and it can be ruled out by using ................ test"
+    },
+    {
+     "label": "2",
+     "text": "For glycemic control, serum or plasma could be used to estimate ................ while whole blood sample will be used to measure ................."
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "The urine contains a glucose while the Plasma glucose level is still below the normal renal threshold (less than 180mg ) / OGTT"
+    },
+    {
+     "label": "2",
+     "text": "Fructosamine, HbA1c"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 5,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "............................. is better than the colorimeter in measuring turbidity."
+    },
+    {
+     "label": "2",
+     "text": "When you mislabel a patient sample.It is a ................... error"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Nephelometer"
+    },
+    {
+     "label": "2",
+     "text": "Preanalytical"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 6,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Mention 2 indications for OGTT."
+    },
+    {
+     "label": "2",
+     "text": "Number of molecules in a solution depends on ........................ and........................"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Pregnancy, rule out benign renal glucosuria"
+    },
+    {
+     "label": "2",
+     "text": "Molecular Weight & Degree of ionization"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 7,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "What is the importance of cuvette ?"
+    },
+    {
+     "label": "2",
+     "text": "What is the component that selectively transmits the desired wavelength and absorb the rest ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Optically transparent cells used to contain the colored solution"
+    },
+    {
+     "label": "2",
+     "text": "Filter"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 8,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "The opposite tube could be ................... or ......... and we use to...................... to differentiate between them"
+    },
+    {
+     "label": "2",
+     "text": "Microalbuminuria test is used for..............................."
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Oxyhemoglobin (HbO) or HbCO / sodium dithionite"
+    },
+    {
+     "label": "2",
+     "text": "assisting in diagnosis of early sign of nephropathy before the Development of proteinuria"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/biochemistry-08-1.jpg"
+   ]
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 9,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "A 27 year old female with sickle anemia, was diagnosed recently to have Diabetes Mellitus. Mention a good test to judge her diabetic control within the last 3 weeks"
+    },
+    {
+     "label": "2",
+     "text": "Normal fasting blood glucose is .................., while it's level in diabetic patient is more than..................."
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Fructosamine"
+    },
+    {
+     "label": "2",
+     "text": "70-100 mg/dl - 126 mg/dl"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 10,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Oral glucose tolerance test is not advised to be done in.......................... and ....................."
+    },
+    {
+     "label": "2",
+     "text": "Mention 2 methods for measurement of HbA1c based on charge difference from non glycosylated Hemoglobin"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "confirmed diabetic patients, hospitalized patients"
+    },
+    {
+     "label": "2",
+     "text": "Electrophoresis, High pressure liquid chromatography (HPLC)"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 11,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "First morning void sample is the best sample for measuring albuminuria. Why ?"
+    },
+    {
+     "label": "2",
+     "text": "Mention 2 anticoagulants that makes insoluble Calcium salts"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Because it has lower variation for the albumin-to-creatinine ratio than a random urine sample"
+    },
+    {
+     "label": "2",
+     "text": "Potassium Oxalate , Sodium Flouride"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 12,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": ".................. is a test to detect early sign of kidney failure"
+    },
+    {
+     "label": "2",
+     "text": "The normal value of HbA1c is ................."
+    },
+    {
+     "label": "3",
+     "text": "..................... used to contain the colored solution as it's a a transparent cell"
+    },
+    {
+     "label": "4",
+     "text": "Mention how can plasma glucose estimation be more useful than HbA1c"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Microalbuminuria"
+    },
+    {
+     "label": "2",
+     "text": "below 5.7% (4.5 -5.7%)"
+    },
+    {
+     "label": "3",
+     "text": "Cuvette"
+    },
+    {
+     "label": "4",
+     "text": "As Measurement of HbA1c doesn't reveal potentially short term swings and nor does HbA1c detect hypoglycemic episodes and thus plasma estimations are more useful in this case"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 13,
+   "section": "Biochemistry",
+   "questions": [
+    {
+     "label": "1",
+     "text": "A breakdown in an instrument used in the test is considered to be .............. error"
+    },
+    {
+     "label": "2",
+     "text": "Which tube is hemolyzed by NaOH ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Analytical"
+    },
+    {
+     "label": "2",
+     "text": "Tube A"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/biochemistry-13-1.jpg"
+   ]
+  },
+  {
+   "subject": "Physiology",
+   "n": 1,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Identify the blood group"
+    },
+    {
+     "label": "2",
+     "text": "This blood group can receive blood from........ or ............."
+    },
+    {
+     "label": "3",
+     "text": "Why is blood group O universal donor ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "A -"
+    },
+    {
+     "label": "2",
+     "text": "A- or O-"
+    },
+    {
+     "label": "3",
+     "text": "Because it has no agglutinogens on its RBC surface, so it won't trigger an Agglutination Reaction in the recepient body"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/physiology-01-1.jpg"
+   ]
+  },
+  {
+   "subject": "Physiology",
+   "n": 2,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "What is the ESR reading?"
+    },
+    {
+     "label": "2",
+     "text": "Mention one physiological cause of increased ESR in adult female."
+    },
+    {
+     "label": "3",
+     "text": "In congenital afibrinogenemia , the value of ESR ( Increase - decrease - doesn't change )"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "45"
+    },
+    {
+     "label": "2",
+     "text": "Menses or pregnancy"
+    },
+    {
+     "label": "3",
+     "text": "decreases"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/physiology-02-1.jpg"
+   ]
+  },
+  {
+   "subject": "Physiology",
+   "n": 3,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "What is the hematocrit value ?"
+    },
+    {
+     "label": "2",
+     "text": "What is the Normal value in adult male ?"
+    },
+    {
+     "label": "3",
+     "text": "In case of saline infusion, the hematocrit value ( Increases - decreases - not affected )"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "38"
+    },
+    {
+     "label": "2",
+     "text": "40 - 54"
+    },
+    {
+     "label": "3",
+     "text": "decreases"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/physiology-03-1.jpg"
+   ]
+  },
+  {
+   "subject": "Physiology",
+   "n": 4,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "What is the arrow pointing to ?"
+    },
+    {
+     "label": "2",
+     "text": "Mention One Congenital condition that cause delay in the appearance of this Structure ?"
+    },
+    {
+     "label": "3",
+     "text": "How does Deficiency in platelets affects the test's value ? ( Increase - decrease - no effect)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Fibrin mesh"
+    },
+    {
+     "label": "2",
+     "text": "Hemophilia"
+    },
+    {
+     "label": "3",
+     "text": "No effect"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/physiology-04-1.jpg"
+   ]
+  },
+  {
+   "subject": "Physiology",
+   "n": 5,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Mention one acquired condition that may cause prolonged coagulation time."
+    },
+    {
+     "label": "2",
+     "text": "What is the interpretation of the international normalized ratio (INR) result 3.0. Choose: a. PT of the patient is more than PT of the Standard b.PT of the standard is more than PT of the patient c.aPTT of the patient is more than aPTT of the standard d.aPTT of the standard is more than aPTT of the patient"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Liver failure or Vit K deficiency"
+    },
+    {
+     "label": "2",
+     "text": "a"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Physiology",
+   "n": 6,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Mention the normal value of Coagulation time"
+    },
+    {
+     "label": "2",
+     "text": "Write the equation of MCHC"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "5 to 10 mins"
+    },
+    {
+     "label": "2",
+     "text": "Hemoglobin ------------------ x100 Hematocrit"
+    }
+   ],
+   "images": []
+  },
+  {
+   "subject": "Physiology",
+   "n": 7,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Mention the abnormality of the test."
+    },
+    {
+     "label": "2",
+     "text": "Give one reason for this condition."
+    },
+    {
+     "label": "3",
+     "text": "Define MCV."
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Macrocytic normochromic anemia"
+    },
+    {
+     "label": "2",
+     "text": "Folate deficiency or vit B12 deficiency"
+    },
+    {
+     "label": "3",
+     "text": "It is the average volume of single RBC"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/physiology-07-1.jpg"
+   ]
+  },
+  {
+   "subject": "Physiology",
+   "n": 8,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "What is the normal value of this test ?"
+    },
+    {
+     "label": "2",
+     "text": "Which blood element does this test assess ?"
+    },
+    {
+     "label": "3",
+     "text": "How does deficiency in this element affect the test's value ? (Increase - decrease - no effect)"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "2 to 5 mins"
+    },
+    {
+     "label": "2",
+     "text": "Platelets"
+    },
+    {
+     "label": "3",
+     "text": "Increases"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/physiology-08-1.jpg"
+   ]
+  },
+  {
+   "subject": "Physiology",
+   "n": 9,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "A 40 year old man complained of recurrent infections, upon performing a routine CBC he discovered a malignant condition. 1. What parameter in the CBC indicates this condition ?"
+    },
+    {
+     "label": "2",
+     "text": "What is the normal value of this parameter ?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "WBCs (Leukocytes) They are high in the test (Leukocytosis)"
+    },
+    {
+     "label": "2",
+     "text": "4000-10000 cells/mm3"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/physiology-09-1.jpg"
+   ]
+  },
+  {
+   "subject": "Physiology",
+   "n": 10,
+   "section": "Physiology",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Sex : female age : 50 1.Mention the abnormality."
+    },
+    {
+     "label": "2",
+     "text": "Mention one possible cause for this condition."
+    },
+    {
+     "label": "3",
+     "text": "Write the normal range of INR."
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Normocytic Normochromic anemia"
+    },
+    {
+     "label": "2",
+     "text": "Acute Blood loss"
+    },
+    {
+     "label": "3",
+     "text": "0.8-1.2"
+    }
+   ],
+   "images": [
+    "/assets/practical/blood-nebras/physiology-10-1.jpg"
+   ]
+  }
+ ]
+}

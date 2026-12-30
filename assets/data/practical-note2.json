@@ -1,0 +1,787 @@
+{
+ "source": "c-note2.pdf",
+ "title": "Practical Exam Blood",
+ "titleSource": "page: cover page prints 'Practical Exam Blood'; no year printed anywhere in the 10 pages and none in the file name.",
+ "spots": [
+  {
+   "subject": "",
+   "n": 1,
+   "section": "",
+   "title": "Spot 1",
+   "questions": [
+    {
+     "label": "1",
+     "text": "What is the value shown in the tube?"
+    },
+    {
+     "label": "2",
+     "text": "Mention a physiological cause that increases ESR in females."
+    },
+    {
+     "label": "3",
+     "text": "What is the effect of congenital afibrinogenemia on ESR?"
+    },
+    {
+     "label": "4",
+     "text": "Complete : In cases of congenital afibrinogenemia, the ESR result will decrease."
+    },
+    {
+     "label": "5",
+     "text": "What is the effect of viral inflammation on ESR?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "3 mm/hr."
+    },
+    {
+     "label": "2",
+     "text": "Pregnancy or Menstruation."
+    },
+    {
+     "label": "3",
+     "text": "Decreased."
+    },
+    {
+     "label": "4",
+     "text": "decrease"
+    },
+    {
+     "label": "5",
+     "text": "It increases."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 2,
+   "section": "",
+   "title": "Spot 2",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Define Hematocrit?"
+    },
+    {
+     "label": "2",
+     "text": "Complete: The normal range of Hematocrit in males is 40% – 54%."
+    },
+    {
+     "label": "3",
+     "text": "Mention two causes for a decrease in Hematocrit value."
+    },
+    {
+     "label": "4",
+     "text": "What happens to the Hematocrit value after a saline infusion?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "The ratio of the volume of packed RBCs to the total volume of blood."
+    },
+    {
+     "label": "2",
+     "text": "40% – 54%"
+    },
+    {
+     "label": "3",
+     "text": "1. Anemia | 2. Hemorrhage."
+    },
+    {
+     "label": "4",
+     "text": "It decreases (due to hemodilution)."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 3,
+   "section": "",
+   "title": "Spot 3",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Which tube is hemolyzed by 0.1 NaOH?"
+    },
+    {
+     "label": "2",
+     "text": "Complete: Mention a substance that is Isotonic but still causes hemolysis:"
+    },
+    {
+     "label": "3",
+     "text": "What factors affect Osmotic Pressure?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Tube A (The brown tube/Alkaline Hematin tube)."
+    },
+    {
+     "label": "2",
+     "text": "Urea (or certain concentrations of ammonium chloride)."
+    },
+    {
+     "label": "3",
+     "text": "The number of dissolved particles (solute concentration) and Temperature."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 4,
+   "section": "",
+   "title": "Spot 4",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Complete: Factors affecting HbA1c levels include:"
+    },
+    {
+     "label": "2",
+     "text": "What is the function of C-peptide?"
+    },
+    {
+     "label": "3",
+     "text": "Complete: Normal Fasting Blood Glucose (FBG) in a healthy person is 70 – 100 mg/dL."
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "RBC lifespan (e.g., hemolytic anemia decreases it), recent blood loss, or pregnancy."
+    },
+    {
+     "label": "2",
+     "text": "It is used as a marker for endogenous insulin production (helps differentiate between Type 1 and Type 2 Diabetes)."
+    },
+    {
+     "label": "3",
+     "text": "70 – 100 mg/dL"
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 5,
+   "section": "",
+   "title": "Spot 5",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Complete: Normal hemoglobin level in males is 13.5 – 17.5 g/dL."
+    },
+    {
+     "label": "2",
+     "text": "Mention two causes for the decrease of hemoglobin (Anemia):"
+    },
+    {
+     "label": "3",
+     "text": "Mention two causes for elevated Hemoglobin (Polycythemia):"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "13.5 – 17.5 g/dL"
+    },
+    {
+     "label": "2",
+     "text": "1. Iron deficiency 2. Acute or chronic hemorrhage."
+    },
+    {
+     "label": "3",
+     "text": "1. Hypoxia | 2. Heart failure."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 6,
+   "section": "",
+   "title": "Spot 6",
+   "questions": [
+    {
+     "label": "1",
+     "text": "If the Coagulation Time is shortened, the problem is related to:"
+    },
+    {
+     "label": "2",
+     "text": "Mention an acquired disease that causes prolonged coagulation time:"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Coagulation (Hypercoagulability)."
+    },
+    {
+     "label": "2",
+     "text": "Liver failure (due to decreased synthesis of clotting factors)."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 7,
+   "section": "",
+   "title": "Spot 7",
+   "questions": [
+    {
+     "label": "1",
+     "text": "The test used to detect early renal damage (especially in diabetic patients) is:"
+    },
+    {
+     "label": "2",
+     "text": "What is the diagnosis for Impaired Glucose Tolerance (IGT) in fasting, and what is the indicated test?"
+    },
+    {
+     "label": "3",
+     "text": "An anticoagulant that works by forming insoluble calcium salts is:"
+    },
+    {
+     "label": "4",
+     "text": "What is the mechanism of action for Heparin as an anticoagulant?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Microalbuminuria test."
+    },
+    {
+     "label": "2",
+     "text": "Diagnosis is Prediabetes, and the indicated test is the OGTT"
+    },
+    {
+     "label": "3",
+     "text": "Oxalate (e.g., Potassium Oxalate) or Sodium Fluoride (which also inhibits glycolysis)."
+    },
+    {
+     "label": "4",
+     "text": "It acts as an Antithrombin III cofactor (it potentiates antithrombin III which inhibits thrombin)."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 8,
+   "section": "",
+   "title": "Spot 8",
+   "questions": [
+    {
+     "label": "1",
+     "text": "What is the name of the error related to the apparatus (device) or reagents during analysis?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Analytical error."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 9,
+   "section": "",
+   "title": "Spot 9",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Identify the blood group shown."
+    },
+    {
+     "label": "2",
+     "text": "Complete: This blood group (AB-) can donate to AB"
+    },
+    {
+     "label": "3",
+     "text": "Mention the antigens which exist in this type"
+    },
+    {
+     "label": "4",
+     "text": "Why is O Negative the universal donor?"
+    },
+    {
+     "label": "5",
+     "text": "Identify the test (Filter paper spots)."
+    },
+    {
+     "label": "6",
+     "text": "Tools of this test"
+    },
+    {
+     "label": "7",
+     "text": "Its Normal value"
+    },
+    {
+     "label": "8",
+     "text": "The test measures / reflects"
+    },
+    {
+     "label": "9",
+     "text": "Complete: Bleeding time mainly measures the function of Blood Platelets."
+    },
+    {
+     "label": "10",
+     "text": "Mention a congenital condition that increases Coagulation Time."
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "AB Negative (AB -)."
+    },
+    {
+     "label": "2",
+     "text": "AB"
+    },
+    {
+     "label": "3",
+     "text": "Antigen A & Antigen B"
+    },
+    {
+     "label": "4",
+     "text": "Because it lacks A, B, and Rh antigens on the RBC surface."
+    },
+    {
+     "label": "5",
+     "text": "Bleeding Time."
+    },
+    {
+     "label": "6",
+     "text": "(Lancet- Blotting paper – stop watch – Gloves)"
+    },
+    {
+     "label": "7",
+     "text": "2 - 5 minutes"
+    },
+    {
+     "label": "8",
+     "text": "Platelets"
+    },
+    {
+     "label": "9",
+     "text": "Blood Platelets"
+    },
+    {
+     "label": "10",
+     "text": "Hemophilia."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 11,
+   "section": "",
+   "title": "Spot 11",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Which tube is hemolyzed by Saponin?"
+    },
+    {
+     "label": "2",
+     "text": "Complete: Other substances that cause hemolysis by the same mechanism as Saponin are Bile salts, Soap, and Lysolecithin."
+    },
+    {
+     "label": "3",
+     "text": "Identify two fat solvents that cause hemolysis."
+    },
+    {
+     "label": "4",
+     "text": "Mention two causes for Methemoglobinemia."
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "The clear red tube."
+    },
+    {
+     "label": "2",
+     "text": "Bile salts, Soap, and Lysolecithin"
+    },
+    {
+     "label": "3",
+     "text": "Ether and Benzene."
+    },
+    {
+     "label": "4",
+     "text": "1. Oxidizing agents (e.g., Nitrites) | 2. Congenital NADH-reductase deficiency."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 12,
+   "section": "",
+   "title": "Spot 12",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Case: A child suffers from vomiting after eating fruits. What is the deficient enzyme?"
+    },
+    {
+     "label": "2",
+     "text": "What is the name of the test used to diagnose this sugar?"
+    },
+    {
+     "label": "3",
+     "text": "Complete: Essential fructosuria is caused by a deficiency in the Fructokinase enzyme."
+    },
+    {
+     "label": "4",
+     "text": "Complete : Renal glucosuria is defined as The urine contains a glucose while the Plasma glucose level is still below the normal renal threshold (less than 180mg ) and it can be ruled out by using OGTT test"
+    },
+    {
+     "label": "5",
+     "text": "When urine contains glucose while plasma glucose is below Renal Sugar Threshold (RST = 180mg/dl)this is called....."
+    },
+    {
+     "label": "6",
+     "text": "This condition occurs due to .... and ....."
+    },
+    {
+     "label": "7",
+     "text": "Mention two cases where the OGTT cannot be used?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Aldolase B (Hereditary Fructose Intolerance)."
+    },
+    {
+     "label": "2",
+     "text": "Seliwanoff’s Test."
+    },
+    {
+     "label": "3",
+     "text": "Fructokinase"
+    },
+    {
+     "label": "4",
+     "text": "The urine contains a glucose while the Plasma glucose level is still below the normal renal threshold (less than 180mg ) and it can be ruled out by using OGTT test"
+    },
+    {
+     "label": "5",
+     "text": "Renal Glucosuria"
+    },
+    {
+     "label": "6",
+     "text": "Genetically inherited low renal threshold. Late pregnancy. Tubular reabsorption defect e.g. Fanconi Syndrome"
+    },
+    {
+     "label": "7",
+     "text": "1. Confirmed Diabetes Mellitus | 2. Severe stress or acute illness."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 13,
+   "section": "",
+   "title": "Spot 13",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Complete: Pre-analytical errors include (1) Incorrect patient identification and (2) Improper sample collection."
+    },
+    {
+     "label": "2",
+     "text": "Complete: The Standard is a solution of known concentration, while the Blank is used to set the device to zero."
+    },
+    {
+     "label": "3",
+     "text": "How does a Spectrophotometer differ from a Colorimeter?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "(1) Incorrect patient identification and (2) Improper sample collection"
+    },
+    {
+     "label": "2",
+     "text": "The Standard is a solution of known concentration, while the Blank is used to set the device to zero"
+    },
+    {
+     "label": "3",
+     "text": "It uses a Prism or Grating to isolate specific wavelengths instead of filters."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 14,
+   "section": "",
+   "title": "Spot 14",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Case 1: CBC shows low Hb, high MCV (e.g., 110 fl). Diagnosis:"
+    },
+    {
+     "label": "2",
+     "text": "Case 2: CBC shows WBC = 18,000/mm³ and high Neutrophils. What does this indicate?"
+    },
+    {
+     "label": "3",
+     "text": "What happens to the WBC count after taking antibiotics?"
+    },
+    {
+     "label": "4",
+     "text": "Case 3 (Macrocytic Anemia): Mention one cause for this condition?"
+    },
+    {
+     "label": "5",
+     "text": "Case4: A child presents with Purpura and Petechiae (small purple/red spots on the skin). What is the expected reason for this seen on a CBC?"
+    },
+    {
+     "label": "6",
+     "text": "What is another test used to detect the same condition?"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Macrocytic Normochromic Anemia. Cause: Vitamin B12 or Folic acid deficiency."
+    },
+    {
+     "label": "2",
+     "text": "Acute Bacterial Infection (e.g., Bacterial Tonsillitis)."
+    },
+    {
+     "label": "3",
+     "text": "It returns to the normal range."
+    },
+    {
+     "label": "4",
+     "text": "Vitamin B12 deficiency or Folic acid deficiency."
+    },
+    {
+     "label": "5",
+     "text": "Platelet deficiency (Thrombocytopenia), specifically less than 50,000/mm³."
+    },
+    {
+     "label": "6",
+     "text": "Bleeding Time."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 15,
+   "section": "",
+   "title": "Spot 15",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Slide 1: Lymph Node (Silver Stain). Note:"
+    },
+    {
+     "label": "2",
+     "text": "Slide 2: Thymus Gland. Note:"
+    },
+    {
+     "label": "3",
+     "text": "Slide 3: Palatine Tonsil. Note:"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "Look for black reticular fibers."
+    },
+    {
+     "label": "2",
+     "text": "Look for Hassall’s corpuscles in the medulla."
+    },
+    {
+     "label": "3",
+     "text": "Look for stratified squamous non-keratinized epithelium."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "",
+   "n": 16,
+   "section": "",
+   "title": "Spot 16",
+   "questions": [
+    {
+     "label": "1",
+     "text": "Identify this diagram ? Give structures 1,3"
+    },
+    {
+     "label": "2",
+     "text": "Identify this diagram ? The structures 1,6"
+    },
+    {
+     "label": "3",
+     "text": "Identify this diagram ? The structures 1,2,6"
+    },
+    {
+     "label": "4",
+     "text": "Identify this diagram ? The structures 1,5"
+    },
+    {
+     "label": "5",
+     "text": "Identify this diagram ? The structures 2,9"
+    },
+    {
+     "label": "6",
+     "text": "Identify this diagram ? The structures 1,3"
+    },
+    {
+     "label": "7",
+     "text": "Identify The structures 2,3"
+    },
+    {
+     "label": "8",
+     "text": "Identify The structures 5"
+    },
+    {
+     "label": "9",
+     "text": "Identify The structures 3"
+    },
+    {
+     "label": "10",
+     "text": "Identify The structures 3, 4"
+    },
+    {
+     "label": "11",
+     "text": "Name of the test"
+    },
+    {
+     "label": "12",
+     "text": "Its normal value :"
+    },
+    {
+     "label": "13",
+     "text": "Aquired cause of its prolonging :"
+    },
+    {
+     "label": "14",
+     "text": "Hemolysis is defined as...... and it is the most common cause of ....... lab errors."
+    },
+    {
+     "label": "15",
+     "text": "Number of molecules in solution depends on..... and ......"
+    },
+    {
+     "label": "16",
+     "text": "....... is anticoagulant which makes insoluble ca salt"
+    },
+    {
+     "label": "17",
+     "text": "……. Is better than the colorimeter in measuring turbidity"
+    }
+   ],
+   "answers": [
+    {
+     "label": "1",
+     "text": "red bone marrow / 1-Blood sinusoids / 3-Stromal cells"
+    },
+    {
+     "label": "2",
+     "text": "Blood elements / 1-Eosinophil / 6- Monocyte"
+    },
+    {
+     "label": "3",
+     "text": "Spleen / 1- CT capsule, / 2 - 2 - Medulla of lymph node, / 3- 6- Germinal center."
+    },
+    {
+     "label": "4",
+     "text": "Granulopoiesis / 1- Myeloblast, / 5-Eosinophilic metamyelocyte."
+    },
+    {
+     "label": "5",
+     "text": "Lymph node / 2 - Medulla of lymph node, / 9- Lymph sinuses."
+    },
+    {
+     "label": "6",
+     "text": "Palatine tonsil / 1- Non-keratinized stratified squamous epithelium of oro-pharynx. / 3 - Lymphoid nodules."
+    },
+    {
+     "label": "7",
+     "text": "2 - Secondary tonsillar crypt. / 3 - Lymphoid nodules."
+    },
+    {
+     "label": "8",
+     "text": "5-Normoblast."
+    },
+    {
+     "label": "9",
+     "text": "3- Circumferential bundle of microtubules."
+    },
+    {
+     "label": "10",
+     "text": "3-Lymphocyte. / 4- Neutro"
+    },
+    {
+     "label": "11",
+     "text": "coagulation time"
+    },
+    {
+     "label": "12",
+     "text": "(5 – 10 minutes)"
+    },
+    {
+     "label": "13",
+     "text": "(liver failure or Vit K deficiency)"
+    },
+    {
+     "label": "14",
+     "text": "(Rupture of red and other blood cells releasing its contents __ Preanalytical )"
+    },
+    {
+     "label": "15",
+     "text": "(Molecular weight & Degree of Ionization)"
+    },
+    {
+     "label": "16",
+     "text": "(Potassium Oxalate or Sodium Fluoride)"
+    },
+    {
+     "label": "17",
+     "text": "(Nephelometer)"
+    }
+   ],
+   "marks": 3,
+   "images": []
+  }
+ ]
+}
