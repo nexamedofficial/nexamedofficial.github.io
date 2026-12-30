@@ -261,6 +261,15 @@
       }
       mount.appendChild(card);
     });
+    /* a route card can open the paper straight into exam mode:
+       /practical/git/?start=exam — a saved attempt is still resumed, not replaced */
+    var wantedStart = null;
+    try { wantedStart = new URLSearchParams(location.search).get('start'); } catch (e) { wantedStart = null; }
+    if (wantedStart === 'exam' && DATA.sets.length) {
+      var first = DATA.sets[0];
+      var open = readSet(first.id);
+      if (!open || open.submitted) { start(first, 'end'); return; }
+    }
     mount.appendChild(el('p', 'nx-help',
       'Answer every spot in writing. The score is worked out when you submit, never before. ' +
       'The clock stops while you are away and picks up from the same time when you come back.'));
