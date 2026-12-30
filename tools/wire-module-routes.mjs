@@ -211,8 +211,8 @@ for (const [id, mod] of Object.entries(MODULES)) {
 /* the module maps: each module's pill and the year's live count come from the table */
 const YEARS = {
   'year-1': ['orientation', 'foundation', 'blood', 'msk', 'skill-lab', 'cvs'],
-  'year-2': ['git', 'communication', 'community', 'concept-1', 'concept-2', 'professionalism'],
-  'year-3': ['id1', 'id2']
+  'year-2': ['git', 'communication', 'cns', 'concept-1', 'concept-2', 'professionalism'],
+  'year-3': ['id1', 'id2', 'tropical', 'community']
 };
 for (const [year, ids] of Object.entries(YEARS)) {
   const file = join(ROOT, year, 'index.html');
@@ -228,7 +228,7 @@ for (const [year, ids] of Object.entries(YEARS)) {
     const re = new RegExp('(<a class="card" href="/modules/' + id + '"[\\s\\S]{0,400}?<span class="pill )pill--(?:live|soon|prep)("><span class="dot"></span>)[^<]*(</span>)');
     h = h.replace(re, '$1' + cls + '$2' + word + '$3');
   }
-  h = h.replace(/<b>\d+<\/b> live module(s?)<\/span>/, '<b>' + liveCount + '</b> live module$1</span>');
+  h = h.replace(/<b>\d+<\/b> live modules?<\/span>/, '<b>' + liveCount + '</b> live module' + (liveCount === 1 ? '' : 's') + '</span>');
   writeFileSync(file, h);
   report.push(year + ': ' + liveCount + ' modules with something live');
 }
