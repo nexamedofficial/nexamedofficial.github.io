@@ -140,6 +140,9 @@
       <button class="btn" id="loadfiles" type="button">اعرض الأرقام</button>
       <span class="state" id="filesstate"></span>
     </div>
+    <h3 style="margin:22px 0 6px;font-size:.95rem">الملفات القديمة (من داخل الملفات نفسها)</h3>
+    <p class="sub">الأرقام دي من عدّاد جوّه كل ملف HTML اتسلّم قبل كده. آخر تحديث للجدول مكتوب تحته.</p>
+    <div id="legacyfiles"></div>
     <div id="filelist"></div>
   </div>
 </div>
@@ -472,6 +475,26 @@
       + '<div style="opacity:.6;font-size:.78rem;margin-top:4px">آخر فتحة: ' + esc(when(f.last)) + '</div>';
     return r;
   }
+  /* the delivered files carry their own counter; their numbers are snapshotted
+     into /assets/data/file-opens.json when the table is refreshed */
+  var legacy = document.getElementById("legacyfiles");
+  function legacyRow(f) {
+    var r = document.createElement("div");
+    r.className = "rep";
+    var when = f.last ? (f.last.slice(0,10) + " · " + f.last.slice(11,13) + ":" + f.last.slice(13,15)) : "";
+    r.innerHTML = '<div style="display:flex;gap:10px;justify-content:space-between;align-items:baseline">'
+      + '<b style="font-size:.85rem">' + esc(f.title) + '</b>'
+      + '<span style="white-space:nowrap;opacity:.85">' + f.opens + ' فتحة · ' + f.devices + ' جهاز</span></div>'
+      + '<div style="opacity:.6;font-size:.78rem;margin-top:4px">آخر فتحة: ' + esc(when) + '</div>';
+    return r;
+  }
+  fetch("/assets/data/file-opens.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (!d || !d.files || !d.files.length) return;
+      d.files.forEach(function (f) { legacy.appendChild(legacyRow(f)); });
+    })
+    .catch(function () { /* the live table still works without the snapshot */ });
   btn.addEventListener("click", function () {
     var k = key();
     if (!k) { state.textContent = "اكتب مفتاح البلاغات الأول فوق."; return; }

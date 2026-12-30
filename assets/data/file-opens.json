@@ -1,0 +1,34 @@
+{
+ "generated": "2026-12-30T12:15:25.100730Z",
+ "note": "Beacon counters from the delivered HTML files, read from the bot worker storage.",
+ "files": [
+  {
+   "id": "bgq4",
+   "title": "bgq4",
+   "opens": 2,
+   "devices": 2,
+   "last": "2026-12-29T2224"
+  },
+  {
+   "id": "past",
+   "title": "ID1 Past Exams",
+   "opens": 2,
+   "devices": 2,
+   "last": "2026-12-29T1939"
+  },
+  {
+   "id": "immq2",
+   "title": "Immunology Quiz 2",
+   "opens": 1,
+   "devices": 1,
+   "last": "2026-12-29T2059"
+  },
+  {
+   "id": "vacq6",
+   "title": "vacq6",
+   "opens": 1,
+   "devices": 1,
+   "last": "2026-12-30T0833"
+  }
+ ]
+}
