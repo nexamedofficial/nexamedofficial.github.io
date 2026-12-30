@@ -133,6 +133,15 @@
     <p id="repstate" class="count"></p>
     <div id="replist"></div>
   </div>
+  <div class="card">
+    <h2>فتحات الملفات</h2>
+    <p class="sub">كل ملف على الموقع: عدد الفتحات، وعدد الأجهزة، وآخر مرة اتفتح. مفيش أسماء ومفيش عناوين — الجهاز معرّف برقم عشوائي على المتصفح بس.</p>
+    <div class="row">
+      <button class="btn" id="loadfiles" type="button">اعرض الأرقام</button>
+      <span class="state" id="filesstate"></span>
+    </div>
+    <div id="filelist"></div>
+  </div>
 </div>
 
 <script>
@@ -439,5 +448,46 @@
 </script>
 <script src="/assets/install.js?v=5" defer></script>
 <script src="/assets/suggest.js?v=2" defer></script>
+<script>
+(function () {
+  var API = "https://nexamed-ai.nexamed.workers.dev/files/stats";
+  var btn = document.getElementById("loadfiles");
+  var state = document.getElementById("filesstate");
+  var list = document.getElementById("filelist");
+  if (!btn) return;
+  function key() { try { return window.localStorage.getItem("nx.reports.key") || ""; } catch (e) { return ""; } }
+  function esc(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function when(iso) {
+    var d = new Date(iso); if (isNaN(d)) return "";
+    return d.toLocaleDateString("ar-EG", { day: "numeric", month: "short" }) + " · " +
+      d.toLocaleTimeString("ar-EG", { hour: "2-digit", minute: "2-digit" });
+  }
+  function row(f) {
+    var r = document.createElement("div");
+    r.className = "rep";
+    r.innerHTML = '<div style="display:flex;gap:10px;justify-content:space-between;align-items:baseline">'
+      + '<b style="font-size:.85rem;word-break:break-all">' + esc(f.path) + '</b>'
+      + '<span style="white-space:nowrap;opacity:.85">' + Number(f.opens).toLocaleString("en-US") + ' فتحة · '
+      + Number(f.devices).toLocaleString("en-US") + ' جهاز</span></div>'
+      + '<div style="opacity:.6;font-size:.78rem;margin-top:4px">آخر فتحة: ' + esc(when(f.last)) + '</div>';
+    return r;
+  }
+  btn.addEventListener("click", function () {
+    var k = key();
+    if (!k) { state.textContent = "اكتب مفتاح البلاغات الأول فوق."; return; }
+    state.textContent = "بيجيب…";
+    list.innerHTML = "";
+    fetch(API + "?key=" + encodeURIComponent(k), { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.ok) { state.textContent = "المفتاح مش مقبول."; return; }
+        if (!d.files.length) { state.textContent = "مفيش فتحات مسجلة لسه."; return; }
+        state.textContent = d.files.length + " ملف · الأكثر فتحًا الأول";
+        d.files.forEach(function (f) { list.appendChild(row(f)); });
+      })
+      .catch(function () { state.textContent = "معرفتش أجيب الأرقام."; });
+  });
+})();
+</script>
 </body>
 </html>

@@ -41,3 +41,58 @@
     setTimeout(function () { location.href = link.href; }, 105);
   }, true);
 })();
+
+/* ---------- file opens: counts, never names ----------
+   Every page the site serves reports one open for itself, and a click on a PDF or
+   another HTML page reports that file. The only identifier is a random id kept in
+   localStorage, the same idea as the site's visit counter: no address, no account,
+   no name is sent or stored. The student sees nothing. */
+(function () {
+  'use strict';
+  var API = 'https://nexamed-ai.nexamed.workers.dev/files/hit';
+  var KEY = 'nx.files.dev';
+  function rand() {
+    var out = '', abc = 'abcdefghijklmnopqrstuvwxyz0123456789';
+    try {
+      var buf = new Uint8Array(16);
+      (window.crypto || window.msCrypto).getRandomValues(buf);
+      for (var i = 0; i < buf.length; i += 1) out += abc[buf[i] % abc.length];
+    } catch (e) {
+      for (var j = 0; j < 16; j += 1) out += abc[Math.floor(Math.random() * abc.length)];
+    }
+    return out;
+  }
+  function device() {
+    try {
+      var v = window.localStorage.getItem(KEY);
+      if (!v || !/^[a-z0-9]{8,40}$/.test(v)) { v = rand(); window.localStorage.setItem(KEY, v); }
+      return v;
+    } catch (e) { return ''; }
+  }
+  function send(path) {
+    if (!path || !/^\/(?:assets|modules|theory|mind-maps|books|practical|foundation-quiz|id1-quiz|cns-quiz|tropical-quiz|concept-2-quiz|plan|updates)\//.test(path)) return;
+    var d = device();
+    if (!d) return;
+    try {
+      window.fetch(API, {
+        method: 'POST', mode: 'cors', keepalive: true,
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ path: path, device: d })
+      }).catch(function () { /* a counter must never break the page */ });
+    } catch (e) { /* nothing to do */ }
+  }
+  var here = location.pathname;
+  if (/\/$/.test(here)) here += 'index.html';
+  if (/\.html$/.test(here) && here.indexOf('/admin/') !== 0) send(here);
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (!/\.(pdf|html)(?:[?#]|$)/i.test(href)) return;
+    try {
+      var u = new URL(href, location.href);
+      if (u.origin !== location.origin) return;
+      send(u.pathname);
+    } catch (err) { /* ignore */ }
+  }, true);
+})();
