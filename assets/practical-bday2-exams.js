@@ -261,7 +261,7 @@ window.NX_PRACTICAL_DATA = {
       },
       {
        "label": "2",
-       "text": "Congenital : Afibrinogenemia • Physiological: Pregnancy or Menses • Pathological: Tumor or infection..etc"
+       "text": "Congenital: Afibrinogenemia. (Pregnancy, menses, tumour and infection raise the ESR; they do not lower it.)"
       }
      ]
     },

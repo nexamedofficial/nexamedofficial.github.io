@@ -203,7 +203,7 @@ window.NX_PRACTICAL_DATA = {
      "answers": [
       {
        "label": "1",
-       "text": "13.5 – 17.5 g/dL"
+       "text": "14 – 18 g/dL"
       },
       {
        "label": "2",

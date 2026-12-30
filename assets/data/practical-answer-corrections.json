@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-30T12:37:47.615885Z",
+ "changes": [
+  {
+   "file": "practical-veryimp.json",
+   "spot": 1,
+   "label": "A",
+   "before": "0-15 mm/hr. Definition: Rate of RBC settling in Westergren tube. Significance: Prognostic test, sensitive for tissue damage.",
+   "after": "3-5 mm/hr. Definition: Rate of RBC settling in Westergren tube. Significance: Prognostic test, sensitive for tissue damage.",
+   "why": "male ESR per the book: 3-5 mm/hr"
+  },
+  {
+   "file": "practical-veryimp.json",
+   "spot": 4,
+   "label": "A",
+   "before": "% of RBCs in 100 mL blood; 36-46% (males 40-50%). Decreases in vomiting/diarrhea (plasma dilution).",
+   "after": "% of RBCs in 100 mL blood; females 40-50%, males 40-54%. Falls with anaemia and over-hydration; vomiting and diarrhoea raise it (dehydration).",
+   "why": "haematocrit ranges and direction per the book"
+  },
+  {
+   "file": "practical-veryimp.json",
+   "spot": 17,
+   "label": "A",
+   "before": "Detects ketoses (fructose). 0.8-3.1 ng/mL.",
+   "after": "Detects ketoses (fructose). 0.5-2 ng/mL.",
+   "why": "C-peptide per the book: 0.5-2 ng/mL"
+  },
+  {
+   "file": "practical-veryimp.json",
+   "spot": 25,
+   "label": "A",
+   "before": "NaOH: brown (methemoglobin). Bright red: HbO2 (vs HbCO via spectroscopy). Uremic: hypertonicity protects.",
+   "after": "NaOH: brown (alkaline hematin reaction). Bright red: HbO2 (vs HbCO via spectroscopy). Uremic: hypertonicity protects.",
+   "why": "the brown tube with NaOH is the alkaline hematin reaction"
+  },
+  {
+   "file": "practical-bday2.json",
+   "spot": 8,
+   "label": "2",
+   "before": "Congenital : Afibrinogenemia • Physiological: Pregnancy or Menses • Pathological: Tumor or infection..etc",
+   "after": "Congenital: Afibrinogenemia. (Pregnancy, menses, tumour and infection raise the ESR; they do not lower it.)",
+   "why": "pregnancy, menses, tumour and infection belong under increased ESR"
+  },
+  {
+   "file": "practical-note2.json",
+   "spot": 5,
+   "label": "1",
+   "before": "13.5 – 17.5 g/dL",
+   "after": "14 – 18 g/dL",
+   "why": "male haemoglobin per the book: 14-18 g/dL"
+  },
+  {
+   "file": "practical-medscope.json",
+   "spot": 34,
+   "label": "2",
+   "before": "4- Hilum of lymph node 6- Paracortical area 7- Germinal center",
+   "after": "4- Hilum of lymph node 6- Germinal center 7- Paracortical area",
+   "why": "book labels: 4 hilum, 7 paracortical area"
+  }
+ ]
+}

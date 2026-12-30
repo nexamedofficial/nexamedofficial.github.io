@@ -22,7 +22,7 @@ window.NX_PRACTICAL_DATA = {
      "answers": [
       {
        "label": "A",
-       "text": "0-15 mm/hr. Definition: Rate of RBC settling in Westergren tube. Significance: Prognostic test, sensitive for tissue damage."
+       "text": "3-5 mm/hr. Definition: Rate of RBC settling in Westergren tube. Significance: Prognostic test, sensitive for tissue damage."
       }
      ]
     },
@@ -79,7 +79,7 @@ window.NX_PRACTICAL_DATA = {
      "answers": [
       {
        "label": "A",
-       "text": "% of RBCs in 100 mL blood; 36-46% (males 40-50%). Decreases in vomiting/diarrhea (plasma dilution)."
+       "text": "% of RBCs in 100 mL blood; females 40-50%, males 40-54%. Falls with anaemia and over-hydration; vomiting and diarrhoea raise it (dehydration)."
       }
      ]
     },
@@ -326,7 +326,7 @@ window.NX_PRACTICAL_DATA = {
      "answers": [
       {
        "label": "A",
-       "text": "Detects ketoses (fructose). 0.8-3.1 ng/mL."
+       "text": "Detects ketoses (fructose). 0.5-2 ng/mL."
       }
      ]
     },
@@ -478,7 +478,7 @@ window.NX_PRACTICAL_DATA = {
      "answers": [
       {
        "label": "A",
-       "text": "NaOH: brown (methemoglobin). Bright red: HbO2 (vs HbCO via spectroscopy). Uremic: hypertonicity protects."
+       "text": "NaOH: brown (alkaline hematin reaction). Bright red: HbO2 (vs HbCO via spectroscopy). Uremic: hypertonicity protects."
       }
      ]
     },

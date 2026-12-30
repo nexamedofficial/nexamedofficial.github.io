@@ -1154,7 +1154,7 @@ window.NX_PRACTICAL_DATA = {
       },
       {
        "label": "2",
-       "text": "4- Hilum of lymph node 6- Paracortical area 7- Germinal center"
+       "text": "4- Hilum of lymph node 6- Germinal center 7- Paracortical area"
       }
      ],
      "marks": 3
