@@ -4,7 +4,7 @@ window.NX_PRACTICAL_DATA = {
  "sets": [
   {
    "id": "medscope1",
-   "title": "Medscope Blood Practical MCQ",
+   "title": "2029",
    "minutes": 45,
    "spots": [
     {

@@ -4,7 +4,7 @@ window.NX_PRACTICAL_DATA = {
  "sets": [
   {
    "id": "note21",
-   "title": "Practical Exam Blood",
+   "title": "2030",
    "minutes": 15,
    "spots": [
     {

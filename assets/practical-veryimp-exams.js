@@ -4,7 +4,7 @@ window.NX_PRACTICAL_DATA = {
  "sets": [
   {
    "id": "veryimp1",
-   "title": "Very important questions Blood practical 2",
+   "title": "2029",
    "minutes": 37,
    "spots": [
     {

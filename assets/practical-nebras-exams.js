@@ -4,7 +4,7 @@ window.NX_PRACTICAL_DATA = {
  "sets": [
   {
    "id": "nebras1",
-   "title": "Practical Blood Questions",
+   "title": "2028",
    "minutes": 32,
    "spots": [
     {

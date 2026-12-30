@@ -25,6 +25,7 @@ const OUT_DIR = (arg('out', 'practical/git/') || '').replace(/\/+$/, '') + '/';
 const TITLE = arg('title', 'GIT Practical 1');
 const MINUTES = Number(arg('minutes', 45));
 const SECTION = arg('section', 'GIT PRACTICAL 1');
+const SOURCE_NAME = arg('source-name', '');
 const DATA = JSON.parse(readFileSync(DATA_FILE.startsWith('/') ? DATA_FILE : join(ROOT, DATA_FILE), 'utf8'));
 
 const esc = (s) => String(s == null ? '' : s)
@@ -84,6 +85,7 @@ const footer = cns.slice(cns.indexOf('<footer class="site-footer">'), cns.indexO
 const spotHtml = (s) => `<article class="spot" id="${esc(s.id)}"><p class="no">${esc(SECTION)}${s.subject ? ' · ' + esc(s.subject.toUpperCase()) : ''} · SPOT ${s.n}</p>${s.images.map((src, k) => `<div class="multi"><a class="full" href="${esc(src)}" target="_blank" rel="noopener" aria-label="Open GIT Practical 1 spot ${s.n} image ${k + 1} at full size"><img src="${esc(src)}" alt="GIT Practical 1 spot ${s.n}${s.images.length > 1 ? ' image ' + (k + 1) : ''}" loading="lazy" decoding="async"></a></div>`).join('')}${s.images.length ? `<p class="hint"><a href="${esc(s.images[0])}" target="_blank" rel="noopener">Open full size</a></p>` : ''}${s.questions.map((q) => `<p class="qq"><span class="atag">${esc(q.label)}</span> ${esc(q.text)}</p>`).join('')}<details><summary>Show model answer</summary><ul class="ans-list">${s.answers.map((a) => `<li><span class="atag">${esc(a.label)}</span> ${esc(a.text)}</li>`).join('')}</ul></details></article>`;
 
 const extraStyle = `<style>
+.src-name{margin:-6px 0 10px;font-size:.95rem;opacity:.65;letter-spacing:.01em}
 .nx-note-ar,.note-ar{margin:10px 0 0;font-size:.9rem;line-height:1.95;font-family:'Noto Sans Arabic',sans-serif;opacity:.92}
 .nx-qtext{margin:0 0 5px;font-size:.9rem;line-height:1.55}
 .spot .qq{margin:6px 0;font-size:.92rem;line-height:1.55}
@@ -94,7 +96,7 @@ const page = `${head}
 <body>
 ${header}
 <main class="sp-main nx-gated"><div class="sp">
-<p class="eyebrow">NEXAMED / ID1 / PRACTICAL</p><h1>${esc(TITLE)}</h1>
+<p class="eyebrow">NEXAMED / ID1 / PRACTICAL</p><h1>${esc(TITLE)}</h1>${SOURCE_NAME ? `<p class="src-name">${esc(SOURCE_NAME)}</p>` : ''}
 <p class="lede">${spots.length} spots from ${esc(TITLE)}, in the paper's own order. Sit it as a timed exam spot by spot, or read a spot and open its answer.</p>
 <nav class="sp-nav" aria-label="Sets"><a href="#exams">Exams</a><a href="#set1">${esc(TITLE)} · ${spots.length} spots</a></nav>
 <h2 id="exams">Exams</h2>
