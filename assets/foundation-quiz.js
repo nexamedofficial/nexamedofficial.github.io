@@ -479,6 +479,7 @@
   const recordAnswer = (q, label) => {
     if (label === null) { delete store.answered[q.id]; clearStrikes([q]); save(); return; }
     store.answered[q.id] = { selected: label, correct: answerIsRight(q, label), at: new Date().toISOString() };
+    if (window.NXENG) window.NXENG.hit('answer', location.pathname);
     save();
     /* a signed-in student's answer goes to their account as well as this device */
     if (window.NX_ACCOUNT && typeof window.NX_ACCOUNT.answer === 'function') window.NX_ACCOUNT.answer(q.id, store.answered[q.id]);

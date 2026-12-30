@@ -365,6 +365,7 @@
   function renderExam() {
     stopTimer();
     examOpen = true;
+    if (window.NXENG) window.NXENG.hit('attempt', (window.NX_PRACTICAL_DATA && window.NX_PRACTICAL_DATA.id) || location.pathname);
     /* opening the exam always means the student is here: a paused attempt starts
        its clock again from the time it was paused with */
     if (typeof state.remainingMs !== 'number') state.remainingMs = Math.max(0, (state.endsAt || 0) - Date.now());
