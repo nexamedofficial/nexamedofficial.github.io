@@ -115,6 +115,9 @@ function moduleKeyOf(href) {
 
 function nameOf(entry) {
   const raw = String(entry.title || '').replace(/^New on NEXAMED:\s*/i, '').trim();
+  /* the owner's lecture-summary title is used exactly as written, dash and all:
+     "ملخص <doctor> — المحاضرة <ordinal>". Splitting it at the dash drops the lecture number. */
+  if (/^ملخص\s/.test(raw)) return raw;
   const tail = (raw.includes('·') ? raw.split('·').pop() : raw).split('—')[0].trim();
   const clean = tail.replace(/\b[0-9a-f]{8}\b/gi, ' ').replace(/[-_]+/g, ' ').replace(/\s+/g, ' ').trim();
   if (!clean) return '';
@@ -135,7 +138,9 @@ function message(entry) {
   const kind = KIND_AR[entry.kind] || '';
   const name = nameOf(entry);
   const key = moduleKeyOf(entry.href);
-  const mod = MODULE_AR[key] || SUBJECT_AR[key] || (key && !/^(modules|theory)$/i.test(key) ? key : '');
+  /* a lecture summary is named in full already; a module after it would read as a second title */
+  const isLecture = /^ملخص\s/.test(String(entry.title || '').replace(/^New on NEXAMED:\s*/i, '').trim());
+  const mod = isLecture ? '' : (MODULE_AR[key] || SUBJECT_AR[key] || (key && !/^(modules|theory)$/i.test(key) ? key : ''));
   const head = [kind, name].filter(Boolean).join(' · ');
   const line = [head, mod].filter(Boolean).join(' — ') || entry.title;
   return `${line}\n${url(entry.href)}`;
