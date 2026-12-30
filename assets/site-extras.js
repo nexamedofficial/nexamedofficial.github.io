@@ -939,6 +939,8 @@
 
   /* the same, for Dr El-Agha's readings, which are audio rows with no video id */
   var READING_SUMMARY = {
+    /* physiology 1: the whole lecture written out in the book design, as a PDF */
+    "aliaa-lecture-1.m4a": "/assets/materials/physiology/pdf/NEXAMED-Physiology-Lecture-01-Transport-across-the-cell-membrane.pdf",
     /* CHO 1: the reading covers the introduction and the isomerism of the
        monosaccharide, so it has its own file rather than the introduction one */
     "agha-read-1.m4a": "/assets/materials/biochem/pdf/NEXAMED-Agha-Carbohydrate-1-Introduction-and-Isomerism.pdf",
