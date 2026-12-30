@@ -198,8 +198,8 @@ function batchMessage(list) {
   }
   const digits = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
   const head = list.every((e) => familyOf(e) === 'files')
-    ? `نزل على الموقع ${digits(list.length)} ملف`
-    : `نزل على الموقع ${digits(list.length)} تحديث`;
+    ? (list.length === 2 ? 'نزل على الموقع ملفين' : `نزل على الموقع ${digits(list.length)} ملفات`)
+    : (list.length === 2 ? 'نزل على الموقع تحديثين' : `نزل على الموقع ${digits(list.length)} تحديثات`);
   const lines = [head, ''];
   /* the shelf's own order first, so a mixed drop reads the way the page reads */
   const ordered = [...byGroup.entries()].sort((a, b) => {
@@ -210,7 +210,17 @@ function batchMessage(list) {
     lines.push(group);
     for (const entry of items) {
       const name = shelfNameOf(entry) || nameOf(entry) || String(entry.title || '').trim();
-      lines.push(`• ${name} — ${url(entry.href)}`);
+      /* a file line says what it is (ملف), then the book's own name, with its
+         question count in Arabic digits: "ملف · ID1 ... Block 6 Vaccines — ٤٤ سؤال" */
+      const digits = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+      let line = name;
+      const count = /\b(\d{1,4})\s*Q\b/i.exec(line);
+      if (count) {
+        line = line.replace(count[0], '').replace(/[\s\-–—]+$/, '').trim();
+        line = `${line} — ${digits(count[1])} ${WORD_AR.questions}`;
+      }
+      const label = KIND_AR[entry.kind] || '';
+      lines.push(`• ${label ? label + ' · ' : ''}${line} — ${url(entry.href)}`);
     }
     lines.push('');
   }
