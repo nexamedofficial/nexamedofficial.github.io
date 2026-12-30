@@ -262,11 +262,24 @@ async function telegram(entry) {
 
 /* the push worker sends in batches and answers with a cursor; follow it until
    it stops, the way the panel does, and count only what it reports back */
+/* What lands on a phone is one plain line: no link, no bullet, no list. The full
+   post stays in the Telegram channel. */
+function pushText(entry) {
+  const kind = KIND_AR[entry.kind] || 'تحديث';
+  const name = (shelfNameOf(entry) || nameOf(entry) || String(entry.title || '')).replace(/^New on NEXAMED:\s*/i, '').trim();
+  const count = /\b(\d{1,4})\s*Q\b/i.exec(name);
+  let line = name;
+  if (count) {
+    const digits = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+    line = name.replace(count[0], '').replace(/[\s\-–—]+$/, '').trim() + ' — ' + digits(count[1]) + ' ' + WORD_AR.questions;
+  }
+  const text = line ? `${kind}: ${line}` : `نزل على الموقع ${kind}`;
+  return text.length > 110 ? text.slice(0, 109).trim() + '…' : text;
+}
+
 async function push(entry) {
   if (!PUSH_SECRET || !PUSH_PASS) return { skipped: 'no PUSH_SECRET / PUSH_PASS' };
-  /* a phone notification is a line, not the whole post: the first line, and the
-     link opens the shelf */
-  const body = entry.body ? entry.body.split('\n').filter(Boolean).slice(0, 2).join(' · ') : message(entry);
+  const body = pushText(entry);
   let cursor = '', sent = 0, gone = 0, rounds = 0;
   while (rounds < 25) {
     rounds += 1;
@@ -318,6 +331,7 @@ for (const batch of batchesOf(todo)) {
   if (DRY || PREVIEW.length) {
     row.telegram = TG_TOKEN ? 'would send' : 'would skip: no token';
     row.push = (PUSH_SECRET && PUSH_PASS) ? 'would send' : 'would skip: no push secrets';
+    row.pushText = pushText(first);
     report.push(row);
     continue;
   }
