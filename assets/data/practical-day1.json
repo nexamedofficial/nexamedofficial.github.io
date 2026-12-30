@@ -1,0 +1,1116 @@
+{
+ "source": "ArchMed 2029 practical exam, Day 1 (Egyptians end of module 2030)",
+ "title": "Day 1",
+ "spots": [
+  {
+   "subject": "Biochemistry",
+   "n": 1,
+   "section": "Biochemistry",
+   "title": "Spot 1",
+   "questions": [
+    {
+     "label": "",
+     "text": "In Cushing syndrome potassium in the blood ....... While its normal range is ......."
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Cushing syndrome — hypokalemia. Normal potassium: 3.5-5.0 mmol/L."
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 2,
+   "section": "Biochemistry",
+   "title": "Spot 2",
+   "questions": [
+    {
+     "label": "A",
+     "text": "In Conn's syndrome, explain what happens to the amount of potassium and sodium in the blood"
+    },
+    {
+     "label": "B",
+     "text": "What is the normal range of sodium in the blood"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Conn syndrome — increased sodium, decreased potassium."
+    },
+    {
+     "label": "B",
+     "text": "Normal sodium level: 135-145 mmol/L."
+    }
+   ],
+   "marks": 2,
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 3,
+   "section": "Biochemistry",
+   "title": "Spot 3",
+   "questions": [
+    {
+     "label": "",
+     "text": "We measure the radiation in AAS by ........ and .......... It's coated with ........"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Radiation in AAS measured by monochromator and photomultiplier tube. Hollow cathode lamp coated with the element."
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 4,
+   "section": "Biochemistry",
+   "title": "Spot 4",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Uric acid level in male is ......... and in female is .........."
+    },
+    {
+     "label": "B",
+     "text": "Mention 2 factors that induce hyperuricemia"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Uric acid level: male 3.4-7 mg/dL, female 2.4-6 mg/dL."
+    },
+    {
+     "label": "B",
+     "text": "Causes of hyperuricemia: gout, renal failure."
+    }
+   ],
+   "marks": 2,
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 5,
+   "section": "Biochemistry",
+   "title": "Spot 5",
+   "questions": [
+    {
+     "label": "A",
+     "text": "In colorimetric determination of total plasma proteins, if A sample is 0.5, A standard is 0.6, concentration of standard is 8 g/dL"
+    },
+    {
+     "label": "B",
+     "text": "Calculate protein concentration in the sample."
+    },
+    {
+     "label": "C",
+     "text": "Comment on your result."
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Sample absorbance = 0.5, standard = 0.6, standard conc = 8 g/dL."
+    },
+    {
+     "label": "B",
+     "text": "Protein = (0.5/0.6) x 8 = 6.67 g/dL."
+    },
+    {
+     "label": "C",
+     "text": "Result is within normal range."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 6,
+   "section": "Biochemistry",
+   "title": "Spot 6",
+   "questions": [
+    {
+     "label": "",
+     "text": "When voltage is passed between cathode and anode, argon will be ........ charged and will migrate towards ............."
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Argon becomes positively charged and migrates towards the cathode."
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 7,
+   "section": "Biochemistry",
+   "title": "Spot 7",
+   "questions": [
+    {
+     "label": "A",
+     "text": "What is the expected sodium level in salt losing syndrome"
+    },
+    {
+     "label": "B",
+     "text": "Mention foods rich in potassium"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Salt-losing syndrome — hyponatremia."
+    },
+    {
+     "label": "B",
+     "text": "Potassium-rich foods: banana, dates, oranges."
+    }
+   ],
+   "marks": 2,
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 8,
+   "section": "Biochemistry",
+   "title": "Spot 8",
+   "questions": [
+    {
+     "label": "",
+     "text": "When voltage is passed between cathode and anode, argon will be ........ charged and will migrate towards ............."
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Argon ionization — positive ions move to cathode."
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 9,
+   "section": "Biochemistry",
+   "title": "Spot 9",
+   "questions": [
+    {
+     "label": "A",
+     "text": "What is the role of an atomizer"
+    },
+    {
+     "label": "B",
+     "text": "Mention 2 types of it"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "Atomizer role: converts sample into free atoms."
+    },
+    {
+     "label": "B",
+     "text": "Types of atomizers: flame atomizer, graphite furnace."
+    }
+   ],
+   "marks": 2,
+   "images": []
+  },
+  {
+   "subject": "Biochemistry",
+   "n": 10,
+   "section": "Biochemistry",
+   "title": "Spot 10",
+   "questions": [
+    {
+     "label": "",
+     "text": "Mention the principle of colorimetric determination of serum sodium."
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Principle of colorimetric sodium determination: formation of colored complex proportional to sodium concentration."
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Anatomy",
+   "n": 11,
+   "section": "Anatomy",
+   "title": "Spot 11",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify number 2"
+    },
+    {
+     "label": "B",
+     "text": "Mention its sensory nerve supply"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Soft palate — Greater palatine nerve"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s11.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 12,
+   "section": "Anatomy",
+   "title": "Spot 12",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the colored area"
+    },
+    {
+     "label": "B",
+     "text": "Mention the muscle attached"
+    },
+    {
+     "label": "C",
+     "text": "Mention its insertion"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Temporalis muscle — insertion at coronoid process of mandible"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s12.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 13,
+   "section": "Anatomy",
+   "title": "Spot 13",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify structure no.1"
+    },
+    {
+     "label": "B",
+     "text": "What part of the pharynx is it related to"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Pharyngeal recess — Nasopharynx"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s13.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 14,
+   "section": "Anatomy",
+   "title": "Spot 14",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure no.1"
+    },
+    {
+     "label": "B",
+     "text": "Where does the duct open"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Parotid gland — oral vestibule"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s14.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 15,
+   "section": "Anatomy",
+   "title": "Spot 15",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure no.1"
+    },
+    {
+     "label": "B",
+     "text": "Mention one artery inside it"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Parotid gland — External carotid artery"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s15.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 16,
+   "section": "Anatomy",
+   "title": "Spot 16",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the orifice e"
+    },
+    {
+     "label": "B",
+     "text": "Mention its surface anatomy"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Pylorus — L1 vertebral level"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s16.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 17,
+   "section": "Anatomy",
+   "title": "Spot 17",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure b"
+    },
+    {
+     "label": "B",
+     "text": "Mention one structure related to it"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Caudate lobe of liver — Inferior vena cava"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s17.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 18,
+   "section": "Anatomy",
+   "title": "Spot 18",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the pointed structure b"
+    },
+    {
+     "label": "B",
+     "text": "Mention one of its origin"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Quadratus lumborum — iliac crest"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s18.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 19,
+   "section": "Anatomy",
+   "title": "Spot 19",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify structure h"
+    },
+    {
+     "label": "B",
+     "text": "Mention one muscle posterior to it"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Body of stomach — Psoas major"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s19.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 20,
+   "section": "Anatomy",
+   "title": "Spot 20",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure no.4"
+    },
+    {
+     "label": "B",
+     "text": "Mention a vessel on its infrolaterl surface"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Submandibular gland — facial vein"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s20.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 21,
+   "section": "Anatomy",
+   "title": "Spot 21",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure d"
+    },
+    {
+     "label": "B",
+     "text": "Mention its boundaries"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Bare area of liver — coronary ligament (upper & lower layers)"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s21.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 22,
+   "section": "Anatomy",
+   "title": "Spot 22",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure e"
+    },
+    {
+     "label": "B",
+     "text": "Mention its lymphatic drainage"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Head of pancreas — pancreatic lymph nodes"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s22.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 23,
+   "section": "Anatomy",
+   "title": "Spot 23",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure c"
+    },
+    {
+     "label": "B",
+     "text": "Mention how is it made"
+    },
+    {
+     "label": "C",
+     "text": "Mention 3 tributaries"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Inferior vena cava — union of right & left common iliac veins"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s23.jpg"
+   ]
+  },
+  {
+   "subject": "Anatomy",
+   "n": 24,
+   "section": "Anatomy",
+   "title": "Spot 24",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the pointed structure d"
+    },
+    {
+     "label": "B",
+     "text": "Mention the ligament attached"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Lesser curvature of stomach — lesser omentum"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s24.jpg"
+   ]
+  },
+  {
+   "subject": "Physiology",
+   "n": 25,
+   "section": "Physiology",
+   "title": "Spot 25",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Mention the BMI equation"
+    },
+    {
+     "label": "B",
+     "text": "Calculate the BMI of a girl that is 70 kg and 170 cm"
+    },
+    {
+     "label": "C",
+     "text": "Comment on the results"
+    }
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "text": "BMI equation = weight (kg) / height squared (m2)."
+    },
+    {
+     "label": "B",
+     "text": "BMI = 70 / (1.7)2 = 24.2."
+    },
+    {
+     "label": "C",
+     "text": "BMI result — Normal."
+    }
+   ],
+   "marks": 3,
+   "images": []
+  },
+  {
+   "subject": "Physiology",
+   "n": 26,
+   "section": "Physiology",
+   "title": "Spot 26",
+   "questions": [
+    {
+     "label": "",
+     "text": "Mention the Mifflin equation"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Mifflin equation (female): BMR = 10W + 6.25H - 5A - 161"
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Physiology",
+   "n": 27,
+   "section": "Physiology",
+   "title": "Spot 27",
+   "questions": [
+    {
+     "label": "",
+     "text": "What is the active metabolic rate of a sedentary woman whose resting metabolic rate is 1500 kcal"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Active metabolic rate (sedentary) = RMR x 1.2 = 1500 x 1.2 = 1800 kcal"
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Physiology",
+   "n": 28,
+   "section": "Physiology",
+   "title": "Spot 28",
+   "questions": [
+    {
+     "label": "",
+     "text": "What is the most accurate test to determine obesity"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Most accurate test to determine obesity: DEXA scan"
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Physiology",
+   "n": 29,
+   "section": "Physiology",
+   "title": "Spot 29",
+   "questions": [
+    {
+     "label": "",
+     "text": "What is the most accurate test to diagnose abdominal obesity"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Most accurate test for abdominal obesity: Waist circumference"
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Physiology",
+   "n": 30,
+   "section": "Physiology",
+   "title": "Spot 30",
+   "questions": [
+    {
+     "label": "",
+     "text": "The healthy waist circumference of an adult American woman is less than ......"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Healthy waist circumference for adult American woman < 88 cm"
+    }
+   ],
+   "marks": 1,
+   "images": []
+  },
+  {
+   "subject": "Physiology",
+   "n": 31,
+   "section": "Physiology",
+   "title": "Spot 31",
+   "questions": [
+    {
+     "label": "",
+     "text": "The tape measure is made from"
+    },
+    {
+     "label": "A",
+     "text": "leather"
+    },
+    {
+     "label": "B",
+     "text": "silicon"
+    },
+    {
+     "label": "C",
+     "text": "plastic"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Measuring tape is made of plastic"
+    }
+   ],
+   "marks": 4,
+   "images": []
+  },
+  {
+   "subject": "Histology",
+   "n": 32,
+   "section": "Histology",
+   "title": "Spot 32",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the photo"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure at 6"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Pyloroduodenal junction — pyloric sphincter — gastric pits"
+    }
+   ],
+   "marks": 2,
+   "images": [
+    "/assets/practical/day1/s32.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 33,
+   "section": "Histology",
+   "title": "Spot 33",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the structure"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure 1"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure 6"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Taste bud — cleft between adjacent supporting cells"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s33.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 34,
+   "section": "Histology",
+   "title": "Spot 34",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure 4"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure 5"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Parotid gland — serous acini — striated duct"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s34.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 35,
+   "section": "Histology",
+   "title": "Spot 35",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure 4"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure 6"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Esophagus — oxyntic cell — enteroendocrine cell"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s35.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 36,
+   "section": "Histology",
+   "title": "Spot 36",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide"
+    },
+    {
+     "label": "B",
+     "text": "Identify the diagram"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure 2"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Liver — gall bladder — submucosa"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s36.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 37,
+   "section": "Histology",
+   "title": "Spot 37",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the diagram"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure at 2"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure 3"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Pancreas — Islets of Langerhans — pancreatic lobules"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s37.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 38,
+   "section": "Histology",
+   "title": "Spot 38",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure 2"
+    },
+    {
+     "label": "C",
+     "text": "Identify the diagram"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Ileum — Peyer's patches in submucosa"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s38.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 39,
+   "section": "Histology",
+   "title": "Spot 39",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide"
+    },
+    {
+     "label": "B",
+     "text": "Identify the diagram"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure with arrow"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Jejunum — pancreatic acini — centroacinar cell"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s39.jpg",
+    "/assets/practical/day1/s39b.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 40,
+   "section": "Histology",
+   "title": "Spot 40",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the slide"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure 1"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure 4"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Anal canal — internal anal sphincter — skin"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s40.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 41,
+   "section": "Histology",
+   "title": "Spot 41",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the diagram"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure 4"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure 8"
+    }
+   ],
+   "answers": [
+    {
+     "label": "",
+     "text": "Short gastric pits — submucosa"
+    }
+   ],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s41.jpg"
+   ]
+  },
+  {
+   "subject": "Histology",
+   "n": 43,
+   "section": "Histology",
+   "title": "Spot 43",
+   "questions": [
+    {
+     "label": "A",
+     "text": "Identify the diagram"
+    },
+    {
+     "label": "B",
+     "text": "Identify the pointed structure 2"
+    },
+    {
+     "label": "C",
+     "text": "Identify the pointed structure 3"
+    }
+   ],
+   "answers": [],
+   "marks": 3,
+   "images": [
+    "/assets/practical/day1/s43.jpg"
+   ]
+  }
+ ]
+}
