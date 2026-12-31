@@ -502,6 +502,11 @@
       "name": "NEXAMED - Summary - CNS - Face",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Face.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Posterior-Suboccipital-Triangles.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Posterior - Suboccipital - Triangles",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Posterior-Suboccipital-Triangles.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Scalp.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Scalp",
