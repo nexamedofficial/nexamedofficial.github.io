@@ -12,7 +12,8 @@ Surveyed 05:56 before the first build. Site page: `theory/tropical/index.html`, 
 | 05 Shigellosis | 5pUjrxi3Iwg | NEXAMED-Tropical-Chapter-07-Shigellosis.pdf |
 | 06 Campylobacter | aNH4wRKltAI | NEXAMED-Tropical-Chapter-08-Campylobacter.pdf |
 
-Decks with no site row: Chapter-02 Typhoid Fever, Chapter-03 Cholera. There is nowhere on the page
-to link them, so they are not built until main says where they belong. Decks live in
+Decks with no site row: Chapter-02 Typhoid Fever, Chapter-03 Cholera. Main's decision of 05:57: build
+them normally and put their cards in the "Lecture summaries" section of the mind-map page, named by
+chapter. No new row on the theory page. Decks live in
 `assets/materials/tropical-medicine/pdf/`. Row numbers stay as the site has them; the deck's own
 chapter number is written in each summary's header.
