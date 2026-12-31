@@ -502,6 +502,11 @@
       "name": "NEXAMED - Summary - CNS - Blood - Supply",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Blood-Supply.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Brain-Stem.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Brain - Stem",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Brain-Stem.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Branchial-Apparatus.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Branchial - Apparatus",
