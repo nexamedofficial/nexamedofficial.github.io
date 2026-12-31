@@ -492,6 +492,11 @@
       "name": "NEXAMED - Practical - Histology - Book - GIT",
       "href": "/assets/materials/books/NEXAMED-Practical-Histology-Book-GIT.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Anterior-Triangle.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Anterior - Triangle",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Anterior-Triangle.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Cavity.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Cranial - Cavity",
