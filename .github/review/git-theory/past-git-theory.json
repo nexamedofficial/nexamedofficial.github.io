@@ -92,7 +92,8 @@
        "page": "18-19"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper1-2.png"
     },
     {
      "n": 3,
@@ -703,7 +704,8 @@
        "page": "259"
       }
      ],
-     "needs_review": true
+     "needs_review": true,
+     "figure": "/assets/figures/git-paper1-2.png"
     },
     {
      "n": 3,
@@ -1055,7 +1057,8 @@
        "page": "30"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper1-2.png"
     },
     {
      "n": 3,
@@ -1274,7 +1277,8 @@
        "page": "152"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper1-2.png"
     },
     {
      "n": 3,
@@ -1462,7 +1466,8 @@
        "page": "132"
       }
      ],
-     "needs_review": true
+     "needs_review": true,
+     "figure": "/assets/figures/git-paper1-2.png"
     },
     {
      "n": 3,
@@ -1501,7 +1506,8 @@
        "page": "72"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper1-33.png"
     },
     {
      "n": 4,
@@ -1548,7 +1554,8 @@
        "page": "72, 87"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper1-33.png"
     }
    ]
   },
@@ -3953,7 +3960,8 @@
        "page": "36"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper3-1.png"
     },
     {
      "n": 2,
@@ -3992,7 +4000,8 @@
        "page": "9"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper3-1.png"
     },
     {
      "n": 3,
@@ -4086,7 +4095,8 @@
        "page": "11"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper3-4.png"
     },
     {
      "n": 5,
@@ -4133,7 +4143,8 @@
        "page": "14"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper3-5.png"
     },
     {
      "n": 6,
@@ -5731,7 +5742,8 @@
        "page": "123"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper3-43.png"
     },
     {
      "n": 44,
@@ -5778,7 +5790,8 @@
        "page": "123"
       }
      ],
-     "needs_review": true
+     "needs_review": true,
+     "figure": "/assets/figures/git-paper3-40.png"
     },
     {
      "n": 45,
@@ -5872,7 +5885,8 @@
        "page": "87-88"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper3-46.png"
     },
     {
      "n": 47,
@@ -5919,7 +5933,8 @@
        "page": "116"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper3-43.png"
     },
     {
      "n": 48,
@@ -5966,7 +5981,8 @@
        "page": "100"
       }
      ],
-     "needs_review": true
+     "needs_review": true,
+     "figure": "/assets/figures/git-paper3-43.png"
     },
     {
      "n": 49,
@@ -6060,7 +6076,8 @@
        "page": "129"
       }
      ],
-     "needs_review": true
+     "needs_review": true,
+     "figure": "/assets/figures/git-paper3-46.png"
     },
     {
      "n": 52,
@@ -6624,7 +6641,8 @@
        "page": "123"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper3-4.png"
     },
     {
      "n": 65,
@@ -10311,7 +10329,8 @@
        "page": "92"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper4-49.png"
     },
     {
      "n": 50,
@@ -10350,7 +10369,8 @@
        "page": "152"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper4-49.png"
     }
    ]
   },
@@ -10781,7 +10801,8 @@
        "page": "95-96"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper5-9.png"
     },
     {
      "n": 10,
@@ -10828,7 +10849,8 @@
        "page": "179"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper5-9.png"
     },
     {
      "n": 11,
@@ -11439,7 +11461,8 @@
        "page": "95"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper5-23.png"
     },
     {
      "n": 24,
@@ -11486,7 +11509,8 @@
        "page": "67"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper5-23.png"
     },
     {
      "n": 25,
@@ -18662,7 +18686,8 @@
        "page": "84"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper7-56.png"
     },
     {
      "n": 9,
@@ -18803,7 +18828,8 @@
        "page": "115"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper7-59.png"
     },
     {
      "n": 12,
@@ -19038,7 +19064,8 @@
        "page": "62"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper7-64.png"
     },
     {
      "n": 17,
@@ -20424,7 +20451,8 @@
        "page": "23"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper8-3.png"
     },
     {
      "n": 4,
@@ -20471,7 +20499,8 @@
        "page": "66"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper8-4.png"
     },
     {
      "n": 5,
@@ -20510,7 +20539,8 @@
        "page": "39"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper8-4.png"
     },
     {
      "n": 6,
@@ -21653,7 +21683,8 @@
        "page": "87"
       }
      ],
-     "needs_review": true
+     "needs_review": true,
+     "figure": "/assets/figures/git-paper8-30.png"
     },
     {
      "n": 31,
@@ -21700,7 +21731,8 @@
        "page": "133"
       }
      ],
-     "needs_review": false
+     "needs_review": false,
+     "figure": "/assets/figures/git-paper8-30.png"
     },
     {
      "n": 32,

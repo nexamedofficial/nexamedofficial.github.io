@@ -49,7 +49,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper1-2.png"
  },
  {
   "id": "paper1:3",
@@ -862,7 +863,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper1-33.png"
  },
  {
   "id": "paper1:34",
@@ -889,7 +891,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper1-33.png"
  },
  {
   "id": "paper2:1",
@@ -2262,7 +2265,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper3-1.png"
  },
  {
   "id": "paper3:2",
@@ -2285,7 +2289,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper3-1.png"
  },
  {
   "id": "paper3:3",
@@ -2339,7 +2344,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper3-4.png"
  },
  {
   "id": "paper3:5",
@@ -2366,7 +2372,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper3-5.png"
  },
  {
   "id": "paper3:6",
@@ -3311,7 +3318,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": "The key or the wording has not been confirmed against the books.",
+  "figure": "/assets/figures/git-paper3-40.png"
  },
  {
   "id": "paper3:41",
@@ -3392,7 +3400,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper3-43.png"
  },
  {
   "id": "paper3:44",
@@ -3419,7 +3428,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": "The key or the wording has not been confirmed against the books.",
+  "figure": "/assets/figures/git-paper3-43.png"
  },
  {
   "id": "paper3:45",
@@ -3473,7 +3483,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": "The key or the wording has not been confirmed against the books.",
+  "figure": "/assets/figures/git-paper3-46.png"
  },
  {
   "id": "paper3:47",
@@ -5920,7 +5931,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper4-49.png"
  },
  {
   "id": "paper4:50",
@@ -5943,7 +5955,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper4-49.png"
  },
  {
   "id": "paper5:1",
@@ -6186,7 +6199,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper5-9.png"
  },
  {
   "id": "paper5:10",
@@ -6213,7 +6227,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper5-9.png"
  },
  {
   "id": "paper5:11",
@@ -6564,7 +6579,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper5-23.png"
  },
  {
   "id": "paper5:24",
@@ -6591,7 +6607,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper5-23.png"
  },
  {
   "id": "paper5:25",
@@ -10747,7 +10764,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper7-56.png"
  },
  {
   "id": "paper7:57",
@@ -10828,7 +10846,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper7-59.png"
  },
  {
   "id": "paper7:60",
@@ -10963,7 +10982,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper7-64.png"
  },
  {
   "id": "paper7:65",
@@ -11757,7 +11777,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper8-3.png"
  },
  {
   "id": "paper8:4",
@@ -11784,7 +11805,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper8-4.png"
  },
  {
   "id": "paper8:5",
@@ -11807,7 +11829,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper8-4.png"
  },
  {
   "id": "paper8:6",
@@ -12466,7 +12489,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": "The key or the wording has not been confirmed against the books.",
+  "figure": "/assets/figures/git-paper8-30.png"
  },
  {
   "id": "paper8:31",
@@ -12493,7 +12517,8 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": ""
+  "flag": "",
+  "figure": "/assets/figures/git-paper8-30.png"
  },
  {
   "id": "paper8:32",

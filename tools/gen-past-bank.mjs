@@ -91,7 +91,9 @@ for (const exam of exams) {
       stem: q.stem || '',
       options,
       correctLabel: String(q.correctLabel || '').toLowerCase(),
-      flag: ''
+      flag: '',
+      ...(q.figure ? { figure: q.figure } : {}),
+      ...(q.figureCaption ? { figureCaption: q.figureCaption } : {})
     });
     const rats = (q.optionRationales || []).map((r) => ({ label: String(r.label || '').toLowerCase(), reason: r.reason || '' }));
     const wrong = options.filter((o) => o.label !== String(q.correctLabel || '').toLowerCase()).map((o) => o.label);
