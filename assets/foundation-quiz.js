@@ -1013,8 +1013,8 @@
     const flagSentence = flagText ? (/[.!?]$/.test(flagText) ? flagText : flagText + '.') : '';
     noteEl.textContent = flagged
       ? (flagText
-        ? 'Marked for review: ' + flagSentence + ' It works as usual.'
-        : 'Marked for review: the key or the wording of this question is still being checked. It works as usual.')
+        ? 'Still being checked: ' + flagSentence.replace(/^./, (c) => c.toLowerCase())
+        : 'Still being checked: the key or the wording of this question.')
       : '';
     noteEl.hidden = !flagged;
     paintBookmark(q);
