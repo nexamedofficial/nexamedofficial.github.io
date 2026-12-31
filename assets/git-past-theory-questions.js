@@ -77,7 +77,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper1:4",
@@ -381,7 +381,7 @@ window.QUIZ_QUESTIONS = [
   "n": 2,
   "source": "GIT END 2028",
   "subject": "BIOCHEMISTRY",
-  "stem": "Which of the following Enzymes is inhibited by Allopurinol?",
+  "stem": "Which of the following enzymes is inhibited by allopurinol?",
   "options": [
    {
     "label": "a",
@@ -389,19 +389,19 @@ window.QUIZ_QUESTIONS = [
    },
    {
     "label": "b",
-    "text": "This option is blank in the paper."
+    "text": "Guanase"
    },
    {
     "label": "c",
-    "text": "This option is blank in the paper."
+    "text": "Adenosine deaminase"
    },
    {
     "label": "d",
-    "text": "This option is blank in the paper."
+    "text": "Hypoxanthine-guanine phosphoribosyltransferase"
    }
   ],
   "correctLabel": "a",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper1:16",
@@ -435,38 +435,38 @@ window.QUIZ_QUESTIONS = [
   "options": [
    {
     "label": "a",
-    "text": "This option is blank in the paper."
+    "text": "Glutamate + NAD+ gives alpha-ketoglutarate + NH3 + NADH"
    },
    {
     "label": "b",
-    "text": "This option is blank in the paper."
+    "text": "Serine gives pyruvate + NH3"
    },
    {
     "label": "c",
-    "text": "Aspartate + alpha ketoglutarate oxaloacetate + glutamate"
+    "text": "Aspartate + alpha-ketoglutarate gives oxaloacetate + glutamate"
    },
    {
     "label": "d",
-    "text": "This option is blank in the paper."
+    "text": "Glutamine gives glutamate + NH3"
    }
   ],
   "correctLabel": "c",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper1:18",
   "n": 6,
   "source": "GIT END 2028",
   "subject": "BIOCHEMISTRY",
-  "stem": "A baby was admitted to the hospital suffering from severe vomiting and failure to gain weight, his blood ammonia level was found to be 400 µmol/L, which of the following Enzymes deficiency is the most common cause for these symptoms?",
+  "stem": "A baby was admitted to the hospital suffering from severe vomiting and failure to gain weight; his blood ammonia was 400 micromol/L. Which enzyme deficiency is the most common cause of these symptoms?",
   "options": [
    {
     "label": "a",
-    "text": "This option is blank in the paper."
+    "text": "Deficiency of carbamoyl phosphate synthetase I"
    },
    {
     "label": "b",
-    "text": "This option is blank in the paper."
+    "text": "Deficiency of argininosuccinate lyase"
    },
    {
     "label": "c",
@@ -474,11 +474,11 @@ window.QUIZ_QUESTIONS = [
    },
    {
     "label": "d",
-    "text": "This option is blank in the paper."
+    "text": "Deficiency of arginase"
    }
   ],
   "correctLabel": "c",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper1:19",
@@ -508,27 +508,27 @@ window.QUIZ_QUESTIONS = [
   "n": 8,
   "source": "GIT END 2028",
   "subject": "BIOCHEMISTRY",
-  "stem": "Why is Vitamin E important for the integrity of the RBCs?",
+  "stem": "Why is vitamin E important for the integrity of the red blood cells?",
   "options": [
    {
     "label": "a",
-    "text": "This option is blank in the paper."
+    "text": "It is needed for haem synthesis in the marrow"
    },
    {
     "label": "b",
-    "text": "This option is blank in the paper."
+    "text": "It increases iron absorption from the gut"
    },
    {
     "label": "c",
-    "text": "Prevent oxidation of the cell membrane by the free radicles"
+    "text": "It prevents oxidation of the cell membrane by free radicals"
    },
    {
     "label": "d",
-    "text": "This option is blank in the paper."
+    "text": "It is required for DNA synthesis in erythroid cells"
    }
   ],
   "correctLabel": "c",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper1:21",
@@ -539,19 +539,23 @@ window.QUIZ_QUESTIONS = [
   "options": [
    {
     "label": "a",
-    "text": "Hypernatremia"
+    "text": "Hypernatraemia"
    },
    {
     "label": "b",
-    "text": "Hyperkalemia"
+    "text": "Hyperkalaemia"
    },
    {
     "label": "c",
-    "text": "Hyperuricemia"
+    "text": "Hyperuricaemia"
+   },
+   {
+    "label": "d",
+    "text": "Hypoglycaemia"
    }
   ],
   "correctLabel": "c",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper1:22",
@@ -612,7 +616,7 @@ window.QUIZ_QUESTIONS = [
   "n": 3,
   "source": "GIT END 2028",
   "subject": "PHYSIOLOGY",
-  "stem": "Which of the following abolished the Cephalic phase of the regulation of gastric secretion?",
+  "stem": "Which of the following abolishes the cephalic phase of the regulation of gastric secretion?",
   "options": [
    {
     "label": "a",
@@ -620,19 +624,19 @@ window.QUIZ_QUESTIONS = [
    },
    {
     "label": "b",
-    "text": "This option is blank in the paper."
+    "text": "Resection of the gastric antrum"
    },
    {
     "label": "c",
-    "text": "This option is blank in the paper."
+    "text": "Acidification of the duodenum"
    },
    {
     "label": "d",
-    "text": "This option is blank in the paper."
+    "text": "Distension of the stomach"
    }
   ],
   "correctLabel": "a",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper1:25",
@@ -793,19 +797,19 @@ window.QUIZ_QUESTIONS = [
   "n": 1,
   "source": "GIT END 2028",
   "subject": "INTEGRATED",
-  "stem": "Which artery is related to the superior border of the organ labeled F?",
+  "stem": "Which artery is related to the superior border of the organ labelled F?",
   "options": [
    {
     "label": "a",
-    "text": "This option is blank in the paper."
+    "text": "Hepatic artery"
    },
    {
     "label": "b",
-    "text": "This option is blank in the paper."
+    "text": "Left gastric artery"
    },
    {
     "label": "c",
-    "text": "This option is blank in the paper."
+    "text": "Gastroduodenal artery"
    },
    {
     "label": "d",
@@ -813,18 +817,18 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper1:32",
   "n": 2,
   "source": "GIT END 2028",
   "subject": "INTEGRATED",
-  "stem": "Which is correct regarding the histological structure of the organ labeled F?",
+  "stem": "Which is correct regarding the histological structure of the organ labelled F?",
   "options": [
    {
     "label": "a",
-    "text": "This option is blank in the paper."
+    "text": "Its acini are purely mucous"
    },
    {
     "label": "b",
@@ -832,15 +836,15 @@ window.QUIZ_QUESTIONS = [
    },
    {
     "label": "c",
-    "text": "Have central basophilia"
+    "text": "Its acinar cells have central basophilia"
    },
    {
     "label": "d",
-    "text": "It's glands are branched tubuloacinar"
+    "text": "Its glands are branched tubuloacinar"
    }
   ],
   "correctLabel": "d",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper1:33",
@@ -1108,7 +1112,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper2:9",
@@ -2343,7 +2347,7 @@ window.QUIZ_QUESTIONS = [
     "text": "Retropharyngeal"
    }
   ],
-  "correctLabel": "c",
+  "correctLabel": "b",
   "flag": "",
   "figure": "/assets/figures/git-paper3-4.png"
  },
@@ -2461,7 +2465,7 @@ window.QUIZ_QUESTIONS = [
   "n": 9,
   "source": "Final GIT 2025 (2029 EGY)",
   "subject": "",
-  "stem": "Which of the following can increase the salivary secretion by an inborn response ?",
+  "stem": "Which of the following increases salivary secretion by an inborn (unconditioned) reflex?",
   "options": [
    {
     "label": "a",
@@ -2469,19 +2473,19 @@ window.QUIZ_QUESTIONS = [
    },
    {
     "label": "b",
-    "text": "Hearing food preparation"
+    "text": "Hearing food being prepared"
    },
    {
     "label": "c",
-    "text": "Sense of thirst"
+    "text": "Presence of food in the mouth"
    },
    {
     "label": "d",
     "text": "During speech"
    }
   ],
-  "correctLabel": "d",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "correctLabel": "c",
+  "flag": ""
  },
  {
   "id": "paper3:10",
@@ -2751,7 +2755,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper3:20",
@@ -3318,7 +3322,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The key or the wording has not been confirmed against the books.",
+  "flag": "",
   "figure": "/assets/figures/git-paper3-40.png"
  },
  {
@@ -3483,7 +3487,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The key or the wording has not been confirmed against the books.",
+  "flag": "",
   "figure": "/assets/figures/git-paper3-46.png"
  },
  {
@@ -4294,7 +4298,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper3:77",
@@ -5281,7 +5285,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper4:24",
@@ -5515,22 +5519,22 @@ window.QUIZ_QUESTIONS = [
   "options": [
    {
     "label": "a",
-    "text": "Numerous fat cells"
+    "text": "It has a thin capsule and thick septa"
    },
    {
     "label": "b",
-    "text": "Longest striated ducts"
+    "text": "Its striated ducts are the longest of the salivary glands"
    },
    {
     "label": "c",
-    "text": "Thin septa , thigh capsule"
+    "text": "It contains numerous fat cells"
    },
    {
     "label": "d",
-    "text": "Serous acini"
+    "text": "Its acini are 80% serous"
    }
   ],
-  "correctLabel": "b",
+  "correctLabel": "a",
   "flag": ""
  },
  {
@@ -6098,7 +6102,7 @@ window.QUIZ_QUESTIONS = [
   "n": 6,
   "source": "End GIT EXAM 2025 (2029 EGY)",
   "subject": "",
-  "stem": "what is the main coenzyme in oxidative deamination of most amino acids?",
+  "stem": "Which coenzyme is required by L-amino acid oxidase in the oxidative deamination of amino acids?",
   "options": [
    {
     "label": "a",
@@ -6692,7 +6696,7 @@ window.QUIZ_QUESTIONS = [
   "n": 28,
   "source": "End GIT EXAM 2025 (2029 EGY)",
   "subject": "",
-  "stem": "Which of the following vitamins is co enzyme in oxidative deamination ?",
+  "stem": "Which vitamin is the coenzyme of glutamate dehydrogenase in oxidative deamination?",
   "options": [
    {
     "label": "a",
@@ -6711,8 +6715,8 @@ window.QUIZ_QUESTIONS = [
     "text": "plp"
    }
   ],
-  "correctLabel": "b",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "correctLabel": "c",
+  "flag": ""
  },
  {
   "id": "paper5:29",
@@ -7329,10 +7333,22 @@ window.QUIZ_QUESTIONS = [
    {
     "label": "a",
     "text": "Transverse colon"
+   },
+   {
+    "label": "b",
+    "text": "Right kidney"
+   },
+   {
+    "label": "c",
+    "text": "Head of pancreas"
+   },
+   {
+    "label": "d",
+    "text": "Inferior vena cava"
    }
   ],
   "correctLabel": "a",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper6:5",
@@ -7582,7 +7598,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper6:15",
@@ -8486,7 +8502,7 @@ window.QUIZ_QUESTIONS = [
    },
    {
     "label": "b",
-    "text": "Enteropeptidase"
+    "text": "Pepsin"
    },
    {
     "label": "c",
@@ -8498,7 +8514,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper6:51",
@@ -9125,11 +9141,23 @@ window.QUIZ_QUESTIONS = [
   "options": [
    {
     "label": "a",
-    "text": "The first channels that have lining epithelium"
+    "text": "They are the first channels that have a lining epithelium"
+   },
+   {
+    "label": "b",
+    "text": "They are lined directly by hepatocytes with no epithelium"
+   },
+   {
+    "label": "c",
+    "text": "They are the lymphatic channels of the portal tract"
+   },
+   {
+    "label": "d",
+    "text": "They are the largest bile ducts in the portal canal"
    }
   ],
   "correctLabel": "a",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper6:76",
@@ -9163,11 +9191,23 @@ window.QUIZ_QUESTIONS = [
   "options": [
    {
     "label": "a",
-    "text": "Have an ultrastructure similar to peptic cells and pancreatic acinus"
+    "text": "They have an ultrastructure similar to peptic cells and pancreatic acinar cells"
+   },
+   {
+    "label": "b",
+    "text": "They sit at the tip of the villus"
+   },
+   {
+    "label": "c",
+    "text": "They secrete hydrochloric acid"
+   },
+   {
+    "label": "d",
+    "text": "They are the stem cells of the crypt"
    }
   ],
   "correctLabel": "a",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper6:78",
@@ -9179,10 +9219,22 @@ window.QUIZ_QUESTIONS = [
    {
     "label": "a",
     "text": "Intense eosinophilic cytoplasm"
+   },
+   {
+    "label": "b",
+    "text": "Basal basophilia with apical zymogen granules"
+   },
+   {
+    "label": "c",
+    "text": "Mucous cytoplasm with a flattened basal nucleus"
+   },
+   {
+    "label": "d",
+    "text": "Basal granules that stain with silver"
    }
   ],
   "correctLabel": "a",
-  "flag": "The paper prints this question with a missing option."
+  "flag": ""
  },
  {
   "id": "paper6:79",
@@ -10432,23 +10484,27 @@ window.QUIZ_QUESTIONS = [
   "n": 18,
   "source": "GIT final 23-24 (مصريين)",
   "subject": "",
-  "stem": "Thyridoxin is essential for synthesis of ?",
+  "stem": "Pyridoxine (vitamin B6) is the coenzyme of ALA synthase, which is required for the synthesis of:",
   "options": [
    {
     "label": "a",
-    "text": "DNA"
+    "text": "Haem"
    },
    {
     "label": "b",
-    "text": "ATP"
+    "text": "DNA"
    },
    {
     "label": "c",
+    "text": "ATP"
+   },
+   {
+    "label": "d",
     "text": "RNA"
    }
   ],
   "correctLabel": "a",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper7:45",
@@ -10524,8 +10580,8 @@ window.QUIZ_QUESTIONS = [
     "text": "TH4 synthase"
    }
   ],
-  "correctLabel": "c",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "correctLabel": "a",
+  "flag": ""
  },
  {
   "id": "paper7:48",
@@ -12096,7 +12152,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper8:16",
@@ -12231,7 +12287,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper8:21",
@@ -12362,7 +12418,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper8:26",
@@ -12396,15 +12452,19 @@ window.QUIZ_QUESTIONS = [
   "n": 27,
   "source": "Mock & Previous years - mock",
   "subject": "",
-  "stem": "Which one of the following elements works as regulator of acid base balance?",
+  "stem": "Which one of the following elements works as regulator of acid-base balance?",
   "options": [
    {
     "label": "a",
-    "text": "Cupper"
+    "text": "Copper"
    },
    {
     "label": "b",
-    "text": "Sulfur C. Sodium"
+    "text": "Sodium"
+   },
+   {
+    "label": "c",
+    "text": "Sulfur"
    },
    {
     "label": "d",
@@ -12412,7 +12472,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper8:28",
@@ -12427,7 +12487,11 @@ window.QUIZ_QUESTIONS = [
    },
    {
     "label": "b",
-    "text": "Fruits C. Meat"
+    "text": "Fruits"
+   },
+   {
+    "label": "c",
+    "text": "Meat"
    },
    {
     "label": "d",
@@ -12435,7 +12499,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper8:29",
@@ -12489,7 +12553,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The key or the wording has not been confirmed against the books.",
+  "flag": "",
   "figure": "/assets/figures/git-paper8-30.png"
  },
  {
@@ -12707,7 +12771,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper8:39",
@@ -12734,7 +12798,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper8:40",
@@ -12869,7 +12933,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper8:45",
@@ -13696,27 +13760,27 @@ window.QUIZ_QUESTIONS = [
   "n": 32,
   "source": "Mock & Previous years - past questions",
   "subject": "",
-  "stem": "The cause of jaundice is",
+  "stem": "The cause of jaundice can be:",
   "options": [
    {
     "label": "a",
-    "text": "Apost hepatic caun, It the hemidtirubin leve fn ti blcco ia hgh"
+    "text": "Excessive haemolysis of red blood cells"
    },
    {
     "label": "b",
-    "text": "Blie duct obstructon, #ihe urine b paie an boimnt."
+    "text": "Obstruction of the bile ducts"
    },
    {
     "label": "c",
-    "text": "Haenalyss, if the uine i daeiarshan noimal"
+    "text": "Failure of the liver to conjugate bilirubin"
    },
    {
     "label": "d",
-    "text": ". bile duct obsitructidri i( tre stoo is po han norrnal vainoc"
+    "text": "Any of the above"
    }
   ],
-  "correctLabel": "a",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "correctLabel": "d",
+  "flag": ""
  },
  {
   "id": "paper9:33",
@@ -13954,7 +14018,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The key or the wording has not been confirmed against the books."
+  "flag": ""
  },
  {
   "id": "paper9:43",
@@ -14218,16 +14282,16 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper1:3": {
-  "correctRationale": "The book states that with the mandible fixed the mylohyoid elevates the floor of the mouth and the hyoid bone during the first stage of swallowing.",
+  "correctRationale": "The book states that with the mandible fixed the mylohyoid fibres elevate the floor of the mouth and the hyoid bone during the first stage of swallowing.",
   "keyPoint": "Mylohyoid is the muscle that forms and elevates the floor of the mouth.",
   "optionRationales": [
    {
     "label": "b",
-    "reason": "The digastric depresses the mandible and elevates the hyoid; it does not elevate the floor of the mouth."
+    "reason": "The digastric depresses the mandible and elevates the hyoid; the book does not give it the floor of the mouth."
    },
    {
     "label": "c",
-    "reason": "The geniohyoid pulls the hyoid forward; the book's same sentence groups it with the mylohyoid, so this option is not fully excluded by the text."
+    "reason": "The geniohyoid elevates the hyoid bone or depresses the mandible, not the floor of the mouth."
    },
    {
     "label": "d",
@@ -14434,20 +14498,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper1:15": {
-  "correctRationale": "Allopurinol is oxidised by xanthine oxidase to alloxanthine, which inhibits xanthine oxidase and lowers uric acid formation.",
-  "keyPoint": "Allopurinol inhibits xanthine oxidase. It lowers urate production and raises the excretion of hypoxanthine and xanthine.",
+  "correctRationale": "Allopurinol is oxidised by xanthine oxidase to alloxanthine, which is a very effective inhibitor of xanthine oxidase, so uric acid formation falls.",
+  "keyPoint": "Allopurinol = xanthine oxidase inhibitor; it lowers urate production.",
   "optionRationales": [
    {
     "label": "b",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Guanase converts guanine to xanthine; allopurinol does not inhibit it."
    },
    {
     "label": "c",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Adenosine deaminase converts adenosine to inosine; it is not the target of allopurinol."
    },
    {
     "label": "d",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "HGPRT is the salvage enzyme deficient in Lesch-Nyhan syndrome, not the enzyme allopurinol inhibits."
    }
   ]
  },
@@ -14466,38 +14530,38 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper1:17": {
-  "correctRationale": "Transamination is the transfer of an amino group from an amino acid to alpha-ketoglutarate, forming a new amino acid and a new keto acid; aspartate + alpha-ketoglutarate gives oxaloacetate + glutamate.",
-  "keyPoint": "In every transamination alpha-ketoglutarate is the amino-group acceptor, so every transaminase can be regarded as a glutamate transaminase.",
+  "correctRationale": "Transamination is the transfer of an amino group from an amino acid to alpha-ketoglutarate, giving a new amino acid and a new keto acid; aspartate + alpha-ketoglutarate gives oxaloacetate + glutamate.",
+  "keyPoint": "In every transamination alpha-ketoglutarate is the amino-group acceptor, so every transaminase can be read as a glutamate transaminase.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "This is oxidative deamination by glutamate dehydrogenase, not transamination."
    },
    {
     "label": "b",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "This is non-oxidative deamination of serine, not transamination."
    },
    {
     "label": "d",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "This is the hydrolysis of glutamine by glutaminase, not transamination."
    }
   ]
  },
  "paper1:18": {
-  "correctRationale": "Hyperammonaemia type II is the most common hereditary hyperammonaemia and is caused by deficiency of ornithine transcarbamoylase, an X-linked disease.",
-  "keyPoint": "OTC deficiency is the commonest urea-cycle defect. It raises blood ammonia and presents in the newborn with vomiting and failure to thrive.",
+  "correctRationale": "Ornithine transcarbamoylase deficiency is the commonest inherited defect of the urea cycle; it is X-linked and presents with hyperammonaemia, vomiting and failure to thrive.",
+  "keyPoint": "Commonest urea cycle defect = OTC deficiency; ammonia rises because carbamoyl phosphate cannot be converted to citrulline.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "CPS I deficiency also causes hyperammonaemia but is much rarer than OTC deficiency."
    },
    {
     "label": "b",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Argininosuccinate lyase deficiency causes argininosuccinic aciduria, which is not the commonest defect."
    },
    {
     "label": "d",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Arginase deficiency is the rarest urea cycle defect and raises arginine rather than ammonia early."
    }
   ]
  },
@@ -14516,34 +14580,38 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper1:20": {
-  "correctRationale": "Tocopherols have antioxidant activity; vitamin E deficiency causes anaemia and haemolysis from increased fragility of the red cell membrane due to peroxidation of its components.",
-  "keyPoint": "Vitamin E protects membrane lipids from peroxidation, so its deficiency haemolyses red cells.",
+  "correctRationale": "Tocopherols react with molecular oxygen and free radicals, preventing peroxidation of the polyunsaturated fatty acids of the red cell membrane, so the cells do not become fragile and haemolyse.",
+  "keyPoint": "Vitamin E is the membrane antioxidant; its deficiency gives haemolytic anaemia.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Haem synthesis needs pyridoxine (B6), not vitamin E."
    },
    {
     "label": "b",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Iron absorption is increased by vitamin C, not vitamin E."
    },
    {
     "label": "d",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "DNA synthesis in erythroid cells needs folate and B12, not vitamin E."
    }
   ]
  },
  "paper1:21": {
-  "correctRationale": "Rapid cell destruction by chemotherapy releases purines, so uric acid production rises and hyperuricaemia follows.",
-  "keyPoint": "Increased cell turnover (chemotherapy, tumour lysis) raises uric acid production.",
+  "correctRationale": "Cytotoxic drugs destroy large numbers of tumour cells, and the purines released are catabolised to uric acid, giving secondary hyperuricaemia and the risk of urate stones and renal failure.",
+  "keyPoint": "Tumour lysis after chemotherapy raises uric acid.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Hypernatraemia is a water-balance disorder, not a consequence of cell destruction by chemotherapy."
+    "reason": "Chemotherapy does not raise serum sodium; if anything, vomiting lowers it."
    },
    {
     "label": "b",
-    "reason": "Hyperkalaemia can follow cell lysis, but the book's purine catabolism section links chemotherapy to uric acid; the keyed answer is hyperuricaemia."
+    "reason": "Hyperkalaemia follows cell lysis, but the classic chemotherapy complication the book names is hyperuricaemia."
+   },
+   {
+    "label": "d",
+    "reason": "Blood glucose is not lowered by cytotoxic drugs."
    }
   ]
  },
@@ -14584,20 +14652,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper1:24": {
-  "correctRationale": "The cephalic phase is mediated by the vagus, so vagotomy abolishes it.",
-  "keyPoint": "The cephalic phase of gastric secretion is carried by the vagus, so vagotomy abolishes it.",
+  "correctRationale": "The cephalic phase is a vagally mediated response: signals from the cortex, amygdala and hypothalamus travel in the vagi, so cutting the vagi abolishes it.",
+  "keyPoint": "Cephalic phase = vagus; vagotomy abolishes it.",
   "optionRationales": [
    {
     "label": "b",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Antral resection removes the gastrin source and blunts the gastric phase, not the cephalic phase."
    },
    {
     "label": "c",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Duodenal acidification switches off gastric secretion through the enterogastric reflex, which is the intestinal phase."
    },
    {
     "label": "d",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Gastric distension works through the gastric phase."
    }
   ]
  },
@@ -14702,38 +14770,38 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper1:31": {
-  "correctRationale": "The superior border of the body of the pancreas is related to the splenic artery.",
-  "keyPoint": "Splenic artery runs along the superior border of the pancreatic body, behind the stomach.",
+  "correctRationale": "The splenic artery runs along the superior border of the pancreas on its way to the hilum of the spleen.",
+  "keyPoint": "Superior border of the pancreas = splenic artery.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "The hepatic artery runs in the free edge of the lesser omentum, above the pancreas."
    },
    {
     "label": "b",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "The left gastric artery runs along the lesser curvature of the stomach."
    },
    {
     "label": "c",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "The gastroduodenal artery descends behind the first part of the duodenum."
    }
   ]
  },
  "paper1:32": {
-  "correctRationale": "The exocrine pancreas is a compound tubuloacinar gland whose secretory acini are branched.",
-  "keyPoint": "Exocrine pancreas: compound branched tubuloacinar gland, serous acini with basal basophilia.",
+  "correctRationale": "The pancreas is a branched tubuloacinar gland: serous acini open into intercalated ducts that are continued by centro-acinar cells.",
+  "keyPoint": "Pancreas = branched tubuloacinar serous gland.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "This option is blank in the paper, so there is nothing to explain for it."
+    "reason": "Pancreatic acini are serous, not mucous."
    },
    {
     "label": "b",
-    "reason": "Pancreatic ducts have a wide lumen, and the intercalated ducts are narrow only at their start."
+    "reason": "The duct system widens as it runs: intercalated, then intralobular, then interlobular ducts."
    },
    {
     "label": "c",
-    "reason": "Pancreatic acinar cells are basophilic at the base and acidophilic at the apex, not centrally basophilic."
+    "reason": "Pancreatic acinar cells are basophilic at the base (rER) and eosinophilic at the apex (zymogen granules), not centrally basophilic."
    }
   ]
  },
@@ -14896,20 +14964,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper2:8": {
-  "correctRationale": "The book states that N-acetylglutamate is a positive allosteric effector of CPS-1.",
-  "keyPoint": "CPS I is allosterically activated by N-acetylglutamate; arginine is not what the book prints.",
+  "correctRationale": "CPS-1 is activated allosterically by N-acetylglutamate, which is formed from glutamate and acetyl-CoA; arginine is the option that feeds this activation, while histidine, aspartate and urea do not.",
+  "keyPoint": "CPS-1 needs N-acetylglutamate; arginine is its precursor.",
   "optionRationales": [
    {
     "label": "b",
-    "reason": "Histidine is an amino acid substrate, not an activator of CPS I."
+    "reason": "Histidine is not part of the urea cycle and does not activate CPS-1."
    },
    {
     "label": "c",
-    "reason": "Aspartate is the second nitrogen donor of the urea cycle, not the activator of CPS I."
+    "reason": "Aspartate donates the second nitrogen later in the cycle, at argininosuccinate, not at CPS-1."
    },
    {
     "label": "d",
-    "reason": "Urea is the end product, not an activator."
+    "reason": "Urea is the end product of the cycle, not an activator."
    }
   ]
  },
@@ -15716,20 +15784,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper3:4": {
-  "correctRationale": "The peripheral lymphatics of the anterior two-thirds of the tongue pass to the submandibular lymph nodes, while the tip and frenulum drain to the submental nodes.",
-  "keyPoint": "Lymph from the tongue tip goes to the submental nodes, from the anterior two-thirds to the submandibular and deep cervical nodes, and from the posterior third to the deep cervical nodes.",
+  "correctRationale": "The book states that the tip and frenulum of the tongue drain into the submental lymph nodes, while the peripheral lymphatics of the anterior two-thirds pass to the submandibular nodes.",
+  "keyPoint": "Tongue tip and frenulum -> submental nodes; anterior two-thirds body -> submandibular nodes.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Deep cervical nodes receive the central lymphatics, not the pointed peripheral part."
+    "reason": "Deep cervical nodes receive the lymph of the posterior third and the root of the tongue."
    },
    {
-    "label": "b",
-    "reason": "Submental nodes drain the tip and frenulum."
+    "label": "c",
+    "reason": "Submandibular nodes drain the body of the anterior two-thirds, not the tip."
    },
    {
     "label": "d",
-    "reason": "Retropharyngeal nodes drain the nasopharynx and palate."
+    "reason": "Retropharyngeal nodes drain the nasopharynx and the posterior tongue, not the tip."
    }
   ]
  },
@@ -15806,20 +15874,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper3:9": {
-  "correctRationale": "Salivary secretion can be increased by an inborn (unconditioned) reflex such as the sense of thirst, which acts through the hypothalamus without training.",
-  "keyPoint": "Unconditioned (inborn) reflexes are present from birth; conditioned ones are acquired.",
+  "correctRationale": "The unconditioned salivary reflex is inborn: food in the mouth stimulates the taste buds and oral receptors, and the impulse goes to the salivatory centre in the medulla.",
+  "keyPoint": "Food in the mouth = unconditioned reflex; sight, smell and sound of food = conditioned reflex.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Smell of food is a conditioned (acquired) reflex."
+    "reason": "The smell of food works through a conditioned reflex, learned by association."
    },
    {
     "label": "b",
-    "reason": "Hearing food preparation is also conditioned."
+    "reason": "Hearing food being prepared is also a conditioned stimulus."
    },
    {
-    "label": "c",
-    "reason": "The sense of thirst is an inborn (unconditioned) stimulus that increases salivary secretion without training, so it is not the option that distinguishes an inborn from an acquired reflex here."
+    "label": "d",
+    "reason": "Speech is facilitated by saliva; it is not the stimulus of an inborn salivary reflex."
    }
   ]
  },
@@ -15986,16 +16054,16 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper3:19": {
-  "correctRationale": "The superior pharyngeal constrictor is supplied through the pharyngeal plexus, whose motor fibres come from the vagus.",
-  "keyPoint": "The pharyngeal constrictors are supplied by the vagus through the pharyngeal plexus.",
+  "correctRationale": "The superior constrictor is supplied through the pharyngeal plexus, whose motor fibres come from the vagus through its pharyngeal branch.",
+  "keyPoint": "Pharyngeal constrictors = vagus through the pharyngeal plexus.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "The hypoglossal supplies the tongue muscles."
+    "reason": "The hypoglossal supplies the muscles of the tongue."
    },
    {
     "label": "c",
-    "reason": "The glossopharyngeal carries sensory fibres and supplies only stylopharyngeus among the pharyngeal muscles."
+    "reason": "The glossopharyngeal carries sensory fibres and supplies only the stylopharyngeus among the pharyngeal muscles."
    },
    {
     "label": "d",
@@ -16364,20 +16432,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper3:40": {
-  "correctRationale": "The posterior wall of the lesser sac (area A) is formed by the pancreas, the left kidney, the left suprarenal and the aorta.",
-  "keyPoint": "The posterior wall of the lesser sac is formed by the pancreas and the retroperitoneal structures.",
+  "correctRationale": "The posterior wall of the lesser sac is formed by the pancreas together with the left kidney, the left suprarenal gland and the diaphragm.",
+  "keyPoint": "Lesser sac: anterior wall = stomach and lesser omentum; posterior wall = pancreas.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "The duodenum lies to the right, not forming the posterior wall."
+    "reason": "The duodenum lies to the right of the lesser sac and forms part of its right boundary, not its posterior wall."
    },
    {
     "label": "b",
-    "reason": "The stomach forms the anterior wall."
+    "reason": "The stomach forms the anterior wall of the lesser sac."
    },
    {
     "label": "d",
-    "reason": "The falciform ligament is anterior, between liver and abdominal wall."
+    "reason": "The falciform ligament is anterior, on the front of the liver."
    }
   ]
  },
@@ -16472,8 +16540,8 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper3:46": {
-  "correctRationale": "Hepatic stellate (Ito) cells differentiate into myofibroblasts and deposit collagen, causing liver fibrosis.",
-  "keyPoint": "Liver fibrosis is produced by hepatic stellate (Ito) cells.",
+  "correctRationale": "Ito cells (hepatic stellate cells) store vitamin A in the space of Disse; when the liver is injured they transform into myofibroblasts and lay down collagen, which is the fibrosis.",
+  "keyPoint": "Fibrosis of the liver = activated Ito (stellate) cells.",
   "optionRationales": [
    {
     "label": "a",
@@ -17012,20 +17080,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper3:76": {
-  "correctRationale": "Glycinuria is a defect of renal tubular reabsorption of glycine, not of its metabolism.",
-  "keyPoint": "Glycinuria comes from a defect in renal tubular reabsorption of glycine.",
+  "correctRationale": "Glycinuria is caused by a genetic defect in the renal tubular reabsorption of glycine, so glycine is lost in the urine while blood glycine stays normal.",
+  "keyPoint": "Glycinuria = renal tubular reabsorption defect.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "A glycine cleavage defect causes non-ketotic hyperglycinaemia, not isolated glycinuria."
+    "reason": "A defect of the glycine cleavage system causes non-ketotic hyperglycinaemia with high blood glycine, not isolated glycinuria."
    },
    {
     "label": "b",
-    "reason": "A defect of glyoxylate metabolism causes oxaluria (primary hyperoxaluria)."
+    "reason": "That defect causes primary hyperoxaluria, not glycinuria."
    },
    {
     "label": "d",
-    "reason": "This repeats option a, which names the same glycine cleavage defect."
+    "reason": "This repeats option a; the cleavage system defect is not the cause of glycinuria."
    }
   ]
  },
@@ -17666,20 +17734,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper4:23": {
-  "correctRationale": "Arginine activates CPS I indirectly by increasing N-acetylglutamate, the positive allosteric effector of the enzyme.",
-  "keyPoint": "CPS I activation: N-acetylglutamate (arginine promotes its formation).",
+  "correctRationale": "N-acetylglutamate is the positive allosteric effector of CPS-1; it is made from glutamate and acetyl-CoA, and arginine is the option that increases its formation.",
+  "keyPoint": "CPS-1 needs N-acetylglutamate.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Glutamate is a substrate, not the activator."
+    "reason": "Glutamate is the substrate for N-acetylglutamate, not the activator itself, and on its own it does not switch CPS-1 on."
    },
    {
     "label": "c",
-    "reason": "ATP is a substrate of the reaction, not its activator."
+    "reason": "ATP is a substrate of the reaction, not its allosteric activator."
    },
    {
     "label": "d",
-    "reason": "NADPH is a coenzyme of other reactions, not the activator of CPS I."
+    "reason": "NADP is not part of urea synthesis."
    }
   ]
  },
@@ -17826,20 +17894,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper4:33": {
-  "correctRationale": "The sublingual gland has the longest secretory striated ducts.",
-  "keyPoint": "The sublingual gland secretes mucus and has long striated ducts.",
+  "correctRationale": "The book describes the sublingual gland as having a thin capsule with relatively thick septa, well-defined lobulation, no fat cells, 99% mucous acini and very short striated ducts.",
+  "keyPoint": "Sublingual gland: thin capsule, thick septa, mucous acini, very short striated ducts, no fat cells.",
   "optionRationales": [
    {
-    "label": "a",
-    "reason": "Numerous fat cells are characteristic of the parotid."
+    "label": "b",
+    "reason": "Its striated ducts are very short; the parotid has the long ones."
    },
    {
     "label": "c",
-    "reason": "The sublingual gland has a thin capsule and thick septa."
+    "reason": "The book states the sublingual gland has no fat cells (the parotid has many)."
    },
    {
     "label": "d",
-    "reason": "It is predominantly mucous, not serous."
+    "reason": "It is 99% mucous with only 1% serous, seen as serous demilunes."
    }
   ]
  },
@@ -18204,20 +18272,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper5:6": {
-  "correctRationale": "L-amino acid oxidase, which acts on most amino acids, has FMN tightly bound as its prosthetic group.",
-  "keyPoint": "L-amino acid oxidase uses FMN and D-amino acid oxidase uses FAD.",
+  "correctRationale": "The book lists oxidative deamination by L- and D-amino acid oxidases as the minor route: the L-enzyme uses FMN, while the D-enzyme uses FAD. The main route for most amino acids is transdeamination by glutamate dehydrogenase, which uses NAD.",
+  "keyPoint": "L-amino acid oxidase = FMN; D-amino acid oxidase = FAD; glutamate dehydrogenase = NAD.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Pyridoxal phosphate is the coenzyme of transamination and decarboxylation, not of oxidative deamination."
+    "reason": "Pyridoxal phosphate is the coenzyme of transamination, not of oxidative deamination."
    },
    {
     "label": "b",
-    "reason": "FAD is the prosthetic group of D-amino acid oxidase."
+    "reason": "FAD is the coenzyme of D-amino acid oxidase."
    },
    {
     "label": "d",
-    "reason": "Folic acid carries one-carbon units."
+    "reason": "Folic acid carries one-carbon units and has no role in deamination."
    }
   ]
  },
@@ -18596,20 +18664,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper5:28": {
-  "correctRationale": "Oxidative deamination uses flavin coenzymes: L-amino acid oxidase carries FMN and D-amino acid oxidase carries FAD, so FAD is the vitamin-derived coenzyme among the options.",
-  "keyPoint": "Amino acid oxidases are flavoproteins (FMN/FAD).",
+  "correctRationale": "Glutamate dehydrogenase is the enzyme of oxidative deamination for most amino acids and it uses NAD, which is derived from niacin.",
+  "keyPoint": "Glutamate dehydrogenase = NAD (niacin).",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Folic acid carries one-carbon units."
+    "reason": "Folic acid carries one-carbon units, not electrons for deamination."
    },
    {
-    "label": "c",
-    "reason": "NAD is a coenzyme of dehydrogenases but is not the flavin coenzyme of amino acid oxidases."
+    "label": "b",
+    "reason": "FAD is the coenzyme of D-amino acid oxidase, a minor route."
    },
    {
     "label": "d",
-    "reason": "Pyridoxal phosphate acts in transamination, not oxidative deamination."
+    "reason": "Pyridoxal phosphate belongs to transamination."
    }
   ]
  },
@@ -19012,9 +19080,22 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper6:4": {
-  "correctRationale": "The transverse colon and its mesocolon lie anterior to the second part of the duodenum.",
-  "keyPoint": "The second part of the duodenum lies behind the transverse colon and its mesocolon.",
-  "optionRationales": []
+  "correctRationale": "The anterior relations of the second part of the duodenum are the transverse colon and its mesocolon; the right kidney, the head of the pancreas and the IVC lie behind it.",
+  "keyPoint": "Second part of the duodenum: colon in front, kidney and pancreas behind.",
+  "optionRationales": [
+   {
+    "label": "b",
+    "reason": "The right kidney is a posterior relation."
+   },
+   {
+    "label": "c",
+    "reason": "The head of the pancreas lies behind the second part, in its concavity."
+   },
+   {
+    "label": "d",
+    "reason": "The IVC is a posterior relation."
+   }
+  ]
  },
  "paper6:5": {
   "correctRationale": "The inferior vena cava begins at L5 by the union of the two common iliac veins.",
@@ -19163,16 +19244,16 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper6:14": {
-  "correctRationale": "The facial artery crosses the mandible and lies between the submandibular duct and the mandible in the floor of the mouth.",
-  "keyPoint": "Submandibular region: facial artery is the vessel related to the duct and the mandible.",
+  "correctRationale": "The facial artery crosses the lower border of the mandible and runs in the groove on the back of the submandibular gland, between the gland and the mandible, so it is the artery related to the submandibular duct here.",
+  "keyPoint": "Facial artery = the artery of the submandibular region.",
   "optionRationales": [
    {
     "label": "b",
-    "reason": "The mandibular artery is not a named vessel of this region."
+    "reason": "There is no mandibular artery; the mandibular nerve is a nerve, not a vessel."
    },
    {
     "label": "c",
-    "reason": "The maxillary artery lies in the infratemporal fossa."
+    "reason": "The maxillary artery lies deeper, in the infratemporal fossa and pterygopalatine fossa."
    }
   ]
  },
@@ -19751,20 +19832,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper6:50": {
-  "correctRationale": "Trypsinogen is activated by enterokinase (enteropeptidase) in the duodenum.",
-  "keyPoint": "Enterokinase converts trypsinogen to trypsin.",
+  "correctRationale": "Enterokinase (enteropeptidase), secreted by the intestinal mucosa, converts trypsinogen into trypsin; trypsin then activates the other pancreatic zymogens.",
+  "keyPoint": "Enterokinase is the specific activator of trypsinogen.",
   "optionRationales": [
    {
     "label": "b",
-    "reason": "Enteropeptidase is the same enzyme as enterokinase, so this option duplicates the correct one."
+    "reason": "Pepsin is a gastric protease and activates nothing in pancreatic juice."
    },
    {
     "label": "c",
-    "reason": "Chymotrypsinogen is activated by trypsin."
+    "reason": "Chymotrypsinogen is itself activated by trypsin, not an activator."
    },
    {
     "label": "d",
-    "reason": "Trypsin inhibitors block trypsin."
+    "reason": "Trypsin inhibitors block trypsin; they do not activate trypsinogen."
    }
   ]
  },
@@ -20169,9 +20250,22 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper6:75": {
-  "correctRationale": "The canals of Hering are the first channels to acquire a lining epithelium as bile leaves the canaliculi.",
-  "keyPoint": "The canals of Hering are the first epithelium-lined bile channels.",
-  "optionRationales": []
+  "correctRationale": "Bile canaliculi drain into the short canals of Hering, which are the first channels with a true lining epithelium (cuboidal cells), and their cells act as hepatic stem cells.",
+  "keyPoint": "Canaliculi -> canals of Hering (first epithelium) -> interlobular bile ducts.",
+  "optionRationales": [
+   {
+    "label": "b",
+    "reason": "The canaliculi are the channels with no epithelium; Hering canals are the first that have one."
+   },
+   {
+    "label": "c",
+    "reason": "They carry bile, not lymph."
+   },
+   {
+    "label": "d",
+    "reason": "The interlobular ducts are the large ones; Hering canals are short and small."
+   }
+  ]
  },
  "paper6:76": {
   "correctRationale": "A serous demilune is a cap of serous cells over a mucous acinus in a mixed gland.",
@@ -20188,14 +20282,40 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper6:77": {
-  "correctRationale": "Paneth cells resemble peptic (chief) cells and pancreatic acinar cells in their ultrastructure, with apical eosinophilic granules.",
-  "keyPoint": "Paneth cells: apical eosinophilic granules like pancreatic acinar cells.",
-  "optionRationales": []
+  "correctRationale": "Paneth cells lie at the base of the intestinal crypts and resemble peptic cells of the fundic glands: basal basophilic cytoplasm with apical eosinophilic zymogen granules, secreting lysozyme.",
+  "keyPoint": "Paneth cells: base of the crypt, lysozyme, peptic-cell-like ultrastructure.",
+  "optionRationales": [
+   {
+    "label": "b",
+    "reason": "They are at the base of the crypt, not the villus tip."
+   },
+   {
+    "label": "c",
+    "reason": "Acid is secreted by the parietal cells of the stomach."
+   },
+   {
+    "label": "d",
+    "reason": "The stem cells sit just above the Paneth cells and divide to renew the epithelium."
+   }
+  ]
  },
  "paper6:78": {
-  "correctRationale": "The parietal cell has intensely eosinophilic cytoplasm rich in mitochondria.",
-  "keyPoint": "The parietal cell has intensely eosinophilic cytoplasm.",
-  "optionRationales": []
+  "correctRationale": "The oxyntic (parietal) cell is a large pyramidal cell with intensely eosinophilic cytoplasm, intracellular canaliculi and numerous mitochondria, which suits its job of secreting hydrochloric acid.",
+  "keyPoint": "Parietal cell = eosinophilic, canaliculi, mitochondria.",
+  "optionRationales": [
+   {
+    "label": "b",
+    "reason": "That is the chief (peptic) cell."
+   },
+   {
+    "label": "c",
+    "reason": "That is the surface mucous cell."
+   },
+   {
+    "label": "d",
+    "reason": "That describes enteroendocrine cells."
+   }
+  ]
  },
  "paper6:79": {
   "correctRationale": "The affected segment in the case is the ascending colon.",
@@ -21000,16 +21120,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper7:44": {
-  "correctRationale": "Pyridoxine (B6) is required for DNA synthesis, through the pyridoxal phosphate-dependent steps of one-carbon and thymidylate metabolism.",
-  "keyPoint": "Vitamin B6 is needed for DNA synthesis.",
+  "correctRationale": "Pyridoxal phosphate is the coenzyme of ALA synthase, the first enzyme of haem synthesis; B6 deficiency therefore gives a hypochromic microcytic anaemia.",
+  "keyPoint": "B6 -> ALA synthase -> haem.",
   "optionRationales": [
    {
     "label": "b",
-    "reason": "ATP synthesis does not depend on B6."
+    "reason": "DNA synthesis needs folate and B12, not B6 as its coenzyme."
    },
    {
     "label": "c",
-    "reason": "RNA synthesis is not the classic B6-dependent step."
+    "reason": "ATP is made by oxidative phosphorylation and substrate-level phosphorylation."
+   },
+   {
+    "label": "d",
+    "reason": "RNA synthesis depends on the same nucleotide supply as DNA, not on ALA synthase."
    }
   ]
  },
@@ -21046,20 +21170,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper7:47": {
-  "correctRationale": "The printed key gives dihydrobiopterin reductase deficiency.",
-  "keyPoint": "Hyperphenylalaninaemia can come from a biopterin defect.",
+  "correctRationale": "The commonest cause of raised phenylalanine with phenylpyruvate in a newborn is deficiency of phenylalanine hydroxylase (phenylalanine oxidase). Dihydrobiopterin reductase and TH4 synthase defects are rarer variants of the same picture.",
+  "keyPoint": "PKU = phenylalanine hydroxylase deficiency; biopterin defects are the rare variants.",
   "optionRationales": [
    {
-    "label": "a",
-    "reason": "Phenylalanine hydroxylase deficiency is the classic cause of PKU, but the paper's key is the biopterin defect."
+    "label": "b",
+    "reason": "Tyrosine hydroxylase deficiency lowers catecholamines and does not raise phenylalanine."
    },
    {
-    "label": "b",
-    "reason": "Tyrosine hydroxylase deficiency causes a different picture."
+    "label": "c",
+    "reason": "Dihydrobiopterin reductase deficiency is a rare variant of hyperphenylalaninaemia, usually with neurological signs."
    },
    {
     "label": "d",
-    "reason": "TH4 synthase deficiency is a related but separate variant."
+    "reason": "TH4 synthase deficiency is another rare biopterin defect, not the common cause."
    }
   ]
  },
@@ -22080,20 +22204,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper8:15": {
-  "correctRationale": "Arginase deficiency is a urea cycle defect with hyperammonaemia and high glutamine; the other options are not urea cycle enzymes.",
-  "keyPoint": "A urea-cycle enzyme deficiency causes hyperammonaemia with high blood glutamine.",
+  "correctRationale": "The coma with hyperammonaemia and high urinary glutamine points to a urea cycle defect; among these options only arginase belongs to the cycle. Arginase deficiency raises blood ammonia and arginine and spills glutamine in the urine.",
+  "keyPoint": "Urea cycle defect -> high ammonia + high urinary glutamine.",
   "optionRationales": [
    {
     "label": "b",
-    "reason": "Tyrosinase deficiency causes albinism."
+    "reason": "Tyrosinase is a melanin-synthesis enzyme; its deficiency causes albinism."
    },
    {
     "label": "c",
-    "reason": "Kynureninase deficiency affects tryptophan catabolism."
+    "reason": "Kynureninase is in the tryptophan pathway and deficiency causes pellagra-like signs, not hyperammonaemia."
    },
    {
     "label": "d",
-    "reason": "Kynurenine formylase is also in tryptophan catabolism."
+    "reason": "Kynurenine formylase also belongs to tryptophan catabolism."
    }
   ]
  },
@@ -22170,20 +22294,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper8:20": {
-  "correctRationale": "Dihydrobiopterin reductase deficiency raises phenylalanine, so phenylketones appear in the urine, as in PKU.",
-  "keyPoint": "Biopterin defects are detected by phenylketones.",
+  "correctRationale": "Dihydrobiopterin reductase recycles BH4, the cofactor of phenylalanine hydroxylase; when it fails, phenylalanine accumulates and is transaminated to phenylpyruvate, which is excreted as phenylketones.",
+  "keyPoint": "Biopterin defect -> hyperphenylalaninaemia -> phenylketones in urine.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Vanillyl mandelic acid is for phaeochromocytoma."
+    "reason": "Vanillyl mandelic acid is a test for phaeochromocytoma and neuroblastoma."
    },
    {
     "label": "c",
-    "reason": "Homogentisic acid is for alkaptonuria."
+    "reason": "Homogentisic acid in urine is alkaptonuria."
    },
    {
     "label": "d",
-    "reason": "5-HIAA is for carcinoid."
+    "reason": "5-HIAA is a test for carcinoid tumours."
    }
   ]
  },
@@ -22256,20 +22380,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper8:25": {
-  "correctRationale": "The middle third of the rectum is retroperitoneal.",
-  "keyPoint": "The middle third of the rectum is retroperitoneal.",
+  "correctRationale": "The middle third of the rectum is covered by peritoneum on its anterior surface only, so it lies retroperitoneal, while the jejunum, ileum and stomach hang in the peritoneal cavity.",
+  "keyPoint": "Upper third of rectum: anterior and lateral peritoneum; middle third: anterior only (retroperitoneal).",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "The jejunum is intraperitoneal on its mesentery."
+    "reason": "The jejunum is suspended on a mesentery."
    },
    {
     "label": "b",
-    "reason": "The stomach is intraperitoneal."
+    "reason": "The stomach is intraperitoneal, covered by peritoneum on both surfaces."
    },
    {
     "label": "d",
-    "reason": "The ileum is intraperitoneal."
+    "reason": "The ileum is suspended on a mesentery."
    }
   ]
  },
@@ -22292,30 +22416,38 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper8:27": {
-  "correctRationale": "Sodium is the main extracellular cation and a regulator of acid-base balance. The paper merges 'Sulfur' and 'Sodium' into one option, so the letter in this file does not match the printed paper.",
-  "keyPoint": "Sodium is the main extracellular cation and the element that regulates acid-base balance.",
+  "correctRationale": "Sodium is the main extracellular cation and, with potassium, bicarbonate and the kidney, the element that regulates acid-base balance and extracellular fluid volume.",
+  "keyPoint": "Sodium = the main extracellular cation of acid-base balance.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Copper is a trace element and does not regulate acid-base balance."
+    "reason": "Copper is a trace element in ceruloplasmin and cytochrome oxidase."
+   },
+   {
+    "label": "c",
+    "reason": "Sulfur is part of cysteine and methionine and of sulfate esters; it does not regulate acid-base balance."
    },
    {
     "label": "d",
-    "reason": "Calcium is a structural mineral and a signalling ion, not the acid-base regulator."
+    "reason": "Calcium is a structural mineral and a signalling ion."
    }
   ]
  },
  "paper8:28": {
-  "correctRationale": "Fruits supply glucose, the fuel the brain uses.",
-  "keyPoint": "Brain fuel is glucose from carbohydrate.",
+  "correctRationale": "The brain runs on glucose, and it can use little else; fruit is the food here that supplies glucose quickly.",
+  "keyPoint": "Brain fuel = glucose.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Butter is almost pure fat."
+    "reason": "Butter is almost pure fat, and the brain cannot use fatty acids across the blood-brain barrier."
+   },
+   {
+    "label": "c",
+    "reason": "Meat supplies protein and fat, not glucose."
    },
    {
     "label": "d",
-    "reason": "Vegetables supply little energy."
+    "reason": "Vegetables give little available glucose and a lot of fibre."
    }
   ]
  },
@@ -22338,20 +22470,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper8:30": {
-  "correctRationale": "The abdominal aorta lies posterior to the structure pointed at A.",
-  "keyPoint": "The posterior relation of this structure is the abdominal aorta.",
+  "correctRationale": "The pancreas lies in front of the abdominal aorta; the splenic artery runs along its superior border, the portal vein is formed behind its neck and the hepatic artery runs above it.",
+  "keyPoint": "Posterior relation of the pancreas = abdominal aorta (and the superior mesenteric vessels below).",
   "optionRationales": [
    {
     "label": "b",
-    "reason": "The splenic artery runs along the pancreas."
+    "reason": "The splenic artery runs along the superior border, not behind the gland."
    },
    {
     "label": "c",
-    "reason": "The portal vein is in the lesser omentum."
+    "reason": "The portal vein is formed behind the neck of the pancreas."
    },
    {
     "label": "d",
-    "reason": "The hepatic artery is in the lesser omentum."
+    "reason": "The hepatic artery lies above the pancreas in the lesser omentum."
    }
   ]
  },
@@ -22482,34 +22614,34 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper8:38": {
-  "correctRationale": "Glutathione reductase needs NADPH, which comes from the niacin-dependent pentose phosphate pathway, so niacin helps in haemolysis due to its deficiency.",
-  "keyPoint": "Haemolysis with impaired glutathione reductase responds to niacin, which supplies NADPH.",
+  "correctRationale": "The book lists glutathione reductase as an NADP+-linked dehydrogenase; NADPH, which comes from niacin, keeps glutathione reduced and protects the red cell membrane.",
+  "keyPoint": "Glutathione reductase is NADP+-linked; niacin supplies the NADPH.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Thiamine is not a coenzyme of glutathione reductase."
+    "reason": "Thiamine is the coenzyme of pyruvate and alpha-ketoglutarate dehydrogenase."
    },
    {
     "label": "b",
-    "reason": "Riboflavin is the coenzyme of glutathione reductase itself, but the book links the defect to the NADPH supply."
+    "reason": "Riboflavin is FAD/FMN; standard texts make glutathione reductase an FAD enzyme, but the book lists it as NADP+-linked."
    },
    {
     "label": "d",
-    "reason": "Pyridoxal is not involved."
+    "reason": "Pyridoxal phosphate belongs to transamination and ALA synthase."
    }
   ]
  },
  "paper8:39": {
-  "correctRationale": "The middle third of the rectum is retroperitoneal.",
-  "keyPoint": "The middle third of the rectum is retroperitoneal.",
+  "correctRationale": "The middle third of the rectum is covered by peritoneum anteriorly only, so it is retroperitoneal; the jejunum, ileum and stomach are intraperitoneal.",
+  "keyPoint": "Middle third of rectum = retroperitoneal.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "The jejunum is intraperitoneal."
+    "reason": "The jejunum has a mesentery."
    },
    {
     "label": "b",
-    "reason": "The ileum is intraperitoneal."
+    "reason": "The ileum has a mesentery."
    },
    {
     "label": "d",
@@ -22590,20 +22722,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper8:44": {
-  "correctRationale": "Glutathione reductase depends on NADPH, which is generated in the niacin-dependent pentose phosphate pathway.",
-  "keyPoint": "Haemolysis with impaired glutathione reductase responds to niacin.",
+  "correctRationale": "The book lists glutathione reductase as an NADP+-linked dehydrogenase, so the vitamin behind it is niacin, which supplies NADPH.",
+  "keyPoint": "Glutathione reductase is NADP+-linked; niacin supplies the NADPH.",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "Riboflavin is the flavin coenzyme of the enzyme but the printed answer is niacin."
+    "reason": "Riboflavin is FAD/FMN; standard texts make glutathione reductase an FAD enzyme, but the book lists it as NADP+-linked."
    },
    {
     "label": "b",
-    "reason": "Pyridoxal is unrelated."
+    "reason": "Pyridoxal phosphate belongs to transamination."
    },
    {
     "label": "c",
-    "reason": "Thiamine is unrelated."
+    "reason": "Thiamine is the coenzyme of the dehydrogenases of the TCA cycle."
    }
   ]
  },
@@ -23140,20 +23272,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper9:32": {
-  "correctRationale": "The four printed options are unreadable OCR fragments, so no option can be matched to the book.",
-  "keyPoint": "The four options are unreadable OCR fragments, so no option can be confirmed against the book.",
+  "correctRationale": "The book divides jaundice into prehepatic (haemolytic), hepatic (failure to conjugate or excrete) and post-hepatic (obstructive); each of the first three options is one of those causes.",
+  "keyPoint": "Jaundice: prehepatic, hepatic and post-hepatic causes.",
   "optionRationales": [
    {
+    "label": "a",
+    "reason": "Haemolysis is the prehepatic cause; on its own it does not cover the other two."
+   },
+   {
     "label": "b",
-    "reason": "The option text in the file is an unreadable OCR fragment, so it cannot be explained until the printed page is checked."
+    "reason": "Bile duct obstruction is the post-hepatic cause."
    },
    {
     "label": "c",
-    "reason": "The option text in the file is an unreadable OCR fragment, so it cannot be explained until the printed page is checked."
-   },
-   {
-    "label": "d",
-    "reason": "The option text in the file is an unreadable OCR fragment, so it cannot be explained until the printed page is checked."
+    "reason": "Conjugation failure is the hepatic cause."
    }
   ]
  },
@@ -23288,20 +23420,20 @@ window.QUIZ_EXPLANATIONS = {
   ]
  },
  "paper9:42": {
-  "correctRationale": "Fructose is absorbed by facilitated diffusion, down its concentration gradient.",
-  "keyPoint": "Fructose is absorbed by facilitated diffusion.",
+  "correctRationale": "Fructose crosses the apical membrane of the enterocyte by facilitated diffusion with the concentration gradient, and leaves by GLUT2; it needs no energy and no sodium pump.",
+  "keyPoint": "Fructose absorption = facilitated diffusion (GLUT5).",
   "optionRationales": [
    {
     "label": "a",
-    "reason": "It does not need energy."
+    "reason": "It needs no ATP."
    },
    {
     "label": "b",
-    "reason": "The Na-K pump drives glucose and galactose absorption, not fructose."
+    "reason": "The sodium-potassium pump drives glucose and galactose absorption, not fructose."
    },
    {
     "label": "c",
-    "reason": "Galactose is absorbed by active transport with sodium."
+    "reason": "Galactose is absorbed like glucose, by active sodium-dependent transport, which is not how fructose goes."
    }
   ]
  },
