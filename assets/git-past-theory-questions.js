@@ -5948,7 +5948,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:1",
   "n": 1,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which peritoneal ligament forms the apex of the bare area of the liver?",
   "options": [
@@ -5975,7 +5975,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:2",
   "n": 2,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Wich of the following describes general fetures of alimentary canal ?",
   "options": [
@@ -6002,7 +6002,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:3",
   "n": 3,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which of the following is the Physiological role of melatonin in humans?",
   "options": [
@@ -6029,7 +6029,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:4",
   "n": 4,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "How many ATP molecules consumed in synthesis of one urea via urea cycle?",
   "options": [
@@ -6056,7 +6056,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:5",
   "n": 5,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "β-Alanine is end product of:",
   "options": [
@@ -6083,7 +6083,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:6",
   "n": 6,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "what is the main coenzyme in oxidative deamination of most amino acids?",
   "options": [
@@ -6110,7 +6110,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:7",
   "n": 7,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "What is the major catabilc pathway of serine?",
   "options": [
@@ -6137,7 +6137,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:8",
   "n": 8,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "What are the end products of the oxidation of glycine via the glycine cleavage system ?",
   "options": [
@@ -6164,7 +6164,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:9",
   "n": 9,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "What is the Arterial supply to this part?",
   "options": [
@@ -6191,7 +6191,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:10",
   "n": 10,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "What is the Histological feature of this part?",
   "options": [
@@ -6218,7 +6218,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:11",
   "n": 11,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "What abolishes hunger contractions?",
   "options": [
@@ -6245,7 +6245,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:12",
   "n": 12,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Regarding lower esophageal movements ..what will be affected by vagotomy?",
   "options": [
@@ -6272,7 +6272,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:13",
   "n": 13,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "The effect of acetylcholine agonist on salivary secretion is producing?",
   "options": [
@@ -6299,7 +6299,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:14",
   "n": 14,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "At which level the facia transversalis is the only posterior to rectus sheath?",
   "options": [
@@ -6326,7 +6326,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:15",
   "n": 15,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which muscle is pierced by the duct of parotid gland?",
   "options": [
@@ -6353,7 +6353,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:16",
   "n": 16,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which of the following is a characteristic feature of Secretory striated duct of salivary glands?",
   "options": [
@@ -6380,7 +6380,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:17",
   "n": 17,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "A 60-year-old male presents to the hospital complaining of severe burning pain around his umbilicus for the past 3 days, followed by the appearance of a cluster of small, fluid-filled vesicles surrounding the umbilicus on . And vesicular rush aroud umbalicus and umblicitis. He reports mild fever and fatigue. On examination, there is herpes zoster infection. Which spinal nerve level is most likely affected umbalical skin in this patient's condition?",
   "options": [
@@ -6407,7 +6407,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:18",
   "n": 18,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which hormone is secreted by adipocytes (fat cells) and acts to abolish appetite center in the brain?",
   "options": [
@@ -6434,7 +6434,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:19",
   "n": 19,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "The bicarbonate in pancreatic juice is secreted from?",
   "options": [
@@ -6461,7 +6461,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:20",
   "n": 20,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "In newborns, shortly after feeding , the intestines often begin to exhibit increased motility and bowel movements. This phenomenon is primarily due to which of the following ?",
   "options": [
@@ -6488,7 +6488,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:21",
   "n": 21,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "A newborn infant feeds well during suckling but consistently prpjactile vomiting shortly after each feeding. What is the most likely anatomical cause of this condition?",
   "options": [
@@ -6515,7 +6515,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:22",
   "n": 22,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which of the following is one of the content of lesser omentum?",
   "options": [
@@ -6542,7 +6542,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:23",
   "n": 23,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "at the right border which of the following artery attached at it ?",
   "options": [
@@ -6569,7 +6569,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:24",
   "n": 24,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "what is the characteristic feature of this organ to allow the maximum expansion when it is filled with food?",
   "options": [
@@ -6596,7 +6596,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:25",
   "n": 25,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "what is the Characteristic feature of functional unit of the liver?",
   "options": [
@@ -6623,7 +6623,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:26",
   "n": 26,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Vomiting due to stimulation of the chemoreceptor trigger zone (CTZ) is most likely initiated by which of the following?",
   "options": [
@@ -6650,7 +6650,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:27",
   "n": 27,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "The lymphatic drainage from the area lower half of anal canal goes to which group of lymph nodes?",
   "options": [
@@ -6673,7 +6673,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:28",
   "n": 28,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which of the following vitamins is co enzyme in oxidative deamination ?",
   "options": [
@@ -6700,7 +6700,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:29",
   "n": 29,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which of the following vitamins share in oxidative decarboxylation?",
   "options": [
@@ -6727,7 +6727,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:30",
   "n": 30,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Formation of the portal vein is behind which part of pancreas?",
   "options": [
@@ -6754,7 +6754,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:31",
   "n": 31,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "If there is an injury to the gastroduodenal artery, which part of the duodenum would be primarily affected in terms of blood supply?",
   "options": [
@@ -6781,7 +6781,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:32",
   "n": 32,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Patient with epigastric poin and cardiac burn .. endoscopic examination show peptic ulcer...gastric secretion with high HCl ..this because he take medication for 6 monthes ... what's the action of this medication?",
   "options": [
@@ -6808,7 +6808,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:33",
   "n": 33,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "What's the enzyme defect in orotic ociduria?",
   "options": [
@@ -6835,7 +6835,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:34",
   "n": 34,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "What is the enzyme inhibited by ouabain?",
   "options": [
@@ -6862,7 +6862,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:35",
   "n": 36,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which part of the liver covering by peritoneum?",
   "options": [
@@ -6889,7 +6889,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:36",
   "n": 37,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "What is the main regulatory of small intestine motility?",
   "options": [
@@ -6916,7 +6916,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:37",
   "n": 38,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Gallbladder bile differs from hepatic bile by?",
   "options": [
@@ -6943,7 +6943,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:38",
   "n": 39,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "If inflammation occurs in the middle ear due to an infection in the nasopharynx, which of the following structures is responsible for transmitting this infection? What connects between them ?",
   "options": [
@@ -6966,7 +6966,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:39",
   "n": 40,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "The \"red margin of the lip is characterized histologically by which of the following features?",
   "options": [
@@ -6989,7 +6989,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:40",
   "n": 41,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "which if the following veins communicate between anterior facial vein & pterygoid plexus?",
   "options": [
@@ -7016,7 +7016,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:41",
   "n": 42,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which muscle is responsible for protrusion and depression of the mandible?",
   "options": [
@@ -7043,7 +7043,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:42",
   "n": 43,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "What is the source of the 2 N atoms in urea?",
   "options": [
@@ -7070,7 +7070,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:43",
   "n": 44,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "patient has fat malabsorption. Which of the following vitamins is most likely to be deficient?",
   "options": [
@@ -7097,7 +7097,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:44",
   "n": 45,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "A man lifting a Dumble of 2kg, which energy system will he use?",
   "options": [
@@ -7124,7 +7124,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:45",
   "n": 46,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which of the following is true about functional surface of hepatocyte ?",
   "options": [
@@ -7151,7 +7151,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:46",
   "n": 47,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "A patient presents with late stage of liver failure. Which of the following patterns of laboratory findings is most likely in liver failure regarding albumin, glucose, and ammonia levels in blood ?",
   "options": [
@@ -7178,7 +7178,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:47",
   "n": 48,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which of the following is a general histological feature of the gastrointestinal tract?",
   "options": [
@@ -7205,7 +7205,7 @@ window.QUIZ_QUESTIONS = [
  {
   "id": "paper5:48",
   "n": 49,
-  "source": "End GIT EXAM 2026 Answers 2",
+  "source": "End GIT EXAM 2025",
   "subject": "",
   "stem": "Which of the following is the histological feature of the cell responsible for this condition (increased gastric acid secretion)?",
   "options": [
