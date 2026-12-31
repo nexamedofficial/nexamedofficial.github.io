@@ -582,6 +582,11 @@
       "name": "NEXAMED - Summary - CNS - Interpeduncular - Fossa",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Interpeduncular-Fossa.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Lateral-Ventricle.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Lateral - Ventricle",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Lateral-Ventricle.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Lymphatics-Head-Neck.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Lymphatics - Head - Neck",
