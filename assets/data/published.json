@@ -257,6 +257,11 @@
       "name": "NEXAMED - Protein - Lecture - 04 - Denaturation - classification - collagen",
       "href": "/assets/materials/biochem/pdf/NEXAMED-Protein-Lecture-04-Denaturation-classification-collagen.pdf"
     },
+    "assets/materials/biochem/pdf/NEXAMED-Salama-Carbohydrate-Part-1-Monosaccharides.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Salama - Carbohydrate - Part - 1 - Monosaccharides",
+      "href": "/assets/materials/biochem/pdf/NEXAMED-Salama-Carbohydrate-Part-1-Monosaccharides.pdf"
+    },
     "assets/materials/biochem/pdf/NEXAMED-Salama-Carbohydrate-Part-2-Monosaccharides-and-Polysaccharides.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Salama - Carbohydrate - Part - 2 - Monosaccharides - and - Polysaccharides",
@@ -271,6 +276,11 @@
       "kind": "bank",
       "name": "NEXAMED - Salama - DNA - Part - 4 - Regulation - and - Mutations",
       "href": "/assets/materials/biochem/pdf/NEXAMED-Salama-DNA-Part-4-Regulation-and-Mutations.pdf"
+    },
+    "assets/materials/biochem/pdf/NEXAMED-Salama-Lipid-Part-2-Complex-lipids.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Salama - Lipid - Part - 2 - Complex - lipids",
+      "href": "/assets/materials/biochem/pdf/NEXAMED-Salama-Lipid-Part-2-Complex-lipids.pdf"
     },
     "assets/materials/biochem/pdf/NEXAMED-Salama-Protein-Part-3-Classification-and-Collagen.pdf": {
       "kind": "bank",
