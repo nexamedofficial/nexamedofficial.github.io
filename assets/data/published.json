@@ -582,6 +582,11 @@
       "name": "NEXAMED - Summary - CNS - Diencephalon",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Diencephalon.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Ear.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Ear",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Ear.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Face.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Face",
