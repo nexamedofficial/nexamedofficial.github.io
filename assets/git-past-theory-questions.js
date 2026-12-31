@@ -76,7 +76,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper1:4",
@@ -550,7 +550,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper1:22",
@@ -1024,7 +1024,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper2:6",
@@ -1105,7 +1105,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper2:9",
@@ -1240,7 +1240,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper2:14",
@@ -2474,7 +2474,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper3:10",
@@ -2636,7 +2636,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper3:16",
@@ -2709,7 +2709,7 @@ window.QUIZ_QUESTIONS = [
    },
    {
     "label": "c",
-    "text": "Fascial"
+    "text": "Facial"
    },
    {
     "label": "d",
@@ -2740,11 +2740,11 @@ window.QUIZ_QUESTIONS = [
    },
    {
     "label": "d",
-    "text": "Fascial"
+    "text": "Facial"
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper3:20",
@@ -3311,7 +3311,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper3:41",
@@ -3419,7 +3419,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper3:45",
@@ -3473,7 +3473,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper3:47",
@@ -4283,7 +4283,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper3:77",
@@ -4634,7 +4634,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper3:90",
@@ -4958,7 +4958,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper4:12",
@@ -5220,7 +5220,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper4:22",
@@ -5270,7 +5270,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper4:24",
@@ -5293,7 +5293,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper4:25",
@@ -6024,7 +6024,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper5:4",
@@ -6132,7 +6132,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper5:8",
@@ -6240,7 +6240,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper5:12",
@@ -6510,7 +6510,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper5:22",
@@ -6564,7 +6564,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper5:24",
@@ -6695,7 +6695,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper5:29",
@@ -6884,7 +6884,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper5:36",
@@ -6938,7 +6938,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper5:38",
@@ -7477,7 +7477,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper6:11",
@@ -7504,7 +7504,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper6:12",
@@ -7565,7 +7565,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper6:15",
@@ -8031,7 +8031,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper6:33",
@@ -8216,7 +8216,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper6:40",
@@ -8481,7 +8481,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper6:51",
@@ -8585,7 +8585,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper6:55",
@@ -8693,7 +8693,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper6:59",
@@ -8831,7 +8831,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper6:65",
@@ -10023,7 +10023,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper7:29",
@@ -10104,7 +10104,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper7:32",
@@ -10431,7 +10431,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper7:45",
@@ -10454,7 +10454,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper7:46",
@@ -10508,7 +10508,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper7:48",
@@ -11622,7 +11622,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper7:90",
@@ -12073,7 +12073,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper8:16",
@@ -12208,7 +12208,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper8:21",
@@ -12339,7 +12339,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper8:26",
@@ -12389,7 +12389,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper8:28",
@@ -12443,7 +12443,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper8:30",
@@ -12659,7 +12659,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper8:38",
@@ -12686,7 +12686,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper8:39",
@@ -12821,7 +12821,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper8:44",
@@ -12875,7 +12875,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "c",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper9:2",
@@ -13706,7 +13706,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper9:35",
@@ -13725,7 +13725,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "a",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper9:36",
@@ -13744,7 +13744,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "b",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper9:37",
@@ -13906,7 +13906,7 @@ window.QUIZ_QUESTIONS = [
    }
   ],
   "correctLabel": "d",
-  "flag": "The wording of this question is still being checked."
+  "flag": "The key or the wording has not been confirmed against the books."
  },
  {
   "id": "paper9:43",

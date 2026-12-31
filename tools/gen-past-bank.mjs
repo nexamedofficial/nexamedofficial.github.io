@@ -110,7 +110,7 @@ for (const exam of exams) {
       if (options.length < 2 || hasBlankOption) bits.push('the paper prints this question with a missing option');
       if (!q.correctRationale) bits.push('the paper does not spell out why the key is right');
       if (missing.length || !q.keyPoint) bits.push('the books do not settle every option');
-      questions[questions.length - 1].flag = (bits.length ? bits.join('; ') : 'the wording of this question is still being checked')
+      questions[questions.length - 1].flag = (bits.length ? bits.join('; ') : 'the key or the wording has not been confirmed against the books')
         .replace(/^./, (c) => c.toUpperCase()) + '.';
     }
     const hasExp = q.correctRationale || q.keyPoint || rats.length || (q.citations || []).length;
