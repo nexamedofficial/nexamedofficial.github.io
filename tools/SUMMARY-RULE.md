@@ -129,7 +129,11 @@ Carlito rather than the dark Manrope band). Those are left alone and listed in t
 ## Lectures that exist only as a video (CNS)
 
 Some rows on the site have a video and no deck. For those the lecture's own audio is the source of
-truth. The audio is the only thing a summary may be built from; a book or OCR text of the subject is
+truth. Where the audio comes from, in order: the owner's own recording of the lecture first, then the
+video's own audio, and a book or OCR text of the subject alongside either one as an assistant only.
+Pulling audio off YouTube is a temporary exception, never the standing method: it breaks YouTube's
+terms even for the owner's own lecture, so it is used only until his own recording is available, and
+each lecture built that way says so in its state file. The audio is the only thing a summary may be built from; a book or OCR text of the subject is
 allowed as an assistant for terminology, spelling and the order of topics, and nothing else. A fact
 that is not in the video does not go into the summary even when the book states it clearly. Say in the
 report which parts of the audio were unclear and what had to be left out because of it.
