@@ -617,6 +617,11 @@
       "name": "NEXAMED - Summary - CNS - Lymphatics - Head - Neck",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Lymphatics-Head-Neck.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Orbit.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Orbit",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Orbit.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Posterior-Suboccipital-Triangles.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Posterior - Suboccipital - Triangles",
