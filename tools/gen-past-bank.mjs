@@ -1,10 +1,10 @@
 /* NEXAMED — a theory past-paper bank on the quiz engine (the Nebras page's engine).
-   Reads assets/data/past-<id>.json and writes:
+   Reads the review file (kept out of the published site, under .github/review/) and writes:
      assets/<id>-questions.js   window.QUIZ_QUESTIONS + window.QUIZ_EXPLANATIONS
      <out>/index.html           the quiz page, cloned from practical/git-nebras/index.html
 
    usage:
-     node tools/gen-past-bank.mjs --data assets/data/past-git.json --id past-git \
+     node tools/gen-past-bank.mjs --data .github/review/git-theory/past-git-theory.json --id past-git \
        --out past-git-quiz/ --title "GIT theory past papers" \
        --eyebrow "NEXAMED / GIT / THEORY PAST PAPERS" --lede "..." \
        --back-href /modules/git --back-label GIT [--strict]
@@ -30,7 +30,7 @@ const flag = (name) => argv.includes('--' + name);
 const DATA_FILE = arg('data', '');
 const ID = arg('id', '');
 if (!DATA_FILE || !ID) {
-  console.error('usage: node tools/gen-past-bank.mjs --data assets/data/past-<id>.json --id <id> --out <dir>/ --title "<title>" [--eyebrow ..] [--lede ..] [--back-href ..] [--back-label ..] [--strict]');
+  console.error('usage: node tools/gen-past-bank.mjs --data .github/review/<subject>/past-<id>.json --id <id> --out <dir>/ --title "<title>" [--eyebrow ..] [--lede ..] [--back-href ..] [--back-label ..] [--strict]');
   process.exit(2);
 }
 const OUT_DIR = (arg('out', ID + '-quiz/') || '').replace(/\/+$/, '') + '/';
