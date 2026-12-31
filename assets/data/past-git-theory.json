@@ -195,7 +195,7 @@
      "options": [
       {
        "label": "a",
-       "text": "Fascial"
+       "text": "Facial"
       },
       {
        "label": "b",
@@ -789,48 +789,6 @@
        "page": "217"
       }
      ],
-     "needs_review": true
-    },
-    {
-     "n": 5,
-     "subject": "BIOCHEMISTRY",
-     "stem": "Which of the following results from copper deficiency?",
-     "options": [
-      {
-       "label": "a",
-       "text": "Wilson's disease"
-      },
-      {
-       "label": "b",
-       "text": "Pellagra"
-      },
-      {
-       "label": "c",
-       "text": "Addison's disease"
-      },
-      {
-       "label": "d",
-       "text": "Rickets"
-      }
-     ],
-     "correctLabel": "d",
-     "correctRationale": "NOT CONFIRMED FROM THE BOOK.",
-     "keyPoint": "",
-     "optionRationales": [
-      {
-       "label": "a",
-       "reason": "Wilson's disease is a disorder of copper metabolism with copper accumulation, not a result of copper deficiency."
-      },
-      {
-       "label": "b",
-       "reason": "Pellagra results from niacin (vitamin B3) deficiency."
-      },
-      {
-       "label": "c",
-       "reason": "Addison's disease is adrenal cortical failure, not a nutritional deficiency."
-      }
-     ],
-     "citations": [],
      "needs_review": true
     },
     {
@@ -20323,7 +20281,7 @@
   },
   {
    "id": "paper8",
-   "title": "Mock & Previos years - mock (pp. 2-13)",
+   "title": "Mock & Previous years - mock",
    "year": "",
    "subject": "",
    "questions": [
@@ -22367,7 +22325,7 @@
   },
   {
    "id": "paper9",
-   "title": "Mock & Previos years - past questions (pp. 14-25)",
+   "title": "Mock & Previous years - past questions",
    "year": "",
    "subject": "",
    "questions": [
@@ -24585,6 +24543,26 @@
      "needs_review": false
     }
    ]
+  }
+ ],
+ "omitted": [
+  {
+   "paper": "GIT END 2028",
+   "stem": "Which of the following results from copper deficiency?",
+   "printed_answer": "D. Rickets",
+   "reason": "The printed key answers Rickets, which vitamin D deficiency causes, not copper deficiency. The answer copper deficiency actually gives (anaemia, loss of hair and skin pigment) is not among the four options, so the question is left out of the bank."
+  },
+  {
+   "paper": "GIT END 2028",
+   "printed_question": 6,
+   "stem": null,
+   "reason": "The paper prints this question blank, with no stem and no options, so there is nothing to ask."
+  },
+  {
+   "paper": "Mock & Previous years - mock",
+   "printed_question": 27,
+   "stem": null,
+   "reason": "The paper gives no answer for this question, in the paper or in any key, so it is left out rather than guessed."
   }
  ]
 }

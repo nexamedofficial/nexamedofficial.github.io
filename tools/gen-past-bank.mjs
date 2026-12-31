@@ -58,9 +58,25 @@ for (const exam of exams) {
     /* the paper's own number can repeat inside one paper (numbering restarts per
        section), so the id carries the position as well and stays unique */
     const id = examId + ':' + (i + 1);
+    /* the printed papers run the next question and the doctor's credit line into the
+       last option; cut them off so an option never carries another question */
+    const cleanOption = (raw) => {
+      let text = String(raw || '');
+      text = text.replace(/\s*By:\s*Dr\.?[\s\S]*$/i, '');
+      text = text.replace(/\s+Questions?\s+\d+\s*(?:and|&)\s*\d+\s+(?:are|is)\s+related[\s\S]*$/i, '');
+      const restart = text.search(/(?:^|\s)(?:\d{1,3}O\.|1OO\.|\d{1,2}\s+(?:What|Which|Why|How|In which|All of|The following)\b)/);
+      if (restart > 0) {
+        text = text.slice(0, restart);
+        /* nothing of the option's own text was left before the next question */
+        if (!/[A-Za-z]/.test(text) && text.trim().length <= 2) text = '';
+      }
+      text = text.replace(/\bT(\d{1,2})O\b/g, 'T$10').replace(/\b(\d{1,2})O\b/g, '$10');
+      text = text.replace(/\b(\d{1,3})\s+O\b(?=\s*degrees)/gi, '$10');
+      return text.trim();
+    };
     const blankOption = 'This option is blank in the paper.';
     const options = (q.options || []).map((o) => {
-      const raw = String(o.text || '').trim();
+      const raw = cleanOption(o.text);
       const printable = /[A-Za-z0-9]/.test(raw) ? raw : blankOption;
       return { label: String(o.label || '').toLowerCase(), text: printable };
     });
