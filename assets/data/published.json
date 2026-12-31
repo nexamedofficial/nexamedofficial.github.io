@@ -507,6 +507,11 @@
       "name": "NEXAMED - Summary - CNS - Cerebrum - I",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cerebrum-I.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cerebrum-II.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Cerebrum - II",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cerebrum-II.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Cavity.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Cranial - Cavity",
