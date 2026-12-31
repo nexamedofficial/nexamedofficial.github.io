@@ -527,6 +527,11 @@
       "name": "NEXAMED - Summary - CNS - Branchial - Apparatus",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Branchial-Apparatus.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-CSF-Circulation.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - CSF - Circulation",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-CSF-Circulation.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cerebellum.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Cerebellum",
@@ -576,6 +581,11 @@
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Face",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Face.pdf"
+    },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Fourth-Ventricle.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Fourth - Ventricle",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Fourth-Ventricle.pdf"
     },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Integrative-Areas.pdf": {
       "kind": "bank",
