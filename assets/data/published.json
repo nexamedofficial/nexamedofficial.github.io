@@ -1182,6 +1182,11 @@
       "name": "NEXAMED - Summary - Physiology - Osmosis",
       "href": "/assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Osmosis.pdf"
     },
+    "assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Parasympathetic-Nervous-System.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - Physiology - Parasympathetic - Nervous - System",
+      "href": "/assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Parasympathetic-Nervous-System.pdf"
+    },
     "assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Passive-Transport.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - Physiology - Passive - Transport",
