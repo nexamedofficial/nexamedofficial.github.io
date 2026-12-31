@@ -125,3 +125,11 @@ lecture that uses it: mk.py inlines the SVGs, so a stale .book.html keeps the ol
 
 The one exception is figures whose title band is part of a different design (a light band drawn in
 Carlito rather than the dark Manrope band). Those are left alone and listed in the batch report.
+
+## Lectures that exist only as a video (CNS)
+
+Some rows on the site have a video and no deck. For those the lecture's own audio is the source of
+truth. The audio is the only thing a summary may be built from; a book or OCR text of the subject is
+allowed as an assistant for terminology, spelling and the order of topics, and nothing else. A fact
+that is not in the video does not go into the summary even when the book states it clearly. Say in the
+report which parts of the audio were unclear and what had to be left out because of it.
