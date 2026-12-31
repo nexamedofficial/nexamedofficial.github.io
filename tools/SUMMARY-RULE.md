@@ -31,6 +31,11 @@ Dr Eman Nabil and Dr Nada Gaber (Nebras) are in scope exactly like Dr Ahmed Sami
 7. Announcements stay under the hold in `/downloads/.push/`. This job never writes announcement copy and never
    creates `HOLD_OFF`.
 
+8. Ranges are written ascending, smallest first. The owner decided this (via main, 2:24): ««6 - 4» ده مدى مقلوب
+   بسبب اتجاه الكتابة. اكتبه «٤–٦» تصاعدي، وطبّق نفس القاعدة على كل مدى في كل ملخص: الأصغر الأول.» A deck that
+   prints a range right-to-left is a text-direction artefact, not a different fact: write 4 - 6, not 6 - 4.
+   Check every built file for reversed ranges before publishing.
+
 ## Pipeline
 
     cd /downloads/pdfwork-l1/book
