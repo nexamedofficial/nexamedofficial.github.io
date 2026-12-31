@@ -607,6 +607,11 @@
       "name": "NEXAMED - Summary - CNS - Scalp",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Scalp.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Third-Ventricle.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Third - Ventricle",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Third-Ventricle.pdf"
+    },
     "assets/materials/embryology/pdf/NEXAMED-Embryology-Fertilization.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Embryology - Fertilization",
