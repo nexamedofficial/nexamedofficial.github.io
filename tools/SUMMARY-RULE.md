@@ -96,3 +96,16 @@ Held: rows 06-09 of the biochemistry set are built and unpublished until the own
 - h22 skin epidermis — 8d621fa2 · h23 the dermis — ec9d39f3 · h24 skin appendages — c9e8b209
 - Each folder `lectures/<key>/` holds the template, the source text and a `state.md` with the deck used, the
   figures, the fixes made, the page and word counts and the publish targets.
+
+## The figure caption (decision of the owner, via main, 05:56)
+
+The reference book for lecture 01 carries ONE caption above a figure: the dark bar with the figure
+title, then the drawing. Our figures were built with a second title bar inside the drawing itself,
+so every figure carries two titles. The owner wants the reference exactly: one caption, above the
+figure, nothing inside it.
+
+Do NOT fix this one file at a time. It is one batch, run after all the content is finished:
+remove the `head(...)` call from every figure script (`/tmp/hE*figs.py`, `/tmp/em*figs.py`,
+`/tmp/aN0*figs.py`, and the tropical and CNS scripts), rebuild each lecture with
+`build_book_pdf.py --k 0`, re-inspect every page as pixels, re-push, and verify served bytes.
+Until that batch runs, new lectures keep the current double-bar style so the site stays uniform.
