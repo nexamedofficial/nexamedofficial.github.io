@@ -1,5 +1,19 @@
 [
   {
+    "id": "upd-bank-nexamed-summary-tropical-cholera-2026-12-31",
+    "date": "2026-12-31",
+    "title": "New on NEXAMED: NEXAMED - Summary - Tropical - Cholera",
+    "href": "/assets/materials/tropical-medicine/pdf/NEXAMED-Summary-Tropical-Cholera.pdf",
+    "kind": "bank"
+  },
+  {
+    "id": "upd-bank-nexamed-summary-tropical-typhoid-fever-2026-12-31",
+    "date": "2026-12-31",
+    "title": "New on NEXAMED: NEXAMED - Summary - Tropical - Typhoid - Fever",
+    "href": "/assets/materials/tropical-medicine/pdf/NEXAMED-Summary-Tropical-Typhoid-Fever.pdf",
+    "kind": "bank"
+  },
+  {
     "id": "upd-bank-nexamed-summary-tropical-campylobacter-2026-12-31",
     "date": "2026-12-31",
     "title": "New on NEXAMED: NEXAMED - Summary - Tropical - Campylobacter",

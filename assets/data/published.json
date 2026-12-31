@@ -1177,6 +1177,11 @@
       "name": "NEXAMED - Summary - Tropical - Campylobacter",
       "href": "/assets/materials/tropical-medicine/pdf/NEXAMED-Summary-Tropical-Campylobacter.pdf"
     },
+    "assets/materials/tropical-medicine/pdf/NEXAMED-Summary-Tropical-Cholera.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - Tropical - Cholera",
+      "href": "/assets/materials/tropical-medicine/pdf/NEXAMED-Summary-Tropical-Cholera.pdf"
+    },
     "assets/materials/tropical-medicine/pdf/NEXAMED-Summary-Tropical-Meningitis.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - Tropical - Meningitis",
@@ -1196,6 +1201,11 @@
       "kind": "bank",
       "name": "NEXAMED - Summary - Tropical - Tetanus - Botulism",
       "href": "/assets/materials/tropical-medicine/pdf/NEXAMED-Summary-Tropical-Tetanus-Botulism.pdf"
+    },
+    "assets/materials/tropical-medicine/pdf/NEXAMED-Summary-Tropical-Typhoid-Fever.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - Tropical - Typhoid - Fever",
+      "href": "/assets/materials/tropical-medicine/pdf/NEXAMED-Summary-Tropical-Typhoid-Fever.pdf"
     },
     "assets/materials/tropical-medicine/pdf/NEXAMED-Tropical-Chapter-01-Rabies.pdf": {
       "kind": "bank",
