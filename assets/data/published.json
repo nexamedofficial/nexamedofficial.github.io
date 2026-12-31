@@ -507,6 +507,11 @@
       "name": "NEXAMED - Summary - CNS - Cranial - Nerves - I",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Nerves-I.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Nerves-II.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Cranial - Nerves - II",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Nerves-II.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Face.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Face",
