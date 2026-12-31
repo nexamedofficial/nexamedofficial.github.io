@@ -572,6 +572,11 @@
       "name": "NEXAMED - Summary - CNS - Cranial - Nerves - Nuclei",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Nerves-Nuclei.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Nerves-V-VIII.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Cranial - Nerves - V - VIII",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Nerves-V-VIII.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Development-Face-Palate-Tongue.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Development - Face - Palate - Tongue",
