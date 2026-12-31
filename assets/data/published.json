@@ -517,6 +517,11 @@
       "name": "NEXAMED - Summary - CNS - Face",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Face.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Lymphatics-Head-Neck.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Lymphatics - Head - Neck",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Lymphatics-Head-Neck.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Posterior-Suboccipital-Triangles.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Posterior - Suboccipital - Triangles",
