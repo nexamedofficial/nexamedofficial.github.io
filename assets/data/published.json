@@ -497,6 +497,11 @@
       "name": "NEXAMED - Summary - CNS - Anterior - Triangle",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Anterior-Triangle.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Basal-Ganglia.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Basal - Ganglia",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Basal-Ganglia.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Blood-Supply.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Blood - Supply",
