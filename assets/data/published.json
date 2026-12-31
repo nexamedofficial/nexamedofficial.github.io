@@ -497,6 +497,11 @@
       "name": "NEXAMED - Summary - CNS - Anterior - Triangle",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Anterior-Triangle.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Branchial-Apparatus.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Branchial - Apparatus",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Branchial-Apparatus.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Cavity.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Cranial - Cavity",
