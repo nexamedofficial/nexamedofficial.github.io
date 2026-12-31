@@ -1162,6 +1162,11 @@
       "name": "NEXAMED - Physiology - Lecture - 40 - Chemical - transmission - in - the - autonomic - nervous - system",
       "href": "/assets/materials/physiology/pdf/NEXAMED-Physiology-Lecture-40-Chemical-transmission-in-the-autonomic-nervous-system.pdf"
     },
+    "assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Homeostasis.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - Physiology - Homeostasis",
+      "href": "/assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Homeostasis.pdf"
+    },
     "assets/materials/tropical-medicine/NEXAMED-Tropical-Medicine-Summaries-Inside-Lessons.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Tropical - Medicine - Summaries - Inside - Lessons",
@@ -1419,7 +1424,7 @@
     },
     "theory/physiology/summary/transport-across-the-cell-membrane/index.html": {
       "kind": "theory",
-      "name": "Lecture 1 · Transport across the cell membrane — the whole lecture",
+      "name": "Lecture 1 · Transport across the cell membrane",
       "href": "/theory/physiology/summary/transport-across-the-cell-membrane/"
     },
     "theory/theory-01-the-cell.html": {
