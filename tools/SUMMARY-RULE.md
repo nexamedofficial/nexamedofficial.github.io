@@ -36,6 +36,12 @@ Dr Eman Nabil and Dr Nada Gaber (Nebras) are in scope exactly like Dr Ahmed Sami
    prints a range right-to-left is a text-direction artefact, not a different fact: write 4 - 6, not 6 - 4.
    Check every built file for reversed ranges before publishing.
 
+9. A deck section that has no row of its own on the site goes into the nearest row as an opening intro, and the
+   file says so in its header. It is never left out, and it never becomes a row of its own. The owner decided this
+   (via main, 3:16): «نفس القاعدة من دلوقتي: أي قسم في أي ديك ملوش صف على الموقع، يدخل مقدمة في أقرب صف ليه — مش
+   يتساب برة.» Applied first to row 21 (Simple epithelium), where sections 01 and 02 open the file ahead of the
+   mapped 03 to 06, and earlier in the same shape to row 15.
+
 ## Pipeline
 
     cd /downloads/pdfwork-l1/book
@@ -85,6 +91,8 @@ Held: rows 06-09 of the biochemistry set are built and unpublished until the own
 - h14 proliferation and differentiation — 02de5ee6 · h15 simple epithelium — b763816a · h16 glandular epithelium — 4291d052
 - h17 epithelial polarity — 5f805b91 · h18 lateral specialization — f9bcaea2 · h19 connective tissue fibers — ab903c0d
 - h20 connective tissue cells — facd523a · h21 types of connective tissue — 138eeeca
+- Eman rows 11 to 21 (histology, Dr Eman tab) are live: 11 c97100df · 12 c49f8b69 · 13 fd2c2cc3 · 14 602dfb8a ·
+  15 62541727 · 16 4386a75d · 17 916ff973 · 18 ad6382cd · 19 58b35e0f · 20 43288f29 · 21 82ebb8cd
 - h22 skin epidermis — 8d621fa2 · h23 the dermis — ec9d39f3 · h24 skin appendages — c9e8b209
 - Each folder `lectures/<key>/` holds the template, the source text and a `state.md` with the deck used, the
   figures, the fixes made, the page and word counts and the publish targets.

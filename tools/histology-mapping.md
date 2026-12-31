@@ -21,13 +21,13 @@ Decks live in assets/materials/histology/pdf/. One deck is a chapter of the book
 | 12 | Cytoskeleton, part 1 | Lecture-21-Cytoskeleton-and-centrosome | 01 |
 | 13 | Centrosome and cell inclusions | Lecture-21 + Lecture-22-Cytoplasmic-inclusions | 21:02 + all 5 |
 | 14 | Nucleus | Lecture-05-The-nucleus | 01 to 09 |
-| 15 | Interphase | The-cell-cycle | 01 to 06 (01 as the short intro; 06 the five checkpoints; owner decision 2026-12-31) |
+| 15 | Interphase | The-cell-cycle | 02 to 05 |
 | 16 | Mitosis | Cell-division | 02 to 06 |
 | 17 | Meiosis | Cell-division | 07 to 09 |
 | 18 | Comparison between mitosis and meiosis | NO DECK SECTION | gap |
 | 19 | Cell proliferation and stem cells | Cell-proliferation-and-differentiation | 01 to 05 |
 | 20 | Cell death | Cell-proliferation-and-differentiation | 06 to 08 |
-| 21 | Simple epithelium, part 1 | Simple-epithelium | 03 to 06 |
+| 21 | Simple epithelium — Part 1 (2025) | Simple-epithelium | 03 to 06, plus 01 and 02 as the opening intro (no other row covers them; owner decision 2026-12-31) |
 | 22 | Pseudostratified columnar epithelium | Pseudostratified-columnar-epithelium | 01, 02 |
 | 23 | Stratified epithelium | Stratified-epithelium | 01 to 05 |
 | 24 | Glandular epithelium | Glandular-epithelium | 01 to 07 |
