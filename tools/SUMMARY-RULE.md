@@ -109,3 +109,19 @@ remove the `head(...)` call from every figure script (`/tmp/hE*figs.py`, `/tmp/e
 `/tmp/aN0*figs.py`, and the tropical and CNS scripts), rebuild each lecture with
 `build_book_pdf.py --k 0`, re-inspect every page as pixels, re-push, and verify served bytes.
 Until that batch runs, new lectures keep the current double-bar style so the site stays uniform.
+
+## Figures: one caption, above the figure
+
+The reference book has a single caption line above each figure. Every figure SVG must therefore be
+built without its own internal title band; the caption comes from the template markup:
+
+    <div class="figure"><div class="cap">Figure N : Title</div><div class="figbox">@@FIG_KEY@@</div></div>
+
+Figures made before this rule carry a second title band inside the SVG (a dark rectangle 50 units high
+plus a title and a subtitle). `tools/strip-figure-head.py` removes that band and moves the viewBox down
+by 50 units, so the drawing is not left with an empty strip. Run it with no arguments to dry-run and
+list what it would change, then with `--apply`. After stripping any figure, rerun mk.py for every
+lecture that uses it: mk.py inlines the SVGs, so a stale .book.html keeps the old drawing.
+
+The one exception is figures whose title band is part of a different design (a light band drawn in
+Carlito rather than the dark Manrope band). Those are left alone and listed in the batch report.
