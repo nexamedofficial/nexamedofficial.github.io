@@ -572,6 +572,11 @@
       "name": "NEXAMED - Summary - CNS - Development - Face - Palate - Tongue",
       "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Development-Face-Palate-Tongue.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Development-of-CNS.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Development - of - CNS",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Development-of-CNS.pdf"
+    },
     "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Diencephalon.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - CNS - Diencephalon",
