@@ -47,6 +47,11 @@
       "name": "NEXAMED - Summary - Anatomy - Bones",
       "href": "/assets/materials/anatomy/pdf/NEXAMED-Summary-Anatomy-Bones.pdf"
     },
+    "assets/materials/anatomy/pdf/NEXAMED-Summary-Anatomy-Joints.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - Anatomy - Joints",
+      "href": "/assets/materials/anatomy/pdf/NEXAMED-Summary-Anatomy-Joints.pdf"
+    },
     "assets/materials/anatomy/pdf/NEXAMED-Summary-Anatomy-Layers-of-the-body.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - Anatomy - Layers - of - the - body",
