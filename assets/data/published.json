@@ -957,6 +957,16 @@
       "name": "NEXAMED - Summary - Histology - Nebras - 01",
       "href": "/assets/materials/histology/pdf/NEXAMED-Summary-Histology-Nebras-01.pdf"
     },
+    "assets/materials/histology/pdf/NEXAMED-Summary-Histology-Nebras-02.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - Histology - Nebras - 02",
+      "href": "/assets/materials/histology/pdf/NEXAMED-Summary-Histology-Nebras-02.pdf"
+    },
+    "assets/materials/histology/pdf/NEXAMED-Summary-Histology-Nebras-03.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - Histology - Nebras - 03",
+      "href": "/assets/materials/histology/pdf/NEXAMED-Summary-Histology-Nebras-03.pdf"
+    },
     "assets/materials/id1/pdf/ID1_Lesson_Exam_NEXAMED_Lecture_13_Complement_System_and_MHC-818234aa.pdf": {
       "kind": "bank",
       "name": "ID1 Lesson Exam NEXAMED Lecture 13 Complement System and MHC",
