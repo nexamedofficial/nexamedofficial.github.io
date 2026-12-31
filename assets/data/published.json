@@ -492,6 +492,11 @@
       "name": "NEXAMED - Practical - Histology - Book - GIT",
       "href": "/assets/materials/books/NEXAMED-Practical-Histology-Book-GIT.pdf"
     },
+    "assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Cavity.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - CNS - Cranial - Cavity",
+      "href": "/assets/materials/cns/pdf/NEXAMED-Summary-CNS-Cranial-Cavity.pdf"
+    },
     "assets/materials/embryology/pdf/NEXAMED-Embryology-Fertilization.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Embryology - Fertilization",
