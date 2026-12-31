@@ -1172,6 +1172,11 @@
       "name": "NEXAMED - Summary - Physiology - Autonomic - Nervous - System",
       "href": "/assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Autonomic-Nervous-System.pdf"
     },
+    "assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Chemical-Transmission.pdf": {
+      "kind": "bank",
+      "name": "NEXAMED - Summary - Physiology - Chemical - Transmission",
+      "href": "/assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Chemical-Transmission.pdf"
+    },
     "assets/materials/physiology/pdf/NEXAMED-Summary-Physiology-Homeostasis.pdf": {
       "kind": "bank",
       "name": "NEXAMED - Summary - Physiology - Homeostasis",
