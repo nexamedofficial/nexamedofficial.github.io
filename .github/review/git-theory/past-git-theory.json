@@ -75,7 +75,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The superficial part of the submandibular gland lies under the body of the mandible, so the mandible is the structure lateral to it.",
-     "keyPoint": "Submandibular gland: lateral relation = body of the mandible; medial relations = mylohyoid, hyoglossus, lingual and hypoglossal nerves.",
+     "keyPoint": "The submandibular gland lies lateral to the body of the mandible. Medially it is related to mylohyoid, hyoglossus, and the lingual and hypoglossal nerves.",
      "optionRationales": [
       {
        "label": "a",
@@ -212,7 +212,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The book prints the nerve supply of the tonsils as the glossopharyngeal nerve.",
-     "keyPoint": "Palatine tonsil: nerve supply = glossopharyngeal; arterial supply = tonsillar branch of the facial artery.",
+     "keyPoint": "The palatine tonsil is supplied by the glossopharyngeal nerve. Its arterial supply is the tonsillar branch of the facial artery.",
      "optionRationales": [
       {
        "label": "a",
@@ -259,7 +259,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "General sensations (touch, pain, temperature) from the anterior two-thirds of the tongue are carried by the lingual nerve, a branch of the trigeminal.",
-     "keyPoint": "Anterior two-thirds of the tongue: taste = chorda tympani, general sensation = lingual nerve.",
+     "keyPoint": "The anterior two-thirds of the tongue carries taste through the chorda tympani. General sensation from the same region travels in the lingual nerve.",
      "optionRationales": [
       {
        "label": "b",
@@ -306,7 +306,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The sensory fibres of the otic ganglion leave the plexus through the lesser superficial petrosal nerve and relay in the otic ganglion; its sensory root is the auriculotemporal nerve.",
-     "keyPoint": "Otic ganglion: parasympathetic relay for the parotid (lesser superficial petrosal), sensory root = auriculotemporal.",
+     "keyPoint": "The otic ganglion relays the parasympathetic fibres destined for the parotid. Its sensory root is the auriculotemporal nerve.",
      "optionRationales": [
       {
        "label": "a",
@@ -353,7 +353,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The deep inguinal ring is an opening in the transversalis fascia, just lateral to the inferior epigastric vessels.",
-     "keyPoint": "Deep ring = defect in transversalis fascia; superficial ring = defect in external oblique aponeurosis.",
+     "keyPoint": "The deep inguinal ring is a defect in the transversalis fascia. The superficial ring is a defect in the external oblique aponeurosis.",
      "optionRationales": [
       {
        "label": "a",
@@ -447,7 +447,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The book's table of aortic branches gives the superior mesenteric artery at the level of the lower border of L1.",
-     "keyPoint": "Coeliac trunk = upper border of L1, superior mesenteric = lower border of L1, renal = L2, inferior mesenteric = L3.",
+     "keyPoint": "The coeliac trunk arises at the upper border of L1 and the superior mesenteric artery at its lower border. The renal arteries arise at L2 and the inferior mesenteric artery at L3.",
      "optionRationales": [
       {
        "label": "b",
@@ -494,7 +494,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The free edge of the lesser omentum carries the portal triad, and the hepatic artery runs in it after turning up between its two layers.",
-     "keyPoint": "Free edge of the lesser omentum = portal triad: hepatic artery, portal vein, bile duct.",
+     "keyPoint": "The free edge of the lesser omentum carries the portal triad: hepatic artery, portal vein and bile duct.",
      "optionRationales": [
       {
        "label": "a",
@@ -682,7 +682,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Allopurinol is oxidised by xanthine oxidase to alloxanthine, which inhibits xanthine oxidase and lowers uric acid formation.",
-     "keyPoint": "Allopurinol = xanthine oxidase inhibitor; it lowers urate production and raises hypoxanthine and xanthine excretion.",
+     "keyPoint": "Allopurinol inhibits xanthine oxidase. It lowers urate production and raises the excretion of hypoxanthine and xanthine.",
      "optionRationales": [
       {
        "label": "b",
@@ -751,7 +751,7 @@
      "options": [
       {
        "label": "a",
-       "text": ""
+       "text": "➡️"
       },
       {
        "label": "b",
@@ -759,7 +759,7 @@
       },
       {
        "label": "c",
-       "text": "Aspartate + alpha ketoglutarate → oxaloacetate + glutamate"
+       "text": "Aspartate + alpha ketoglutarate oxaloacetate + glutamate"
       },
       {
        "label": "d",
@@ -815,7 +815,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Hyperammonaemia type II is the most common hereditary hyperammonaemia and is caused by deficiency of ornithine transcarbamoylase, an X-linked disease.",
-     "keyPoint": "OTC deficiency = the commonest urea cycle defect; it raises blood ammonia and presents in the newborn with vomiting and failure to thrive.",
+     "keyPoint": "OTC deficiency is the commonest urea-cycle defect. It raises blood ammonia and presents in the newborn with vomiting and failure to thrive.",
      "optionRationales": [
       {
        "label": "a",
@@ -858,7 +858,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Alkaptonuria is a deficiency of homogentisic acid dioxygenase, so homogentisic acid accumulates in blood, tissues and urine (black urine on standing).",
-     "keyPoint": "Homogentisic acid in urine = alkaptonuria; the defect is homogentisic acid dioxygenase in the phenylalanine/tyrosine pathway.",
+     "keyPoint": "Homogentisic acid in the urine means alkaptonuria, from deficiency of homogentisic acid dioxygenase in the phenylalanine-tyrosine pathway.",
      "optionRationales": [
       {
        "label": "b",
@@ -1034,7 +1034,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Conditioned reflexes are acquired: stimulation of optic, auditory or olfactory endings, or even thinking of food, in the absence of food in the mouth, becomes a conditioned stimulus for salivation.",
-     "keyPoint": "Conditioned (acquired) salivary reflexes = sight, smell, sound or thought of food; unconditioned = food in the mouth.",
+     "keyPoint": "Conditioned salivary reflexes are triggered by the sight, smell, sound or thought of food. Unconditioned reflexes come from food in the mouth.",
      "optionRationales": [
       {
        "label": "b",
@@ -1081,7 +1081,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The cephalic phase is mediated by the vagus, so vagotomy abolishes it.",
-     "keyPoint": "Cephalic phase = vagally mediated; vagotomy removes it.",
+     "keyPoint": "The cephalic phase of gastric secretion is carried by the vagus, so vagotomy abolishes it.",
      "optionRationales": [
       {
        "label": "b",
@@ -1257,7 +1257,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Enterocytes carry closely packed apical microvilli forming the striated (brush) border, covered by a well developed glycocalyx cell coat.",
-     "keyPoint": "Enterocyte = columnar absorptive cell with striated border and prominent cell coat.",
+     "keyPoint": "The enterocyte is a columnar absorptive cell with a striated border and a prominent cell coat.",
      "optionRationales": [
       {
        "label": "a",
@@ -1539,7 +1539,7 @@
       },
       {
        "label": "d",
-       "reason": "Chief cells secrete pepsinogen."
+       "reason": "Chief cells secrete pepsinogen, which is not the hyperactive cell type described."
       }
      ],
      "citations": [
@@ -1629,7 +1629,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Phenylketonuria is caused by deficiency of phenylalanine hydroxylase, which converts phenylalanine to tyrosine.",
-     "keyPoint": "PKU = phenylalanine hydroxylase deficiency, with phenylalanine accumulation and brain damage.",
+     "keyPoint": "Phenylketonuria is phenylalanine hydroxylase deficiency, so phenylalanine accumulates and damages the brain.",
      "optionRationales": [
       {
        "label": "a",
@@ -1770,7 +1770,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Histamine is formed from histidine, and the decarboxylation step needs pyridoxal phosphate (vitamin B6).",
-     "keyPoint": "Histidine decarboxylase requires vitamin B6.",
+     "keyPoint": "Histidine decarboxylase needs vitamin B6 as its coenzyme.",
      "optionRationales": [
       {
        "label": "a",
@@ -1791,7 +1791,7 @@
        "page": "235"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 6,
@@ -1864,7 +1864,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Hyponatraemia presents with headache, nausea, diarrhoea and muscle cramps.",
-     "keyPoint": "Headache, nausea, diarrhoea and cramps = hyponatraemia.",
+     "keyPoint": "Headache, nausea, diarrhoea and muscle cramps are the clinical picture of hyponatraemia.",
      "optionRationales": [
       {
        "label": "a",
@@ -2052,7 +2052,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Serotonin is formed from tryptophan; up to 60% of tryptophan is converted to serotonin in carcinoid tumours.",
-     "keyPoint": "Tryptophan -> serotonin -> 5-HIAA.",
+     "keyPoint": "Tryptophan is converted to serotonin, which is then broken down to 5-HIAA.",
      "optionRationales": [
       {
        "label": "a",
@@ -2099,7 +2099,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Creatine is synthesised from three amino acids: glycine, arginine and methionine (which donates the methyl group).",
-     "keyPoint": "Creatine = glycine + arginine + methionine.",
+     "keyPoint": "Creatine is made from glycine, arginine and methionine.",
      "optionRationales": [
       {
        "label": "b",
@@ -2146,7 +2146,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Transamination takes place mainly in the liver, which is the central organ of amino acid metabolism.",
-     "keyPoint": "Liver = main site of transamination.",
+     "keyPoint": "The liver is the main site of transaminase activity.",
      "optionRationales": [
       {
        "label": "a",
@@ -2167,7 +2167,7 @@
        "page": "217-219"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 1,
@@ -2193,7 +2193,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The deep inguinal ring is an opening in the transversalis fascia just lateral to the inferior epigastric vessels.",
-     "keyPoint": "Deep ring = transversalis fascia; superficial ring = external oblique aponeurosis.",
+     "keyPoint": "The deep ring is a defect in the transversalis fascia, while the superficial ring is a defect in the external oblique aponeurosis.",
      "optionRationales": [
       {
        "label": "a",
@@ -2287,7 +2287,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The temporalis is inserted into the coronoid process of the mandible.",
-     "keyPoint": "Coronoid process = temporalis insertion.",
+     "keyPoint": "The temporalis muscle inserts on the coronoid process of the mandible.",
      "optionRationales": [
       {
        "label": "a",
@@ -2334,7 +2334,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The abdominal aorta ends by dividing into the two common iliac arteries opposite the 4th lumbar vertebra.",
-     "keyPoint": "Aortic termination = L4.",
+     "keyPoint": "The aorta terminates at the level of L4.",
      "optionRationales": [
       {
        "label": "a",
@@ -2381,7 +2381,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Postganglionic parasympathetic fibres reach the parotid through the auriculotemporal nerve after relay in the otic ganglion.",
-     "keyPoint": "Parotid secretomotor: glossopharyngeal -> lesser petrosal -> otic ganglion -> auriculotemporal.",
+     "keyPoint": "Parotid secretomotor fibres run from the glossopharyngeal nerve through the lesser petrosal to the otic ganglion, then along the auriculotemporal nerve to the gland.",
      "optionRationales": [
       {
        "label": "a",
@@ -2475,7 +2475,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The azygos vein lies close to the right side of the oesophagus, while the thoracic duct lies on its left.",
-     "keyPoint": "Oesophagus: right = azygos vein, left = thoracic duct and aorta.",
+     "keyPoint": "At the oesophagus the right side is related to the azygos vein. The left side is related to the thoracic duct and the aorta.",
      "optionRationales": [
       {
        "label": "b",
@@ -2522,7 +2522,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The caecum occupies the right iliac fossa and is completely covered with peritoneum.",
-     "keyPoint": "Caecum and appendix = right iliac fossa.",
+     "keyPoint": "The caecum and appendix lie in the right iliac fossa.",
      "optionRationales": [
       {
        "label": "a",
@@ -2616,7 +2616,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The posterior belly of the digastric is a derivative of the second arch and is supplied by the facial nerve.",
-     "keyPoint": "Digastric: anterior belly = mylohyoid nerve, posterior belly = facial nerve.",
+     "keyPoint": "The anterior belly of digastric is supplied by the nerve to mylohyoid. The posterior belly is supplied by the facial nerve.",
      "optionRationales": [
       {
        "label": "a",
@@ -2710,7 +2710,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The inferior border of the epiploic foramen is formed by the first part of the duodenum.",
-     "keyPoint": "Epiploic foramen: anterior = free edge of lesser omentum, posterior = IVC, superior = caudate lobe, inferior = 1st part of duodenum.",
+     "keyPoint": "The epiploic foramen is bounded in front by the free edge of the lesser omentum and behind by the IVC. Above it lies the caudate lobe and below it the first part of the duodenum.",
      "optionRationales": [
       {
        "label": "b",
@@ -2757,7 +2757,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "A congenital umbilical (fecal) fistula results from persistence of the yolk stalk, so meconium and faeces discharge from the umbilicus.",
-     "keyPoint": "Faeces from the umbilicus = persistent vitellointestinal (yolk stalk) duct.",
+     "keyPoint": "Faeces discharging at the umbilicus means a persistent vitellointestinal (yolk stalk) duct.",
      "optionRationales": [
       {
        "label": "a",
@@ -2804,7 +2804,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The bare area of the liver is triangular; its base is formed by the groove for the inferior vena cava and its apex by the right triangular ligament.",
-     "keyPoint": "Bare area: base = groove for IVC, apex = right triangular ligament, boundaries = two layers of the coronary ligament.",
+     "keyPoint": "The base of the bare area is the groove for the IVC and its apex is the right triangular ligament. Its boundaries are the two layers of the coronary ligament.",
      "optionRationales": [
       {
        "label": "a",
@@ -2992,7 +2992,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Parietal cells secrete intrinsic factor, so their failure causes vitamin B12 deficiency and pernicious anaemia.",
-     "keyPoint": "Parietal cells: HCl + intrinsic factor; loss = achlorhydria + pernicious anaemia.",
+     "keyPoint": "Parietal cells secrete HCl and intrinsic factor. Losing them causes achlorhydria and pernicious anaemia.",
      "optionRationales": [
       {
        "label": "b",
@@ -3227,7 +3227,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Segmentation contractions mix chyme with intestinal secretions without propelling it.",
-     "keyPoint": "Mixing = segmentation; propulsion = peristalsis.",
+     "keyPoint": "Segmentation mixes chyme, while peristalsis propels it.",
      "optionRationales": [
       {
        "label": "a",
@@ -3274,7 +3274,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Reflex vomiting from the gastrointestinal tract is triggered by irritation or inflammation of the stomach and gut through vagal and sympathetic afferents.",
-     "keyPoint": "Gut irritation = reflex vomiting; CTZ = chemical; direct = intracranial pressure.",
+     "keyPoint": "Gut irritation causes reflex vomiting, the CTZ responds to chemical stimuli, and raised intracranial pressure acts directly on the vomiting centre.",
      "optionRationales": [
       {
        "label": "a",
@@ -3368,7 +3368,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "During prolonged starvation fat becomes the main fuel, and protein tissue is the last energy source to be used.",
-     "keyPoint": "Starvation order: glycogen -> fat -> protein.",
+     "keyPoint": "During starvation the body uses glycogen first, then fat, and protein last.",
      "optionRationales": [
       {
        "label": "a",
@@ -3415,7 +3415,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Heartburn after meals is caused by incompetence of the lower oesophageal sphincter, allowing gastric acid to reflux.",
-     "keyPoint": "Reflux = incompetent lower oesophageal sphincter.",
+     "keyPoint": "Reflux follows incompetence of the lower oesophageal sphincter.",
      "optionRationales": [
       {
        "label": "a",
@@ -3462,7 +3462,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "In a conditioned salivary reflex the afferent limb is a sensory nerve such as the olfactory nerve, which is stimulated by the smell of food.",
-     "keyPoint": "Conditioned reflex: afferent = special senses (olfactory, optic, auditory); efferent = facial/glossopharyngeal.",
+     "keyPoint": "The conditioned salivary reflex takes afferents from the special senses and sends efferents through the facial and glossopharyngeal nerves.",
      "optionRationales": [
       {
        "label": "b",
@@ -3509,7 +3509,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The myenteric (Auerbach) plexus lies between the muscle layers and controls gastrointestinal motility.",
-     "keyPoint": "Myenteric = motility; submucosal = secretion and blood flow.",
+     "keyPoint": "The myenteric plexus controls motility. The submucosal plexus controls secretion and blood flow.",
      "optionRationales": [
       {
        "label": "a",
@@ -3736,7 +3736,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The space of Disse (perisinusoidal space) lies between the hepatocytes and the endothelial lining of the sinusoids.",
-     "keyPoint": "Space of Disse = between hepatocyte microvilli and sinusoid endothelium.",
+     "keyPoint": "The space of Disse lies between the hepatocyte microvilli and the sinusoid endothelium.",
      "optionRationales": [
       {
        "label": "a",
@@ -3830,7 +3830,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The posterior relations of the second part of the duodenum include the hilum of the right kidney.",
-     "keyPoint": "2nd part of duodenum: anterior = transverse colon, posterior = right kidney hilum.",
+     "keyPoint": "The second part of the duodenum lies in front of the hilum of the right kidney and behind the transverse colon.",
      "optionRationales": [
       {
        "label": "a",
@@ -3877,7 +3877,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The mucosa of the small intestine increases its surface by plicae circulares, villi and microvilli, which is what serves absorption and digestion.",
-     "keyPoint": "Absorptive surface = plicae circulares + villi + microvilli.",
+     "keyPoint": "Absorptive surface is increased by plicae circulares, villi and microvilli together.",
      "optionRationales": [
       {
        "label": "b",
@@ -3932,7 +3932,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The pharynx drains through the pharyngeal venous plexus into the internal jugular vein.",
-     "keyPoint": "Pharyngeal plexus -> internal jugular vein.",
+     "keyPoint": "The pharyngeal venous plexus drains into the internal jugular vein.",
      "optionRationales": [
       {
        "label": "a",
@@ -3975,7 +3975,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The dorsal surface of the anterior two-thirds of the tongue carries papillae, which are epithelial elevations over a connective tissue core.",
-     "keyPoint": "Dorsal surface of the oral part of the tongue = papillae over a CT core.",
+     "keyPoint": "The dorsal surface of the oral part of the tongue carries papillae over a connective tissue core.",
      "optionRationales": [
       {
        "label": "a",
@@ -4018,7 +4018,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The genioglossus protrudes the tongue; its posterior fibres pull the tongue forward.",
-     "keyPoint": "Genioglossus = protrusion of the tongue.",
+     "keyPoint": "Genioglossus protrudes the tongue.",
      "optionRationales": [
       {
        "label": "a",
@@ -4065,7 +4065,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The peripheral lymphatics of the anterior two-thirds of the tongue pass to the submandibular lymph nodes, while the tip and frenulum drain to the submental nodes.",
-     "keyPoint": "Tongue lymphatics: tip -> submental, anterior two-thirds -> submandibular and deep cervical, posterior third -> deep cervical.",
+     "keyPoint": "Lymph from the tongue tip goes to the submental nodes, from the anterior two-thirds to the submandibular and deep cervical nodes, and from the posterior third to the deep cervical nodes.",
      "optionRationales": [
       {
        "label": "a",
@@ -4159,7 +4159,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Von Ebner's glands are serous glands whose secretion dissolves food particles and washes the trenches of the circumvallate papillae so that taste can be perceived.",
-     "keyPoint": "Von Ebner's glands = serous glands of the circumvallate papillae that aid taste perception.",
+     "keyPoint": "Von Ebner's glands are serous glands of the circumvallate papillae that help taste perception.",
      "optionRationales": [
       {
        "label": "b",
@@ -4206,7 +4206,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The oesophageal cardiac glands in the lamina propria are branched coiled tubular glands lined mainly by mucus-secreting cells, i.e. similar to the cardiac glands of the stomach.",
-     "keyPoint": "Oesophageal cardiac glands = mucous glands in the lamina propria resembling gastric cardiac glands.",
+     "keyPoint": "The oesophageal cardiac glands are mucous glands in the lamina propria that resemble the gastric cardiac glands.",
      "optionRationales": [
       {
        "label": "a",
@@ -4253,7 +4253,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "A rise in the pH of the mouth precipitates insoluble calcium salts on the teeth as plaque, which hardens into tartar; precipitation in the ducts gives salivary calculi.",
-     "keyPoint": "Tartar and salivary calculi = calcium salt precipitation at alkaline pH.",
+     "keyPoint": "Tartar and salivary calculi form when calcium salts precipitate at an alkaline pH.",
      "optionRationales": [
       {
        "label": "a",
@@ -4347,7 +4347,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "GERD is caused by incompetence of the lower oesophageal sphincter, and coffee is a known relaxant of that sphincter.",
-     "keyPoint": "Coffee relaxes the LES -> reflux.",
+     "keyPoint": "Coffee relaxes the lower oesophageal sphincter and so allows reflux.",
      "optionRationales": [
       {
        "label": "b",
@@ -4394,7 +4394,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Primary peristalsis is initiated by the swallowing reflex and continues the wave started in the pharynx.",
-     "keyPoint": "Primary = from the swallowing reflex; secondary = from local distension.",
+     "keyPoint": "Primary peristalsis comes from the swallowing reflex, while secondary peristalsis comes from local distension.",
      "optionRationales": [
       {
        "label": "a",
@@ -4488,7 +4488,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Alanine is transported from muscle to liver and converted to pyruvate, which enters gluconeogenesis (the glucose-alanine cycle).",
-     "keyPoint": "Alanine -> pyruvate in the liver during fasting (glucose-alanine cycle).",
+     "keyPoint": "During fasting, alanine is converted to pyruvate in the liver as part of the glucose-alanine cycle.",
      "optionRationales": [
       {
        "label": "b",
@@ -4535,7 +4535,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Positive nitrogen balance means intake exceeds output, as in growth during adolescence, pregnancy and convalescence.",
-     "keyPoint": "Positive nitrogen balance = growth, pregnancy, recovery.",
+     "keyPoint": "Positive nitrogen balance occurs in growth, pregnancy and recovery from illness.",
      "optionRationales": [
       {
        "label": "a",
@@ -4603,7 +4603,7 @@
        "page": "235"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 17,
@@ -4629,7 +4629,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "PKU is treated by restricting phenylalanine and supplying tyrosine, the product the patient cannot make.",
-     "keyPoint": "PKU diet: low phenylalanine, supplemented tyrosine.",
+     "keyPoint": "The PKU diet is low in phenylalanine and supplemented with tyrosine.",
      "optionRationales": [
       {
        "label": "b",
@@ -4723,7 +4723,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The facial nerve runs in the plane of the parotid and is the structure most at risk during parotidectomy.",
-     "keyPoint": "Parotidectomy risks the facial nerve.",
+     "keyPoint": "Parotidectomy puts the facial nerve at risk because the nerve runs through the gland.",
      "optionRationales": [
       {
        "label": "a",
@@ -4770,7 +4770,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The superior pharyngeal constrictor is supplied through the pharyngeal plexus, whose motor fibres come from the vagus.",
-     "keyPoint": "Pharyngeal constrictors = vagus through the pharyngeal plexus.",
+     "keyPoint": "The pharyngeal constrictors are supplied by the vagus through the pharyngeal plexus.",
      "optionRationales": [
       {
        "label": "a",
@@ -4817,7 +4817,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The deep head of the medial pterygoid takes origin from the medial surface of the lateral pterygoid plate.",
-     "keyPoint": "Medial pterygoid: superficial head = maxillary tuberosity, deep head = medial surface of lateral pterygoid plate.",
+     "keyPoint": "The superficial head of medial pterygoid arises from the maxillary tuberosity and the deep head from the medial surface of the lateral pterygoid plate.",
      "optionRationales": [
       {
        "label": "a",
@@ -4864,7 +4864,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The maxillary artery is the main arterial supply of the infratemporal fossa and is the vessel that bleeds in surgery there.",
-     "keyPoint": "Infratemporal fossa: maxillary artery.",
+     "keyPoint": "The maxillary artery is the main artery of the infratemporal fossa.",
      "optionRationales": [
       {
        "label": "a",
@@ -4911,7 +4911,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Lactose intolerance is due to deficiency of the brush border disaccharidase lactase, which splits lactose into glucose and galactose.",
-     "keyPoint": "Dairy intolerance = brush border lactase deficiency.",
+     "keyPoint": "Dairy intolerance comes from deficiency of the brush border enzyme lactase.",
      "optionRationales": [
       {
        "label": "a",
@@ -5005,7 +5005,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The internal spermatic fascia is derived from the transversalis fascia at the deep inguinal ring.",
-     "keyPoint": "Coverings of the cord: external oblique -> external spermatic fascia, internal oblique -> cremaster, transversalis fascia -> internal spermatic fascia.",
+     "keyPoint": "The external oblique gives the external spermatic fascia, the internal oblique gives the cremaster, and the transversalis fascia gives the internal spermatic fascia.",
      "optionRationales": [
       {
        "label": "a",
@@ -5099,7 +5099,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The pyloric glands are coiled tubular mucous glands that contain enteroendocrine cells, particularly G cells.",
-     "keyPoint": "Pyloric region: mucous glands + G cells.",
+     "keyPoint": "The pyloric region holds mucous glands and gastrin-secreting G cells.",
      "optionRationales": [
       {
        "label": "a",
@@ -5146,7 +5146,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The enterochromaffin-like (ECL) cells of the fundic gland secrete histamine, which stimulates acid secretion.",
-     "keyPoint": "ECL cells = histamine; G cells = gastrin.",
+     "keyPoint": "ECL cells secrete histamine and G cells secrete gastrin.",
      "optionRationales": [
       {
        "label": "a",
@@ -5193,7 +5193,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "During acid secretion the parietal cell exports bicarbonate into the blood in exchange for chloride at the basolateral membrane, so venous blood and urine become alkaline after a meal.",
-     "keyPoint": "Post-prandial alkaline tide = basolateral bicarbonate/chloride exchange.",
+     "keyPoint": "The post-prandial alkaline tide comes from basolateral bicarbonate-chloride exchange in the parietal cell.",
      "optionRationales": [
       {
        "label": "a",
@@ -5287,7 +5287,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The frequency of the slow waves (basic electrical rhythm) sets the maximum frequency of segmentation contractions.",
-     "keyPoint": "Slow waves = BER: they set the rhythm, not the contraction itself.",
+     "keyPoint": "Slow waves are the basic electrical rhythm. They set the rhythm of contraction without causing the contraction itself.",
      "optionRationales": [
       {
        "label": "a",
@@ -5334,7 +5334,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Chewing stimulates gastric secretion through the vagus as part of the cephalic phase.",
-     "keyPoint": "Cephalic phase: chewing, smell, taste -> vagus -> gastric secretion.",
+     "keyPoint": "In the cephalic phase, chewing, smell and taste act through the vagus to stimulate gastric secretion.",
      "optionRationales": [
       {
        "label": "a",
@@ -5381,7 +5381,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The enterogastric reflex, triggered by chyme in the duodenum, inhibits gastric emptying.",
-     "keyPoint": "Enterogastric reflex inhibits emptying.",
+     "keyPoint": "The enterogastric reflex inhibits gastric emptying.",
      "optionRationales": [
       {
        "label": "b",
@@ -5475,7 +5475,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Serotonin (5-hydroxytryptamine) is formed from tryptophan and acts as an excitatory neurotransmitter in the gut.",
-     "keyPoint": "Tryptophan -> serotonin.",
+     "keyPoint": "Tryptophan is converted to serotonin.",
      "optionRationales": [
       {
        "label": "a",
@@ -5522,7 +5522,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Aspartate is glucogenic by transamination to oxaloacetate, which enters gluconeogenesis.",
-     "keyPoint": "Aspartate -> oxaloacetate (glucogenic).",
+     "keyPoint": "Aspartate is converted to oxaloacetate, so it is glucogenic.",
      "optionRationales": [
       {
        "label": "a",
@@ -5616,7 +5616,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Above the costal margin the anterior wall of the rectus sheath is formed by the aponeurosis of the external oblique.",
-     "keyPoint": "Above the costal margin: anterior wall = external oblique aponeurosis.",
+     "keyPoint": "Above the costal margin the anterior wall of the rectus sheath is the aponeurosis of the external oblique.",
      "optionRationales": [
       {
        "label": "b",
@@ -5710,7 +5710,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The anterior wall of the lesser sac is formed by the posterior wall of the stomach and the lesser omentum.",
-     "keyPoint": "Lesser sac: anterior = stomach and lesser omentum; posterior = pancreas and posterior wall structures.",
+     "keyPoint": "The lesser sac lies in front of the pancreas and the posterior wall structures, and behind the stomach and lesser omentum.",
      "optionRationales": [
       {
        "label": "a",
@@ -5757,7 +5757,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The posterior wall of the lesser sac (area A) is formed by the pancreas, the left kidney, the left suprarenal and the aorta.",
-     "keyPoint": "Lesser sac posterior wall = pancreas and retroperitoneal structures.",
+     "keyPoint": "The posterior wall of the lesser sac is formed by the pancreas and the retroperitoneal structures.",
      "optionRationales": [
       {
        "label": "a",
@@ -5898,7 +5898,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The left boundary of the caudate lobe is the fissure for the ligamentum venosum.",
-     "keyPoint": "Caudate lobe: left = fissure for ligamentum venosum, right = IVC groove, below = porta hepatis.",
+     "keyPoint": "The caudate lobe is bounded on the left by the fissure for the ligamentum venosum, on the right by the groove for the IVC, and below by the porta hepatis.",
      "optionRationales": [
       {
        "label": "a",
@@ -5992,7 +5992,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The cardiac orifice of the stomach lies at the level of T10, where the oesophagus passes through the diaphragm.",
-     "keyPoint": "Cardiac orifice = T10.",
+     "keyPoint": "The cardiac orifice of the stomach lies at the level of T10.",
      "optionRationales": [
       {
        "label": "a",
@@ -6086,7 +6086,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The liver acinus of Rappaport is the functional unit lying between two adjacent classic lobules, with its short axis on the terminal portal vessels.",
-     "keyPoint": "Liver acinus = functional unit between two classic lobules.",
+     "keyPoint": "The liver acinus is the functional unit and lies between two classic lobules.",
      "optionRationales": [
       {
        "label": "a",
@@ -6227,7 +6227,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Secretin increases the volume and bicarbonate of bile (hydrocholeretic effect) as well as pancreatic bicarbonate.",
-     "keyPoint": "Secretin = hydrocholeretic (bicarbonate-rich bile and pancreatic juice).",
+     "keyPoint": "Secretin is a hydrocholeretic: it increases the bicarbonate-rich fluid of bile and pancreatic juice.",
      "optionRationales": [
       {
        "label": "b",
@@ -6274,7 +6274,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "In prehepatic (haemolytic) jaundice the excess unconjugated bilirubin is not filtered, so the urine is acholuric, while more stercobilin makes the stool dark.",
-     "keyPoint": "Prehepatic jaundice: acholuric urine, dark stool.",
+     "keyPoint": "Prehepatic jaundice gives acholuric urine and normally coloured stools.",
      "optionRationales": [
       {
        "label": "a",
@@ -6321,7 +6321,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Raised conjugated bilirubin with normal unconjugated points to obstruction of the bile ducts, which prevents excretion of the conjugated pigment.",
-     "keyPoint": "Conjugated hyperbilirubinaemia = obstructive jaundice.",
+     "keyPoint": "Conjugated hyperbilirubinaemia is the pattern of obstructive jaundice.",
      "optionRationales": [
       {
        "label": "a",
@@ -6368,7 +6368,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Conversion of IMP to AMP uses GTP as the energy source (and AMP to GMP uses ATP).",
-     "keyPoint": "Purine interconversion: IMP->AMP uses GTP, IMP->GMP uses ATP.",
+     "keyPoint": "In purine interconversion, IMP to AMP uses GTP and IMP to GMP uses ATP.",
      "optionRationales": [
       {
        "label": "a",
@@ -6509,7 +6509,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Vitamin C is required for the hydroxylation of proline and lysine in collagen synthesis.",
-     "keyPoint": "Vitamin C = collagen synthesis (deficiency causes scurvy).",
+     "keyPoint": "Vitamin C is needed for collagen synthesis, and its deficiency causes scurvy.",
      "optionRationales": [
       {
        "label": "a",
@@ -6556,7 +6556,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The duodenum drains into the superior mesenteric lymph nodes.",
-     "keyPoint": "Duodenum -> superior mesenteric nodes.",
+     "keyPoint": "The duodenum drains to the superior mesenteric nodes.",
      "optionRationales": [
       {
        "label": "a",
@@ -6603,7 +6603,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The inferior pancreaticoduodenal artery arises from the superior mesenteric artery.",
-     "keyPoint": "Inferior pancreaticoduodenal = superior mesenteric; superior pancreaticoduodenal = gastroduodenal.",
+     "keyPoint": "The inferior pancreaticoduodenal artery comes from the superior mesenteric and the superior pancreaticoduodenal from the gastroduodenal.",
      "optionRationales": [
       {
        "label": "a",
@@ -6650,7 +6650,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The terminal ileum is supplied by the superior mesenteric artery through the ileal branches of the ileocolic artery.",
-     "keyPoint": "Midgut (to the splenic flexure) = superior mesenteric artery.",
+     "keyPoint": "The midgut, as far as the splenic flexure, is supplied by the superior mesenteric artery.",
      "optionRationales": [
       {
        "label": "a",
@@ -6744,7 +6744,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The pelvic (sigmoid) colon begins at the left side of the pelvic brim and ends at the third sacral piece.",
-     "keyPoint": "Sigmoid colon: left pelvic brim -> S3.",
+     "keyPoint": "The sigmoid colon runs from the left pelvic brim to the level of S3.",
      "optionRationales": [
       {
        "label": "b",
@@ -6791,7 +6791,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The liver is supplied by the hepatic artery, a branch of the coeliac trunk.",
-     "keyPoint": "Hepatic artery = coeliac trunk.",
+     "keyPoint": "The hepatic artery arises from the coeliac trunk.",
      "optionRationales": [
       {
        "label": "a",
@@ -6885,7 +6885,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The tail of the pancreas lies against the splenic hilum, so a tumour there can infiltrate the spleen.",
-     "keyPoint": "Pancreatic tail -> splenic hilum through the lienorenal ligament.",
+     "keyPoint": "The tail of the pancreas reaches the splenic hilum through the lienorenal ligament.",
      "optionRationales": [
       {
        "label": "a",
@@ -6979,7 +6979,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "A flat mucosal surface with deep straight tubular mucous glands and an outer longitudinal layer condensed into three bands is the colon.",
-     "keyPoint": "Colon: no villi, teniae coli.",
+     "keyPoint": "The colon has no villi and carries teniae coli.",
      "optionRationales": [
       {
        "label": "a",
@@ -7026,7 +7026,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Centroacinar cells line the pancreatic duct lumen and contain no zymogen granules, so they stain negatively.",
-     "keyPoint": "Centroacinar cells = no zymogen granules.",
+     "keyPoint": "Centroacinar cells contain no zymogen granules.",
      "optionRationales": [
       {
        "label": "b",
@@ -7073,7 +7073,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Carboxypeptidase is an exopeptidase secreted as procarboxypeptidase.",
-     "keyPoint": "Pancreatic exopeptidase = carboxypeptidase (as procarboxypeptidase).",
+     "keyPoint": "The pancreatic exopeptidase is carboxypeptidase, secreted as procarboxypeptidase.",
      "optionRationales": [
       {
        "label": "a",
@@ -7167,7 +7167,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Segmentation contractions mix chyme with the digestive juices and increase its contact with the mucosa.",
-     "keyPoint": "Mixing = segmentation.",
+     "keyPoint": "Mixing in the small intestine is produced by segmentation.",
      "optionRationales": [
       {
        "label": "b",
@@ -7214,7 +7214,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Chylomicrons are assembled in the intestinal epithelial cells from absorbed fats and transported in the lacteals.",
-     "keyPoint": "Chylomicrons = intestinal lipoprotein particles.",
+     "keyPoint": "Chylomicrons are the lipoprotein particles formed in the intestinal wall.",
      "optionRationales": [
       {
        "label": "b",
@@ -7308,7 +7308,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Pellagra is niacin deficiency; a maize-based diet is low in niacin and in tryptophan, which can be converted to niacin.",
-     "keyPoint": "Pellagra = niacin deficiency: dermatitis, diarrhoea, dementia.",
+     "keyPoint": "Pellagra is niacin deficiency, with dermatitis, diarrhoea and dementia.",
      "optionRationales": [
       {
        "label": "a",
@@ -7355,7 +7355,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The first pyrimidine nucleotide formed in the de novo pathway is UMP.",
-     "keyPoint": "De novo pyrimidine synthesis -> UMP first.",
+     "keyPoint": "De novo pyrimidine synthesis produces UMP first.",
      "optionRationales": [
       {
        "label": "a",
@@ -7402,7 +7402,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Deamination of aspartate yields oxaloacetate.",
-     "keyPoint": "Aspartate -> oxaloacetate.",
+     "keyPoint": "Aspartate is converted to oxaloacetate.",
      "optionRationales": [
       {
        "label": "a",
@@ -7449,7 +7449,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Glycinuria is a defect of renal tubular reabsorption of glycine, not of its metabolism.",
-     "keyPoint": "Glycinuria = renal tubular reabsorption defect.",
+     "keyPoint": "Glycinuria comes from a defect in renal tubular reabsorption of glycine.",
      "optionRationales": [
       {
        "label": "a",
@@ -7461,7 +7461,7 @@
       },
       {
        "label": "d",
-       "reason": "This repeats option a."
+       "reason": "This repeats option a, which names the same glycine cleavage defect."
       }
      ],
      "citations": [
@@ -7496,7 +7496,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Haematemesis from oesophageal varices comes from the anastomosis between the left gastric vein (portal) and the azygos vein (systemic).",
-     "keyPoint": "Oesophageal varices: left gastric vein <-> azygos vein.",
+     "keyPoint": "Oesophageal varices form where the left gastric vein anastomoses with the azygos vein.",
      "optionRationales": [
       {
        "label": "a",
@@ -7543,7 +7543,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The stomach rotates 90 degrees clockwise around its longitudinal axis, so the left surface becomes anterior.",
-     "keyPoint": "Stomach rotation: 90 degrees clockwise.",
+     "keyPoint": "The stomach rotates 90 degrees clockwise during development.",
      "optionRationales": [
       {
        "label": "b",
@@ -7684,7 +7684,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "When defecation is inconvenient the external anal sphincter is kept contracted by the pudendal nerve, which is under voluntary control.",
-     "keyPoint": "External anal sphincter = pudendal nerve (voluntary).",
+     "keyPoint": "The external anal sphincter is voluntary and supplied by the pudendal nerve.",
      "optionRationales": [
       {
        "label": "a",
@@ -7731,7 +7731,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "A respiratory quotient of 0.7 means fat is the fuel being oxidised.",
-     "keyPoint": "RQ 0.7 = fat, 0.8 = protein, 1.0 = carbohydrate.",
+     "keyPoint": "An RQ of 0.7 means fat, 0.8 protein and 1.0 carbohydrate.",
      "optionRationales": [
       {
        "label": "a",
@@ -7778,7 +7778,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Fat yields about 9.3 kcal per gram, so 10 g of olive oil gives about 93 kilocalories.",
-     "keyPoint": "Fat = 9.3 kcal/g.",
+     "keyPoint": "Fat yields 9.3 kcal per gram.",
      "optionRationales": [
       {
        "label": "a",
@@ -7872,7 +7872,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Destruction of the ventromedial nuclei of the hypothalamus causes hyperphagia and extreme obesity.",
-     "keyPoint": "Ventromedial nucleus = satiety centre; its lesion causes obesity.",
+     "keyPoint": "The ventromedial nucleus is the satiety centre, and its lesion causes obesity.",
      "optionRationales": [
       {
        "label": "b",
@@ -7919,7 +7919,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "In phenylketonuria the excess phenylalanine inhibits tyrosinase and the tyrosine pathway, so less melanin is formed (fair skin and hair).",
-     "keyPoint": "PKU: reduced melanin synthesis.",
+     "keyPoint": "In PKU, melanin synthesis falls because phenylalanine cannot be converted to tyrosine.",
      "optionRationales": [
       {
        "label": "a",
@@ -8013,7 +8013,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "A PRPP synthetase that escapes feedback inhibition raises PRPP, which drives phosphoribosylamine formation and overproduces purines, causing gout.",
-     "keyPoint": "PRPP synthetase mutation -> purine overproduction -> gout.",
+     "keyPoint": "A PRPP synthetase mutation raises purine production and leads to gout.",
      "optionRationales": [
       {
        "label": "a",
@@ -8060,7 +8060,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "5-FU blocks thymidylate synthase, so dUMP cannot be converted to dTMP and dUMP accumulates.",
-     "keyPoint": "5-FU -> thymidylate synthase inhibition -> dUMP accumulation.",
+     "keyPoint": "5-Fluorouracil inhibits thymidylate synthase, so dUMP accumulates.",
      "optionRationales": [
       {
        "label": "a",
@@ -8081,7 +8081,7 @@
        "page": "262"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 99,
@@ -8107,7 +8107,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The form of vitamin A used in vision is 11-cis retinal, which combines with opsin to form rhodopsin.",
-     "keyPoint": "Vision: 11-cis retinal + opsin = rhodopsin.",
+     "keyPoint": "Vision needs 11-cis retinal combined with opsin to form rhodopsin.",
      "optionRationales": [
       {
        "label": "a",
@@ -8162,7 +8162,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The abdominal aorta ends by dividing into the two common iliac arteries opposite the fourth lumbar vertebra.",
-     "keyPoint": "Aortic termination = L4.",
+     "keyPoint": "The aorta terminates at the level of L4.",
      "optionRationales": [
       {
        "label": "a",
@@ -8209,7 +8209,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The superior mesenteric artery runs in the root of the mesentery of the small intestine.",
-     "keyPoint": "Root of the mesentery = superior mesenteric vessels.",
+     "keyPoint": "The root of the mesentery carries the superior mesenteric vessels.",
      "optionRationales": [
       {
        "label": "b",
@@ -8256,7 +8256,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The temporalis is inserted into the coronoid process of the mandible.",
-     "keyPoint": "Coronoid process = temporalis.",
+     "keyPoint": "The temporalis muscle inserts on the coronoid process.",
      "optionRationales": [
       {
        "label": "a",
@@ -8350,7 +8350,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Postganglionic secretomotor fibres reach the parotid through the auriculotemporal nerve.",
-     "keyPoint": "Parotid: lesser petrosal -> otic ganglion -> auriculotemporal.",
+     "keyPoint": "Parotid secretomotor fibres pass from the lesser petrosal nerve to the otic ganglion and then along the auriculotemporal nerve.",
      "optionRationales": [
       {
        "label": "b",
@@ -8397,7 +8397,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The inferior border of the epiploic foramen is formed by the first part of the duodenum.",
-     "keyPoint": "Epiploic foramen: inferior = 1st part of duodenum.",
+     "keyPoint": "The inferior boundary of the epiploic foramen is the first part of the duodenum.",
      "optionRationales": [
       {
        "label": "a",
@@ -8491,7 +8491,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The base of the bare area of the liver is formed by the groove for the inferior vena cava.",
-     "keyPoint": "Bare area: base = groove for IVC.",
+     "keyPoint": "The base of the bare area is the groove for the IVC.",
      "optionRationales": [
       {
        "label": "b",
@@ -8538,7 +8538,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The azygos vein lies on the right side of the thoracic oesophagus.",
-     "keyPoint": "Oesophagus right relation = azygos vein.",
+     "keyPoint": "The right relation of the oesophagus is the azygos vein.",
      "optionRationales": [
       {
        "label": "b",
@@ -8585,7 +8585,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The splenic artery runs along the superior border of the body of the pancreas.",
-     "keyPoint": "Superior border of the pancreas = splenic artery.",
+     "keyPoint": "The splenic artery runs along the superior border of the pancreas.",
      "optionRationales": [
       {
        "label": "a",
@@ -8630,21 +8630,21 @@
        "text": "Genito Femoral nerve"
       }
      ],
-     "correctLabel": "d",
-     "correctRationale": "Pyramidalis is one of the two muscles in the rectus sheath.",
-     "keyPoint": "Rectus sheath contents: rectus abdominis and pyramidalis, epigastric vessels, lower five intercostal and subcostal nerves.",
+     "correctLabel": "c",
+     "correctRationale": "The book's table of rectus sheath contents lists rectus abdominis and pyramidalis as the two muscles it contains.",
+     "keyPoint": "The rectus sheath contains rectus abdominis and pyramidalis, the superior and inferior epigastric vessels, and the lower five intercostal and subcostal nerves.",
      "optionRationales": [
       {
        "label": "a",
-       "reason": "Psoas major lies on the posterior abdominal wall."
+       "reason": "Psoas major lies on the posterior abdominal wall behind the sheath, not inside it."
       },
       {
        "label": "b",
-       "reason": "Iliacus lies in the iliac fossa."
+       "reason": "Iliacus lies in the iliac fossa on the posterior abdominal wall, outside the sheath."
       },
       {
-       "label": "c",
-       "reason": "This is in fact a content of the rectus sheath according to the book's table (p.56), so the printed key and the book disagree here."
+       "label": "d",
+       "reason": "The genitofemoral nerve runs on the posterior abdominal wall; the book lists only the lower five intercostal and subcostal nerves as contents of the sheath."
       }
      ],
      "citations": [
@@ -8653,7 +8653,7 @@
        "page": "56"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 12,
@@ -8679,7 +8679,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The deep inguinal ring is an opening in the transversalis fascia just lateral to the inferior epigastric vessels.",
-     "keyPoint": "Deep ring = transversalis fascia.",
+     "keyPoint": "The deep inguinal ring is a defect in the transversalis fascia.",
      "optionRationales": [
       {
        "label": "a",
@@ -8726,7 +8726,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The caecum and appendix occupy the right iliac fossa.",
-     "keyPoint": "Caecum and appendix = right iliac fossa.",
+     "keyPoint": "The caecum and appendix lie in the right iliac fossa.",
      "optionRationales": [
       {
        "label": "a",
@@ -8769,7 +8769,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "A faecal-smelling discharge from the umbilicus is a congenital umbilical (faecal) fistula from persistence of the yolk stalk.",
-     "keyPoint": "Faecal fistula at the umbilicus = persistent vitellointestinal duct.",
+     "keyPoint": "A faecal fistula at the umbilicus means a persistent vitellointestinal duct.",
      "optionRationales": [
       {
        "label": "b",
@@ -8812,7 +8812,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The ampulla of Vater opens into the second part of the duodenum at the major duodenal papilla.",
-     "keyPoint": "Ampulla of Vater = 2nd part of duodenum.",
+     "keyPoint": "The ampulla of Vater opens into the second part of the duodenum.",
      "optionRationales": [
       {
        "label": "a",
@@ -8859,7 +8859,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "One nitrogen of urea comes from ammonia and the other from aspartate.",
-     "keyPoint": "Urea nitrogens = ammonia + aspartate.",
+     "keyPoint": "The two nitrogen atoms of urea come from ammonia and aspartate.",
      "optionRationales": [
       {
        "label": "a",
@@ -8906,7 +8906,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Hyponatraemia presents with headache, nausea, diarrhoea and muscle cramps.",
-     "keyPoint": "Headache and nausea = hyponatraemia.",
+     "keyPoint": "Headache and nausea are features of hyponatraemia.",
      "optionRationales": [
       {
        "label": "b",
@@ -8953,7 +8953,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Vitamin A has a role in cell growth and differentiation.",
-     "keyPoint": "Vitamin A: growth and differentiation.",
+     "keyPoint": "Vitamin A is needed for growth and for epithelial differentiation.",
      "optionRationales": [
       {
        "label": "a",
@@ -9000,7 +9000,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Vitamin D (as calcitriol) increases active calcium absorption in the intestine.",
-     "keyPoint": "Vitamin D = calcium absorption.",
+     "keyPoint": "Vitamin D increases calcium absorption.",
      "optionRationales": [
       {
        "label": "b",
@@ -9043,7 +9043,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Glycine cleavage releases one-carbon units; glycine is listed in the book as a source of one-carbon units.",
-     "keyPoint": "Glycine cleavage = one-carbon source.",
+     "keyPoint": "The glycine cleavage system supplies one-carbon units.",
      "optionRationales": [
       {
        "label": "a",
@@ -9086,7 +9086,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Histidine is decarboxylated to histamine by an enzyme that needs pyridoxal phosphate (vitamin B6).",
-     "keyPoint": "Histidine -> histamine needs vitamin B6.",
+     "keyPoint": "Converting histidine to histamine needs vitamin B6.",
      "optionRationales": [
       {
        "label": "a",
@@ -9107,7 +9107,7 @@
        "page": "235"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 22,
@@ -9129,7 +9129,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Creatine is made from glycine, arginine and methionine (active methionine donates the methyl group).",
-     "keyPoint": "Creatine = glycine + arginine + methionine.",
+     "keyPoint": "Creatine is made from glycine, arginine and methionine.",
      "optionRationales": [
       {
        "label": "a",
@@ -9215,7 +9215,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Transamination takes place mainly in the liver.",
-     "keyPoint": "Liver = main site of transaminase activity.",
+     "keyPoint": "The liver is the main site of transaminase activity.",
      "optionRationales": [
       {
        "label": "b",
@@ -9232,7 +9232,7 @@
        "page": "217-219"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 25,
@@ -9254,7 +9254,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Serotonin is produced from tryptophan.",
-     "keyPoint": "Tryptophan -> serotonin.",
+     "keyPoint": "Tryptophan is converted to serotonin.",
      "optionRationales": [
       {
        "label": "a",
@@ -9340,7 +9340,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Phenylketonuria is caused by deficiency of phenylalanine hydroxylase.",
-     "keyPoint": "PKU = phenylalanine hydroxylase deficiency.",
+     "keyPoint": "Phenylketonuria is phenylalanine hydroxylase deficiency.",
      "optionRationales": [
       {
        "label": "b",
@@ -9383,7 +9383,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "5-fluorouracil competitively inhibits thymidylate synthase.",
-     "keyPoint": "5-FU -> thymidylate synthase inhibition.",
+     "keyPoint": "5-Fluorouracil inhibits thymidylate synthase.",
      "optionRationales": [
       {
        "label": "b",
@@ -9473,7 +9473,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The space of Disse lies between the hepatocytes and the endothelial lining of the sinusoids.",
-     "keyPoint": "Space of Disse = perisinusoidal space.",
+     "keyPoint": "The space of Disse is the perisinusoidal space.",
      "optionRationales": [
       {
        "label": "a",
@@ -9555,7 +9555,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Fungiform papillae have a vascular connective tissue core and appear as red spots.",
-     "keyPoint": "Fungiform papillae = vascular CT core.",
+     "keyPoint": "Fungiform papillae have a vascular connective tissue core.",
      "optionRationales": [
       {
        "label": "a",
@@ -9602,7 +9602,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The sublingual gland has the longest secretory striated ducts.",
-     "keyPoint": "Sublingual: mucous, long striated ducts.",
+     "keyPoint": "The sublingual gland secretes mucus and has long striated ducts.",
      "optionRationales": [
       {
        "label": "a",
@@ -9676,7 +9676,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The myenteric (Auerbach) plexus controls gastrointestinal motility.",
-     "keyPoint": "Myenteric = motility.",
+     "keyPoint": "The myenteric plexus controls gastrointestinal motility.",
      "optionRationales": [
       {
        "label": "b",
@@ -9719,7 +9719,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Segmentation contractions mix chyme with the digestive juices.",
-     "keyPoint": "Mixing = segmentation.",
+     "keyPoint": "Mixing in the small intestine is produced by segmentation.",
      "optionRationales": [
       {
        "label": "b",
@@ -9766,7 +9766,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "At the end of starvation tissue proteins are rapidly catabolised, so protein is the last major source of energy.",
-     "keyPoint": "Starvation: carbohydrate -> fat -> tissue protein.",
+     "keyPoint": "In starvation the body uses carbohydrate first, then fat, then tissue protein.",
      "optionRationales": [
       {
        "label": "a",
@@ -9813,7 +9813,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Inflammation of the stomach is a peripheral cause that triggers vomiting by reflex.",
-     "keyPoint": "Reflex vomiting = gut irritation; central = CTZ and raised ICP.",
+     "keyPoint": "Reflex vomiting comes from gut irritation, while central vomiting comes from the CTZ or raised intracranial pressure.",
      "optionRationales": [
       {
        "label": "a",
@@ -9899,7 +9899,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Parietal cells secrete intrinsic factor, so their failure causes vitamin B12 deficiency and pernicious anaemia.",
-     "keyPoint": "Parietal cells: HCl + intrinsic factor.",
+     "keyPoint": "Parietal cells secrete HCl and intrinsic factor.",
      "optionRationales": [
       {
        "label": "b",
@@ -9946,7 +9946,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "In post-hepatic (obstructive) jaundice the urine is dark from conjugated bilirubin and the stool is pale because no stercobilin reaches the gut.",
-     "keyPoint": "Obstructive jaundice: dark urine + pale stool.",
+     "keyPoint": "Obstructive jaundice gives dark urine and pale stool.",
      "optionRationales": [
       {
        "label": "a",
@@ -10083,7 +10083,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Emotional stress raises sympathetic activity, which inhibits mucus secretion from Brunner's glands and weakens duodenal protection.",
-     "keyPoint": "Stress ulcers: reduced mucosal protection.",
+     "keyPoint": "Stress ulcers follow reduced mucosal protection.",
      "optionRationales": [
       {
        "label": "b",
@@ -10122,7 +10122,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The defecation reflex relaxes the internal anal sphincter.",
-     "keyPoint": "Defecation reflex: internal sphincter relaxation.",
+     "keyPoint": "The defecation reflex relaxes the internal anal sphincter.",
      "optionRationales": [
       {
        "label": "a",
@@ -10204,7 +10204,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "In a conditioned salivary reflex the afferent signal is carried by a sensory nerve such as the olfactory nerve.",
-     "keyPoint": "Conditioned reflex afferent = special senses.",
+     "keyPoint": "The afferent limb of the conditioned salivary reflex is the special senses.",
      "optionRationales": [
       {
        "label": "a",
@@ -10247,7 +10247,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Heartburn after meals and on lying down is due to incompetence of the lower oesophageal sphincter.",
-     "keyPoint": "Reflux = incompetent LES.",
+     "keyPoint": "Reflux follows incompetence of the lower oesophageal sphincter.",
      "optionRationales": [
       {
        "label": "b",
@@ -10290,7 +10290,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The posterior relation of the second part of the duodenum shown in the figure is the hilum of the right kidney.",
-     "keyPoint": "2nd part of duodenum: posterior = right kidney hilum.",
+     "keyPoint": "The posterior relation of the second part of the duodenum is the hilum of the right kidney.",
      "optionRationales": [
       {
        "label": "a",
@@ -10333,7 +10333,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The mucosa of the small intestine increases its surface by plicae circulares, villi and microvilli.",
-     "keyPoint": "Surface amplification = plicae + villi + microvilli.",
+     "keyPoint": "Surface area is amplified by plicae circulares, villi and microvilli.",
      "optionRationales": [
       {
        "label": "a",
@@ -10384,7 +10384,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The two layers of the coronary ligament meet on the right at the apex of the bare area to form the right triangular ligament.",
-     "keyPoint": "Apex of the bare area = right triangular ligament.",
+     "keyPoint": "The apex of the bare area is the right triangular ligament.",
      "optionRationales": [
       {
        "label": "b",
@@ -10478,7 +10478,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Melatonin from the pineal regulates the sleep-wake cycle and biological rhythms.",
-     "keyPoint": "Melatonin = sleep-wake rhythm.",
+     "keyPoint": "Melatonin sets the sleep-wake rhythm.",
      "optionRationales": [
       {
        "label": "b",
@@ -10499,7 +10499,7 @@
        "page": "249"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 4,
@@ -10525,7 +10525,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "One urea cycle turn consumes 3 ATP: two in the formation of carbamoyl phosphate and one in the formation of argininosuccinate.",
-     "keyPoint": "Urea cycle: 3 ATP per urea.",
+     "keyPoint": "The urea cycle uses 3 ATP for each urea molecule.",
      "optionRationales": [
       {
        "label": "a",
@@ -10572,7 +10572,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Beta-alanine is an end product of pyrimidine catabolism (from cytosine and uracil).",
-     "keyPoint": "Pyrimidine catabolism -> beta-alanine and beta-aminoisobutyrate.",
+     "keyPoint": "Pyrimidine catabolism ends in beta-alanine and beta-aminoisobutyrate.",
      "optionRationales": [
       {
        "label": "a",
@@ -10619,7 +10619,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "L-amino acid oxidase, which acts on most amino acids, has FMN tightly bound as its prosthetic group.",
-     "keyPoint": "Oxidative deamination: L-amino acid oxidase = FMN; D-amino acid oxidase = FAD.",
+     "keyPoint": "L-amino acid oxidase uses FMN and D-amino acid oxidase uses FAD.",
      "optionRationales": [
       {
        "label": "a",
@@ -10666,7 +10666,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Serine is catabolised mainly by non-oxidative deamination through serine dehydratase to pyruvate.",
-     "keyPoint": "Serine dehydratase = non-oxidative deamination to pyruvate.",
+     "keyPoint": "Serine dehydratase carries out non-oxidative deamination of serine to pyruvate.",
      "optionRationales": [
       {
        "label": "a",
@@ -10687,7 +10687,7 @@
        "page": "216, 239"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 8,
@@ -10713,7 +10713,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The glycine cleavage system oxidises glycine to CO2, ammonia and a one-carbon unit (methylene-THFA).",
-     "keyPoint": "Glycine cleavage -> CO2 + NH4 + one-carbon unit.",
+     "keyPoint": "The glycine cleavage system produces CO2, NH4 and a one-carbon unit.",
      "optionRationales": [
       {
        "label": "a",
@@ -10760,7 +10760,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The hindgut (descending colon, sigmoid and rectum) is supplied by the inferior mesenteric artery.",
-     "keyPoint": "Hindgut = inferior mesenteric artery.",
+     "keyPoint": "The hindgut is supplied by the inferior mesenteric artery.",
      "optionRationales": [
       {
        "label": "a",
@@ -10852,21 +10852,21 @@
        "text": "sympathetic lesion"
       }
      ],
-     "correctLabel": "b",
-     "correctRationale": "Bilateral vagotomy abolishes hunger contractions, although the sensation of hunger persists through the feeding centre.",
-     "keyPoint": "Hunger contractions are vagally mediated.",
+     "correctLabel": "c",
+     "correctRationale": "The book states that bilateral vagotomy abolishes hunger contractions, while the sense of hunger persists through the feeding centre.",
+     "keyPoint": "Hunger contractions are driven by strong vagal stimulation, so bilateral vagotomy abolishes them even though the sense of hunger remains.",
      "optionRationales": [
       {
        "label": "a",
-       "reason": "Destruction of the feeding centre would remove hunger, not the contractions alone."
+       "reason": "Destroying the feeding centre removes the drive to eat, but the book does not say it stops the contractions themselves."
       },
       {
-       "label": "c",
-       "reason": "Vagotomy itself is what abolishes the contractions; stimulation would increase them."
+       "label": "b",
+       "reason": "Destroying the satiety centre increases food intake; the book does not say it abolishes hunger contractions."
       },
       {
        "label": "d",
-       "reason": "A sympathetic lesion does not abolish hunger contractions."
+       "reason": "A sympathetic lesion does not abolish hunger contractions, which the book attributes to strong vagal stimulation."
       }
      ],
      "citations": [
@@ -10875,7 +10875,7 @@
        "page": "79"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 12,
@@ -10901,7 +10901,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Vagotomy abolishes primary peristalsis, but the myenteric plexus later produces strong secondary waves.",
-     "keyPoint": "Vagotomy: primary wave lost, secondary maintained.",
+     "keyPoint": "Vagotomy abolishes primary peristalsis but leaves secondary peristalsis intact.",
      "optionRationales": [
       {
        "label": "a",
@@ -10948,7 +10948,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Parasympathetic (acetylcholine) stimulation produces a profuse watery saliva rich in electrolytes and poor in protein.",
-     "keyPoint": "Parasympathetic = copious watery electrolyte-rich saliva; sympathetic = scanty protein-rich.",
+     "keyPoint": "Parasympathetic stimulation gives copious watery electrolyte-rich saliva, while sympathetic stimulation gives scanty protein-rich saliva.",
      "optionRationales": [
       {
        "label": "b",
@@ -10995,7 +10995,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Below the arcuate line the posterior wall of the rectus sheath is formed only by the transversalis fascia.",
-     "keyPoint": "Below the arcuate line: posterior wall = transversalis fascia only.",
+     "keyPoint": "Below the arcuate line the posterior wall of the rectus sheath is the transversalis fascia alone.",
      "optionRationales": [
       {
        "label": "b",
@@ -11042,7 +11042,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The parotid duct turns medially at the anterior border of the masseter and pierces the buccinator to open in the vestibule.",
-     "keyPoint": "Parotid duct pierces buccinator.",
+     "keyPoint": "The parotid duct pierces the buccinator muscle before entering the mouth.",
      "optionRationales": [
       {
        "label": "b",
@@ -11089,7 +11089,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The striated duct modifies saliva by active ion pumps, making it hypotonic.",
-     "keyPoint": "Striated duct = active ion pumps.",
+     "keyPoint": "The striated duct of a salivary gland has active ion pumps.",
      "optionRationales": [
       {
        "label": "b",
@@ -11136,7 +11136,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The umbilicus is the T10 dermatome, so a zoster rash around the umbilicus implicates T10.",
-     "keyPoint": "Umbilicus = T10.",
+     "keyPoint": "The umbilicus lies at the level of T10.",
      "optionRationales": [
       {
        "label": "a",
@@ -11183,7 +11183,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Leptin is released from adipocytes and signals the hypothalamus about energy stores, suppressing appetite.",
-     "keyPoint": "Leptin = adipocyte hormone acting on the satiety centre.",
+     "keyPoint": "Leptin is secreted by adipocytes and acts on the satiety centre.",
      "optionRationales": [
       {
        "label": "a",
@@ -11230,7 +11230,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Pancreatic bicarbonate is secreted by the duct cells under the effect of secretin.",
-     "keyPoint": "Secretin -> duct cells -> bicarbonate; CCK -> acinar cells -> enzymes.",
+     "keyPoint": "Secretin acts on the duct cells to produce bicarbonate, while CCK acts on the acinar cells to produce enzymes.",
      "optionRationales": [
       {
        "label": "a",
@@ -11277,7 +11277,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Distension of the stomach by a feed triggers the gastrocolic reflex, which increases colonic motility and leads to a bowel movement.",
-     "keyPoint": "Feeding -> gastrocolic reflex -> colonic motility.",
+     "keyPoint": "Feeding triggers the gastrocolic reflex, which increases colonic motility.",
      "optionRationales": [
       {
        "label": "b",
@@ -11324,7 +11324,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Projectile vomiting after feeding in a newborn is caused by hypertrophic pyloric stenosis.",
-     "keyPoint": "Newborn projectile vomiting = hypertrophic pyloric stenosis.",
+     "keyPoint": "Projectile vomiting in a newborn means hypertrophic pyloric stenosis.",
      "optionRationales": [
       {
        "label": "a",
@@ -11345,7 +11345,7 @@
        "page": "194"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 22,
@@ -11371,7 +11371,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The portal vein runs in the free margin of the lesser omentum.",
-     "keyPoint": "Lesser omentum free margin: portal triad.",
+     "keyPoint": "The free margin of the lesser omentum carries the portal triad.",
      "optionRationales": [
       {
        "label": "a",
@@ -11418,7 +11418,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The left gastric artery runs along the lesser curvature, which forms the right border of the stomach.",
-     "keyPoint": "Right border of the stomach = lesser curvature with the left gastric artery.",
+     "keyPoint": "The right border of the stomach is the lesser curvature, and it carries the left gastric artery.",
      "optionRationales": [
       {
        "label": "b",
@@ -11439,7 +11439,7 @@
        "page": "95"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 24,
@@ -11465,7 +11465,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The stomach's mucosa is thrown into longitudinal folds (rugae) that flatten as the organ fills.",
-     "keyPoint": "Gastric rugae allow distension.",
+     "keyPoint": "Gastric rugae let the stomach distend when it fills with food.",
      "optionRationales": [
       {
        "label": "b",
@@ -11559,7 +11559,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Renal failure retains toxins that stimulate the chemoreceptor trigger zone and cause vomiting.",
-     "keyPoint": "CTZ stimulation: circulating chemicals, uraemia, drugs.",
+     "keyPoint": "The CTZ is stimulated by circulating chemicals, uraemia and drugs.",
      "optionRationales": [
       {
        "label": "a",
@@ -11692,7 +11692,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Riboflavin (vitamin B2) is the precursor of FMN and FAD, which act in oxidative decarboxylation of alpha-keto acids.",
-     "keyPoint": "B2 -> FMN/FAD -> oxidative decarboxylation.",
+     "keyPoint": "Vitamin B2 forms FMN and FAD, which are needed for oxidative decarboxylation.",
      "optionRationales": [
       {
        "label": "b",
@@ -11739,7 +11739,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The portal vein is formed behind the neck of the pancreas by union of the superior mesenteric and splenic veins.",
-     "keyPoint": "Portal vein formation = behind the pancreatic neck.",
+     "keyPoint": "The portal vein forms behind the neck of the pancreas.",
      "optionRationales": [
       {
        "label": "a",
@@ -11833,7 +11833,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "NSAIDs inhibit prostaglandin production, which increases acid secretion and reduces mucus and bicarbonate, so ulcers form.",
-     "keyPoint": "NSAID ulcers: loss of prostaglandin protection.",
+     "keyPoint": "NSAID ulcers follow loss of prostaglandin protection of the mucosa.",
      "optionRationales": [
       {
        "label": "a",
@@ -11880,7 +11880,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Orotic aciduria is caused by deficiency of orotate phosphoribosyl transferase (and OMP decarboxylase), which blocks conversion of orotic acid to UMP.",
-     "keyPoint": "Orotic aciduria = orotate phosphoribosyl transferase defect.",
+     "keyPoint": "Orotic aciduria is a defect of orotate phosphoribosyl transferase.",
      "optionRationales": [
       {
        "label": "b",
@@ -11927,7 +11927,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Ouabain inhibits the Na-K pump.",
-     "keyPoint": "Ouabain = Na-K ATPase inhibitor.",
+     "keyPoint": "Ouabain inhibits the Na-K ATPase pump.",
      "optionRationales": [
       {
        "label": "b",
@@ -11995,7 +11995,7 @@
        "page": "115-116"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 37,
@@ -12021,7 +12021,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Small intestinal motility is regulated mainly by the local enteric plexuses, with extrinsic nerves modulating them.",
-     "keyPoint": "Main regulator of small bowel motility = local plexuses.",
+     "keyPoint": "Small bowel motility is mainly regulated by the local plexuses.",
      "optionRationales": [
       {
        "label": "b",
@@ -12066,21 +12066,21 @@
        "text": "Lower specific gravity"
       }
      ],
-     "correctLabel": "a",
-     "correctRationale": "Gallbladder bile is more concentrated but relatively poorer in bile salts than hepatic bile because bile salts are absorbed by the gallbladder mucosa.",
-     "keyPoint": "Gallbladder bile: concentrated, lower bile salts, less alkaline, higher specific gravity.",
+     "correctLabel": "c",
+     "correctRationale": "The book's comparison table gives gallbladder bile a pH of 7.0-7.4 against 7.8-8.6 for hepatic duct bile, so gallbladder bile is less alkaline.",
+     "keyPoint": "The gallbladder concentrates bile, so gallbladder bile is less alkaline, holds more bile salts and has a higher specific gravity than hepatic bile.",
      "optionRationales": [
       {
-       "label": "b",
-       "reason": "Gallbladder bile still contains cholesterol."
+       "label": "a",
+       "reason": "Gallbladder bile is concentrated, so it holds more bile salts per volume, not fewer."
       },
       {
-       "label": "c",
-       "reason": "Gallbladder bile is less alkaline, but the feature asked for is the bile salt content."
+       "label": "b",
+       "reason": "Cholesterol is still present in gallbladder bile; the book lists it among bile's constituents."
       },
       {
        "label": "d",
-       "reason": "Concentration raises, not lowers, the specific gravity."
+       "reason": "Gallbladder bile has the higher specific gravity, 1050 against 1008 for liver bile."
       }
      ],
      "citations": [
@@ -12089,7 +12089,7 @@
        "page": "134"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 39,
@@ -12111,7 +12111,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The auditory tube connects the nasopharynx with the middle ear, so infection can travel along it.",
-     "keyPoint": "Nasopharynx to middle ear = auditory tube.",
+     "keyPoint": "Infection passes from the nasopharynx to the middle ear through the auditory tube.",
      "optionRationales": [
       {
        "label": "b",
@@ -12193,7 +12193,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The deep facial vein connects the anterior facial vein with the pterygoid venous plexus.",
-     "keyPoint": "Anterior facial vein <-> pterygoid plexus via the deep facial vein.",
+     "keyPoint": "The anterior facial vein communicates with the pterygoid plexus through the deep facial vein.",
      "optionRationales": [
       {
        "label": "b",
@@ -12240,7 +12240,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The lateral pterygoid pulls the head of the mandible forward, producing protrusion and depression.",
-     "keyPoint": "Lateral pterygoid = protrusion and depression.",
+     "keyPoint": "The lateral pterygoid protrudes and depresses the mandible.",
      "optionRationales": [
       {
        "label": "a",
@@ -12287,7 +12287,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Urea's two nitrogen atoms come from ammonia (carbamoyl phosphate) and aspartate.",
-     "keyPoint": "Urea nitrogens = ammonia + aspartate.",
+     "keyPoint": "The two nitrogen atoms of urea come from ammonia and aspartate.",
      "optionRationales": [
       {
        "label": "a",
@@ -12334,7 +12334,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Fat malabsorption causes deficiency of the fat-soluble vitamins, of which vitamin E is one.",
-     "keyPoint": "Fat malabsorption -> A, D, E, K deficiency.",
+     "keyPoint": "Fat malabsorption leads to deficiency of vitamins A, D, E and K.",
      "optionRationales": [
       {
        "label": "a",
@@ -12381,7 +12381,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "A short maximal effort uses the phosphagen (ATP-creatine phosphate) system first.",
-     "keyPoint": "Immediate energy = phosphagen system.",
+     "keyPoint": "Immediate energy for a brief effort comes from the phosphagen system.",
      "optionRationales": [
       {
        "label": "b",
@@ -12428,7 +12428,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The intercellular side of the hepatocyte encloses the bile canaliculi, whose lumen is bound by tight junctions and desmosomes.",
-     "keyPoint": "Hepatocyte intercellular side = bile canaliculus with tight junctions and desmosomes.",
+     "keyPoint": "The intercellular side of the hepatocyte forms the bile canaliculus and is bound by tight junctions and desmosomes.",
      "optionRationales": [
       {
        "label": "a",
@@ -12522,7 +12522,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The lymphoid tissue of the lamina propria and submucosa forms MALT.",
-     "keyPoint": "MALT = lymphoid tissue of lamina propria and submucosa.",
+     "keyPoint": "MALT is the lymphoid tissue of the lamina propria and submucosa.",
      "optionRationales": [
       {
        "label": "b",
@@ -12620,7 +12620,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "At the pelvic brim the inferior mesenteric artery continues as the superior rectal artery.",
-     "keyPoint": "Inferior mesenteric -> superior rectal artery.",
+     "keyPoint": "The inferior mesenteric artery continues as the superior rectal artery.",
      "optionRationales": [
       {
        "label": "b",
@@ -12663,7 +12663,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The inferior mesenteric artery continues along the pelvic wall as the superior rectal artery.",
-     "keyPoint": "Superior rectal = continuation of the inferior mesenteric.",
+     "keyPoint": "The superior rectal artery is the continuation of the inferior mesenteric artery.",
      "optionRationales": [
       {
        "label": "a",
@@ -12706,7 +12706,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The small intestine is divided into duodenum, jejunum and ileum.",
-     "keyPoint": "Small intestine = duodenum + jejunum + ileum.",
+     "keyPoint": "The small intestine consists of the duodenum, jejunum and ileum.",
      "optionRationales": [
       {
        "label": "b",
@@ -12737,7 +12737,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The transverse colon and its mesocolon lie anterior to the second part of the duodenum.",
-     "keyPoint": "Anterior to the 2nd part of the duodenum = transverse colon and mesocolon.",
+     "keyPoint": "The second part of the duodenum lies behind the transverse colon and its mesocolon.",
      "optionRationales": [],
      "citations": [
       {
@@ -12771,7 +12771,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The inferior vena cava begins at L5 by the union of the two common iliac veins.",
-     "keyPoint": "IVC formation = L5.",
+     "keyPoint": "The IVC forms at the level of L5.",
      "optionRationales": [
       {
        "label": "a",
@@ -12818,7 +12818,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The third part of the duodenum crosses the front of L3.",
-     "keyPoint": "3rd part of duodenum = L3.",
+     "keyPoint": "The third part of the duodenum lies at the level of L3.",
      "optionRationales": [
       {
        "label": "a",
@@ -12865,7 +12865,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The inferior alveolar artery arises from the first (mandibular) part of the maxillary artery.",
-     "keyPoint": "First part of maxillary artery = inferior alveolar, middle meningeal, deep auricular, anterior tympanic.",
+     "keyPoint": "The first part of the maxillary artery gives the inferior alveolar, middle meningeal, deep auricular and anterior tympanic arteries.",
      "optionRationales": [
       {
        "label": "a",
@@ -12912,7 +12912,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The lateral pterygoid pulls the head of the mandible forward, producing depression and protrusion.",
-     "keyPoint": "Depression of mandible = lateral pterygoid (with the suprahyoid muscles).",
+     "keyPoint": "The lateral pterygoid depresses the mandible, assisted by the suprahyoid muscles.",
      "optionRationales": [
       {
        "label": "a",
@@ -12920,11 +12920,11 @@
       },
       {
        "label": "b",
-       "reason": "The medial pterygoid elevates."
+       "reason": "The medial pterygoid elevates the mandible, so it cannot depress it."
       },
       {
        "label": "d",
-       "reason": "The masseter elevates."
+       "reason": "The masseter elevates the mandible, so it cannot depress it."
       }
      ],
      "citations": [
@@ -12959,7 +12959,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The temporalis retracts the mandible as well as elevating it.",
-     "keyPoint": "Retraction of mandible = temporalis.",
+     "keyPoint": "The temporalis retracts the mandible.",
      "optionRationales": [
       {
        "label": "b",
@@ -12971,7 +12971,7 @@
       },
       {
        "label": "d",
-       "reason": "The masseter elevates."
+       "reason": "The masseter elevates the mandible and does not retract it."
       }
      ],
      "citations": [
@@ -13004,21 +13004,21 @@
        "text": "Upper part of head"
       }
      ],
-     "correctLabel": "d",
-     "correctRationale": "The accessory (Santorini) duct drains the upper part of the head of the pancreas and opens at the minor papilla.",
-     "keyPoint": "Accessory pancreatic duct = upper part of the head, opening at the minor papilla.",
+     "correctLabel": "c",
+     "correctRationale": "The book states that the accessory pancreatic duct drains the uncinate process and the lower part of the head.",
+     "keyPoint": "The main pancreatic duct drains the upper head, body and tail, while the accessory duct drains the uncinate process and the lower head.",
      "optionRationales": [
       {
        "label": "a",
-       "reason": "The body drains through the main duct."
+       "reason": "The body is drained by the main pancreatic duct, which runs from the tail to the head."
       },
       {
        "label": "b",
-       "reason": "The neck drains through the main duct."
+       "reason": "The neck is not a separate drainage territory of the accessory duct; the main duct drains the body and tail."
       },
       {
-       "label": "c",
-       "reason": "The uncinate process drains through the main duct."
+       "label": "d",
+       "reason": "The upper part of the head is drained by the main pancreatic duct, not the accessory one."
       }
      ],
      "citations": [
@@ -13027,7 +13027,7 @@
        "page": "122"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 11,
@@ -13053,7 +13053,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The parotid duct opens in the vestibule of the mouth opposite the upper second molar tooth.",
-     "keyPoint": "Parotid duct opening = opposite the upper 2nd molar.",
+     "keyPoint": "The parotid duct opens opposite the upper second molar tooth.",
      "optionRationales": [
       {
        "label": "b",
@@ -13074,7 +13074,7 @@
        "page": "16"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 12,
@@ -13092,7 +13092,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The maxillary artery is a terminal branch of the external carotid artery.",
-     "keyPoint": "Maxillary artery = external carotid branch.",
+     "keyPoint": "The maxillary artery is a branch of the external carotid artery.",
      "optionRationales": [
       {
        "label": "a",
@@ -13123,7 +13123,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The cervical part of the oesophagus is supplied by the inferior thyroid artery.",
-     "keyPoint": "Cervical oesophagus = inferior thyroid artery.",
+     "keyPoint": "The cervical part of the oesophagus is supplied by the inferior thyroid artery.",
      "optionRationales": [
       {
        "label": "a",
@@ -13240,7 +13240,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The inferior vena cava forms the posterior wall of the epiploic foramen.",
-     "keyPoint": "Epiploic foramen: posterior = IVC, anterior = free edge of lesser omentum.",
+     "keyPoint": "The epiploic foramen is bounded behind by the IVC and in front by the free edge of the lesser omentum.",
      "optionRationales": [
       {
        "label": "b",
@@ -13287,7 +13287,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The portal vein is formed behind the neck of the pancreas.",
-     "keyPoint": "Portal vein formation = behind the pancreatic neck.",
+     "keyPoint": "The portal vein forms behind the neck of the pancreas.",
      "optionRationales": [
       {
        "label": "a",
@@ -13334,7 +13334,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The groove for the inferior vena cava lies to the right of the caudate lobe.",
-     "keyPoint": "Caudate lobe: right = IVC groove, left = fissure for ligamentum venosum.",
+     "keyPoint": "The caudate lobe is related to the groove for the IVC on the right and the fissure for the ligamentum venosum on the left.",
      "optionRationales": [
       {
        "label": "b",
@@ -13381,7 +13381,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The genital branch of the genitofemoral nerve supplies the cremasteric muscle.",
-     "keyPoint": "Cremaster = genitofemoral nerve (L1-L2).",
+     "keyPoint": "The cremaster is supplied by the genitofemoral nerve (L1-L2).",
      "optionRationales": [
       {
        "label": "a",
@@ -13424,7 +13424,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The deep inguinal ring is an opening in the transversalis fascia.",
-     "keyPoint": "Deep ring = transversalis fascia.",
+     "keyPoint": "The deep inguinal ring is a defect in the transversalis fascia.",
      "optionRationales": [
       {
        "label": "b",
@@ -13467,7 +13467,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The cremasteric muscle is inserted into the pubic tubercle.",
-     "keyPoint": "Cremaster insertion = pubic tubercle.",
+     "keyPoint": "The cremaster inserts on the pubic tubercle.",
      "optionRationales": [
       {
        "label": "a",
@@ -13514,7 +13514,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The anterior wall of the inguinal canal is formed by the aponeurosis of the external oblique.",
-     "keyPoint": "Inguinal canal anterior wall = external oblique aponeurosis.",
+     "keyPoint": "The anterior wall of the inguinal canal is the aponeurosis of the external oblique.",
      "optionRationales": [
       {
        "label": "b",
@@ -13608,7 +13608,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Psoas major flexes the thigh and stabilises the hip joint.",
-     "keyPoint": "Psoas major = flexion of the hip.",
+     "keyPoint": "Psoas major flexes the hip joint.",
      "optionRationales": [
       {
        "label": "a",
@@ -13655,7 +13655,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Haematemesis in portal hypertension comes from bleeding oesophageal varices.",
-     "keyPoint": "Haematemesis = oesophageal varices.",
+     "keyPoint": "Haematemesis in portal hypertension comes from oesophageal varices.",
      "optionRationales": [
       {
        "label": "b",
@@ -13702,7 +13702,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The stomach drains first to the coeliac lymph nodes.",
-     "keyPoint": "Stomach -> coeliac nodes.",
+     "keyPoint": "The stomach drains to the coeliac lymph nodes.",
      "optionRationales": [
       {
        "label": "a",
@@ -13745,7 +13745,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The tensor palati is the only palatal muscle supplied by the mandibular nerve.",
-     "keyPoint": "Tensor palati = mandibular nerve.",
+     "keyPoint": "Tensor palati is the palatal muscle supplied by the mandibular nerve.",
      "optionRationales": [
       {
        "label": "b",
@@ -13784,7 +13784,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Taste and common sensation from the posterior third of the tongue are carried by the glossopharyngeal nerve.",
-     "keyPoint": "Posterior third of tongue = glossopharyngeal.",
+     "keyPoint": "The posterior third of the tongue is supplied by the glossopharyngeal nerve.",
      "optionRationales": [
       {
        "label": "a",
@@ -13827,7 +13827,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The superior mesenteric artery arises at the lower border of L1.",
-     "keyPoint": "SMA origin = lower border L1.",
+     "keyPoint": "The superior mesenteric artery arises at the lower border of L1.",
      "optionRationales": [
       {
        "label": "a",
@@ -13870,7 +13870,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The parasympathetic route is: lesser petrosal nerve, otic ganglion, auriculotemporal nerve, parotid gland.",
-     "keyPoint": "Parotid secretomotor route.",
+     "keyPoint": "Parotid secretomotor fibres run from the glossopharyngeal nerve through the lesser petrosal and otic ganglion to the auriculotemporal nerve.",
      "optionRationales": [
       {
        "label": "b",
@@ -13913,7 +13913,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The dorsal part of the cloaca gives the rectum and the upper half of the anal canal.",
-     "keyPoint": "Cloaca: dorsal = rectum + upper anal canal; ventral = bladder and urethra.",
+     "keyPoint": "The dorsal part of the cloaca becomes the rectum and upper half of the anal canal, and the ventral part becomes the bladder and urethra.",
      "optionRationales": [
       {
        "label": "b",
@@ -13960,7 +13960,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Incomplete recanalization of the oesophagus leaves a stenosis.",
-     "keyPoint": "Oesophageal stenosis = incomplete recanalization.",
+     "keyPoint": "Oesophageal stenosis is caused by incomplete recanalization.",
      "optionRationales": [
       {
        "label": "a",
@@ -13981,7 +13981,7 @@
        "page": "196"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 33,
@@ -14007,7 +14007,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The ligamentum teres is the obliterated left umbilical vein.",
-     "keyPoint": "Ligamentum teres = obliterated umbilical vein.",
+     "keyPoint": "The ligamentum teres is the obliterated umbilical vein.",
      "optionRationales": [
       {
        "label": "a",
@@ -14050,7 +14050,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The physiological caloric value of fat is 9.3 kcal per gram.",
-     "keyPoint": "Fat = 9.3, carbohydrate = 4.1, protein = 4.82 kcal/g.",
+     "keyPoint": "Fat gives 9.3 kcal per gram, carbohydrate 4.1 and protein 4.82.",
      "optionRationales": [
       {
        "label": "a",
@@ -14093,7 +14093,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "An RQ of 1 means carbohydrate oxidation, and potatoes are the carbohydrate meal.",
-     "keyPoint": "RQ 1.0 = carbohydrate.",
+     "keyPoint": "An RQ of 1.0 means a carbohydrate meal.",
      "optionRationales": [
       {
        "label": "a",
@@ -14140,7 +14140,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Gastrin increases intestinal motility and relaxes the ileocaecal valve.",
-     "keyPoint": "Gastrin increases motility.",
+     "keyPoint": "Gastrin increases gastrointestinal motility.",
      "optionRationales": [
       {
        "label": "b",
@@ -14187,7 +14187,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Sleep lowers the metabolic rate and energy expenditure.",
-     "keyPoint": "Energy expenditure falls in sleep.",
+     "keyPoint": "Energy expenditure falls during sleep.",
      "optionRationales": [
       {
        "label": "b",
@@ -14195,7 +14195,7 @@
       },
       {
        "label": "c",
-       "reason": "Hard exercise raises it."
+       "reason": "Hard exercise raises energy expenditure rather than lowering it."
       },
       {
        "label": "d",
@@ -14234,7 +14234,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "CCK acts on the pancreatic acini to produce an enzyme-rich, bicarbonate-poor secretion.",
-     "keyPoint": "CCK -> acini -> enzymes; secretin -> ducts -> bicarbonate.",
+     "keyPoint": "CCK acts on the acini to release enzymes, while secretin acts on the ducts to release bicarbonate.",
      "optionRationales": [
       {
        "label": "a",
@@ -14279,21 +14279,21 @@
        "text": "1L"
       }
      ],
-     "correctLabel": "c",
-     "correctRationale": "About 2 litres of intestinal juice are secreted per day.",
-     "keyPoint": "Intestinal juice = about 2 L/day.",
+     "correctLabel": "d",
+     "correctRationale": "The book's water-balance table gives intestinal secretion as 1000-1500 ml a day, which is about one litre.",
+     "keyPoint": "The book's daily water balance puts intestinal secretion at 1000-1500 ml, about one litre.",
      "optionRationales": [
       {
        "label": "a",
-       "reason": "3 L is more than the usual figure."
+       "reason": "Three litres is far above the 1000-1500 ml the book gives for intestinal secretion."
       },
       {
        "label": "b",
-       "reason": "0.5 L is too low."
+       "reason": "Half a litre is below the book's range of 1000-1500 ml."
       },
       {
-       "label": "d",
-       "reason": "1 L is too low."
+       "label": "c",
+       "reason": "Two litres overshoots the book's 1000-1500 ml range."
       }
      ],
      "citations": [
@@ -14302,7 +14302,7 @@
        "page": "143"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 7,
@@ -14328,7 +14328,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Salivary amylase digests cooked starch, not raw starch or cellulose.",
-     "keyPoint": "Salivary amylase = cooked starch.",
+     "keyPoint": "Salivary amylase digests cooked starch.",
      "optionRationales": [
       {
        "label": "a",
@@ -14367,7 +14367,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Saliva has an antiseptic action that helps protect the mouth.",
-     "keyPoint": "Saliva: antiseptic action among its functions.",
+     "keyPoint": "Saliva has an antiseptic action among its other functions.",
      "optionRationales": [
       {
        "label": "b",
@@ -14406,7 +14406,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Smelling food is a conditioned (acquired) stimulus for salivation.",
-     "keyPoint": "Conditioned reflex = sight, smell, sound or thought of food.",
+     "keyPoint": "A conditioned salivary reflex is triggered by the sight, smell, sound or thought of food.",
      "optionRationales": [
       {
        "label": "a",
@@ -14445,7 +14445,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Acetylcholine stimulates gastric motility and secretion.",
-     "keyPoint": "Acetylcholine = stimulation of gastric motility.",
+     "keyPoint": "Acetylcholine stimulates gastric motility.",
      "optionRationales": [
       {
        "label": "a",
@@ -14515,7 +14515,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Raised intracranial pressure stimulates the vomiting centre directly, which is a central cause.",
-     "keyPoint": "Central vomiting = raised ICP or CTZ stimulation.",
+     "keyPoint": "Central vomiting comes from raised intracranial pressure or stimulation of the CTZ.",
      "optionRationales": [
       {
        "label": "b",
@@ -14550,7 +14550,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "A tumour in the head of the pancreas obstructs the bile duct, so conjugated bilirubin rises while unconjugated stays normal.",
-     "keyPoint": "Obstructive jaundice = conjugated bilirubin only.",
+     "keyPoint": "Obstructive jaundice raises conjugated bilirubin only.",
      "optionRationales": [
       {
        "label": "a",
@@ -14593,7 +14593,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Obstructive jaundice gives dark urine from conjugated bilirubin and pale stool from the absence of stercobilin.",
-     "keyPoint": "Obstructive jaundice: dark urine + pale stool.",
+     "keyPoint": "Obstructive jaundice gives dark urine and pale stool.",
      "optionRationales": [
       {
        "label": "a",
@@ -14640,7 +14640,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The deglutition centre lies in the medulla oblongata.",
-     "keyPoint": "Deglutition centre = medulla oblongata.",
+     "keyPoint": "The deglutition centre lies in the medulla oblongata.",
      "optionRationales": [
       {
        "label": "b",
@@ -14687,7 +14687,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Leptin from adipocytes activates the satiety centre and reduces food intake.",
-     "keyPoint": "Leptin = satiety signal.",
+     "keyPoint": "Leptin acts as a satiety signal.",
      "optionRationales": [
       {
        "label": "a",
@@ -14734,7 +14734,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Trypsinogen is activated by enterokinase (enteropeptidase) in the duodenum.",
-     "keyPoint": "Trypsinogen -> trypsin by enterokinase.",
+     "keyPoint": "Enterokinase converts trypsinogen to trypsin.",
      "optionRationales": [
       {
        "label": "b",
@@ -14824,7 +14824,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Transamination transfers an amino group from aspartate to alpha-ketoglutarate, giving oxaloacetate and glutamate.",
-     "keyPoint": "Transamination: amino acid + alpha-ketoglutarate -> new keto acid + glutamate.",
+     "keyPoint": "In transamination an amino acid transfers its amino group to alpha-ketoglutarate, giving a new keto acid and glutamate.",
      "optionRationales": [
       {
        "label": "a",
@@ -14935,7 +14935,7 @@
        "page": "263"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 4,
@@ -14961,7 +14961,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Raw egg white contains avidin, which binds biotin and causes its deficiency, with scaly dermatitis.",
-     "keyPoint": "Raw eggs -> avidin -> biotin deficiency.",
+     "keyPoint": "Raw eggs contain avidin, which binds biotin and causes its deficiency.",
      "optionRationales": [
       {
        "label": "a",
@@ -15008,7 +15008,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Thiamine deficiency causes beriberi.",
-     "keyPoint": "Beriberi = thiamine deficiency.",
+     "keyPoint": "Beriberi is caused by thiamine deficiency.",
      "optionRationales": [
       {
        "label": "a",
@@ -15055,7 +15055,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Addison's disease (aldosterone deficiency) causes sodium loss and hyponatraemia.",
-     "keyPoint": "Hyponatraemia: Addison's, diuretics, SIADH.",
+     "keyPoint": "Addison's disease, diuretics and SIADH are causes of hyponatraemia.",
      "optionRationales": [
       {
        "label": "a",
@@ -15102,7 +15102,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "A serum sodium of 110 mEq/L with abdominal pain and diarrhoea in a child points to chronic renal failure with salt loss.",
-     "keyPoint": "Severe hyponatraemia with gut symptoms = renal salt loss.",
+     "keyPoint": "Severe hyponatraemia with gut symptoms points to renal salt loss.",
      "optionRationales": [
       {
        "label": "a",
@@ -15123,7 +15123,7 @@
        "page": "279"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 8,
@@ -15145,11 +15145,11 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Tryptophan is catabolised to alanine (glucogenic) and acetoacetyl/acetyl CoA (ketogenic).",
-     "keyPoint": "Tryptophan -> alanine + acetyl CoA.",
+     "keyPoint": "Tryptophan is broken down to alanine and acetyl CoA.",
      "optionRationales": [
       {
        "label": "a",
-       "reason": "Alanine alone is incomplete."
+       "reason": "Alanine alone is not the full answer, because tryptophan is both glucogenic and ketogenic."
       },
       {
        "label": "b",
@@ -15184,7 +15184,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Ketogenic amino acids are degraded to acetyl CoA or acetoacetyl CoA.",
-     "keyPoint": "Ketogenic -> acetyl CoA / acetoacetyl CoA.",
+     "keyPoint": "Ketogenic amino acids give acetyl CoA or acetoacetyl CoA.",
      "optionRationales": [
       {
        "label": "a",
@@ -15223,7 +15223,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "OTC deficiency blocks the urea cycle, so ammonia accumulates (hyperammonaemia type II).",
-     "keyPoint": "OTC deficiency -> high ammonia.",
+     "keyPoint": "OTC deficiency raises blood ammonia.",
      "optionRationales": [
       {
        "label": "a",
@@ -15262,7 +15262,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Allopurinol inhibits xanthine oxidase and lowers uric acid production.",
-     "keyPoint": "Allopurinol = xanthine oxidase inhibitor.",
+     "keyPoint": "Allopurinol inhibits xanthine oxidase.",
      "optionRationales": [
       {
        "label": "a",
@@ -15305,7 +15305,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Black urine on standing with a low phenylalanine/tyrosine diet is alkaptonuria, caused by homogentisic acid oxidase deficiency.",
-     "keyPoint": "Alkaptonuria = homogentisate oxidase deficiency.",
+     "keyPoint": "Alkaptonuria is homogentisate oxidase deficiency.",
      "optionRationales": [
       {
        "label": "b",
@@ -15344,7 +15344,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Excess phosphate binds calcium to form insoluble calcium phosphate salts, which inhibits its absorption.",
-     "keyPoint": "High phosphate -> insoluble calcium phosphate -> less absorption.",
+     "keyPoint": "Excess phosphate forms insoluble calcium phosphate and lowers calcium absorption.",
      "optionRationales": [
       {
        "label": "a",
@@ -15357,7 +15357,7 @@
        "page": "281"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 14,
@@ -15391,7 +15391,7 @@
       },
       {
        "label": "c",
-       "reason": "It increases calcium absorption."
+       "reason": "Vitamin D increases calcium absorption; it does not decrease it."
       },
       {
        "label": "d",
@@ -15430,7 +15430,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Diarrhoea, dementia and dermatitis are the three Ds of pellagra, caused by niacin (B3) deficiency.",
-     "keyPoint": "Pellagra = niacin deficiency.",
+     "keyPoint": "Pellagra is niacin deficiency.",
      "optionRationales": [
       {
        "label": "a",
@@ -15477,7 +15477,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The first pyrimidine nucleotide formed is uridylic acid (UMP).",
-     "keyPoint": "De novo pyrimidine -> UMP first.",
+     "keyPoint": "De novo pyrimidine synthesis produces UMP first.",
      "optionRationales": [
       {
        "label": "b",
@@ -15524,7 +15524,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Vitamin E plays a role in cellular respiration by stabilising coenzyme Q and helping electron transfer.",
-     "keyPoint": "Vitamin E and cellular respiration.",
+     "keyPoint": "Vitamin E acts in cellular respiration as an antioxidant that protects membrane lipids.",
      "optionRationales": [
       {
        "label": "a",
@@ -15571,7 +15571,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The mucous neck cells secrete soluble mucus, while the surface mucous cells secrete the thick viscid gel.",
-     "keyPoint": "Mucous neck cells = soluble mucus.",
+     "keyPoint": "Mucous neck cells secrete soluble mucus.",
      "optionRationales": [
       {
        "label": "b",
@@ -15618,7 +15618,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "A plica circularis is a permanent fold of the mucosa and submucosa.",
-     "keyPoint": "Plica circularis = mucosa + submucosa.",
+     "keyPoint": "A plica circularis is formed of mucosa and submucosa.",
      "optionRationales": [
       {
        "label": "b",
@@ -15665,7 +15665,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Von Ebner's glands are serous glands.",
-     "keyPoint": "Von Ebner's glands = serous.",
+     "keyPoint": "Von Ebner's glands are serous glands.",
      "optionRationales": [
       {
        "label": "b",
@@ -15673,11 +15673,11 @@
       },
       {
        "label": "c",
-       "reason": "They are not mucous."
+       "reason": "Von Ebner's glands are serous, not mucous."
       },
       {
        "label": "d",
-       "reason": "They are not mixed."
+       "reason": "Von Ebner's glands are purely serous, not mixed."
       }
      ],
      "citations": [
@@ -15708,7 +15708,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The mucous (inner) surface of the lip contains mucous salivary glands in its submucosa.",
-     "keyPoint": "Inner surface of the lip = non-keratinized mucosa with mucous glands.",
+     "keyPoint": "The inner surface of the lip is non-keratinized mucosa containing mucous glands.",
      "optionRationales": [
       {
        "label": "a",
@@ -15833,7 +15833,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The canals of Hering are the first channels to acquire a lining epithelium as bile leaves the canaliculi.",
-     "keyPoint": "Canals of Hering = first epithelium-lined bile channels.",
+     "keyPoint": "The canals of Hering are the first epithelium-lined bile channels.",
      "optionRationales": [],
      "citations": [
       {
@@ -15863,7 +15863,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "A serous demilune is a cap of serous cells over a mucous acinus in a mixed gland.",
-     "keyPoint": "Serous demilune = serous cap on a mucous acinus.",
+     "keyPoint": "A serous demilune is the serous cap on a mucous acinus.",
      "optionRationales": [
       {
        "label": "b",
@@ -15916,7 +15916,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The parietal cell has intensely eosinophilic cytoplasm rich in mitochondria.",
-     "keyPoint": "Parietal cell = intensely eosinophilic cytoplasm.",
+     "keyPoint": "The parietal cell has intensely eosinophilic cytoplasm.",
      "optionRationales": [],
      "citations": [
       {
@@ -15950,7 +15950,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The affected segment in the case is the ascending colon.",
-     "keyPoint": "Ascending colon = right side of the colon.",
+     "keyPoint": "The ascending colon lies on the right side of the colon.",
      "optionRationales": [
       {
        "label": "b",
@@ -15993,7 +15993,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The colon absorbs water and electrolytes.",
-     "keyPoint": "Colon = water and electrolyte absorption.",
+     "keyPoint": "The colon absorbs water and electrolytes.",
      "optionRationales": [
       {
        "label": "b",
@@ -16036,7 +16036,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Goblet cells are the characteristic cells of the colonic epithelium.",
-     "keyPoint": "Colon: abundant goblet cells.",
+     "keyPoint": "The colon contains abundant goblet cells.",
      "optionRationales": [
       {
        "label": "b",
@@ -16079,7 +16079,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The colon contains crypts of Lieberkühn but no villi.",
-     "keyPoint": "Colon: crypts, no villi.",
+     "keyPoint": "The colon has crypts of Lieberkuhn and no villi.",
      "optionRationales": [
       {
        "label": "a",
@@ -16114,7 +16114,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "A tumour in the head of the pancreas obstructs the common bile duct.",
-     "keyPoint": "Pancreatic head tumour -> common bile duct obstruction.",
+     "keyPoint": "A tumour of the pancreatic head obstructs the common bile duct.",
      "optionRationales": [
       {
        "label": "b",
@@ -16149,7 +16149,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The pancreatic acinus shows peripheral basophilia and prominent central eosinophilia from zymogen granules.",
-     "keyPoint": "Pancreatic acinus: central eosinophilia.",
+     "keyPoint": "The pancreatic acinus shows central eosinophilia from its zymogen granules.",
      "optionRationales": [
       {
        "label": "b",
@@ -16247,7 +16247,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Stimulation of touch receptors in the mouth increases salivary secretion by the unconditioned reflex.",
-     "keyPoint": "Touch in the mouth = salivary stimulus.",
+     "keyPoint": "Touching the mouth stimulates salivary secretion.",
      "optionRationales": [
       {
        "label": "b",
@@ -16341,7 +16341,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "CCK contracts the gallbladder and relaxes the sphincter of Oddi, so bile is evacuated into the small intestine.",
-     "keyPoint": "Gallbladder evacuation = CCK.",
+     "keyPoint": "CCK causes evacuation of the gallbladder.",
      "optionRationales": [
       {
        "label": "a",
@@ -16435,7 +16435,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "An untreated diabetic oxidises fat, so the respiratory quotient falls to about 0.7.",
-     "keyPoint": "Uncontrolled diabetes -> fat oxidation -> RQ 0.7.",
+     "keyPoint": "Uncontrolled diabetes shifts the body to fat oxidation, so the RQ falls to 0.7.",
      "optionRationales": [
       {
        "label": "a",
@@ -16482,7 +16482,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Gastrin is released by distension of the antral wall, and this pairing of hormone with stimulus is correct.",
-     "keyPoint": "Gastrin <-> antral distension.",
+     "keyPoint": "Gastrin secretion is stimulated by antral distension.",
      "optionRationales": [
       {
        "label": "a",
@@ -16525,7 +16525,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Prolonged starvation leads to deficiency of the water-soluble vitamins first, because they are not stored.",
-     "keyPoint": "Starvation: water-soluble vitamin deficiency first.",
+     "keyPoint": "Starvation brings water-soluble vitamin deficiency first.",
      "optionRationales": [
       {
        "label": "b",
@@ -16564,7 +16564,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Small intestinal movements are mainly regulated by the myenteric (local) plexus.",
-     "keyPoint": "Main regulator = myenteric plexus.",
+     "keyPoint": "The myenteric plexus is the main regulator of gut motility.",
      "optionRationales": [
       {
        "label": "b",
@@ -16603,7 +16603,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Defecation after each feeding is the gastrocolic reflex.",
-     "keyPoint": "Feeding -> gastrocolic reflex.",
+     "keyPoint": "Feeding triggers the gastrocolic reflex.",
      "optionRationales": [
       {
        "label": "a",
@@ -16642,7 +16642,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Urea and other retained toxins in renal failure stimulate the chemoreceptor trigger zone.",
-     "keyPoint": "Uraemic vomiting = CTZ stimulation.",
+     "keyPoint": "Uraemic vomiting comes from stimulation of the CTZ.",
      "optionRationales": [
       {
        "label": "a",
@@ -16681,7 +16681,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The main movement of the small intestine is segmentation, which mixes the chyme.",
-     "keyPoint": "Main small bowel movement = segmentation.",
+     "keyPoint": "The main movement of the small bowel is segmentation.",
      "optionRationales": [
       {
        "label": "a",
@@ -16723,8 +16723,8 @@
       }
      ],
      "correctLabel": "b",
-     "correctRationale": "Oxygen debt is the oxygen consumed during recovery minus that consumed in an equal period of rest: 26 - 16 = 10 L.",
-     "keyPoint": "O2 debt = recovery O2 - resting O2.",
+     "correctRationale": "Oxygen debt is the oxygen consumed during recovery minus the oxygen consumed in an equal period of rest, so 26 minus 16 gives 10 L.",
+     "keyPoint": "Oxygen debt is the recovery oxygen consumption minus the resting consumption.",
      "optionRationales": [
       {
        "label": "a",
@@ -16771,7 +16771,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Hyperparathyroidism raises serum calcium and lowers tubular phosphate reabsorption, giving hyperphosphaturia.",
-     "keyPoint": "Hyperparathyroidism: hypercalcaemia + hyperphosphaturia.",
+     "keyPoint": "Hyperparathyroidism gives hypercalcaemia with hyperphosphaturia.",
      "optionRationales": [
       {
        "label": "b",
@@ -16853,7 +16853,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Gallstones obstructing the bile duct give pale stool and dark brown urine.",
-     "keyPoint": "Obstructive pattern: pale stool + dark urine.",
+     "keyPoint": "The obstructive pattern is pale stool with dark urine.",
      "optionRationales": [
       {
        "label": "b",
@@ -16896,7 +16896,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The distal colon, from the middle of the transverse colon onwards, stores faeces.",
-     "keyPoint": "Distal colon = storage.",
+     "keyPoint": "The distal colon stores faeces.",
      "optionRationales": [
       {
        "label": "a",
@@ -16943,7 +16943,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Potassium thiocyanate in saliva has a bactericidal action.",
-     "keyPoint": "Salivary thiocyanate = antibacterial.",
+     "keyPoint": "Salivary thiocyanate has an antibacterial action.",
      "optionRationales": [
       {
        "label": "b",
@@ -16990,7 +16990,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Obstruction of the pancreatic duct stops the flow of lipase, so fat appears in excess in the stool.",
-     "keyPoint": "Pancreatic duct obstruction -> steatorrhoea.",
+     "keyPoint": "Pancreatic duct obstruction causes steatorrhoea.",
      "optionRationales": [
       {
        "label": "b",
@@ -17037,7 +17037,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Stimulation of the ventromedial nucleus of the hypothalamus causes aphagia, because it is the satiety centre.",
-     "keyPoint": "Ventromedial = satiety; lateral = feeding.",
+     "keyPoint": "The ventromedial nucleus is the satiety centre and the lateral nucleus the feeding centre.",
      "optionRationales": [
       {
        "label": "b",
@@ -17080,7 +17080,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Saliva is hypotonic to plasma because the striated ducts reabsorb sodium and chloride.",
-     "keyPoint": "Saliva: hypotonic, with IgA.",
+     "keyPoint": "Saliva is hypotonic and contains IgA.",
      "optionRationales": [
       {
        "label": "a",
@@ -17119,7 +17119,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Difficulty in the oropharyngeal phase with normal oesophageal function points to a defective first peristaltic wave.",
-     "keyPoint": "Oropharyngeal dysphagia = first wave defect.",
+     "keyPoint": "Oropharyngeal dysphagia points to a defect of the first peristaltic wave.",
      "optionRationales": [
       {
        "label": "a",
@@ -17158,7 +17158,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Removing the fundus abolishes receptive relaxation, so intragastric pressure rises.",
-     "keyPoint": "Fundus = receptive relaxation.",
+     "keyPoint": "The fundus produces receptive relaxation.",
      "optionRationales": [
       {
        "label": "b",
@@ -17248,7 +17248,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "In the pharyngeal phase the pharyngeal constrictors contract to push the bolus down.",
-     "keyPoint": "Pharyngeal phase: constrictors contract.",
+     "keyPoint": "In the pharyngeal phase the constrictor muscles contract.",
      "optionRationales": [
       {
        "label": "a",
@@ -17295,7 +17295,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The specific dynamic action is the obligatory energy expenditure that follows food ingestion.",
-     "keyPoint": "SDA = obligatory energy cost of food ingestion.",
+     "keyPoint": "Specific dynamic action is the obligatory energy cost of ingesting food.",
      "optionRationales": [
       {
        "label": "b",
@@ -17342,7 +17342,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Glutamate dehydrogenase releases free ammonia from glutamate by oxidative deamination.",
-     "keyPoint": "Free ammonia comes from glutamate dehydrogenase.",
+     "keyPoint": "Free ammonia is released by glutamate dehydrogenase.",
      "optionRationales": [
       {
        "label": "a",
@@ -17389,7 +17389,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "A high protein intake increases calcium absorption.",
-     "keyPoint": "Protein increases calcium absorption.",
+     "keyPoint": "Protein in the diet increases calcium absorption.",
      "optionRationales": [
       {
        "label": "a",
@@ -17410,7 +17410,7 @@
        "page": "281"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 3,
@@ -17528,21 +17528,21 @@
        "text": "Alkaptonuria"
       }
      ],
-     "correctLabel": "c",
-     "correctRationale": "The printed key gives tyrosinaemia for this question.",
-     "keyPoint": "Homogentisic acid dioxygenase deficiency = alkaptonuria.",
+     "correctLabel": "d",
+     "correctRationale": "The book names homogentisic acid dioxygenase deficiency as alkaptonuria, the black urine disease.",
+     "keyPoint": "Homogentisic acid dioxygenase deficiency causes alkaptonuria, with black urine from accumulated homogentisic acid.",
      "optionRationales": [
       {
        "label": "a",
-       "reason": "Albinism is a tyrosinase defect."
+       "reason": "Albinism is a defect of melanin formation, not of homogentisic acid breakdown."
       },
       {
        "label": "b",
-       "reason": "PKU is phenylalanine hydroxylase deficiency."
+       "reason": "PKU is a defect of phenylalanine hydroxylase or its biopterin cofactor."
       },
       {
-       "label": "d",
-       "reason": "Alkaptonuria is the deficiency of homogentisic acid dioxygenase, which is what the question describes."
+       "label": "c",
+       "reason": "Tyrosinaemia is a defect higher in the pathway, at tyrosine aminotransferase or fumarylacetoacetate hydrolase, not at homogentisic dioxygenase."
       }
      ],
      "citations": [
@@ -17551,7 +17551,7 @@
        "page": "247"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 6,
@@ -17577,7 +17577,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Deficiency of HGPRTase (Lesch-Nyhan syndrome) causes purine overproduction and gout in a child.",
-     "keyPoint": "Childhood gout = HGPRTase deficiency.",
+     "keyPoint": "Childhood gout comes from HGPRTase deficiency.",
      "optionRationales": [
       {
        "label": "a",
@@ -17624,7 +17624,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Cushing's syndrome causes sodium retention and potassium loss: hypernatraemia with hypokalaemia.",
-     "keyPoint": "Cushing: hypernatraemia + hypokalaemia.",
+     "keyPoint": "Cushing syndrome gives hypernatraemia with hypokalaemia.",
      "optionRationales": [
       {
        "label": "a",
@@ -17636,7 +17636,7 @@
       },
       {
        "label": "d",
-       "reason": "This repeats option a."
+       "reason": "This repeats option a, which is the same pair of findings."
       }
      ],
      "citations": [
@@ -17671,7 +17671,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Tetrahydrofolate supplies carbons C2 and C8 of the purine ring.",
-     "keyPoint": "TH4 -> C2 and C8 of purines.",
+     "keyPoint": "TH4 supplies C2 and C8 of the purine ring.",
      "optionRationales": [
       {
        "label": "b",
@@ -17710,7 +17710,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Vitamin A is carried in plasma bound to retinol binding protein.",
-     "keyPoint": "Retinol binding protein transports vitamin A.",
+     "keyPoint": "Retinol binding protein transports vitamin A in plasma.",
      "optionRationales": [
       {
        "label": "b",
@@ -17745,7 +17745,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Glucose-6-phosphatase deficiency increases flux through the pentose shunt, raising R5P and PRPP and so increasing uric acid.",
-     "keyPoint": "G6Pase deficiency -> excess R5P -> more PRPP -> more uric acid.",
+     "keyPoint": "G6Pase deficiency raises R5P and PRPP, so more uric acid is formed.",
      "optionRationales": [
       {
        "label": "b",
@@ -17784,7 +17784,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Alpha-ketoglutarate is the amino-group acceptor in all transamination reactions.",
-     "keyPoint": "All transaminases are glutamate transaminases.",
+     "keyPoint": "All transaminases can be regarded as glutamate transaminases.",
      "optionRationales": [
       {
        "label": "a",
@@ -17827,7 +17827,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "One turn of the urea cycle uses three ATP: two for carbamoyl phosphate and one for argininosuccinate.",
-     "keyPoint": "Urea cycle = 3 ATP.",
+     "keyPoint": "The urea cycle uses 3 ATP for each urea molecule.",
      "optionRationales": [
       {
        "label": "a",
@@ -17874,7 +17874,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The two nitrogen atoms of urea come from ammonia and aspartate.",
-     "keyPoint": "Urea nitrogens = ammonia + aspartate.",
+     "keyPoint": "The two nitrogen atoms of urea come from ammonia and aspartate.",
      "optionRationales": [
       {
        "label": "a",
@@ -17917,7 +17917,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Vitamin E deficiency causes muscle weakness (muscular dystrophy) and haemolytic anaemia.",
-     "keyPoint": "Vitamin E: muscle weakness + haemolysis.",
+     "keyPoint": "Vitamin E deficiency gives muscle weakness and haemolytic anaemia.",
      "optionRationales": [
       {
        "label": "a",
@@ -17960,7 +17960,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Cheilosis and angular stomatitis are features of riboflavin (B2) deficiency.",
-     "keyPoint": "B2 deficiency: cheilosis, angular stomatitis.",
+     "keyPoint": "B2 deficiency gives cheilosis and angular stomatitis.",
      "optionRationales": [
       {
        "label": "a",
@@ -18007,7 +18007,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The active form of thiamine is thiamine pyrophosphate (TPP).",
-     "keyPoint": "Active thiamine = TPP.",
+     "keyPoint": "The active form of thiamine is thiamine pyrophosphate.",
      "optionRationales": [
       {
        "label": "a",
@@ -18054,7 +18054,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "5-fluorouracil inhibits thymidylate synthase and so blocks thymidine (TMP) synthesis.",
-     "keyPoint": "5-FU -> thymidine synthesis block.",
+     "keyPoint": "5-Fluorouracil blocks thymidine synthesis.",
      "optionRationales": [
       {
        "label": "b",
@@ -18097,7 +18097,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Pyridoxine (B6) is required for DNA synthesis, through the pyridoxal phosphate-dependent steps of one-carbon and thymidylate metabolism.",
-     "keyPoint": "B6 is needed for DNA synthesis.",
+     "keyPoint": "Vitamin B6 is needed for DNA synthesis.",
      "optionRationales": [
       {
        "label": "b",
@@ -18136,7 +18136,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Vitamin B6 deficiency causes peripheral neuritis with hypochromic anaemia.",
-     "keyPoint": "B6 deficiency: neuritis + anaemia.",
+     "keyPoint": "B6 deficiency gives neuritis with anaemia.",
      "optionRationales": [
       {
        "label": "b",
@@ -18153,7 +18153,7 @@
        "page": "269"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 20,
@@ -18269,7 +18269,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Hyperkalaemia causes bradycardia and cardiac arrhythmias.",
-     "keyPoint": "Hyperkalaemia -> bradycardia.",
+     "keyPoint": "Hyperkalaemia causes bradycardia.",
      "optionRationales": [
       {
        "label": "a",
@@ -18312,7 +18312,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The auriculotemporal nerve is a branch of the posterior division of the mandibular nerve.",
-     "keyPoint": "Posterior division: auriculotemporal, lingual, inferior alveolar.",
+     "keyPoint": "The posterior division of the mandibular nerve gives the auriculotemporal, lingual and inferior alveolar nerves.",
      "optionRationales": [
       {
        "label": "a",
@@ -18359,7 +18359,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The midgut is supplied by the superior mesenteric artery.",
-     "keyPoint": "Midgut = superior mesenteric artery.",
+     "keyPoint": "The midgut is supplied by the superior mesenteric artery.",
      "optionRationales": [
       {
        "label": "a",
@@ -18453,7 +18453,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The deep inguinal ring lies in the transversalis fascia.",
-     "keyPoint": "Deep ring = transversalis fascia.",
+     "keyPoint": "The deep inguinal ring is a defect in the transversalis fascia.",
      "optionRationales": [
       {
        "label": "b",
@@ -18500,7 +18500,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The superficial inguinal ring is a defect in the aponeurosis of the external oblique.",
-     "keyPoint": "Superficial ring = external oblique aponeurosis.",
+     "keyPoint": "The superficial inguinal ring is a defect in the external oblique aponeurosis.",
      "optionRationales": [
       {
        "label": "a",
@@ -18547,7 +18547,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The teniae coli are found in the colon.",
-     "keyPoint": "Teniae coli = colon only.",
+     "keyPoint": "Teniae coli are found only in the colon.",
      "optionRationales": [
       {
        "label": "a",
@@ -18594,7 +18594,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "McBurney's point is a third of the way along the line from the anterior superior iliac spine to the umbilicus.",
-     "keyPoint": "Appendix base = McBurney's point (lateral third of the ASIS-umbilicus line).",
+     "keyPoint": "The base of the appendix lies at McBurney's point, on the lateral third of the line from the ASIS to the umbilicus.",
      "optionRationales": [
       {
        "label": "b",
@@ -18602,7 +18602,7 @@
       },
       {
        "label": "c",
-       "reason": "The fraction is reversed."
+       "reason": "This reverses the fraction: the appendix base lies at the junction of the lateral and middle thirds, not the other way round."
       },
       {
        "label": "d",
@@ -18688,7 +18688,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The pharyngeal tonsil, when enlarged, forms the adenoids.",
-     "keyPoint": "Adenoids = enlarged pharyngeal tonsil.",
+     "keyPoint": "Adenoids are an enlarged pharyngeal tonsil.",
      "optionRationales": [
       {
        "label": "a",
@@ -18735,7 +18735,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Failure of the intestine to return to the abdomen leaves it covered by amnion at the umbilicus: an omphalocele.",
-     "keyPoint": "Failure of return = omphalocele (exomphalos).",
+     "keyPoint": "Failure of the intestine to return to the abdomen is an omphalocele (exomphalos).",
      "optionRationales": [
       {
        "label": "b",
@@ -18876,7 +18876,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The dilated veins on the anterior abdominal wall in portal hypertension are caput medusae.",
-     "keyPoint": "Caput medusae = periumbilical collaterals.",
+     "keyPoint": "Caput medusae is the periumbilical collateral circulation.",
      "optionRationales": [
       {
        "label": "a",
@@ -18970,7 +18970,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The teniae coli are formed by the incomplete outer longitudinal muscle layer.",
-     "keyPoint": "Teniae coli = incomplete outer longitudinal layer.",
+     "keyPoint": "The teniae coli are the incomplete outer longitudinal muscle layer.",
      "optionRationales": [
       {
        "label": "a",
@@ -19017,7 +19017,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The inferior vena cava lies posterior to the epiploic foramen.",
-     "keyPoint": "Posterior to the epiploic foramen = IVC.",
+     "keyPoint": "The structure posterior to the epiploic foramen is the IVC.",
      "optionRationales": [
       {
        "label": "a",
@@ -19064,7 +19064,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Projectile vomiting in a newborn is caused by congenital hypertrophic pyloric stenosis.",
-     "keyPoint": "Congenital pyloric stenosis.",
+     "keyPoint": "Congenital pyloric stenosis is hypertrophy of the pyloric circular muscle, causing projectile vomiting.",
      "optionRationales": [
       {
        "label": "b",
@@ -19111,7 +19111,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The parotid gland drains to the parotid lymph nodes.",
-     "keyPoint": "Parotid -> parotid nodes.",
+     "keyPoint": "The parotid gland drains to the parotid lymph nodes.",
      "optionRationales": [
       {
        "label": "a",
@@ -19158,7 +19158,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The inferior mesenteric artery arises at L3.",
-     "keyPoint": "Inferior mesenteric origin = L3.",
+     "keyPoint": "The inferior mesenteric artery arises at the level of L3.",
      "optionRationales": [
       {
        "label": "b",
@@ -19166,7 +19166,7 @@
       },
       {
        "label": "c",
-       "reason": "L2 repeats option b."
+       "reason": "This repeats option b, which gives the same vertebral level."
       },
       {
        "label": "d",
@@ -19205,7 +19205,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The first part of the duodenum lies at the transpyloric plane (L1).",
-     "keyPoint": "1st part of duodenum = L1 (transpyloric plane).",
+     "keyPoint": "The first part of the duodenum lies at L1, in the transpyloric plane.",
      "optionRationales": [
       {
        "label": "a",
@@ -19299,7 +19299,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The fundus is supplied by the short gastric arteries from the splenic artery.",
-     "keyPoint": "Fundus = short gastric arteries.",
+     "keyPoint": "The fundus of the stomach is supplied by the short gastric arteries.",
      "optionRationales": [
       {
        "label": "a",
@@ -19346,7 +19346,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The ampulla of Vater is formed by the union of the main pancreatic duct with the common bile duct.",
-     "keyPoint": "Ampulla = main pancreatic duct + common bile duct.",
+     "keyPoint": "The ampulla of Vater is formed by the main pancreatic duct joining the common bile duct.",
      "optionRationales": [
       {
        "label": "b",
@@ -19432,7 +19432,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The coeliac trunk arises from the aorta at the upper border of L1.",
-     "keyPoint": "Coeliac trunk = upper border L1.",
+     "keyPoint": "The coeliac trunk arises at the upper border of L1.",
      "optionRationales": [
       {
        "label": "b",
@@ -19444,7 +19444,7 @@
       },
       {
        "label": "d",
-       "reason": "L3 repeats option c."
+       "reason": "This repeats option c, which gives the same vertebral level."
       }
      ],
      "citations": [
@@ -19479,7 +19479,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The oesophagus begins at the level of the cricoid cartilage, C6.",
-     "keyPoint": "Oesophagus begins at C6.",
+     "keyPoint": "The oesophagus begins at the level of C6.",
      "optionRationales": [
       {
        "label": "b",
@@ -19526,7 +19526,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The geniohyoid is supplied by C1 fibres running with the hypoglossal nerve.",
-     "keyPoint": "Geniohyoid = C1 via the hypoglossal.",
+     "keyPoint": "Geniohyoid is supplied by C1 fibres that run with the hypoglossal nerve.",
      "optionRationales": [
       {
        "label": "a",
@@ -19573,7 +19573,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The anterior two-thirds of the tongue is supplied by the lingual nerve for general sensation and the chorda tympani for taste.",
-     "keyPoint": "Anterior two-thirds: lingual + chorda tympani.",
+     "keyPoint": "The anterior two-thirds of the tongue is supplied by the lingual nerve and the chorda tympani.",
      "optionRationales": [
       {
        "label": "b",
@@ -19667,7 +19667,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The maxillary artery lies at the neck of the mandible, so injury there threatens it.",
-     "keyPoint": "Neck of mandible -> maxillary artery.",
+     "keyPoint": "Injury at the neck of the mandible affects the maxillary artery.",
      "optionRationales": [
       {
        "label": "b",
@@ -19714,7 +19714,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The inferior vena cava forms the posterior wall of the epiploic foramen.",
-     "keyPoint": "Epiploic foramen: posterior = IVC.",
+     "keyPoint": "The structure posterior to the epiploic foramen is the IVC.",
      "optionRationales": [
       {
        "label": "b",
@@ -19761,7 +19761,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The bare area of the liver drains to the subphrenic and posterior mediastinal lymph nodes.",
-     "keyPoint": "Bare area -> subphrenic/posterior mediastinal nodes.",
+     "keyPoint": "The bare area drains to the posterior mediastinal lymph nodes.",
      "optionRationales": [
       {
        "label": "a",
@@ -19804,7 +19804,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Infection spreading from the posterior wall of the stomach collects in the lesser sac.",
-     "keyPoint": "Posterior gastric surface = lesser sac.",
+     "keyPoint": "The posterior surface of the stomach faces the lesser sac.",
      "optionRationales": [
       {
        "label": "a",
@@ -19847,7 +19847,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The glossopharyngeal nerve carries the parasympathetic supply to the parotid through the lesser petrosal nerve and otic ganglion.",
-     "keyPoint": "Parotid parasympathetic = glossopharyngeal.",
+     "keyPoint": "The parasympathetic supply of the parotid comes from the glossopharyngeal nerve.",
      "optionRationales": [
       {
        "label": "b",
@@ -19894,7 +19894,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The oesophagus is lined by non-keratinized stratified squamous epithelium that resists friction.",
-     "keyPoint": "Oesophagus resists friction.",
+     "keyPoint": "The oesophagus resists friction against food.",
      "optionRationales": [
       {
        "label": "a",
@@ -20066,7 +20066,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The teniae coli are the incomplete outer longitudinal muscle layer of the colon.",
-     "keyPoint": "Teniae coli = incomplete outer longitudinal layer.",
+     "keyPoint": "The teniae coli are the incomplete outer longitudinal muscle layer.",
      "optionRationales": [
       {
        "label": "b",
@@ -20113,7 +20113,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "In the upper third of the oesophagus the musculosa is formed of striated muscle only.",
-     "keyPoint": "Oesophageal musculosa: upper striated, lower smooth.",
+     "keyPoint": "The musculosa of the oesophagus is striated above and smooth below.",
      "optionRationales": [
       {
        "label": "a",
@@ -20160,7 +20160,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "S cells secrete secretin and have no immunological role, unlike M cells, Paneth cells and oxyntic cells which contribute to mucosal defence.",
-     "keyPoint": "S cells = secretin, no immune role.",
+     "keyPoint": "S cells secrete secretin and have no immune role.",
      "optionRationales": [
       {
        "label": "a",
@@ -20181,7 +20181,7 @@
        "page": "155"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 8,
@@ -20254,7 +20254,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Stem cells lie in the basal part of the crypts of Lieberkühn.",
-     "keyPoint": "Crypt stem cells are basal.",
+     "keyPoint": "The stem cells of the intestinal crypts lie at the base.",
      "optionRationales": [
       {
        "label": "b",
@@ -20309,7 +20309,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The book states that digestion mostly occurs in the proximal part of the small intestine.",
-     "keyPoint": "Main site of digestion = proximal small intestine.",
+     "keyPoint": "Digestion occurs mainly in the proximal small intestine.",
      "optionRationales": [
       {
        "label": "a",
@@ -20356,7 +20356,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Atrophic gastritis destroys the parietal cells, so intrinsic factor is lost and vitamin B12 is not absorbed, causing pernicious anaemia.",
-     "keyPoint": "Atrophic gastritis -> B12 deficiency.",
+     "keyPoint": "Atrophic gastritis causes vitamin B12 deficiency.",
      "optionRationales": [
       {
        "label": "b",
@@ -20403,7 +20403,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "In a mixed acinus both the mucous and the serous cells pour their secretion into the lumen of the acinus.",
-     "keyPoint": "Mixed acinus = mucous cells + serous demilune, both secreting into one lumen.",
+     "keyPoint": "In a mixed acinus the mucous cells and the serous demilune pour into one lumen.",
      "optionRationales": [
       {
        "label": "b",
@@ -20493,7 +20493,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The neutral mucous secretion of the mucosal cardiac glands and the mucous secretion of the submucosal glands protect the oesophageal mucosa from regurgitated gastric contents.",
-     "keyPoint": "Oesophageal protection = mucous cardiac glands + submucosal glands.",
+     "keyPoint": "The oesophagus is protected by mucous cardiac glands and submucosal glands.",
      "optionRationales": [
       {
        "label": "c",
@@ -20532,7 +20532,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Difficulty in swallowing from a failure of primary peristalsis follows loss of the swallowing reflex drive to the oesophagus.",
-     "keyPoint": "Dysphagia from failed primary peristalsis.",
+     "keyPoint": "Dysphagia can come from failure of primary peristalsis.",
      "optionRationales": [
       {
        "label": "c",
@@ -20575,7 +20575,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Thyroxine is formed by coupling two molecules of di-iodotyrosine; T3 comes from coupling mono-iodotyrosine with di-iodotyrosine.",
-     "keyPoint": "T4 = DIT + DIT; T3 = MIT + DIT.",
+     "keyPoint": "T4 is made of two diiodotyrosines and T3 of one monoiodotyrosine with one diiodotyrosine.",
      "optionRationales": [
       {
        "label": "a",
@@ -20622,7 +20622,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The zygomatic arch lies above the parotid gland.",
-     "keyPoint": "Superior relation of the parotid = zygomatic arch.",
+     "keyPoint": "The superior relation of the parotid gland is the zygomatic arch.",
      "optionRationales": [
       {
        "label": "b",
@@ -20669,7 +20669,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The nitrogen atoms of the purine ring come from glutamine, glycine and aspartate.",
-     "keyPoint": "Purine nitrogens: glutamine, glycine, aspartate.",
+     "keyPoint": "The nitrogen atoms of the purine ring come from glutamine, glycine and aspartate.",
      "optionRationales": [
       {
        "label": "b",
@@ -20716,7 +20716,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The deep inguinal ring lies half an inch above the midpoint of the inguinal ligament.",
-     "keyPoint": "Deep ring = above the midpoint of the inguinal ligament.",
+     "keyPoint": "The deep inguinal ring lies above the midpoint of the inguinal ligament.",
      "optionRationales": [
       {
        "label": "a",
@@ -20763,7 +20763,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The midline incision between the two rectus sheaths is made through the linea alba.",
-     "keyPoint": "Midline laparotomy = linea alba.",
+     "keyPoint": "A midline laparotomy is made through the linea alba.",
      "optionRationales": [
       {
        "label": "a",
@@ -20857,7 +20857,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The floor of the mouth is formed mainly by the tongue (its anterior two-thirds) with the mylohyoid.",
-     "keyPoint": "Floor of the mouth = tongue and mylohyoid.",
+     "keyPoint": "The floor of the mouth is formed by the tongue and mylohyoid.",
      "optionRationales": [
       {
        "label": "a",
@@ -20904,7 +20904,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Vomiting with headache after a head injury points to raised intracranial pressure stimulating the vomiting centre.",
-     "keyPoint": "Head injury + vomiting + headache = raised ICP.",
+     "keyPoint": "Vomiting with headache after a head injury points to raised intracranial pressure.",
      "optionRationales": [
       {
        "label": "a",
@@ -20951,7 +20951,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Arginase deficiency is a urea cycle defect with hyperammonaemia and high glutamine; the other options are not urea cycle enzymes.",
-     "keyPoint": "Urea cycle enzyme deficiency -> hyperammonaemia + high glutamine.",
+     "keyPoint": "A urea-cycle enzyme deficiency causes hyperammonaemia with high blood glutamine.",
      "optionRationales": [
       {
        "label": "b",
@@ -20998,7 +20998,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "When urea formation fails, ammonia is carried as glutamine and its urinary excretion rises.",
-     "keyPoint": "High urinary glutamine = failure of urea formation.",
+     "keyPoint": "High urinary glutamine means urea formation has failed.",
      "optionRationales": [
       {
        "label": "a",
@@ -21010,7 +21010,7 @@
       },
       {
        "label": "d",
-       "reason": "Tyrosine formation is unrelated."
+       "reason": "Tyrosine formation is not the step that fails; the block is in urea formation, which leaves glutamine high."
       }
      ],
      "citations": [
@@ -21045,7 +21045,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The rectus abdominis is supplied by the lower five intercostal nerves and the subcostal nerve.",
-     "keyPoint": "Rectus abdominis = lower intercostal + subcostal nerves.",
+     "keyPoint": "Rectus abdominis is supplied by the lower intercostal and subcostal nerves.",
      "optionRationales": [
       {
        "label": "a",
@@ -21092,7 +21092,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The muscularis mucosae is a thin muscle layer that moves the mucosa and folds it.",
-     "keyPoint": "Muscularis mucosae moves the mucosa.",
+     "keyPoint": "The muscularis mucosae moves the mucosa.",
      "optionRationales": [
       {
        "label": "a",
@@ -21139,7 +21139,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Salivary amylase is a component of saliva.",
-     "keyPoint": "Salivary enzyme = amylase.",
+     "keyPoint": "The enzyme of saliva is amylase.",
      "optionRationales": [
       {
        "label": "a",
@@ -21233,7 +21233,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Transamination of alanine gives pyruvic acid.",
-     "keyPoint": "Alanine -> pyruvate.",
+     "keyPoint": "Alanine is converted to pyruvate.",
      "optionRationales": [
       {
        "label": "a",
@@ -21280,7 +21280,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The internal spermatic fascia is derived from the transversalis fascia.",
-     "keyPoint": "Internal spermatic fascia = transversalis fascia.",
+     "keyPoint": "The internal spermatic fascia comes from the transversalis fascia.",
      "optionRationales": [
       {
        "label": "a",
@@ -21327,7 +21327,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "A posterior gastric ulcer perforates into the lesser sac, so the surgeon enters through its anterior wall.",
-     "keyPoint": "Posterior gastric perforation -> lesser sac.",
+     "keyPoint": "A posterior gastric perforation leaks into the lesser sac.",
      "optionRationales": [
       {
        "label": "a",
@@ -21413,7 +21413,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The middle third of the rectum is retroperitoneal.",
-     "keyPoint": "Middle third of rectum = retroperitoneal.",
+     "keyPoint": "The middle third of the rectum is retroperitoneal.",
      "optionRationales": [
       {
        "label": "a",
@@ -21460,7 +21460,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Discharge of intestinal contents from the umbilicus is due to persistence of the whole yolk stalk (vitellointestinal fistula).",
-     "keyPoint": "Persistent whole yolk stalk = faecal fistula.",
+     "keyPoint": "A persistent whole yolk stalk leaves a faecal fistula.",
      "optionRationales": [
       {
        "label": "b",
@@ -21484,6 +21484,45 @@
      "needs_review": false
     },
     {
+     "n": 27,
+     "subject": "",
+     "stem": "Which one of the following elements works as regulator of acid base balance?",
+     "options": [
+      {
+       "label": "a",
+       "text": "Cupper"
+      },
+      {
+       "label": "b",
+       "text": "Sulfur C. Sodium"
+      },
+      {
+       "label": "d",
+       "text": "Calcium"
+      }
+     ],
+     "correctLabel": "b",
+     "correctRationale": "Sodium is the main extracellular cation and a regulator of acid-base balance. The paper merges 'Sulfur' and 'Sodium' into one option, so the letter in this file does not match the printed paper.",
+     "keyPoint": "Sodium is the main extracellular cation and the element that regulates acid-base balance.",
+     "optionRationales": [
+      {
+       "label": "a",
+       "reason": "Copper is a trace element and does not regulate acid-base balance."
+      },
+      {
+       "label": "d",
+       "reason": "Calcium is a structural mineral and a signalling ion, not the acid-base regulator."
+      }
+     ],
+     "citations": [
+      {
+       "book": "GIT & Nutrition Coursebook (Omar Aboolo), Part II",
+       "page": "277"
+      }
+     ],
+     "needs_review": true
+    },
+    {
      "n": 28,
      "subject": "",
      "stem": "A young man is entering a chess competition. Which food would you recommend to fuel his brain cells?",
@@ -21503,7 +21542,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Fruits supply glucose, the fuel the brain uses.",
-     "keyPoint": "Brain fuel = glucose from carbohydrate.",
+     "keyPoint": "Brain fuel is glucose from carbohydrate.",
      "optionRationales": [
       {
        "label": "a",
@@ -21546,7 +21585,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The liver synthesises plasma albumin.",
-     "keyPoint": "Liver: albumin synthesis.",
+     "keyPoint": "The liver synthesizes plasma albumin.",
      "optionRationales": [
       {
        "label": "a",
@@ -21593,7 +21632,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The abdominal aorta lies posterior to the structure pointed at A.",
-     "keyPoint": "Posterior relation = abdominal aorta.",
+     "keyPoint": "The posterior relation of this structure is the abdominal aorta.",
      "optionRationales": [
       {
        "label": "b",
@@ -21687,7 +21726,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Damage to the exocrine pancreas causes maldigestion of dietary protein and fat and poor absorption.",
-     "keyPoint": "Exocrine pancreatic failure -> maldigestion.",
+     "keyPoint": "Failure of the exocrine pancreas causes maldigestion.",
      "optionRationales": [
       {
        "label": "a",
@@ -21781,7 +21820,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Cholecystokinin is the most powerful cholagogue, causing gallbladder evacuation.",
-     "keyPoint": "Cholagogue = CCK; choleretic = bile salts.",
+     "keyPoint": "CCK is the cholagogue and bile salts are the choleretics.",
      "optionRationales": [
       {
        "label": "a",
@@ -21828,7 +21867,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Jaundice becomes visible when total plasma bilirubin exceeds 2 mg/100 ml.",
-     "keyPoint": "Clinical jaundice > 2 mg/100 ml.",
+     "keyPoint": "Clinical jaundice appears when plasma bilirubin rises above 2 mg/100 ml.",
      "optionRationales": [
       {
        "label": "a",
@@ -21875,7 +21914,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Bile salts are choleretic: they stimulate further bile secretion.",
-     "keyPoint": "Bile salts = choleretic.",
+     "keyPoint": "Bile salts are choleretics: they increase bile secretion.",
      "optionRationales": [
       {
        "label": "b",
@@ -21969,7 +22008,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Glutathione reductase needs NADPH, which comes from the niacin-dependent pentose phosphate pathway, so niacin helps in haemolysis due to its deficiency.",
-     "keyPoint": "Impaired glutathione reductase + haemolysis -> niacin (NADPH supply).",
+     "keyPoint": "Haemolysis with impaired glutathione reductase responds to niacin, which supplies NADPH.",
      "optionRationales": [
       {
        "label": "a",
@@ -22016,7 +22055,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The middle third of the rectum is retroperitoneal.",
-     "keyPoint": "Middle third of rectum = retroperitoneal.",
+     "keyPoint": "The middle third of the rectum is retroperitoneal.",
      "optionRationales": [
       {
        "label": "a",
@@ -22063,7 +22102,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "5-fluorouracil inhibits thymidylate synthase.",
-     "keyPoint": "5-FU = thymidylate synthase inhibitor.",
+     "keyPoint": "5-Fluorouracil inhibits thymidylate synthase.",
      "optionRationales": [
       {
        "label": "a",
@@ -22110,7 +22149,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The liver synthesises plasma albumin.",
-     "keyPoint": "Liver: albumin synthesis.",
+     "keyPoint": "The liver synthesizes plasma albumin.",
      "optionRationales": [
       {
        "label": "a",
@@ -22157,7 +22196,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Plicae circulares are permanent circular folds of the mucosa and submucosa of the small intestine.",
-     "keyPoint": "Plicae circulares = permanent circular mucosa + submucosa folds.",
+     "keyPoint": "Plicae circulares are permanent circular folds of mucosa and submucosa.",
      "optionRationales": [
       {
        "label": "b",
@@ -22251,7 +22290,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Glutathione reductase depends on NADPH, which is generated in the niacin-dependent pentose phosphate pathway.",
-     "keyPoint": "Haemolysis with impaired glutathione reductase -> niacin.",
+     "keyPoint": "Haemolysis with impaired glutathione reductase responds to niacin.",
      "optionRationales": [
       {
        "label": "a",
@@ -22298,7 +22337,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Discharge of intestinal contents from the umbilicus is due to persistence of the whole yolk stalk.",
-     "keyPoint": "Persistent whole yolk stalk = faecal fistula.",
+     "keyPoint": "A persistent whole yolk stalk leaves a faecal fistula.",
      "optionRationales": [
       {
        "label": "a",
@@ -22374,7 +22413,7 @@
        "page": "74"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 2,
@@ -22447,7 +22486,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Enterokinase (enteropeptidase) is secreted by the intestinal mucosa and activates trypsinogen.",
-     "keyPoint": "Enterokinase comes from the intestine.",
+     "keyPoint": "Enterokinase is secreted by the intestine.",
      "optionRationales": [
       {
        "label": "b",
@@ -22494,7 +22533,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The vagus, through the pharyngeal plexus, is the main motor nerve of the pharynx; the glossopharyngeal is mainly sensory.",
-     "keyPoint": "Pharyngeal motor supply = vagus.",
+     "keyPoint": "The pharyngeal muscles are supplied by the vagus through the pharyngeal plexus.",
      "optionRationales": [
       {
        "label": "a",
@@ -22576,7 +22615,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "General sensation from the anterior two-thirds of the tongue is carried by the lingual nerve.",
-     "keyPoint": "Anterior two-thirds general sensation = lingual nerve.",
+     "keyPoint": "General sensation of the anterior two-thirds of the tongue travels in the lingual nerve.",
      "optionRationales": [
       {
        "label": "a",
@@ -22619,7 +22658,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Serous acini are rounded with a narrow lumen and are basophilic at the base.",
-     "keyPoint": "Serous acinus: rounded, narrow lumen.",
+     "keyPoint": "A serous acinus is rounded with a narrow lumen.",
      "optionRationales": [
       {
        "label": "b",
@@ -22666,7 +22705,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Pancreatic juice is rich in bicarbonate, so its loss removes alkali and leaves a metabolic acidosis.",
-     "keyPoint": "Loss of pancreatic bicarbonate -> metabolic acidosis.",
+     "keyPoint": "Loss of pancreatic bicarbonate causes metabolic acidosis.",
      "optionRationales": [
       {
        "label": "a",
@@ -22807,7 +22846,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "In prehepatic (haemolytic) jaundice the excess bilirubin is unconjugated, so it is not filtered and the urine stays normal in colour.",
-     "keyPoint": "Prehepatic jaundice: acholuric urine, dark stool.",
+     "keyPoint": "Prehepatic jaundice gives acholuric urine and dark stool.",
      "optionRationales": [
       {
        "label": "a",
@@ -22854,7 +22893,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The internal spermatic fascia is derived from the transversalis fascia.",
-     "keyPoint": "Internal spermatic fascia = transversalis fascia.",
+     "keyPoint": "The internal spermatic fascia comes from the transversalis fascia.",
      "optionRationales": [
       {
        "label": "a",
@@ -22901,7 +22940,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Salivary secretion contains amylase.",
-     "keyPoint": "Salivary enzyme = amylase.",
+     "keyPoint": "The enzyme of saliva is amylase.",
      "optionRationales": [
       {
        "label": "a",
@@ -22948,7 +22987,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "The rectus abdominis is supplied by the lower five intercostal nerves and the subcostal nerve.",
-     "keyPoint": "Rectus abdominis = subcostal and lower intercostal nerves.",
+     "keyPoint": "Rectus abdominis is supplied by the subcostal and lower intercostal nerves.",
      "optionRationales": [
       {
        "label": "a",
@@ -22995,7 +23034,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Atrophic gastritis destroys the parietal cells, so intrinsic factor is lost and vitamin B12 is not absorbed.",
-     "keyPoint": "Atrophic gastritis -> B12 deficiency.",
+     "keyPoint": "Atrophic gastritis causes vitamin B12 deficiency.",
      "optionRationales": [
       {
        "label": "a",
@@ -23081,7 +23120,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "VIP relaxes intestinal smooth muscle and sphincters; it does not contract them.",
-     "keyPoint": "VIP = relaxation of gut smooth muscle.",
+     "keyPoint": "VIP relaxes gastrointestinal smooth muscle.",
      "optionRationales": [
       {
        "label": "a",
@@ -23120,7 +23159,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "In the cephalic phase the afferent impulses come from the special senses, including the visual and olfactory nerves.",
-     "keyPoint": "Cephalic afferents = sight, smell, taste, thought of food.",
+     "keyPoint": "The cephalic phase is driven by the sight, smell, taste or thought of food.",
      "optionRationales": [
       {
        "label": "b",
@@ -23198,7 +23237,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Maltase is a brush border enzyme of the intestine, not a pancreatic enzyme.",
-     "keyPoint": "Pancreatic juice has no maltase.",
+     "keyPoint": "Pancreatic juice contains no maltase.",
      "optionRationales": [
       {
        "label": "b",
@@ -23276,7 +23315,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Sympathetic stimulation inhibits the myenteric plexus and slows the passage of food.",
-     "keyPoint": "Sympathetic activity opposes food passage.",
+     "keyPoint": "Sympathetic activity opposes the passage of food along the gut.",
      "optionRationales": [
       {
        "label": "b",
@@ -23323,7 +23362,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Salivary sodium is much lower than plasma sodium, so a high sodium content is not true of saliva.",
-     "keyPoint": "Saliva: hypotonic, low sodium.",
+     "keyPoint": "Saliva is hypotonic with a low sodium content.",
      "optionRationales": [
       {
        "label": "a",
@@ -23417,7 +23456,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Vomiting is preceded by relaxation of the body and fundus of the stomach.",
-     "keyPoint": "Vomiting: gastric relaxation, then expulsion.",
+     "keyPoint": "In vomiting the stomach relaxes first and is then expelled.",
      "optionRationales": [
       {
        "label": "a",
@@ -23456,11 +23495,11 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Bile is both a secretory and an excretory product, so saying it is only secretory is false.",
-     "keyPoint": "Bile has secretory and excretory functions.",
+     "keyPoint": "Bile has both secretory and excretory functions.",
      "optionRationales": [
       {
        "label": "b",
-       "reason": "The statement is false."
+       "reason": "Bile is not only a secretory product; it also carries excretory waste such as bilirubin."
       }
      ],
      "citations": [
@@ -23495,7 +23534,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "Phospholipids do not activate pancreatic lipase; colipase, bile salts and intestinal agitation help it act.",
-     "keyPoint": "Lipase needs colipase and bile salts.",
+     "keyPoint": "Lipase needs colipase and bile salts to act.",
      "optionRationales": [
       {
        "label": "a",
@@ -23589,7 +23628,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "The larynx is elevated during vomiting, not depressed.",
-     "keyPoint": "Protective reflexes of vomiting.",
+     "keyPoint": "Vomiting is guarded by protective reflexes.",
      "optionRationales": [
       {
        "label": "a",
@@ -23636,7 +23675,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Inflammation and ulcers of the gastrointestinal tract are a peripheral cause of vomiting.",
-     "keyPoint": "Peripheral cause = gut irritation.",
+     "keyPoint": "Gut irritation is a peripheral cause of vomiting.",
      "optionRationales": [
       {
        "label": "a",
@@ -23679,7 +23718,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The salivary centres for unconditioned reflexes lie in the medulla oblongata.",
-     "keyPoint": "Unconditioned salivary centre = medulla.",
+     "keyPoint": "The unconditioned salivary centre lies in the medulla.",
      "optionRationales": [
       {
        "label": "b",
@@ -23721,8 +23760,8 @@
       }
      ],
      "correctLabel": "a",
-     "correctRationale": "",
-     "keyPoint": "",
+     "correctRationale": "The four printed options are unreadable OCR fragments, so no option can be matched to the book.",
+     "keyPoint": "The four options are unreadable OCR fragments, so no option can be confirmed against the book.",
      "optionRationales": [
       {
        "label": "b",
@@ -23761,7 +23800,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The pancreas is the most important source of digestive enzymes for the gastrointestinal tract.",
-     "keyPoint": "Pancreas = main source of digestive enzymes.",
+     "keyPoint": "The pancreas is the main source of digestive enzymes.",
      "optionRationales": [
       {
        "label": "d",
@@ -23796,7 +23835,7 @@
      "optionRationales": [
       {
        "label": "a",
-       "reason": "The statement is false."
+       "reason": "The book gives about 1300 ml of water absorbed in the large intestine, so 1500 ml makes the statement false."
       }
      ],
      "citations": [
@@ -23805,7 +23844,7 @@
        "page": "184"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 35,
@@ -23823,11 +23862,11 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Bile is alkaline but pancreatic juice is more alkaline, so bile is not the most alkaline juice.",
-     "keyPoint": "Pancreatic juice is the most alkaline.",
+     "keyPoint": "Pancreatic juice is the most alkaline secretion.",
      "optionRationales": [
       {
        "label": "b",
-       "reason": "The statement is false."
+       "reason": "Pancreatic juice is the most alkaline secretion, so bile is not."
       }
      ],
      "citations": [
@@ -23836,7 +23875,7 @@
        "page": "143"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 36,
@@ -23854,11 +23893,11 @@
      ],
      "correctLabel": "b",
      "correctRationale": "About one litre of bile is secreted per day.",
-     "keyPoint": "Bile volume about 1 L/day.",
+     "keyPoint": "The volume of bile is about 1 litre a day.",
      "optionRationales": [
       {
        "label": "a",
-       "reason": "The statement is true."
+       "reason": "The book gives 500-1000 ml a day, so one litre fits the statement and it is true."
       }
      ],
      "citations": [
@@ -23867,7 +23906,7 @@
        "page": "134"
       }
      ],
-     "needs_review": true
+     "needs_review": false
     },
     {
      "n": 37,
@@ -23940,7 +23979,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Bile salts are essential for fat absorption, because they form micelles.",
-     "keyPoint": "Bile salts = fat absorption.",
+     "keyPoint": "Bile salts are needed for fat absorption.",
      "optionRationales": [
       {
        "label": "a",
@@ -23987,7 +24026,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The cephalic phase depends on both conditioned and unconditioned reflexes.",
-     "keyPoint": "Cephalic phase = conditioned + unconditioned reflexes.",
+     "keyPoint": "The cephalic phase includes both conditioned and unconditioned reflexes.",
      "optionRationales": [
       {
        "label": "a",
@@ -24034,7 +24073,7 @@
      ],
      "correctLabel": "a",
      "correctRationale": "Salivary secretion contains amylase.",
-     "keyPoint": "Salivary enzyme = amylase.",
+     "keyPoint": "The enzyme of saliva is amylase.",
      "optionRationales": [
       {
        "label": "b",
@@ -24081,7 +24120,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Secondary peristalsis occurs when a food bolus remains in the oesophagus and stretches its wall.",
-     "keyPoint": "Secondary peristalsis = response to a retained bolus.",
+     "keyPoint": "Secondary peristalsis is the response to a retained food bolus.",
      "optionRationales": [
       {
        "label": "a",
@@ -24128,7 +24167,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Fructose is absorbed by facilitated diffusion, down its concentration gradient.",
-     "keyPoint": "Fructose = facilitated diffusion.",
+     "keyPoint": "Fructose is absorbed by facilitated diffusion.",
      "optionRationales": [
       {
        "label": "a",
@@ -24175,7 +24214,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The myenteric (Auerbach) plexus lies between the circular and longitudinal muscle layers.",
-     "keyPoint": "Myenteric plexus between the muscle layers.",
+     "keyPoint": "The myenteric plexus lies between the two muscle layers.",
      "optionRationales": [
       {
        "label": "a",
@@ -24222,7 +24261,7 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Phospholipids do not activate pancreatic lipase.",
-     "keyPoint": "Lipase activation: colipase and bile salts.",
+     "keyPoint": "Lipase needs colipase and bile salts for full activity.",
      "optionRationales": [
       {
        "label": "a",
@@ -24324,7 +24363,7 @@
       },
       {
        "label": "c",
-       "reason": "Both do not increase."
+       "reason": "In the actively secreting cell the microvilli increase while the tubulovesicular system decreases, so they do not both increase."
       },
       {
        "label": "d",
@@ -24355,11 +24394,11 @@
      ],
      "correctLabel": "b",
      "correctRationale": "Peristalsis is initiated by stretching of the gut wall, not by the enterogastric reflex, which inhibits gastric emptying.",
-     "keyPoint": "Enterogastric reflex inhibits; stretch initiates peristalsis.",
+     "keyPoint": "The enterogastric reflex inhibits emptying, while stretch initiates peristalsis.",
      "optionRationales": [
       {
        "label": "a",
-       "reason": "The statement is false."
+       "reason": "Peristalsis of the small intestine is not started by the enterogastric reflex, which inhibits gastric emptying."
       }
      ],
      "citations": [
@@ -24394,7 +24433,7 @@
      ],
      "correctLabel": "c",
      "correctRationale": "The stomach has no bare area; the bare area belongs to the liver.",
-     "keyPoint": "Stomach: no bare area.",
+     "keyPoint": "The stomach has no bare area; it is covered by peritoneum on both surfaces.",
      "optionRationales": [
       {
        "label": "a",
@@ -24441,7 +24480,7 @@
      ],
      "correctLabel": "d",
      "correctRationale": "Bile salts are choleretics: they stimulate bile secretion.",
-     "keyPoint": "Bile salts = choleretic; CCK = cholagogue.",
+     "keyPoint": "Bile salts are choleretics and CCK is a cholagogue.",
      "optionRationales": [
       {
        "label": "a",
@@ -24480,11 +24519,11 @@
      ],
      "correctLabel": "a",
      "correctRationale": "The central lacteal drains lymph into the intestinal lymph plexuses and then through the thoracic duct to the venous system.",
-     "keyPoint": "Fat absorption route: lacteal -> lymphatics -> thoracic duct.",
+     "keyPoint": "Fat is absorbed into the lacteals, then passes through the lymphatics to the thoracic duct.",
      "optionRationales": [
       {
        "label": "b",
-       "reason": "The statement is true."
+       "reason": "The book describes chylomicrons entering the lacteals and draining through the lymphatics to the thoracic duct, so the statement is true."
       }
      ],
      "citations": [
@@ -24531,7 +24570,7 @@
       },
       {
        "label": "c",
-       "reason": "Zone II is intermediate."
+       "reason": "Zone III is the last to suffer because it lies farthest from both the portal and arterial supply; zone II is intermediate."
       }
      ],
      "citations": [
