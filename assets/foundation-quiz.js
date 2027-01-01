@@ -166,6 +166,24 @@
   /* the pages set QUIZ_SUBJECT in lowercase and the data is tagged "Histology",
      so the match has to ignore case: a strict compare emptied the pool */
   const sameSubject = (a, b) => String(a ?? '').trim().toLowerCase() === String(b ?? '').trim().toLowerCase();
+  /* Two books, both numbering their chapters from 1, so "Ch. 4" alone is two
+     different chapters. A page can name the book through window.QUIZ_MATERIALS
+     and the label then reads "Parasitology · Ch. 4: Medical Entomology". A page
+     without that table renders exactly as it did before. */
+  const materialOf = (name) => {
+    const table = window.QUIZ_MATERIALS;
+    if (!table || !name) return '';
+    const want = String(name).trim().toLowerCase();
+    for (const material of Object.keys(table)) {
+      const list = table[material] || [];
+      if (list.some((entry) => String(entry).trim().toLowerCase() === want)) return material;
+    }
+    return '';
+  };
+  const withMaterial = (name) => {
+    const material = materialOf(name);
+    return material ? material + ' · ' + String(name) : String(name ?? '');
+  };
   const scope = typeof window.QUIZ_SUBJECT === 'string' && window.QUIZ_SUBJECT ? window.QUIZ_SUBJECT : null;
   const pool = scope ? questions.filter((q) => sameSubject(subjectOf(q), scope)) : questions;
   const scopeLabel = scope ? (pool.length ? subjectOf(pool[0]) : scope) : null;
@@ -399,6 +417,150 @@
   byId('practiceTab').addEventListener('click', () => setMode('practice'));
   byId('examTab').addEventListener('click', () => setMode('exam'));
 
+
+  /* ---------- the exam setup: leave out what this student has already answered ----------
+     The box and the line under it are built here so every bank gets them without
+     touching its page. The answered ids come from the account (the answers table,
+     own rows only) and from this device's own progress, so the same number shows on
+     a phone and on a laptop. The line is the live count and the subject split of
+     what is left, counted from the questions actually in front of the student. */
+  const authToken = () => {
+    try {
+      for (let i = 0; i < localStorage.length; i += 1) {
+        const k = localStorage.key(i);
+        if (!k || k.indexOf('sb-') !== 0 || k.indexOf('-auth-token') < 0) continue;
+        const v = JSON.parse(localStorage.getItem(k) || 'null');
+        if (v && v.access_token) return v.access_token;
+        if (v && v.currentSession && v.currentSession.access_token) return v.currentSession.access_token;
+      }
+    } catch (_) { /* storage unreadable: treat as signed out */ }
+    return '';
+  };
+  const solvedIds = new Set();
+  let solvedLoaded = false;
+  const loadSolved = async () => {
+    Object.keys(store.answered || {}).forEach((id) => solvedIds.add(String(id)));
+    const cfg = window.NX_SUPABASE || {};
+    const token = authToken();
+    if (cfg.url && cfg.anonKey && token) {
+      let from = 0;
+      for (let page = 0; page < 20; page += 1) {
+        let rows = null;
+        try {
+          const res = await fetch(cfg.url + '/rest/v1/answers?select=question_id&order=question_id.asc&limit=1000&offset=' + from, {
+            headers: { apikey: cfg.anonKey, Authorization: 'Bearer ' + token }
+          });
+          if (!res.ok) break;
+          rows = await res.json();
+        } catch (_) { break; }
+        if (!Array.isArray(rows) || !rows.length) break;
+        rows.forEach((r) => { if (r && r.question_id) solvedIds.add(String(r.question_id)); });
+        if (rows.length < 1000) break;
+        from += rows.length;
+      }
+    }
+    solvedLoaded = true;
+  };
+  (function excludeSetup() {
+    if (document.getElementById('nx-exclude-style')) return;
+    const style = document.createElement('style');
+    style.id = 'nx-exclude-style';
+    style.textContent = '.nx-exclude{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 14px;padding:14px 16px;border:1px solid var(--line-2, rgba(255,255,255,.14));border-radius:14px;background:var(--surface-tile-c, rgba(255,255,255,.03));direction:rtl;text-align:right}'
+      + '.nx-exclude-label{display:inline-flex;align-items:center;gap:10px;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-weight:700;font-size:.95rem;cursor:pointer}'
+      + '.nx-exclude-label input{width:18px;height:18px;accent-color:var(--gold,#d9b45b);cursor:pointer}'
+      + '.nx-exclude-label input:disabled{cursor:not-allowed;opacity:.45}'
+      + '.nx-exclude-count{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.84rem;line-height:1.7;opacity:.72}'
+      + '.nx-ex-split{display:inline-block;direction:ltr;unicode-bidi:isolate}' + '.nx-exclude-why{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;line-height:1.6;color:#e0765a}'
+      + '.nx-exclude-refresh{margin-inline-start:auto;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;font-weight:700;padding:6px 14px;border-radius:999px;border:1px solid var(--line-2, rgba(255,255,255,.2));background:transparent;color:inherit;cursor:pointer}'
+      + '.nx-exclude-refresh:hover{border-color:var(--gold,#d9b45b);color:var(--gold,#d9b45b)}'
+      + '.nx-exclude-refresh:disabled{opacity:.5;cursor:progress}';
+    (document.head || document.documentElement).appendChild(style);
+  })();
+  const excludeBox = document.createElement('div');
+  excludeBox.className = 'nx-exclude';
+  excludeBox.innerHTML = '<label class="nx-exclude-label" for="nxExcludeSolved"><input type="checkbox" id="nxExcludeSolved">'
+    + '<span>استبعد الأسئلة اللي حليتها قبل كده</span></label>'
+    + '<p class="nx-exclude-count" id="nxExcludeCount"></p>'
+    + '<p class="nx-exclude-why" id="nxExcludeWhy" hidden></p>'
+    + '<button type="button" class="nx-exclude-refresh" id="nxExcludeRefresh">تحديث</button>';
+  (function placeExclude() {
+    const pane = byId('examPane');
+    const row = pane && pane.querySelector('.launch-row');
+    if (row && row.parentNode) row.parentNode.insertBefore(excludeBox, row);
+    else if (pane) pane.appendChild(excludeBox);
+  })();
+  const examPool = () => {
+    const box = byId('nxExcludeSolved');
+    const list = filtered(byId('examSubject').value, byId('examSource').value);
+    return box && box.checked ? list.filter((q) => !solvedIds.has(String(q.id))) : list;
+  };
+  const paintExclude = () => {
+    const box = byId('nxExcludeSolved');
+    const countEl = byId('nxExcludeCount');
+    const whyEl = byId('nxExcludeWhy');
+    if (!box || !countEl) return;
+    const signed = !!authToken();
+    if (!signed && box.checked) box.checked = false;
+    box.disabled = !signed;
+    if (whyEl) {
+      whyEl.hidden = signed;
+      whyEl.textContent = signed ? '' : 'سجّل الدخول عشان نستبعد اللي حليته — التقدّم بيتحفظ على حسابك.';
+    }
+    const pool = examPool();
+    const total = pool.length;
+    const counts = new Map();
+    pool.forEach((q) => {
+      const name = String(subjectOf(q) || 'General').trim();
+      counts.set(name, (counts.get(name) || 0) + 1);
+    });
+    const top = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 4);
+    /* the split is Latin text inside an Arabic line, so it goes in its own
+       left-to-right island: without one the browser reverses the subject order */
+    const pretty = (name) => String(name).toLowerCase().replace(/(^|[\s/\-])([a-z])/g, (m, a, b) => a + b.toUpperCase());
+    const split = top.map(([name, n]) => pretty(name) + ' ' + Math.round((n / total) * 100) + '%').join(' \u00b7 ');
+    countEl.textContent = '';
+    if (!total) {
+      countEl.textContent = 'مفيش أسئلة متاحة بالفلتر ده.';
+    } else {
+      const avail = document.createElement('span');
+      avail.textContent = 'متاح ' + total.toLocaleString('en-US') + ' سؤال' + (split ? ' — التوزيع:' : '');
+      countEl.appendChild(avail);
+      if (split) {
+        const island = document.createElement('span');
+        island.className = 'nx-ex-split';
+        island.dir = 'ltr';
+        island.textContent = split;
+        countEl.appendChild(document.createTextNode(' '));
+        countEl.appendChild(island);
+      }
+    }
+    const lengthValue = byId('examLength').value;
+    const wanted = lengthValue === 'all' ? total : Math.min(Number(lengthValue), total);
+    byId('examCount').textContent = total
+      ? total + ' matching question' + (total === 1 ? '' : 's') + '; this exam will use ' + wanted + '. Explanations stay hidden until you finish.'
+      : 'No question matches this selection.';
+    byId('startExam').disabled = total === 0;
+  };
+  if (byId('nxExcludeSolved')) {
+    byId('nxExcludeSolved').addEventListener('change', async () => {
+      const box = byId('nxExcludeSolved');
+      const countEl = byId('nxExcludeCount');
+      if (box.checked && !solvedLoaded) {
+        if (countEl) countEl.textContent = '\u0628\u0646\u062d\u0633\u0628\u2026';
+        await loadSolved();
+      }
+      paintExclude();
+    });
+    byId('nxExcludeRefresh').addEventListener('click', async () => {
+      const btn = byId('nxExcludeRefresh');
+      btn.disabled = true;
+      solvedIds.clear();
+      await loadSolved();
+      paintExclude();
+      btn.disabled = false;
+    });
+  }
+
   const updateAvailability = () => {
     const p = filtered(byId('practiceSubject').value, byId('practiceSource').value).length;
     const e = filtered(byId('examSubject').value, byId('examSource').value).length;
@@ -411,6 +573,7 @@
     const wanted = lengthValue === 'all' ? e : Math.min(Number(lengthValue), e);
     byId('examCount').textContent = `${e} matching question${e === 1 ? '' : 's'}; this exam will use ${wanted}. Explanations stay hidden until you finish.`;
     byId('startExam').disabled = e === 0;
+    paintExclude();
   };
   const STATUS_LABELS = [['all', 'All'], ['unused', 'Unused'], ['incorrect', 'Incorrect'], ['bookmarked', 'Bookmarked']];
   const statusTabs = [];
@@ -921,9 +1084,14 @@
     const herePaper = chosenSource();
     const pad2 = (n) => String(n).padStart(2, '0');
     const hereNum = (herePaper && q.numbers && q.numbers[herePaper]) ? +q.numbers[herePaper] : 0;
+    const subjectLine = q.subject ? withMaterial(q.subject) : '';
+    const fallback = String(q.sourceLabel || q.source || '');
+    const fallbackNamed = (q.subject && materialOf(q.subject) && fallback.endsWith(' · ' + q.subject))
+      ? fallback.slice(0, fallback.length - String(q.subject).length) + subjectLine
+      : fallback;
     const sourceLine = hereNum
-      ? herePaper + ' Q' + pad2(hereNum) + (q.subject ? ' · ' + q.subject : '')
-      : String(q.sourceLabel || q.source || '');
+      ? herePaper + ' Q' + pad2(hereNum) + (subjectLine ? ' · ' + subjectLine : '')
+      : fallbackNamed;
     let sourceEl = document.getElementById('questionSource');
     if (!sourceEl) {
       sourceEl = document.createElement('p');
@@ -1279,7 +1447,7 @@
     if (remaining <= 0) finishExam(true);
   };
   const startExam = () => {
-    const list = filtered(byId('examSubject').value, byId('examSource').value);
+    const list = examPool();
     if (!list.length) return;
     const lengthValue = byId('examLength').value;
     const requested = lengthValue === 'all' ? list.length : Math.min(Number(lengthValue), list.length);
