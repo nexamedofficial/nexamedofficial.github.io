@@ -46,6 +46,32 @@
   var groups = order.map(function (k) { return byBlock[k]; })
     .sort(function (a, b) { return rank(a.block) - rank(b.block); });
 
+  /* The chapters of the book read 1, 2, 3, 10: the number in the name decides,
+     never the order the plan file happens to hold them in (that file is ordered by
+     question count, which made the chapter numbers read 4, 2, 5, 14, 3, 1 ...).
+     "Ch. 4: ..." counts as an arabic chapter, "IV/VI: ..." and "VII: ..." as roman,
+     and anything without a number keeps the count order after them. */
+  var ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10,
+    xi: 11, xii: 12, xiii: 13, xiv: 14, xv: 15, xvi: 16, xvii: 17, xviii: 18, xix: 19, xx: 20 };
+  var chapterKey = function (name) {
+    var text = String(name == null ? '' : name);
+    var arabic = /^\s*ch(?:apter)?\.?\s*(\d+)/i.exec(text);
+    if (arabic) return [0, Number(arabic[1])];
+    var roman = /^\s*([IVX]+)\s*(?:[/,]\s*[IVX]+)?\s*[:.\-]/.exec(text);
+    if (roman && ROMAN[roman[1].toLowerCase()]) return [1, ROMAN[roman[1].toLowerCase()]];
+    return null;
+  };
+  groups.forEach(function (g) {
+    g.items = g.items.map(function (it, i) { return { it: it, i: i, ch: chapterKey(it.title) }; })
+      .sort(function (a, b) {
+        if (a.ch && b.ch) return (a.ch[0] - b.ch[0]) || (a.ch[1] - b.ch[1]) || (a.i - b.i);
+        if (a.ch) return -1;
+        if (b.ch) return 1;
+        return (a.i - b.i);
+      })
+      .map(function (row) { return row.it; });
+  });
+
   var html = '';
   html += '<div class="nx-topics-head"><p class="eyebrow">Topics</p>'
     + '<h2>Pick a topic</h2>'

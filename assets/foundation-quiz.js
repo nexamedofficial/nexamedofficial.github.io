@@ -147,6 +147,13 @@
     return Number.isFinite(+own) ? +own : 0;
   };
   const displayNum = (q, i) => paperNumber(q) || (LESSON_NUMBERS && lessonNum(q)) || (i + 1);
+  /* true when the open set mixes papers: the paper numbers then stop being a
+     sequence, so the jump grid counts positions instead */
+  const multiSourceSet = () => {
+    const seen = new Set();
+    for (const item of state.list) { seen.add(String(item && item.source || '')); if (seen.size > 1) return true; }
+    return false;
+  };
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
   const save = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (_) { /* app still works if storage is unavailable */ } updateStats(); };
   const updateStats = () => {
@@ -598,7 +605,11 @@
     state.list.forEach((q, i) => {
       const b = document.createElement('button');
       b.type = 'button'; b.className = 'qindex-item'; b.dataset.i = String(i);
-      b.textContent = String(displayNum(state.list[i], i));
+      /* a set drawn from several papers carries each card's own number, and the
+         same number can appear twice (two papers, one chapter), so the grid would
+         read 6, 7, 48, 3, 12 ... The grid numbers the set by position instead, and
+         a single-paper set keeps each card's own number. */
+      b.textContent = String(multiSourceSet() ? i + 1 : displayNum(state.list[i], i));
       indexGrid.appendChild(b);
     });
     closeIndex();
@@ -624,7 +635,7 @@
       b.classList.toggle('is-missed', missed);
       if (missed) b.title = 'غلطت فيها'; else b.removeAttribute('title');
       if (i === state.index) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
-      b.setAttribute('aria-label', 'Question ' + displayNum(q, i) + (answered ? ', answered' : '') + (missed ? ', you got this wrong before' : ''));
+      b.setAttribute('aria-label', 'Question ' + (multiSourceSet() ? i + 1 : displayNum(q, i)) + (answered ? ', answered' : '') + (missed ? ', you got this wrong before' : ''));
     }
     if (indexToggle) {
       const span = indexToggle.querySelector('span');
@@ -1562,7 +1573,9 @@
       const b = want(q.block);
       return b === want(block) || b.indexOf(want(block) + ' \u00b7 ') === 0;
     };
-    const list = questions.filter((q) => (block ? inBlock(q) : want(q.subject) === want(set)));
+    const src = params.get('source');
+    const inSrc = (q) => !src || want(q.source) === want(src);
+    const list = questions.filter((q) => (block ? inBlock(q) : want(q.subject) === want(set))).filter(inSrc);
     if (!list.length) return;
     state.mode = 'practice'; state.list = list; state.index = 0; state.answers = {}; state.reviewed = false;
     buildIndex(); openQuestionView(); renderQuestion();
