@@ -424,24 +424,33 @@
      own rows only) and from this device's own progress, so the same number shows on
      a phone and on a laptop. The line is the live count and the subject split of
      what is left, counted from the questions actually in front of the student. */
+  const looksLikeJwt = (tok) => typeof tok === 'string' && tok.split('.').length === 3;
+  /* The page's own session is the one to trust: account.js holds it in
+     window.NX_ACCOUNT. The stored copy is only a fallback, and only when it is
+     a real access token - a leftover placeholder under an sb- key is not a
+     session, and asking the answers table with it just returns 401. */
   const authToken = () => {
+    const acct = window.NX_ACCOUNT;
+    if (acct && acct.session && looksLikeJwt(acct.session.access_token)) return acct.session.access_token;
     try {
       for (let i = 0; i < localStorage.length; i += 1) {
         const k = localStorage.key(i);
         if (!k || k.indexOf('sb-') !== 0 || k.indexOf('-auth-token') < 0) continue;
         const v = JSON.parse(localStorage.getItem(k) || 'null');
-        if (v && v.access_token) return v.access_token;
-        if (v && v.currentSession && v.currentSession.access_token) return v.currentSession.access_token;
+        const tok = v && (v.access_token || (v.currentSession && v.currentSession.access_token));
+        if (looksLikeJwt(tok)) return tok;
       }
     } catch (_) { /* storage unreadable: treat as signed out */ }
     return '';
   };
   const solvedIds = new Set();
   let solvedLoaded = false;
+  let solvedFailed = false;
   const loadSolved = async () => {
     Object.keys(store.answered || {}).forEach((id) => solvedIds.add(String(id)));
     const cfg = window.NX_SUPABASE || {};
     const token = authToken();
+    solvedFailed = false;
     if (cfg.url && cfg.anonKey && token) {
       let from = 0;
       for (let page = 0; page < 20; page += 1) {
@@ -450,9 +459,9 @@
           const res = await fetch(cfg.url + '/rest/v1/answers?select=question_id&order=question_id.asc&limit=1000&offset=' + from, {
             headers: { apikey: cfg.anonKey, Authorization: 'Bearer ' + token }
           });
-          if (!res.ok) break;
+          if (!res.ok) { solvedFailed = true; break; }
           rows = await res.json();
-        } catch (_) { break; }
+        } catch (_) { solvedFailed = true; break; }
         if (!Array.isArray(rows) || !rows.length) break;
         rows.forEach((r) => { if (r && r.question_id) solvedIds.add(String(r.question_id)); });
         if (rows.length < 1000) break;
@@ -526,11 +535,14 @@
     const whyEl = byId('nxExcludeWhy');
     if (!box || !countEl) return;
     const signed = !!authToken();
+    const why = !signed
+      ? 'سجّل الدخول عشان نستبعد اللي حليته — التقدّم بيتحفظ على حسابك.'
+      : (solvedFailed ? 'مش قادرين نجيب إجاباتك من حسابك دلوقتي — اضغط «تحديث» أو سجّل الدخول تاني.' : '');
     if (!signed && box.checked) box.checked = false;
     box.disabled = !signed;
     if (whyEl) {
-      whyEl.hidden = signed;
-      whyEl.textContent = signed ? '' : 'سجّل الدخول عشان نستبعد اللي حليته — التقدّم بيتحفظ على حسابك.';
+      whyEl.hidden = !why;
+      whyEl.textContent = why;
     }
     const pool = examPool();
     const total = pool.length;
@@ -570,6 +582,20 @@
       : 'No question matches this selection.';
     byId('startExam').disabled = total === 0;
   };
+  /* account.js resolves the session after this script runs, so the box has to
+     hear about it instead of deciding once at load */
+  (function followAccount() {
+    const acct = window.NX_ACCOUNT;
+    if (!acct || acct.ready) return;
+    if (Array.isArray(acct.callbacks)) {
+      acct.callbacks.push(() => {
+        if (!byId('nxExcludeSolved')) return;
+        solvedIds.clear();
+        solvedLoaded = false;
+        loadSolved().then(() => paintExclude());
+      });
+    }
+  })();
   if (byId('nxExcludeSolved')) {
     byId('nxExcludeSolved').addEventListener('change', async () => {
       const box = byId('nxExcludeSolved');
