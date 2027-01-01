@@ -359,7 +359,8 @@ for (const [id, mod] of Object.entries(MODULES)) {
     const cut = head.indexOf('<div class="route-foot">');
     if (cut >= 0) head = head.slice(0, cut);
     if (cardIndex === 2) {
-      tag = tag.replace('class="card route"', 'class="card route card--questions"').replace(/^(<article[^>]*?)>/, '$1 id="questions">');
+      if (!tag.includes('card--questions')) tag = tag.replace('class="card route"', 'class="card route card--questions"');
+      if (!tag.includes('id="questions"')) tag = tag.replace(/^(<article[^>]*?)>/, '$1 id="questions">');
       head = head.replace(/<p>[\s\S]*?<\/p>\s*$/, '').replace(/\s+$/, '');
       out += tag + head + '\n          ' + questionsCard(id) + '\n        </article>' + tail;
       cardIndex += 1;
@@ -377,6 +378,8 @@ for (const [id, mod] of Object.entries(MODULES)) {
   /* the header's question button leads to this module's own card, not to the
      Foundation bank: a module page has one door to questions, and it is the card */
   h = h.replace('<a class="header-cta" href="/foundation-quiz">', '<a class="header-cta" href="#questions">');
+  /* and the footer keeps no question door on a module page either */
+  h = h.replace('<a href="/foundation-quiz">Question bank</a>', '');
   writeFileSync(file, h);
   report.push(id + ': ' + countLive(mod.routes) + '/4 live, ' + cardIndex + ' cards');
 }
