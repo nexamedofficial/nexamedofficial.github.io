@@ -1295,32 +1295,71 @@
      chip exactly as it was drawn. Nothing here blocks the page or shows an
      error. */
   function verifyAccountInBackground(link) {
-    function token() {
+    /* The stored session is read here, and the only thing this check is allowed to
+       do is ask the auth server whether it is still alive. It must never end a
+       session by itself: the access token expires after an hour and the site only
+       refreshes it where supabase-js runs, so a stale token is the normal state on
+       every other page. A 401 on a stale token used to wipe the session, which is
+       why a signed-in student was thrown back to the account card at random.
+       Now: an expired token is refreshed first, a 401 is retried after a refresh,
+       and if the refresh is refused the chip says "Sign in" and the stored session
+       is left exactly as it was for the account page to deal with. */
+    function read() {
       try {
         for (var i = 0; i < localStorage.length; i++) {
           var k = localStorage.key(i);
           if (!k || k.indexOf("sb-") !== 0 || k.indexOf("-auth-token") < 0) continue;
           var v = JSON.parse(localStorage.getItem(k) || "null");
-          if (v && v.access_token) return v.access_token;
-          if (v && v.currentSession && v.currentSession.access_token) return v.currentSession.access_token;
+          if (!v) continue;
+          var sess = v.currentSession ? v.currentSession : v;
+          if (sess && sess.access_token) return { key: k, wrapped: !!v.currentSession, session: sess };
         }
       } catch (err) { /* unreadable storage */ }
-      return "";
+      return null;
     }
-    var access = token();
-    if (!access) return;
+    var found = read();
+    if (!found) return;
+    var access = found.session.access_token;
 
-    function gone() {
-      try {
-        localStorage.removeItem("nx.account");
-        for (var i = localStorage.length - 1; i >= 0; i--) {
-          var k = localStorage.key(i);
-          if (k && k.indexOf("sb-") === 0 && k.indexOf("-auth-token") > 0) localStorage.removeItem(k);
-        }
-      } catch (err) { /* nothing stored */ }
+    function chipOff() {
       link.textContent = "Sign in";
       link.classList.remove("nx-account--in");
       link.removeAttribute("title");
+    }
+
+    function save(session) {
+      try {
+        var stored = found.wrapped ? { currentSession: session } : session;
+        localStorage.setItem(found.key, JSON.stringify(stored));
+      } catch (err) { /* private mode */ }
+    }
+
+    function refresh(done) {
+      var cfg = window.NX_SUPABASE;
+      var token = found.session.refresh_token;
+      if (!cfg || !cfg.url || !cfg.anonKey || !token) { done(false); return; }
+      fetch(cfg.url + "/auth/v1/token?grant_type=refresh_token", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", apikey: cfg.anonKey },
+        body: JSON.stringify({ refresh_token: token })
+      }).then(function (res) {
+        if (!res.ok) { done(false); return; }
+        return res.json().then(function (body) {
+          if (!body || !body.access_token) { done(false); return; }
+          var next = {
+            access_token: body.access_token,
+            refresh_token: body.refresh_token || token,
+            token_type: body.token_type || found.session.token_type || "bearer",
+            expires_in: body.expires_in || found.session.expires_in,
+            expires_at: body.expires_at || (Math.floor(Date.now() / 1000) + Number(body.expires_in || 3600)),
+            user: body.user || found.session.user
+          };
+          save(next);
+          access = next.access_token;
+          found.session = next;
+          done(true);
+        });
+      }).catch(function () { done(false); });
     }
 
     function ask() {
@@ -1333,10 +1372,23 @@
         opts.signal = ctrl.signal;
       }
       fetch(cfg.url + "/auth/v1/user", opts).then(function (res) {
-        if (res.status === 401 || res.status === 403) { gone(); return; }
+        if (res.status === 401 || res.status === 403) {
+          /* an hour-old token answers 401 long before the account is gone: refresh
+             once, and only a refused refresh turns the chip off */
+          refresh(function (ok) { if (!ok) chipOff(); });
+          return;
+        }
         if (!res.ok) return;
-        return res.json().then(function (body) { if (!body || !body.id) gone(); });
+        return res.json().then(function (body) { if (!body || !body.id) chipOff(); });
       }).catch(function () { /* leave the chip as drawn */ });
+    }
+
+    /* an access token that has already expired cannot answer anything: refresh it
+       first instead of asking the server and reading a 401 as a dead account */
+    var expiresAt = Number(found.session.expires_at || 0);
+    if (expiresAt && expiresAt * 1000 <= Date.now() + 60000) {
+      refresh(function () { /* the chip is already drawn from the device */ });
+      return;
     }
 
     if (window.NX_SUPABASE && window.NX_SUPABASE.url) { ask(); return; }
@@ -1345,7 +1397,6 @@
     s.onload = ask;
     document.head.appendChild(s);
   }
-
 
   /* ------------------------------------------------------------ connection
      A student on a train loses the network mid-chapter. Nothing on the page
