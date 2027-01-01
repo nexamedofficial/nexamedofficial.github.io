@@ -470,7 +470,7 @@
       + '.nx-exclude-label input{width:18px;height:18px;accent-color:var(--gold,#d9b45b);cursor:pointer}'
       + '.nx-exclude-label input:disabled{cursor:not-allowed;opacity:.45}'
       + '.nx-exclude-count{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.84rem;line-height:1.7;opacity:.72}'
-      + '.nx-ex-split{display:inline-block;direction:ltr;unicode-bidi:isolate}' + '.nx-exclude-why{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;line-height:1.6;color:#e0765a}'
+      + '.nx-ex-splitline{display:block;margin-top:2px}' + '.nx-ex-split{display:inline-block;direction:ltr;unicode-bidi:isolate}' + '.nx-ex-avail{display:block;font-weight:600;opacity:.95}' + '.nx-exclude-why{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;line-height:1.6;color:#e0765a}'
       + '.nx-exclude-refresh{margin-inline-start:auto;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;font-weight:700;padding:6px 14px;border-radius:999px;border:1px solid var(--line-2, rgba(255,255,255,.2));background:transparent;color:inherit;cursor:pointer}'
       + '.nx-exclude-refresh:hover{border-color:var(--gold,#d9b45b);color:var(--gold,#d9b45b)}'
       + '.nx-exclude-refresh:disabled{opacity:.5;cursor:progress}';
@@ -494,6 +494,32 @@
     const list = filtered(byId('examSubject').value, byId('examSource').value);
     return box && box.checked ? list.filter((q) => !solvedIds.has(String(q.id))) : list;
   };
+  /* The split under the box groups by the same thing the page groups by: a
+     block when the bank tags one, the module a general-bank block belongs to,
+     and the question's own subject otherwise. Built once, off the bank. */
+  const blockSubject = (() => {
+    const map = new Map();
+    const blocks = window.GENERAL_BLOCKS;
+    if (Array.isArray(blocks)) {
+      blocks.forEach((b) => {
+        (b.questions || []).forEach((q) => { if (q && q.id) map.set(String(q.id), b.subject || ''); });
+      });
+    }
+    return map;
+  })();
+  const groupOf = (q) => {
+    if (q && q.block) return String(q.block);
+    const fromBlock = blockSubject.get(String(q && q.id));
+    if (fromBlock) return fromBlock;
+    return String(subjectOf(q) || 'General').trim() || 'General';
+  };
+  /* names arrive as "ANATOMY", "DNA biochemistry" and "histology": title-case
+     without flattening an acronym that was already written in capitals */
+  const pretty = (name) => {
+    const s = String(name).trim();
+    const base = s === s.toUpperCase() ? s.toLowerCase() : s;
+    return base.replace(/(^|[\s/\-\u00b7])([a-z])/g, (m, a, b) => a + b.toUpperCase());
+  };
   const paintExclude = () => {
     const box = byId('nxExcludeSolved');
     const countEl = byId('nxExcludeCount');
@@ -510,28 +536,31 @@
     const total = pool.length;
     const counts = new Map();
     pool.forEach((q) => {
-      const name = String(subjectOf(q) || 'General').trim();
+      const name = groupOf(q);
       counts.set(name, (counts.get(name) || 0) + 1);
     });
     const top = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 4);
-    /* the split is Latin text inside an Arabic line, so it goes in its own
-       left-to-right island: without one the browser reverses the subject order */
-    const pretty = (name) => String(name).toLowerCase().replace(/(^|[\s/\-])([a-z])/g, (m, a, b) => a + b.toUpperCase());
     const split = top.map(([name, n]) => pretty(name) + ' ' + Math.round((n / total) * 100) + '%').join(' \u00b7 ');
     countEl.textContent = '';
     if (!total) {
       countEl.textContent = 'مفيش أسئلة متاحة بالفلتر ده.';
     } else {
       const avail = document.createElement('span');
-      avail.textContent = 'متاح ' + total.toLocaleString('en-US') + ' سؤال' + (split ? ' — التوزيع:' : '');
+      avail.className = 'nx-ex-avail';
+      avail.textContent = 'متاح ' + total.toLocaleString('en-US') + ' سؤال';
       countEl.appendChild(avail);
       if (split) {
+        /* the split is Latin text inside an Arabic line: its own line and its
+           own left-to-right island, or the browser reverses the subject order */
+        const line = document.createElement('span');
+        line.className = 'nx-ex-splitline';
+        line.appendChild(document.createTextNode(' — التوزيع: '));
         const island = document.createElement('span');
         island.className = 'nx-ex-split';
         island.dir = 'ltr';
         island.textContent = split;
-        countEl.appendChild(document.createTextNode(' '));
-        countEl.appendChild(island);
+        line.appendChild(island);
+        countEl.appendChild(line);
       }
     }
     const lengthValue = byId('examLength').value;
