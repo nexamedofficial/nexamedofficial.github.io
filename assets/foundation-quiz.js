@@ -136,6 +136,7 @@
      carries a number in each, and the card shows the number of the paper it is
      being read under */
   const chosenSource = () => {
+    if (state.mode === 'exam' && examSources.length !== 1) return '';
     const el = byId(state.mode === 'exam' ? 'examSource' : 'practiceSource') || byId('practiceSource');
     const v = el && el.value ? String(el.value) : 'all';
     return v === 'all' ? '' : v;
@@ -242,6 +243,10 @@
   const importantSources = [...new Set(pool.filter((q) => q.important && q.bankSubject)
     .map((q) => IMPORTANT_PREFIX + q.bankSubject))];
   const allSources = sources.concat(importantSources.filter((s) => sources.indexOf(s) === -1));
+  /* Exam mode takes a set of sources, not one: a student can sit two of the six
+     papers, or one, or all of them. The set lives here; an empty set means all. */
+  const examSources = [];
+  const examSourceArg = () => (examSources.length ? examSources.slice() : 'all');
   const paperLabel = (s) => String(s).replace(/^End Foundation /, 'End ').replace(/^Final Foundation /, 'Final ');
   const fillFilter = (select, values, allLabel, labelOf) => {
     select.replaceChildren();
@@ -354,6 +359,7 @@
     return true;
   };
   const sourceMatch = (q, source) => {
+    if (Array.isArray(source)) return source.length ? source.some((one) => sourceMatch(q, one)) : true;
     if (source === 'all') return true;
     const s = String(source);
     /* a question printed in more than one paper belongs under each of them */
@@ -479,7 +485,7 @@
       + '.nx-exclude-label input{width:18px;height:18px;accent-color:var(--gold,#d9b45b);cursor:pointer}'
       + '.nx-exclude-label input:disabled{cursor:not-allowed;opacity:.45}'
       + '.nx-exclude-count{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.84rem;line-height:1.7;opacity:.72}'
-      + '.nx-ex-splitline{display:block;margin-top:2px}' + '.nx-ex-split{display:inline-block;direction:ltr;unicode-bidi:isolate}' + '.nx-ex-avail{display:block;font-weight:600;opacity:.95}' + '.nx-exclude-why{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;line-height:1.6;color:#e0765a}'
+      + '#nxExamSources{grid-column:1/-1}' + '.nx-ex-splitline{display:block;margin-top:2px}' + '.nx-ex-split{display:inline-block;direction:ltr;unicode-bidi:isolate}' + '.nx-ex-avail{display:block;font-weight:600;opacity:.95}' + '.nx-exclude-why{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;line-height:1.6;color:#e0765a}'
       + '.nx-exclude-refresh{margin-inline-start:auto;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;font-weight:700;padding:6px 14px;border-radius:999px;border:1px solid var(--line-2, rgba(255,255,255,.2));background:transparent;color:inherit;cursor:pointer}'
       + '.nx-exclude-refresh:hover{border-color:var(--gold,#d9b45b);color:var(--gold,#d9b45b)}'
       + '.nx-exclude-refresh:disabled{opacity:.5;cursor:progress}';
@@ -500,7 +506,7 @@
   })();
   const examPool = () => {
     const box = byId('nxExcludeSolved');
-    const list = filtered(byId('examSubject').value, byId('examSource').value);
+    const list = filtered(byId('examSubject').value, examSourceArg());
     return box && box.checked ? list.filter((q) => !solvedIds.has(String(q.id))) : list;
   };
   /* The split under the box groups by the same thing the page groups by: a
@@ -618,7 +624,7 @@
 
   const updateAvailability = () => {
     const p = filtered(byId('practiceSubject').value, byId('practiceSource').value).length;
-    const e = filtered(byId('examSubject').value, byId('examSource').value).length;
+    const e = filtered(byId('examSubject').value, examSourceArg()).length;
     paintStatusCounts();
     const statusPhrase = status === 'all' ? '' : status === 'unused' ? ' you have not tried yet' : status === 'incorrect' ? ' you got wrong' : ' you bookmarked';
     byId('practiceCount').textContent = `${p} question${p === 1 ? '' : 's'}${statusPhrase} in this selection. ` +
@@ -675,6 +681,82 @@
     });
   };
   ['practiceSubject','practiceSource','examSubject','examSource','examLength'].forEach((id) => byId(id).addEventListener('change', updateAvailability));
+  /* The exam source picker becomes a set of chips: the same control the status row
+     uses, one chip per source plus "all". It replaces the single select, which stays
+     in the page (hidden) so every other reader of it keeps working. */
+  (function examSourceChips() {
+    const pane = byId('examPane');
+    const select = byId('examSource');
+    if (!pane || !select) return;
+    const oldField = select.closest('.field');
+    const fieldName = (oldField && oldField.querySelector('label') && oldField.querySelector('label').textContent.trim()) || 'Source';
+    if (oldField) oldField.hidden = true;
+    const box = document.createElement('div');
+    box.className = 'field';
+    box.id = 'nxExamSources';
+    const label = document.createElement('span');
+    label.className = 'field-label';
+    label.textContent = fieldName;
+    const group = document.createElement('div');
+    group.className = 'status-tabs';
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-label', 'Exam ' + fieldName.toLowerCase());
+    const chips = [];
+    const paint = () => {
+      chips.forEach((chip) => {
+        const v = chip.dataset.src;
+        const on = v === 'all' ? examSources.length === 0 : examSources.indexOf(v) !== -1;
+        chip.setAttribute('aria-pressed', String(on));
+      });
+    };
+    const apply = () => {
+      paint();
+      const subjectSelect = byId('examSubject');
+      if (examSources.length === 1) {
+        select.value = examSources[0];
+        rebuildTopics(subjectSelect, examSources[0], subjectSelect && subjectSelect.value);
+      } else {
+        select.value = 'all';
+        rebuildTopics(subjectSelect, 'all', subjectSelect && subjectSelect.value);
+      }
+      updateAvailability();
+    };
+    const make = (value, text) => {
+      const chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = 'status-tab';
+      chip.dataset.src = value;
+      chip.textContent = text;
+      chip.addEventListener('click', () => {
+        if (value === 'all') {
+          examSources.length = 0;
+        } else {
+          const at = examSources.indexOf(value);
+          if (at === -1) examSources.push(value);
+          else examSources.splice(at, 1);
+          /* every source picked is the same thing as all of them */
+          if (examSources.length === allSources.length) examSources.length = 0;
+        }
+        apply();
+      });
+      chips.push(chip);
+      return chip;
+    };
+    group.appendChild(make('all', allSourceLabel));
+    allSources.forEach((name) => group.appendChild(make(name, sourceLabel ? sourceLabel(name) : name)));
+    box.appendChild(label);
+    box.appendChild(group);
+    /* it takes the place the single picker had, inside the filter grid */
+    if (oldField && oldField.parentNode) oldField.parentNode.insertBefore(box, oldField);
+    else {
+      const filters = pane.querySelector('.filters');
+      if (filters) filters.appendChild(box); else pane.insertBefore(box, pane.firstChild);
+    }
+    /* the pre-selected source in the link becomes the first chip of the set */
+    if (select.value && select.value !== 'all' && allSources.indexOf(select.value) !== -1 && !examSources.length) examSources.push(select.value);
+    if (examSources.length) apply(); else paint();
+    window.NX_EXAM_SOURCES = { selected: examSources, paint, apply };
+  })();
   updateAvailability(); updateStats();
 
   const showFeedback = (q, isCorrect) => {
