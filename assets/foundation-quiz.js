@@ -708,6 +708,24 @@
     });
     field.append(label, group);
     row.appendChild(field);
+    /* the notebook lives beside the status row: it is the sheet of everything
+       the Incorrect tab collects, printed with the key and the reason */
+    const nbField = document.createElement('div');
+    nbField.className = 'field field--notebook';
+    const nbLabel = document.createElement('span');
+    nbLabel.className = 'field-label';
+    nbLabel.textContent = 'Notebook';
+    const nbButton = document.createElement('button');
+    nbButton.type = 'button';
+    nbButton.className = 'status-tab nb-open';
+    nbButton.append(document.createTextNode('Wrong answers · PDF '));
+    const nbCount = document.createElement('b');
+    nbCount.className = 'status-count nb-count';
+    nbCount.textContent = '0';
+    nbButton.appendChild(nbCount);
+    nbButton.addEventListener('click', () => openNotebook());
+    nbField.append(nbLabel, nbButton);
+    row.appendChild(nbField);
   });
   const paintStatusCounts = () => {
     const subject = byId('practiceSubject').value;
@@ -716,6 +734,160 @@
       const n = statusCount(subject, source, t.dataset.status);
       const badge = t.querySelector('.status-count');
       if (badge) badge.textContent = String(n);
+    });
+    paintNotebookCount();
+  };
+
+  /* ---- Wrong-answer notebook ----------------------------------------------
+     One sheet of the misses collected in this bank: the question, what the
+     student picked, the key and the reason. It prints through the browser's own
+     text engine, so Arabic and English both come out shaped, and the print
+     dialog's "Save as PDF" gives a real file. Nothing is fetched and nothing
+     leaves the device. */
+  const notebookTitle = () => {
+    const t = String(document.title || '').replace(/^NEXAMED\s*\|\s*/, '').replace(/\s*—[\s\S]*$/, '').trim();
+    return t || 'NEXAMED';
+  };
+  const wrongList = () => questions.filter((q) => {
+    const e = store.answered[q.id];
+    return !!(e && e.correct === false);
+  });
+  const NB_CSS = [
+    '#nxNotebook{position:fixed;inset:0;z-index:2147483647;background:#f4f2ec;color:#101a1f;overflow:auto;',
+    "font:15px/1.6 system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif}",
+    '#nxNotebook .nb-bar{position:sticky;top:0;z-index:2;display:flex;gap:10px;align-items:center;justify-content:flex-end;',
+    'padding:10px 14px;background:#06131d;color:#f0fbf9}',
+    '#nxNotebook .nb-bar span{margin-right:auto;font-size:13px;opacity:.82}',
+    '#nxNotebook .nb-btn{font:inherit;font-size:13px;font-weight:600;padding:8px 14px;border-radius:9px;border:1px solid #c9a227;',
+    'background:#c9a227;color:#06131d;cursor:pointer}',
+    '#nxNotebook .nb-close{background:transparent;color:#f0fbf9;border-color:#37505c}',
+    '#nxNotebook .nb-sheet{max-width:820px;margin:22px auto 60px;background:#fff;padding:34px 36px 40px;',
+    'box-shadow:0 10px 30px rgba(6,19,29,.14)}',
+    '#nxNotebook .nb-eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8a7a3d;margin:0 0 6px}',
+    '#nxNotebook h1{font-size:22px;margin:0 0 4px}',
+    '#nxNotebook .nb-meta{margin:0 0 20px;color:#5b6b73;font-size:13px;border-bottom:2px solid #c9a227;padding-bottom:14px}',
+    '#nxNotebook .nb-group h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:26px 0 10px;color:#3d4d55;',
+    'display:flex;justify-content:space-between;border-bottom:1px solid #e2ddd0;padding-bottom:6px}',
+    '#nxNotebook .nb-group h2 span{color:#8a7a3d}',
+    '#nxNotebook .nb-item{margin:0 0 18px;padding:0 0 16px;border-bottom:1px dashed #e2ddd0;break-inside:avoid;page-break-inside:avoid}',
+    '#nxNotebook .nb-head{display:flex;gap:8px;align-items:center;font-size:11.5px;margin:0 0 6px;color:#5b6b73}',
+    '#nxNotebook .nb-n{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:6px;background:#06131d;',
+    'color:#f0fbf9;font-weight:700;font-size:11.5px}',
+    '#nxNotebook .nb-tag{background:#f1ecd9;color:#6c5d22;padding:2px 8px;border-radius:20px;font-weight:600}',
+    '#nxNotebook .nb-src{opacity:.75}',
+    '#nxNotebook .nb-q{font-size:15.5px;line-height:1.5;margin:0 0 8px;font-weight:600}',
+    '#nxNotebook .nb-opts{list-style:none;margin:0 0 8px;padding:0;font-size:14px}',
+    '#nxNotebook .nb-opt{padding:3px 0 3px 26px;position:relative}',
+    '#nxNotebook .nb-opt .nb-l{position:absolute;left:0;font-weight:700;color:#5b6b73}',
+    '#nxNotebook .nb-opt--right{color:#0d5c3a;font-weight:600}',
+    '#nxNotebook .nb-opt--mine{color:#8a1f1f;text-decoration:line-through}',
+    '#nxNotebook .nb-opt b{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;border:1px solid currentColor;',
+    'border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:1px}',
+    '#nxNotebook .nb-line{margin:0 0 5px;font-size:13.5px;color:#243138}',
+    '#nxNotebook .nb-line b{color:#06131d}',
+    '#nxNotebook .nb-points{margin:2px 0 0;padding:0 0 0 18px}',
+    '#nxNotebook .nb-points li{margin:0 0 2px}',
+    '#nxNotebook .nb-fig{margin:8px 0}',
+    '#nxNotebook .nb-fig img{max-width:100%;max-height:220px;border:1px solid #e2ddd0;border-radius:6px}',
+    '#nxNotebook .nb-foot{margin-top:24px;font-size:11.5px;color:#7b878d;border-top:1px solid #e2ddd0;padding-top:10px}',
+    '.status-tab.nb-open[disabled]{opacity:.45;cursor:not-allowed}',
+    '@media print{',
+    '@page{size:A4;margin:14mm 13mm 16mm}',
+    'html,body{background:#fff!important}',
+    'body>*{display:none!important}',
+    '#nxNotebook{display:block!important;position:static;inset:auto;background:#fff;color:#000;overflow:visible;',
+    'font-size:10.5pt;line-height:1.45}',
+    '#nxNotebook .no-print{display:none!important}',
+    '#nxNotebook .nb-sheet{max-width:none;margin:0;padding:0;box-shadow:none}',
+    '#nxNotebook .nb-group h2{break-after:avoid;page-break-after:avoid}',
+    '}'
+  ].join('\n');
+  const notebookItem = (q, n) => {
+    const e = store.answered[q.id] || {};
+    const mine = Array.isArray(e.selected) ? e.selected : (e.selected === undefined || e.selected === null ? [] : [e.selected]);
+    const correctLabels = (Array.isArray(q.correctLabels) && q.correctLabels.length) ? q.correctLabels : [q.correctLabel];
+    const same = (a, b) => String(a).toLowerCase() === String(b).toLowerCase();
+    const options = (q.options || []).map((o) => {
+      const picked = mine.some((l) => same(l, o.label));
+      const right = correctLabels.some((l) => same(l, o.label));
+      const cls = right ? 'nb-opt nb-opt--right' : (picked ? 'nb-opt nb-opt--mine' : 'nb-opt');
+      const mark = right ? ' <b>correct</b>' : (picked ? ' <b>your answer</b>' : '');
+      return `<li class="${cls}"><span class="nb-l">${escapeHtml(o.label)}</span>${escapeHtml(o.text)}${mark}</li>`;
+    }).join('');
+    const ex = q.explanation || {};
+    const points = (list) => {
+      const clean = [];
+      (Array.isArray(list) ? list : []).forEach((entry) => {
+        String(entry || '').split(/\s*•\s*|\n+/).forEach((part) => {
+          const s = part.replace(/^\s*[-*]\s*/, '').trim();
+          if (s) clean.push(s);
+        });
+      });
+      if (!clean.length) return '';
+      if (clean.length === 1) return escapeHtml(clean[0]);
+      return '<ul class="nb-points">' + clean.map((s) => `<li>${escapeHtml(s)}</li>`).join('') + '</ul>';
+    };
+    const why = points(whyRight(ex));
+    const keys = points(keyPointsOf(ex));
+    const figure = q.figure || ex.figure;
+    return `<article class="nb-item">
+      <p class="nb-head"><span class="nb-n">${n}</span><span class="nb-tag">${escapeHtml(subjectOf(q) || 'Unlabelled')}</span><span class="nb-src">${escapeHtml(q.source || '')}</span></p>
+      <h3 class="nb-q">${nxKeyParts(q) || escapeHtml(q.stem)}</h3>
+      ${figure ? `<figure class="nb-fig"><img src="${escapeHtml(figure)}" alt=""></figure>` : ''}
+      <ol class="nb-opts">${options}</ol>
+      <p class="nb-line"><b>You picked:</b> ${escapeHtml(answerText(q, mine))}</p>
+      <p class="nb-line"><b>Correct:</b> ${escapeHtml(correctText(q))}</p>
+      ${why ? `<div class="nb-line"><b>Why:</b> ${why}</div>` : ''}
+      ${keys ? `<div class="nb-line"><b>Keep:</b> ${keys}</div>` : ''}
+    </article>`;
+  };
+  const openNotebook = () => {
+    const list = wrongList();
+    if (!list.length) return;
+    const groups = [];
+    const seen = {};
+    list.forEach((q) => {
+      const s = q.bankSubject || subjectOf(q) || 'Unlabelled';
+      if (!seen[s]) { seen[s] = { name: s, items: [] }; groups.push(seen[s]); }
+      seen[s].items.push(q);
+    });
+    groups.sort((a, b) => b.items.length - a.items.length);
+    let n = 0;
+    const sections = groups.map((g) => `<section class="nb-group"><h2>${escapeHtml(g.name)}<span>${g.items.length}</span></h2>`
+      + g.items.map((q) => notebookItem(q, ++n)).join('') + '</section>').join('');
+    let stamp = '';
+    try { stamp = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (_) { stamp = ''; }
+    const old = byId('nxNotebook');
+    if (old) old.remove();
+    const sheet = document.createElement('div');
+    sheet.id = 'nxNotebook';
+    sheet.setAttribute('dir', 'auto');
+    sheet.innerHTML = `<div class="nb-bar no-print"><span>${list.length} wrong answer${list.length === 1 ? '' : 's'}</span>`
+      + '<button type="button" class="nb-btn nb-print">Print / Save as PDF</button>'
+      + '<button type="button" class="nb-btn nb-close">Close</button></div>'
+      + `<div class="nb-sheet"><header><p class="nb-eyebrow">NEXAMED · wrong-answer notebook</p>`
+      + `<h1>${escapeHtml(notebookTitle())}</h1>`
+      + `<p class="nb-meta">${list.length} question${list.length === 1 ? '' : 's'} to fix${stamp ? ' · ' + escapeHtml(stamp) : ''}</p></header>`
+      + sections
+      + '<p class="nb-foot">Every miss here carries the key and the reason. Go back to the bank, choose Incorrect, and run the set until it is clear.</p></div>';
+    document.body.appendChild(sheet);
+    let style = byId('nxNotebookCss');
+    if (!style) {
+      style = document.createElement('style');
+      style.id = 'nxNotebookCss';
+      style.textContent = NB_CSS;
+      document.head.appendChild(style);
+    }
+    sheet.querySelector('.nb-print').addEventListener('click', () => window.print());
+    sheet.querySelector('.nb-close').addEventListener('click', () => { sheet.remove(); });
+    try { document.documentElement.style.overflow = 'hidden'; } catch (_) { /* nothing to lock */ }
+  };
+  const paintNotebookCount = () => {
+    const n = wrongList().length;
+    document.querySelectorAll('.nb-count').forEach((el) => { el.textContent = String(n); });
+    document.querySelectorAll('.nb-open').forEach((el) => {
+      el.disabled = n === 0;
+      el.setAttribute('title', n === 0 ? 'Answer something first: this sheet collects the questions you got wrong.' : 'Print the questions you got wrong, with the key and the reason.');
     });
   };
   ['practiceSubject','practiceSource','examSubject','examSource','examLength'].forEach((id) => byId(id).addEventListener('change', updateAvailability));
