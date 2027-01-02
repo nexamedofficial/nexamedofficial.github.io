@@ -51,6 +51,14 @@
   #progHistory .h-when,#progHistory .h-took{opacity:.65;font-size:.78rem;white-space:nowrap}
   @media (max-width:600px){#progHistory li{grid-template-columns:minmax(0,1fr) auto;grid-row-gap:2px}
     #progHistory .h-when{grid-column:1}#progHistory .h-took{grid-column:2;text-align:right}}
+  /* where the marks leak: the entry to the weak-topic radar, a card not a link */
+  .prog-weak{display:flex;align-items:center;gap:14px;justify-content:space-between;border:1px solid var(--gold);border-radius:18px;background:rgba(196,148,52,.09);padding:14px 16px;margin:0 0 16px;text-decoration:none;color:inherit}
+  .prog-weak:hover{background:rgba(196,148,52,.16)}
+  .prog-weak .pw-copy{display:flex;flex-direction:column;gap:4px;min-width:0}
+  .prog-weak .pw-copy strong{font-size:.98rem;line-height:1.4}
+  .prog-weak .pw-copy span{font-size:.82rem;opacity:.8;line-height:1.6}
+  .prog-weak .pw-go{flex:0 0 auto;border:1px solid var(--gold);border-radius:999px;background:rgba(196,148,52,.14);color:var(--gold);font-weight:700;font-size:.82rem;padding:8px 14px;white-space:nowrap}
+  @media (max-width:520px){.prog-weak{flex-direction:column;align-items:stretch}.prog-weak .pw-go{text-align:center}}
   .prog-foot-links{margin:16px 0 0;font-size:.8rem;opacity:.7}
   .prog-foot-links a{color:var(--gold)}
   @media (max-width:600px){
@@ -127,6 +135,14 @@
     <p>Every number here is counted from the answers saved to your account, the same way the board counts them. A day counts in Cairo time.</p>
   </div>
 
+  <a class="prog-weak" id="progWeak" href="/progress/weak/">
+    <span class="pw-copy">
+      <strong>Where your marks are leaking</strong>
+      <span id="progWeakLine">Checking this device…</span>
+    </span>
+    <span class="pw-go">Open</span>
+  </a>
+
   <div class="prog-summary" id="progSummary" hidden></div>
   <p class="prog-last" id="progLastExam" hidden></p>
   <p class="prog-last" id="progLast" hidden></p>
@@ -149,9 +165,48 @@
 
   <div class="prog-card"><ul id="progList"></ul></div>
   <p class="prog-note" id="progNote" role="status" aria-live="polite"></p>
-  <p class="prog-foot-links"><a href="/progress/weak/">Where you are weak</a> &middot; <a href="/leaderboard/">The board</a> &middot; <a href="/account/">Your account</a></p>
+  <p class="prog-foot-links"><a href="/leaderboard/">The board</a> &middot; <a href="/account/">Your account</a></p>
 </div>
 </main>
+<script>
+(function(){
+  var BANKS = [
+    ['nexamed.cns.quiz.progress.v1', 'CNS', '/cns-quiz/'],
+    ['nexamed.concept2.quiz.progress.v1', 'Concept 2', '/concept-2-quiz/'],
+    ['nexamed.general.quiz.progress.v1', 'Foundation General', '/foundation-quiz/general/'],
+    ['nexamed.foundation.quiz.progress.v1', 'Foundation', '/foundation-quiz/'],
+    ['nexamed.git-past-theory.progress.v1', 'GIT theory papers', '/git-past-theory-quiz/'],
+    ['nexamed.id1.quiz.progress.v1', 'ID1', '/id1-quiz/'],
+    ['nexamed.id1.past.progress.v1', 'ID1 past papers', '/id1-quiz/past/'],
+    ['nexamed.git-nebras.progress.v1', 'GIT Nebras', '/practical/git-nebras/'],
+    ['nexamed.tropical.end.quiz.progress.v1', 'Tropical (end)', '/tropical-quiz/end/'],
+    ['nexamed.tropical.quiz.progress.v1', 'Tropical', '/tropical-quiz/nexamed/'],
+    ['nexamed.tropical.wagdy.progress.v1', 'Tropical (Wagdy)', '/tropical-quiz/wagdy/']
+  ];
+  var line = document.getElementById('progWeakLine');
+  if (!line) return;
+  var wrong = 0, answered = 0, due = 0, worst = null, now = Date.now();
+  BANKS.forEach(function(b){
+    var store = {};
+    try { store = JSON.parse(localStorage.getItem(b[0]) || '{}') || {}; } catch (e) { return; }
+    var a = store.answered || {}, r = store.review || {};
+    Object.keys(a).forEach(function(id){
+      var e = a[id];
+      answered += 1;
+      if (e && e.correct === false) wrong += 1;
+      var rv = r[id];
+      if (rv && rv.due <= now) due += 1;
+    });
+    var w = 0;
+    Object.keys(a).forEach(function(id){ if (a[id] && a[id].correct === false) w += 1; });
+    if (w && (!worst || w > worst.w)) worst = { w: w, label: b[1] };
+  });
+  if (!answered) { line.textContent = 'Nothing to rank yet \u2014 answer a few questions and this fills itself in.'; return; }
+  line.textContent = wrong + ' wrong of ' + answered + ' answered'
+    + (due ? ' \u00b7 ' + due + ' due for review today' : '')
+    + (worst ? ' \u00b7 weakest: ' + worst.label + ' (' + worst.w + ')' : '');
+})();
+</script>
 <script src="/assets/supabase-config.js"></script>
 <script src="/assets/session.js?v=1"></script>
 <script src="/assets/id1-b3-progress-migration.js?v=1"></script>
