@@ -311,13 +311,23 @@
     return best;
   }
 
-  function startBanner() {
-    var stats = null;
+  /* one request for the counts, shared by everything on the page that needs them:
+     the banner and the counters were each asking for the same file, and both were
+     asking in a way the browser is not allowed to reuse. */
+  function statsPromise() {
+    /* kept on the function itself: loadStats runs before this line is reached, so
+       a var here would be reset after the first call and the file asked for twice */
+    if (statsPromise.cached) return statsPromise.cached;
     try {
-      stats = window.fetch("/assets/data/site-stats.json?t=" + Date.now(), { cache: "no-store" })
+      statsPromise.cached = window.fetch("/assets/data/site-stats.json?t=" + Date.now(), { cache: "no-store" })
         .then(function (res) { return res && res.ok ? res.json() : null; })
         .catch(function () { return null; });
-    } catch (err) { stats = null; }
+    } catch (err) { statsPromise.cached = null; }
+    return statsPromise.cached;
+  }
+
+  function startBanner() {
+    var stats = statsPromise();
     var req;
     try { req = window.fetch("/announcements.json?t=" + Date.now(), { cache: "no-store" }); } catch (err) { return; }
     req.then(function (res) {
@@ -384,8 +394,7 @@
 
   function loadStats() {
     try {
-      return window.fetch("/assets/data/site-stats.json?t=" + Date.now(), { cache: "no-store" })
-        .then(function (res) { return res && res.ok ? res.json() : null; })
+      return statsPromise()
         .then(function (s) { paintStats(s); return s; })
         .catch(function () { return null; });
     } catch (err) { return null; }
