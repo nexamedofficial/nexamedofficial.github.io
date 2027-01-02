@@ -2,7 +2,22 @@
 <html lang="en">
 <head>
 <script src="/assets/gate.js?v=5"></script>
-<script>try{if(!sessionStorage.getItem('nx-splash')&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){var r=document.documentElement;r.className=(r.className+' nx-splash').trim();sessionStorage.setItem('nx-splash','1');}}catch(e){}</script>
+<script>try{var nxr=document.documentElement;if(!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){nxr.className=(nxr.className+' nx-boot').trim();}sessionStorage.setItem('nx-splash','1');}catch(e){}</script>
+<style>
+/* The bank this page needs is big, so the page is held behind the site's own
+   mark instead of a blank screen. Same paper, same logo, same wordmark as the
+   first-visit splash; it never takes a tap, and it hands over to that splash's
+   own 640ms fade the moment the questions are in memory. */
+html.nx-boot::before,
+html.nx-boot::after { content: ""; position: fixed; inset: 0; pointer-events: none; }
+html.nx-boot::before { z-index: 9000; background: var(--bg); }
+html.nx-boot::after {
+  z-index: 9001; content: "NEXAMED";
+  display: grid; place-items: center; padding-top: 104px;
+  font-family: var(--mono); font-weight: 700; font-size: 15px; letter-spacing: 0.2em; color: var(--ink);
+  background: url(/assets/logo-mark.png) no-repeat center calc(50% - 44px) / 76px 76px;
+}
+</style>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,6 +36,77 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=32">
 <link rel="stylesheet" href="/assets/card.css?v=4">
+<script src="/assets/theme.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/foundation-quiz/general/","url":"https://nexamedofficial.github.io/foundation-quiz/general/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
+<script src="/assets/install.js?v=5" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40">
+      <span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span>
+    </a>
+    <nav class="header-nav" aria-label="Primary"><a class="back" href="/modules/foundation"><span aria-hidden="true">&larr;</span> Foundation</a><a class="nav-link" href="/theory/foundation/">Theory</a><a class="nav-link" href="/mind-maps/files/">Mind maps</a><a class="nav-link" href="/materials/">Materials</a><a class="nav-link" href="/books/">Books</a><a class="nav-link" href="/updates/">تحديثات</a></nav>
+  </div>
+</header>
+<main class="quiz-page nx-gated">
+<div class="quiz-wrap">
+<div class="quiz-topline"><a href="/foundation-quiz/histology/">← Back to Histology questions</a><span>General · twenty-seven blocks</span></div>
+<section class="quiz-hero"><p class="eyebrow">NEXAMED / GENERAL</p><h1>Learn it. <span class="gold">Test it.</span></h1><p>Pick a topic below, or take the whole block in order. Every question carries its key, why it is right, why the others are wrong and the point to keep. Your progress is saved on this device only.</p><div class="quiz-stats"><div class="quiz-stat"><strong id="totalCount" data-stat="general">2,657</strong><span>General questions</span></div><div class="quiz-stat"><strong id="answeredCount">0</strong><span>Answered on this device</span></div><div class="quiz-stat"><strong id="accuracyCount">—</strong><span>Accuracy</span></div></div></section>
+<section class="wrap" id="blockNav" aria-label="Blocks and topics" style="margin:22px 0 8px">
+<div id="blockNavInner"></div>
+</section>
+<section class="quiz-panel nx-qcard" aria-label="General questions">
+<div class="quiz-panel-inner" id="setupPane">
+<div class="mode-tabs" role="tablist" aria-label="Quiz mode"><button class="mode-tab" id="practiceTab" role="tab" aria-selected="true" aria-controls="practicePane">Practice</button><button class="mode-tab" id="examTab" role="tab" aria-selected="false" aria-controls="examPane">Exam</button></div>
+<div class="mode-pane" id="practicePane" role="tabpanel" aria-labelledby="practiceTab">
+<div class="filters"><div class="field"><label for="practiceSubject">Subject</label><select id="practiceSubject"></select></div><div class="field"><label for="practiceSource">Block</label><select id="practiceSource"></select></div></div>
+<div class="launch-row"><p id="practiceCount">Loading question set…</p><button class="button" id="startPractice">Start practice <span aria-hidden="true">→</span></button></div>
+</div>
+<div class="mode-pane" id="examPane" role="tabpanel" aria-labelledby="examTab" hidden>
+<div class="filters"><div class="field"><label for="examSubject">Subject</label><select id="examSubject"></select></div><div class="field"><label for="examSource">Block</label><select id="examSource"></select></div><div class="field"><label for="examLength">Questions</label><select id="examLength"><option value="20">20 questions</option><option value="40">40 questions</option><option value="60">60 questions</option><option value="all">All matching questions</option></select></div><div class="field"><label for="examMinutes">Time limit</label><select id="examMinutes"><option value="20">20 minutes</option><option value="40">40 minutes</option><option value="60">60 minutes</option><option value="120">120 minutes</option></select></div></div>
+<div class="launch-row"><p id="examCount">Explanations stay hidden until you finish. Your answers are saved on this device if you leave and return.</p><button class="button" id="startExam">Start exam <span aria-hidden="true">→</span></button></div>
+</div>
+</div>
+<div class="quiz-view" id="questionView" hidden><div class="quiz-panel-inner">
+<div class="q-card-head"><span class="q-num" id="questionNum"></span><span class="q-meta" id="questionMeta"></span>
+<span class="q-count" id="questionCounter"></span><span class="q-flag" id="questionFlag" hidden><span class="q-flag-dot" aria-hidden="true"></span>Check this one</span></div>
+<div class="q-status"><div class="progress-track" aria-label="Quiz progress"><div class="progress-fill" id="progressFill"></div></div><div class="timer" id="timer" hidden>00:00</div></div>
+<h2 class="q-title" id="questionText"></h2><div class="options" id="options" role="group" aria-label="Answer choices"></div><div class="feedback" id="feedback" hidden></div>
+<div class="quiz-controls"><div class="control-group"><button class="button secondary" id="previousQuestion">← Previous</button><button class="button secondary" id="nextQuestion">Next →</button></div><div class="control-group"><button class="button ghost" id="exitQuiz">Exit</button><button class="button" id="submitExam" hidden>Finish exam</button></div></div>
+<p class="small-note" id="modeNote"></p>
+</div></div>
+<div class="results quiz-panel-inner" id="resultsView" hidden><div class="results"><p class="eyebrow">EXAM COMPLETE</p><h2 id="resultTitle">Your result</h2><div class="exam-summary" id="examSummary"></div><p class="small-note" id="resultMessage"></p><div class="quiz-controls"><button class="button secondary" id="backToSetup">Back to quiz setup</button><button class="button" id="retryExam">Try another exam</button></div><div class="review-list" id="reviewList"></div></div></div>
+</section>
+<div class="cohort-notice" id="cohortNotice"><label class="cohort-toggle"><input type="checkbox" id="cohortOptOut"> Stop sharing my answers</label><p>Answers are pooled anonymously so each question can show how the cohort answered: the option you chose, and a random device ID that keeps your progress on this device. No name, email or phone is stored. Every question shows how many answers stand behind each percentage, and a thin sample is drawn faint so it does not read as a settled result.</p></div>
+<p class="quiz-footer">Every question carries its explanation: why the right answer is right, why each other option is wrong, and the key points to keep. The correct answer is the one scored. A few questions carry a red mark where the paper’s own key differs from the correct answer, and the note on the card says why. Device progress uses this browser’s local storage and does not sync between devices.</p>
+</div>
+</main>
+<script>window.QUIZ_SUBJECT = ""; window.QUIZ_ORDERED = true; window.QUIZ_STORAGE_KEY = "nexamed.general.quiz.progress.v1"; window.QUIZ_LABELS = { subject: "All topics", source: "All lectures", sourceIsPlain: true };</script>
+<script>/* a source card opens the bank on the source and lesson it names: ?block=&subject=&go=1 */
+(function(){
+  var p=new URLSearchParams(location.search);
+  var block=p.get('block'), subject=p.get('subject'), go=/[?&]go=1/.test(location.search);
+  if(!block&&!subject&&!go) return;
+  function pick(sel,val){ if(!sel||!val) return false;
+    for(var i=0;i<sel.options.length;i++){ if(sel.options[i].value===val){sel.value=val;return true;} }
+    for(var j=0;j<sel.options.length;j++){ if(sel.options[j].textContent===val){sel.value=sel.options[j].value;return true;} }
+    return false; }
+  var n=0,t=setInterval(function(){
+    var b=document.getElementById('startPractice'),bs=document.getElementById('practiceSource'),ss=document.getElementById('practiceSubject');
+    if(!b||!bs||!ss||bs.options.length<2||ss.options.length<2){ if(++n>60) clearInterval(t); return; }
+    clearInterval(t);
+    if(block && pick(bs,block)) bs.dispatchEvent(new Event('change',{bubbles:true}));
+    setTimeout(function(){
+      if(subject && pick(ss,subject)) ss.dispatchEvent(new Event('change',{bubbles:true}));
+      if(go) setTimeout(function(){ b.click(); },140);
+    },180);
+  },120);
+})();</script>
+<script>window.COHORT_ENDPOINT = "https://nexamed-cohort.nexamed.workers.dev";</script>
+<script src="/assets/cohort.js"></script>
+<script src="/assets/report.js?v=1"></script>
 <script src="/assets/general-questions.js?v=127"></script>
 <script>
 (function () {
@@ -129,78 +215,28 @@
   });
 })();
 </script>
-<script src="/assets/theme.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nexamedofficial.github.io/foundation-quiz/general/","url":"https://nexamedofficial.github.io/foundation-quiz/general/","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".nx-gated"}}</script>
-<script src="/assets/install.js?v=5" defer></script>
-</head>
-<body>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="/">
-      <img class="brand-mark" src="/assets/logo-mark.png" alt="" width="40" height="40">
-      <span class="brand-text"><strong>NEXAMED</strong><span>Home of Peace</span></span>
-    </a>
-    <nav class="header-nav" aria-label="Primary"><a class="back" href="/modules/foundation"><span aria-hidden="true">&larr;</span> Foundation</a><a class="nav-link" href="/theory/foundation/">Theory</a><a class="nav-link" href="/mind-maps/files/">Mind maps</a><a class="nav-link" href="/materials/">Materials</a><a class="nav-link" href="/books/">Books</a><a class="nav-link" href="/updates/">تحديثات</a></nav>
-  </div>
-</header>
-<main class="quiz-page nx-gated">
-<div class="quiz-wrap">
-<div class="quiz-topline"><a href="/foundation-quiz/histology/">← Back to Histology questions</a><span>General · twenty-seven blocks</span></div>
-<section class="quiz-hero"><p class="eyebrow">NEXAMED / GENERAL</p><h1>Learn it. <span class="gold">Test it.</span></h1><p>Pick a topic below, or take the whole block in order. Every question carries its key, why it is right, why the others are wrong and the point to keep. Your progress is saved on this device only.</p><div class="quiz-stats"><div class="quiz-stat"><strong id="totalCount" data-stat="general">2,657</strong><span>General questions</span></div><div class="quiz-stat"><strong id="answeredCount">0</strong><span>Answered on this device</span></div><div class="quiz-stat"><strong id="accuracyCount">—</strong><span>Accuracy</span></div></div></section>
-<section class="wrap" id="blockNav" aria-label="Blocks and topics" style="margin:22px 0 8px">
-<div id="blockNavInner"></div>
-</section>
-<section class="quiz-panel nx-qcard" aria-label="General questions">
-<div class="quiz-panel-inner" id="setupPane">
-<div class="mode-tabs" role="tablist" aria-label="Quiz mode"><button class="mode-tab" id="practiceTab" role="tab" aria-selected="true" aria-controls="practicePane">Practice</button><button class="mode-tab" id="examTab" role="tab" aria-selected="false" aria-controls="examPane">Exam</button></div>
-<div class="mode-pane" id="practicePane" role="tabpanel" aria-labelledby="practiceTab">
-<div class="filters"><div class="field"><label for="practiceSubject">Subject</label><select id="practiceSubject"></select></div><div class="field"><label for="practiceSource">Block</label><select id="practiceSource"></select></div></div>
-<div class="launch-row"><p id="practiceCount">Loading question set…</p><button class="button" id="startPractice">Start practice <span aria-hidden="true">→</span></button></div>
-</div>
-<div class="mode-pane" id="examPane" role="tabpanel" aria-labelledby="examTab" hidden>
-<div class="filters"><div class="field"><label for="examSubject">Subject</label><select id="examSubject"></select></div><div class="field"><label for="examSource">Block</label><select id="examSource"></select></div><div class="field"><label for="examLength">Questions</label><select id="examLength"><option value="20">20 questions</option><option value="40">40 questions</option><option value="60">60 questions</option><option value="all">All matching questions</option></select></div><div class="field"><label for="examMinutes">Time limit</label><select id="examMinutes"><option value="20">20 minutes</option><option value="40">40 minutes</option><option value="60">60 minutes</option><option value="120">120 minutes</option></select></div></div>
-<div class="launch-row"><p id="examCount">Explanations stay hidden until you finish. Your answers are saved on this device if you leave and return.</p><button class="button" id="startExam">Start exam <span aria-hidden="true">→</span></button></div>
-</div>
-</div>
-<div class="quiz-view" id="questionView" hidden><div class="quiz-panel-inner">
-<div class="q-card-head"><span class="q-num" id="questionNum"></span><span class="q-meta" id="questionMeta"></span>
-<span class="q-count" id="questionCounter"></span><span class="q-flag" id="questionFlag" hidden><span class="q-flag-dot" aria-hidden="true"></span>Check this one</span></div>
-<div class="q-status"><div class="progress-track" aria-label="Quiz progress"><div class="progress-fill" id="progressFill"></div></div><div class="timer" id="timer" hidden>00:00</div></div>
-<h2 class="q-title" id="questionText"></h2><div class="options" id="options" role="group" aria-label="Answer choices"></div><div class="feedback" id="feedback" hidden></div>
-<div class="quiz-controls"><div class="control-group"><button class="button secondary" id="previousQuestion">← Previous</button><button class="button secondary" id="nextQuestion">Next →</button></div><div class="control-group"><button class="button ghost" id="exitQuiz">Exit</button><button class="button" id="submitExam" hidden>Finish exam</button></div></div>
-<p class="small-note" id="modeNote"></p>
-</div></div>
-<div class="results quiz-panel-inner" id="resultsView" hidden><div class="results"><p class="eyebrow">EXAM COMPLETE</p><h2 id="resultTitle">Your result</h2><div class="exam-summary" id="examSummary"></div><p class="small-note" id="resultMessage"></p><div class="quiz-controls"><button class="button secondary" id="backToSetup">Back to quiz setup</button><button class="button" id="retryExam">Try another exam</button></div><div class="review-list" id="reviewList"></div></div></div>
-</section>
-<div class="cohort-notice" id="cohortNotice"><label class="cohort-toggle"><input type="checkbox" id="cohortOptOut"> Stop sharing my answers</label><p>Answers are pooled anonymously so each question can show how the cohort answered: the option you chose, and a random device ID that keeps your progress on this device. No name, email or phone is stored. Every question shows how many answers stand behind each percentage, and a thin sample is drawn faint so it does not read as a settled result.</p></div>
-<p class="quiz-footer">Every question carries its explanation: why the right answer is right, why each other option is wrong, and the key points to keep. The correct answer is the one scored. A few questions carry a red mark where the paper’s own key differs from the correct answer, and the note on the card says why. Device progress uses this browser’s local storage and does not sync between devices.</p>
-</div>
-</main>
-<script>window.QUIZ_SUBJECT = ""; window.QUIZ_ORDERED = true; window.QUIZ_STORAGE_KEY = "nexamed.general.quiz.progress.v1"; window.QUIZ_LABELS = { subject: "All topics", source: "All lectures", sourceIsPlain: true };</script>
-<script>/* a source card opens the bank on the source and lesson it names: ?block=&subject=&go=1 */
-(function(){
-  var p=new URLSearchParams(location.search);
-  var block=p.get('block'), subject=p.get('subject'), go=/[?&]go=1/.test(location.search);
-  if(!block&&!subject&&!go) return;
-  function pick(sel,val){ if(!sel||!val) return false;
-    for(var i=0;i<sel.options.length;i++){ if(sel.options[i].value===val){sel.value=val;return true;} }
-    for(var j=0;j<sel.options.length;j++){ if(sel.options[j].textContent===val){sel.value=sel.options[j].value;return true;} }
-    return false; }
-  var n=0,t=setInterval(function(){
-    var b=document.getElementById('startPractice'),bs=document.getElementById('practiceSource'),ss=document.getElementById('practiceSubject');
-    if(!b||!bs||!ss||bs.options.length<2||ss.options.length<2){ if(++n>60) clearInterval(t); return; }
-    clearInterval(t);
-    if(block && pick(bs,block)) bs.dispatchEvent(new Event('change',{bubbles:true}));
-    setTimeout(function(){
-      if(subject && pick(ss,subject)) ss.dispatchEvent(new Event('change',{bubbles:true}));
-      if(go) setTimeout(function(){ b.click(); },140);
-    },180);
-  },120);
-})();</script>
-<script>window.COHORT_ENDPOINT = "https://nexamed-cohort.nexamed.workers.dev";</script>
-<script src="/assets/cohort.js"></script>
-<script src="/assets/report.js?v=1"></script>
 <script src="/assets/foundation-quiz.js?v=81"></script>
+<script>
+/* the questions are in memory: hand the page over. The mark leaves through the
+   splash's own fade, and a timer guarantees it leaves even if something above
+   never finishes. */
+(function () {
+  var done = false;
+  function release() {
+    if (done) return;
+    done = true;
+    var r = document.documentElement;
+    if (!r || r.className.indexOf('nx-boot') < 0) return;
+    r.className = r.className.replace(/\s*nx-boot\b/, '');
+    r.className = (r.className + ' nx-splash').trim();
+  }
+  try {
+    if (window.QUIZ_QUESTIONS && window.QUIZ_QUESTIONS.length) release();
+    else setTimeout(release, 0);
+  } catch (e) { release(); }
+  setTimeout(release, 9000);
+})();
+</script>
 <script src="/assets/ai.js?v=90" defer></script>
 <footer class="site-footer">
   <div class="wrap">
