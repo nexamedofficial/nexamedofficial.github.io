@@ -882,6 +882,45 @@
     sheet.querySelector('.nb-close').addEventListener('click', () => { sheet.remove(); });
     try { document.documentElement.style.overflow = 'hidden'; } catch (_) { /* nothing to lock */ }
   };
+  /* ---- Share one question to WhatsApp, answer hidden ----------------------
+     What leaves the device is the question and its options and nothing else:
+     no key, no explanation, no key point. The person on the other end gets the
+     question to think about, and the answer stays with whoever already knows it. */
+  (function shareButton() {
+    const group = document.querySelector('#questionView .control-group');
+    const exitBtn = byId('exitQuiz');
+    if (!group || !exitBtn) return;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'button ghost share-q';
+    btn.id = 'shareQuestion';
+    btn.textContent = 'Share';
+    btn.title = 'Send this question on WhatsApp - the answer is not included';
+    btn.addEventListener('click', () => {
+      const q = state.list[state.index];
+      if (!q) return;
+      const arabic = /[\u0600-\u06FF]/.test(String(q.stem || ''));
+      const lines = [String(q.stem || '').trim()];
+      (q.options || []).forEach((o) => {
+        const text = String(o.text || '').trim();
+        if (text) lines.push(String(o.label) + ') ' + text);
+      });
+      const link = location.origin + location.pathname;
+      const footer = arabic ? 'من NEXAMED' : 'From NEXAMED';
+      let body = lines.join('\n') + '\n\n' + footer + '\n' + link;
+      /* the address bar form of the message has a ceiling: keep the question and
+         its options, drop the footer first, and never cut a line in half */
+      if (encodeURIComponent(body).length > 1900) body = lines.join('\n');
+      while (encodeURIComponent(body).length > 1900 && lines.length > 2) {
+        lines.pop();
+        body = lines.join('\n') + '\n…';
+      }
+      try {
+        window.open('https://wa.me/?text=' + encodeURIComponent(body), '_blank', 'noopener');
+      } catch (err) { /* a blocked pop-up leaves the page as it was */ }
+    });
+    group.insertBefore(btn, exitBtn);
+  })();
   const paintNotebookCount = () => {
     const n = wrongList().length;
     document.querySelectorAll('.nb-count').forEach((el) => { el.textContent = String(n); });
