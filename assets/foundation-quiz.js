@@ -795,6 +795,37 @@
     if (examSources.length) apply(); else paint();
     window.NX_EXAM_SOURCES = { selected: examSources, paint, apply };
   })();
+  /* Real distribution: an exam drawn in the bank's own subject mix, so a mock
+     looks like the paper. Off, the exam stays a plain random draw. */
+  (function realDistributionToggle() {
+    const pane = byId('examPane');
+    if (!pane) return;
+    const row = pane.querySelector('.filters');
+    if (!row) return;
+    const field = document.createElement('div');
+    field.className = 'field field--dist';
+    field.innerHTML = '<label class="dist-toggle" for="examRealDist"><input type="checkbox" id="examRealDist">'
+      + '<span>Real distribution</span></label>'
+      + '<span class="dist-note">Questions follow the bank\u2019s own subject mix.</span>';
+    row.appendChild(field);
+    const style = document.createElement('style');
+    style.id = 'nx-dist-style';
+    style.textContent = '.field--dist{display:flex;flex-direction:column;gap:4px}'
+      + '.dist-toggle{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.85rem;cursor:pointer}'
+      + '.dist-toggle input{width:16px;height:16px;accent-color:var(--gold)}'
+      + '.dist-note{font-size:.72rem;opacity:.6;line-height:1.5}'
+      + '.exam-subjects{margin:14px 0 4px;border:1px solid var(--line);border-radius:14px;background:var(--surface-tile);padding:12px 14px}'
+      + '.exam-subjects-title{margin:0 0 8px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;opacity:.65}'
+      + '.exam-subjects-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}'
+      + '.exam-subjects-list li{display:grid;grid-template-columns:minmax(0,1fr) 90px auto;gap:10px;align-items:center;font-size:.82rem}'
+      + '.es-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'
+      + '.es-bar{height:5px;border-radius:999px;background:var(--surface-tile-2,rgba(255,255,255,.08));overflow:hidden}'
+      + '.es-bar span{display:block;height:100%;border-radius:999px;background:var(--gold)}'
+      + '.es-num{font-variant-numeric:tabular-nums;opacity:.8;white-space:nowrap}'
+      + '.exam-subjects-note{margin:10px 0 0;font-size:.8rem;line-height:1.6;opacity:.85}'
+      + '@media (max-width:520px){.exam-subjects-list li{grid-template-columns:minmax(0,1fr) auto}.es-bar{display:none}}';
+    (document.head || document.documentElement).appendChild(style);
+  })();
   /* Mistakes are not only an end-of-exam thing: this entry drills the questions
      the student got wrong on this page, any time, in one click. It reads the same
      status filter the Incorrect chip sets, so the two never disagree. */
@@ -1670,12 +1701,72 @@
     byId('timer').textContent = `${String(Math.floor(remaining / 60)).padStart(2,'0')}:${String(remaining % 60).padStart(2,'0')}`;
     if (remaining <= 0) finishExam(true);
   };
+  /* ---- exam simulation with the bank's own subject mix ---- */
+  const realDist = () => { const cb = byId('examRealDist'); return !!(cb && cb.checked); };
+  const sampleBySubject = (pool, requested) => {
+    if (!realDist() || requested >= pool.length) return fisherYates(pool).slice(0, requested);
+    const groups = new Map();
+    pool.forEach((q) => {
+      const s = String(groupOf(q) || 'Other');
+      if (!groups.has(s)) groups.set(s, []);
+      groups.get(s).push(q);
+    });
+    const total = pool.length;
+    const alloc = [];
+    groups.forEach((qs, s) => {
+      const exact = requested * qs.length / total;
+      alloc.push({ s, qs, n: Math.floor(exact), frac: exact - Math.floor(exact) });
+    });
+    let left = requested - alloc.reduce((a, x) => a + x.n, 0);
+    alloc.sort((a, b) => b.frac - a.frac);
+    for (let i = 0; left > 0 && i < alloc.length * 3; i += 1) {
+      const a = alloc[i % alloc.length];
+      if (a.n < a.qs.length) { a.n += 1; left -= 1; }
+    }
+    let out = [];
+    alloc.forEach((a) => { out = out.concat(fisherYates(a.qs).slice(0, Math.min(a.n, a.qs.length))); });
+    return fisherYates(out).slice(0, requested);
+  };
+  const paintExamSubjects = () => {
+    const summary = byId('examSummary');
+    if (!summary || !summary.parentNode) return;
+    let box = byId('examSubjects');
+    if (!box) {
+      box = document.createElement('div');
+      box.id = 'examSubjects';
+      box.className = 'exam-subjects';
+      summary.parentNode.insertBefore(box, summary.nextSibling);
+    }
+    const rows = new Map();
+    state.list.forEach((q) => {
+      const s = String(groupOf(q) || 'Other');
+      if (!rows.has(s)) rows.set(s, { n: 0, a: 0, c: 0 });
+      const r = rows.get(s);
+      r.n += 1;
+      const given = state.answers[q.id];
+      if (given !== undefined) { r.a += 1; if (answerIsRight(q, given)) r.c += 1; }
+    });
+    const list = [];
+    rows.forEach((r, s) => { list.push({ s, r, pct: r.a ? Math.round(r.c / r.a * 100) : 0 }); });
+    list.sort((x, y) => x.pct - y.pct || y.r.n - x.r.n);
+    if (!list.length) { box.innerHTML = ''; return; }
+    const worst = list[0];
+    box.innerHTML = '<h3 class="exam-subjects-title">By subject</h3>'
+      + '<ul class="exam-subjects-list">'
+      + list.map((x) => '<li><span class="es-name">' + escapeHtml(x.s) + '</span>'
+        + '<span class="es-bar"><span style="width:' + Math.max(2, x.pct) + '%"></span></span>'
+        + '<span class="es-num">' + x.r.c + '/' + x.r.n + ' \u00b7 ' + x.pct + '%</span></li>').join('')
+      + '</ul>'
+      + '<p class="exam-subjects-note">Weakest here: <strong>' + escapeHtml(worst.s) + '</strong> at ' + worst.pct + '%. '
+      + 'Drill those first.</p>';
+  };
+
   const startExam = () => {
     const list = examPool();
     if (!list.length) return;
     const lengthValue = byId('examLength').value;
     const requested = lengthValue === 'all' ? list.length : Math.min(Number(lengthValue), list.length);
-    state.mode = 'exam'; state.list = fisherYates(list).slice(0, requested); state.index = 0; state.answers = {}; state.reviewed = false;
+    state.mode = 'exam'; state.list = sampleBySubject(list, requested); state.index = 0; state.answers = {}; state.reviewed = false;
     /* one exam attempt, one id: a reload, a back button or a double submit can
        never write a second result for this sitting */
     state.attempt = (window.crypto && window.crypto.randomUUID) ? window.crypto.randomUUID()
@@ -1825,6 +1916,7 @@
     byId('resultTitle').textContent = `${score}% · ${correct} of ${state.list.length} correct`;
     byId('resultMessage').textContent = `${timedOut ? 'Time is up. ' : ''}${answered} answered, ${state.list.length - answered} unanswered. Review your missed questions below. Answers and score were saved on this device.`;
     byId('examSummary').innerHTML = `<div class="quiz-stat"><strong>${correct}/${state.list.length}</strong><span>Correct</span></div><div class="quiz-stat"><strong>${wrong.length}</strong><span>Wrong answered</span></div><div class="quiz-stat"><strong>${answered}</strong><span>Answered</span></div>`;
+    paintExamSubjects();
     renderReview(wrong.length + (state.list.length - answered) ? 'Questions you missed' : 'Nothing missed', true);
     store.exams.unshift({ at: new Date().toISOString(), total: state.list.length, answered, correct, score, wrong: wrong.map((q) => q.id) });
     const finishedAt = new Date().toISOString();
