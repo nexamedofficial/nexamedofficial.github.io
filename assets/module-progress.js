@@ -52,6 +52,43 @@
         '<span class="progress-cell"><span class="progress-key">Incorrect</span><b class="is-wrong">' + s.wrong + '</b></span>' +
         '</div>' + bar(s.done, s.total);
       chips.parentNode.insertBefore(box, chips.nextSibling);
+      /* the subject this module's misses pile up in: read from the small index
+         file only when there is something wrong to rank, never on a clean page */
+      if (s.wrong > 0) {
+        (function () {
+          var bankKey = BANKS[slug].key;
+          var drillHref = BANKS[slug].href + '?status=incorrect';
+          var mine = read(bankKey);
+          var answered = (mine && mine.answered && typeof mine.answered === 'object') ? mine.answered : {};
+          fetch('/assets/subject-index.json?v=1', { cache: 'force-cache' })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (idx) {
+              if (!idx || !idx.banks || !idx.banks[bankKey]) return;
+              var map = idx.banks[bankKey];
+              var legend = idx.legend || [];
+              var bySubject = {};
+              Object.keys(answered).forEach(function (id) {
+                var e = answered[id];
+                if (!e || e.correct !== false) return;
+                var si = map[id];
+                if (si === undefined || legend[si] === undefined) return;
+                var name = legend[si];
+                bySubject[name] = (bySubject[name] || 0) + 1;
+              });
+              var names = Object.keys(bySubject);
+              if (!names.length) return;
+              names.sort(function (a, b) { return bySubject[b] - bySubject[a]; });
+              var worst = names[0];
+              var line = document.createElement('a');
+              line.className = 'weakest-subject';
+              line.href = drillHref;
+              line.innerHTML = 'Weakest subject here: <b>' + worst.replace(/[<>&]/g, '') + '</b> \u00b7 '
+                + bySubject[worst] + ' wrong \u2014 drill them';
+              box.appendChild(line);
+            })
+            .catch(function () { /* the count above still stands */ });
+        })();
+      }
       // the scores of past attempts for this module, newest first
       var stored = read(BANKS[slug].key);
       var exams = Array.isArray(stored.exams) ? stored.exams.slice(0, 3) : [];
@@ -70,6 +107,16 @@
       }
     }
   }
+
+  (function () {
+    var st = document.createElement('style');
+    st.textContent = '.weakest-subject{display:inline-flex;align-items:center;gap:4px;margin-top:10px;'
+      + 'font-size:.8rem;line-height:1.6;color:var(--gold);text-decoration:none;border:1px solid var(--gold);'
+      + 'border-radius:999px;padding:4px 11px;background:rgba(196,148,52,.1)}'
+      + '.weakest-subject:hover{background:rgba(196,148,52,.2)}'
+      + '.weakest-subject b{color:var(--gold)}';
+    (document.head || document.documentElement).appendChild(st);
+  })();
 
   /* the module cards on the year pages */
   [].forEach.call(document.querySelectorAll('.grid--modules a.card'), function (card) {
