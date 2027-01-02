@@ -351,6 +351,10 @@
   const STATUS_KEY = 'nexamed.quiz.status';
   let status = 'all';
   try { const kept = localStorage.getItem(STATUS_KEY); if (kept === 'unused' || kept === 'incorrect' || kept === 'bookmarked') status = kept; } catch (_) { /* default all */ }
+  /* the daily warm-up links here with ?warmup=1: the misses only, five of them,
+     started as soon as the page is ready */
+  const WARMUP = (() => { try { return new URLSearchParams(location.search).get('warmup') === '1'; } catch (_) { return false; } })();
+  if (WARMUP) status = 'incorrect';
   const statusMatch = (q, which) => {
     const entry = store.answered[q.id];
     if (which === 'unused') return !entry;
@@ -1604,7 +1608,9 @@
     const src = byId('practiceSource').value;
     const byPaper = (items) => (src && src !== 'all' && items.every((x) => x.numbers && x.numbers[src]))
       ? items.slice().sort((a, b) => a.numbers[src] - b.numbers[src]) : items;
-    state.mode = 'practice'; state.list = window.QUIZ_BANK_ORDER === true ? byPaper(list.slice()) : (window.QUIZ_ORDERED === true ? inBlockOrder(list) : fisherYates(list)); state.index = 0; state.answers = {}; state.reviewed = false;
+    state.mode = 'practice'; state.list = window.QUIZ_BANK_ORDER === true ? byPaper(list.slice()) : (window.QUIZ_ORDERED === true ? inBlockOrder(list) : fisherYates(list));
+    if (WARMUP) state.list = state.list.slice(0, 5);
+    state.index = 0; state.answers = {}; state.reviewed = false;
     const chosen = byId('practiceSubject');
     state.topicLabel = chosen && chosen.value !== 'all' ? chosen.value : (scopeLabel && !chosen ? scopeLabel : '');
     saveLastSet(); resumeRow.hidden = true;
@@ -1925,6 +1931,8 @@
   })();
 
   const optOut = byId('cohortOptOut');
+  /* the warm-up opens straight into the five questions */
+  if (WARMUP) setTimeout(() => { try { startPractice(); } catch (_) { /* the setup stays usable */ } }, 350);
   if (optOut && cohort()) {
     optOut.checked = cohort().optedOut();
     optOut.addEventListener('change', () => { cohort().setOptOut(optOut.checked); });
