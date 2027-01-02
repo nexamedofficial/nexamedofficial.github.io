@@ -726,6 +726,24 @@
     nbButton.addEventListener('click', () => openNotebook());
     nbField.append(nbLabel, nbButton);
     row.appendChild(nbField);
+    /* the bank on the device: one tap fills in whatever the service worker has
+       not stored yet, and the tick stays on when the bank is here for good */
+    const offField = document.createElement('div');
+    offField.className = 'field field--offline';
+    const offLabel = document.createElement('span');
+    offLabel.className = 'field-label';
+    offLabel.textContent = 'Offline';
+    const offButton = document.createElement('button');
+    offButton.type = 'button';
+    offButton.className = 'status-tab offline-btn';
+    offButton.append(document.createTextNode('Save this bank '));
+    const offMark = document.createElement('b');
+    offMark.className = 'status-count offline-mark';
+    offButton.appendChild(offMark);
+    offButton.title = 'Keep this bank on the device so it opens without a connection';
+    offButton.addEventListener('click', () => saveBankOffline(offButton, offMark));
+    offField.append(offLabel, offButton);
+    row.appendChild(offField);
   });
   const paintStatusCounts = () => {
     const subject = byId('practiceSubject').value;
@@ -887,8 +905,10 @@
      no key, no explanation, no key point. The person on the other end gets the
      question to think about, and the answer stays with whoever already knows it. */
   (function shareButton() {
-    const group = document.querySelector('#questionView .control-group');
+    /* the exit button's own row, not the first row on the card: the two rows are
+       different elements and inserting into the wrong one throws */
     const exitBtn = byId('exitQuiz');
+    const group = exitBtn && exitBtn.closest ? exitBtn.closest('.control-group') : null;
     if (!group || !exitBtn) return;
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -921,6 +941,73 @@
     });
     group.insertBefore(btn, exitBtn);
   })();
+  /* ---- Save this bank on the device ---------------------------------------
+     The service worker already keeps the site, but a student who is about to
+     lose his connection should not have to guess whether this bank is one of the
+     pages that made it. One tap checks every file this page needs, fetches the
+     ones that are missing into the same cache the worker reads, and leaves a
+     tick: the page and its questions then open with no connection at all. */
+  const OFFLINE_KEY = 'nexamed.offline.banks.v1';
+  const offlineSaved = () => {
+    try { return !!(JSON.parse(localStorage.getItem(OFFLINE_KEY) || '{}') || {})[location.pathname]; } catch (_) { return false; }
+  };
+  const bankUrls = () => {
+    const urls = new Set();
+    urls.add(location.pathname);
+    document.querySelectorAll('script[src]').forEach((s) => {
+      try { const u = new URL(s.src, location.href); if (u.origin === location.origin) urls.add(u.pathname); } catch (_) { /* a bad src is not ours */ }
+    });
+    document.querySelectorAll('link[rel="stylesheet"]').forEach((l) => {
+      try { const u = new URL(l.href, location.href); if (u.origin === location.origin) urls.add(u.pathname); } catch (_) { /* same */ }
+    });
+    return [...urls];
+  };
+  const paintOfflineState = () => {
+    const saved = offlineSaved();
+    document.querySelectorAll('.offline-btn').forEach((b) => {
+      b.classList.toggle('is-saved', saved);
+      const mark = b.querySelector('.offline-mark');
+      if (mark) mark.textContent = saved ? '\u2713' : '';
+      b.title = saved ? 'This bank is on the device: it opens without a connection.' : 'Keep this bank on the device so it opens without a connection';
+    });
+  };
+  const saveBankOffline = async (button, mark) => {
+    if (button.dataset.busy === '1') return;
+    button.dataset.busy = '1';
+    const urls = bankUrls();
+    let done = 0;
+    if (mark) mark.textContent = '0/' + urls.length;
+    try {
+      if (!('caches' in window)) throw new Error('this browser keeps no cache');
+      const cache = await caches.open('nexamed-shell');
+      for (const path of urls) {
+        const hit = await cache.match(path, { ignoreSearch: true });
+        if (!hit) {
+          const res = await fetch(path, { cache: 'no-cache' });
+          if (res && res.ok) await cache.put(path, res.clone());
+        }
+        done += 1;
+        if (mark) mark.textContent = done + '/' + urls.length;
+      }
+      const store2 = (() => { try { return JSON.parse(localStorage.getItem(OFFLINE_KEY) || '{}') || {}; } catch (_) { return {}; } })();
+      store2[location.pathname] = { at: new Date().toISOString(), files: urls.length };
+      try { localStorage.setItem(OFFLINE_KEY, JSON.stringify(store2)); } catch (_) { /* the files are there even if the note is not */ }
+      button.classList.add('is-saved');
+      if (mark) mark.textContent = '\u2713';
+      button.title = 'This bank is on the device: it opens without a connection.';
+    } catch (err) {
+      if (mark) mark.textContent = '!';
+      button.title = 'The download did not finish. Check the connection and tap again.';
+    }
+    button.dataset.busy = '';
+  };
+  (function offlineStyle() {
+    const st = document.createElement('style');
+    st.textContent = '.offline-btn.is-saved{border-color:#2f8f63;color:#1c6b4a}'
+      + '.offline-btn[data-busy="1"]{opacity:.7}';
+    (document.head || document.documentElement).appendChild(st);
+  })();
+  paintOfflineState();
   const paintNotebookCount = () => {
     const n = wrongList().length;
     document.querySelectorAll('.nb-count').forEach((el) => { el.textContent = String(n); });
