@@ -485,7 +485,7 @@
       + '.nx-exclude-label input{width:18px;height:18px;accent-color:var(--gold,#d9b45b);cursor:pointer}'
       + '.nx-exclude-label input:disabled{cursor:not-allowed;opacity:.45}'
       + '.nx-exclude-count{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.84rem;line-height:1.7;opacity:.72}'
-      + '#nxExamSources{grid-column:1/-1}' + '.nx-ex-splitline{display:block;margin-top:2px}' + '.nx-ex-split{display:inline-block;direction:ltr;unicode-bidi:isolate}' + '.nx-ex-avail{display:block;font-weight:600;opacity:.95}' + '.nx-exclude-why{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;line-height:1.6;color:#e0765a}'
+      + '#nxExamSources{grid-column:1/-1}'+ '.nx-review{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;margin:0 0 14px;padding:14px 16px;border:1px solid var(--line-2, rgba(255,255,255,.14));border-radius:14px;background:var(--surface-tile-c, rgba(255,255,255,.03))}'+ '.nx-review-copy{display:flex;flex-direction:column;gap:3px}'+ '.nx-review-copy strong{font-size:.95rem}'+ '.nx-review-copy span{font-size:.84rem;opacity:.72}' + '.nx-ex-splitline{display:block;margin-top:2px}' + '.nx-ex-split{display:inline-block;direction:ltr;unicode-bidi:isolate}' + '.nx-ex-avail{display:block;font-weight:600;opacity:.95}' + '.nx-exclude-why{margin:0;flex:1 1 100%;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;line-height:1.6;color:#e0765a}'
       + '.nx-exclude-refresh{margin-inline-start:auto;font-family:"Noto Sans Arabic",Manrope,sans-serif;font-size:.8rem;font-weight:700;padding:6px 14px;border-radius:999px;border:1px solid var(--line-2, rgba(255,255,255,.2));background:transparent;color:inherit;cursor:pointer}'
       + '.nx-exclude-refresh:hover{border-color:var(--gold,#d9b45b);color:var(--gold,#d9b45b)}'
       + '.nx-exclude-refresh:disabled{opacity:.5;cursor:progress}';
@@ -635,6 +635,7 @@
     byId('examCount').textContent = `${e} matching question${e === 1 ? '' : 's'}; this exam will use ${wanted}. Explanations stay hidden until you finish.`;
     byId('startExam').disabled = e === 0;
     paintExclude();
+    if (window.NX_REVIEW) window.NX_REVIEW.paint();
   };
   const STATUS_LABELS = [['all', 'All'], ['unused', 'Unused'], ['incorrect', 'Incorrect'], ['bookmarked', 'Bookmarked']];
   const statusTabs = [];
@@ -756,6 +757,41 @@
     if (select.value && select.value !== 'all' && allSources.indexOf(select.value) !== -1 && !examSources.length) examSources.push(select.value);
     if (examSources.length) apply(); else paint();
     window.NX_EXAM_SOURCES = { selected: examSources, paint, apply };
+  })();
+  /* Mistakes are not only an end-of-exam thing: this entry drills the questions
+     the student got wrong on this page, any time, in one click. It reads the same
+     status filter the Incorrect chip sets, so the two never disagree. */
+  (function reviewEntry() {
+    const pane = byId('practicePane');
+    if (!pane) return;
+    const row = pane.querySelector('.launch-row');
+    const box = document.createElement('div');
+    box.className = 'nx-review';
+    box.id = 'nxReview';
+    box.innerHTML = '<div class="nx-review-copy"><strong>Review your mistakes</strong>'
+      + '<span id="nxReviewCount">Checking this page\u2026</span></div>'
+      + '<button type="button" class="button secondary" id="nxReviewStart">Review them</button>';
+    if (row && row.parentNode) row.parentNode.insertBefore(box, row);
+    else pane.appendChild(box);
+    const paint = () => {
+      const countEl = byId('nxReviewCount');
+      const startEl = byId('nxReviewStart');
+      if (!countEl || !startEl) return;
+      const n = statusCount(byId('practiceSubject').value, byId('practiceSource').value, 'incorrect');
+      countEl.textContent = n
+        ? n + ' question' + (n === 1 ? '' : 's') + ' you got wrong on this page \u2014 drill them whenever you like.'
+        : 'Nothing wrong here yet. Every miss lands here the moment it happens.';
+      startEl.disabled = n === 0;
+    };
+    byId('nxReviewStart').addEventListener('click', () => {
+      status = 'incorrect';
+      try { localStorage.setItem(STATUS_KEY, 'incorrect'); } catch (_) { /* this visit only */ }
+      statusTabs.forEach((tab) => tab.setAttribute('aria-pressed', String(tab.dataset.status === 'incorrect')));
+      updateAvailability();
+      startPractice();
+    });
+    window.NX_REVIEW = { paint };
+    paint();
   })();
   updateAvailability(); updateStats();
 
