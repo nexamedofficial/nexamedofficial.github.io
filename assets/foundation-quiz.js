@@ -379,11 +379,14 @@
 
   const STATUS_KEY = 'nexamed.quiz.status';
   let status = 'all';
-  try { const kept = localStorage.getItem(STATUS_KEY); if (kept === 'unused' || kept === 'incorrect' || kept === 'bookmarked') status = kept; } catch (_) { /* default all */ }
+  try { const kept = localStorage.getItem(STATUS_KEY); if (kept === 'unused' || kept === 'incorrect' || kept === 'due' || kept === 'bookmarked') status = kept; } catch (_) { /* default all */ }
   /* the daily warm-up links here with ?warmup=1: the misses only, five of them,
      started as soon as the page is ready */
   const WARMUP = (() => { try { return new URLSearchParams(location.search).get('warmup') === '1'; } catch (_) { return false; } })();
   if (WARMUP) status = 'incorrect';
+  /* a link from the weak-topic radar carries the filter it wants, e.g. ?status=incorrect */
+  const STATUS_PARAM = (() => { try { return new URLSearchParams(location.search).get('status') || ''; } catch (_) { return ''; } })();
+  if (['unused', 'incorrect', 'due', 'bookmarked', 'all'].indexOf(STATUS_PARAM) !== -1) status = STATUS_PARAM;
   const statusMatch = (q, which) => {
     const entry = store.answered[q.id];
     if (which === 'unused') return !entry;
