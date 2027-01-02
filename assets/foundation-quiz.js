@@ -121,6 +121,35 @@
   if (!Array.isArray(store.exams)) store.exams = [];
   if (!store.strikes || typeof store.strikes !== 'object' || Array.isArray(store.strikes)) store.strikes = {};
   if (!store.bookmarks || typeof store.bookmarks !== 'object' || Array.isArray(store.bookmarks)) store.bookmarks = {};
+  if (!store.review || typeof store.review !== 'object' || Array.isArray(store.review)) store.review = {};
+
+  /* Spaced repetition on the misses: a wrong answer comes back after a day,
+     then three, then seven, and leaves the rotation after two correct answers in
+     a row. Kept beside the answers in the same store, so it follows the device
+     and the account copy alike. */
+  const REVIEW_STEPS = [1, 3, 7];
+  const DAY_MS = 86400000;
+  const reviewOf = (id) => (store.review && store.review[String(id)]) || null;
+  const scheduleReview = (q, correct) => {
+    if (!store.review || typeof store.review !== 'object') store.review = {};
+    const id = String(q && q.id);
+    if (!id) return;
+    const entry = store.review[id];
+    if (!correct) {
+      if (!entry) store.review[id] = { step: 0, due: Date.now() + REVIEW_STEPS[0] * DAY_MS, streak: 0 };
+      else {
+        entry.streak = 0;
+        entry.due = Date.now() + REVIEW_STEPS[Math.min(entry.step || 0, REVIEW_STEPS.length - 1)] * DAY_MS;
+      }
+      return;
+    }
+    if (!entry) return;                       /* right first time: nothing to drill */
+    entry.streak = (entry.streak || 0) + 1;
+    if (entry.streak >= 2) { delete store.review[id]; return; }
+    entry.step = Math.min((entry.step || 0) + 1, REVIEW_STEPS.length - 1);
+    entry.due = Date.now() + REVIEW_STEPS[entry.step] * DAY_MS;
+  };
+
 
   /* A question's number belongs to its lesson on the ID1 bank: the printed book
      restarts at 1 in every lesson, so the page shows that number rather than the
@@ -360,6 +389,7 @@
     if (which === 'unused') return !entry;
     if (which === 'incorrect') return !!(entry && !entry.correct);
     if (which === 'bookmarked') return !!store.bookmarks[q.id];
+    if (which === 'due') { const r = reviewOf(q.id); return !!(r && r.due <= Date.now()); }
     return true;
   };
   const sourceMatch = (q, source) => {
@@ -641,7 +671,7 @@
     paintExclude();
     if (window.NX_REVIEW) window.NX_REVIEW.paint();
   };
-  const STATUS_LABELS = [['all', 'All'], ['unused', 'Unused'], ['incorrect', 'Incorrect'], ['bookmarked', 'Bookmarked']];
+  const STATUS_LABELS = [['all', 'All'], ['unused', 'Unused'], ['incorrect', 'Incorrect'], ['due', 'Due'], ['bookmarked', 'Bookmarked']];
   const statusTabs = [];
   document.querySelectorAll('.mode-pane .filters').forEach((row) => {
     const field = document.createElement('div');
@@ -782,15 +812,26 @@
       const startEl = byId('nxReviewStart');
       if (!countEl || !startEl) return;
       const n = statusCount(byId('practiceSubject').value, byId('practiceSource').value, 'incorrect');
-      countEl.textContent = n
-        ? n + ' question' + (n === 1 ? '' : 's') + ' you got wrong on this page \u2014 drill them whenever you like.'
-        : 'Nothing wrong here yet. Every miss lands here the moment it happens.';
-      startEl.disabled = n === 0;
+      const d = statusCount(byId('practiceSubject').value, byId('practiceSource').value, 'due');
+      if (d) {
+        countEl.textContent = d + ' question' + (d === 1 ? '' : 's') + ' due for review today'
+          + (n > d ? ' \u2014 ' + n + ' wrong on this page in all.' : '. A miss comes back after a day, then three, then seven.');
+        startEl.textContent = 'Drill ' + d + ' due';
+        startEl.disabled = false;
+      } else {
+        countEl.textContent = n
+          ? n + ' question' + (n === 1 ? '' : 's') + ' you got wrong on this page \u2014 drill them whenever you like.'
+          : 'Nothing wrong here yet. Every miss lands here the moment it happens.';
+        startEl.textContent = 'Review them';
+        startEl.disabled = n === 0;
+      }
     };
     byId('nxReviewStart').addEventListener('click', () => {
-      status = 'incorrect';
-      try { localStorage.setItem(STATUS_KEY, 'incorrect'); } catch (_) { /* this visit only */ }
-      statusTabs.forEach((tab) => tab.setAttribute('aria-pressed', String(tab.dataset.status === 'incorrect')));
+      const dueNow = statusCount(byId('practiceSubject').value, byId('practiceSource').value, 'due');
+      const target = dueNow ? 'due' : 'incorrect';
+      status = target;
+      try { localStorage.setItem(STATUS_KEY, target); } catch (_) { /* this visit only */ }
+      statusTabs.forEach((tab) => tab.setAttribute('aria-pressed', String(tab.dataset.status === target)));
       updateAvailability();
       startPractice();
     });
@@ -826,6 +867,7 @@
   const recordAnswer = (q, label) => {
     if (label === null) { delete store.answered[q.id]; clearStrikes([q]); save(); return; }
     store.answered[q.id] = { selected: label, correct: answerIsRight(q, label), at: new Date().toISOString() };
+    try { scheduleReview(q, store.answered[q.id].correct); } catch (_) { /* the answer still stands */ }
     if (window.NXENG) window.NXENG.hit('answer', location.pathname);
     save();
     /* a signed-in student's answer goes to their account as well as this device */
